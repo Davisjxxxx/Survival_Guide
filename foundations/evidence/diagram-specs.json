@@ -2582,16 +2582,10 @@
     "callout": "Flash floods surge miles downstream under clear local desert skies"
   },
   "Z12-P32": {
-    "type": "failure_mode",
-    "cause": "Closed parked car hits >140°F or travelers walk into 112°F heat",
-    "cue": "Stalled desert road vehicle with blistering cabin & no signal",
-    "correction": "Stay beside visible car in external ventilated shade & signal"
+    "type": "w2c_artwork"
   },
   "Z12-P33": {
-    "type": "failure_mode",
-    "cause": "Blinding dust wall (haboob) + glowing hazards trigger rear-end crash",
-    "cue": "Sudden zero-visibility dust wall crossing desert highway",
-    "correction": "Pull FULLY off road, foot off brake, ALL lights OFF & stay belted"
+    "type": "w2c_artwork"
   },
   "Z12-P34": {
     "type": "environment",
@@ -6539,25 +6533,7 @@
     "cue": "GPS apps divert cars off highways onto burning side roads or locked gates"
   },
   "Z15-P32": {
-    "type": "escalation_ladder",
-    "tiers": [
-      {
-        "role": "1 · AQI 101–150",
-        "scope": "Sensitive groups",
-        "action": "Kids, elders, asthma/heart move indoors"
-      },
-      {
-        "role": "2 · AQI 151–200",
-        "scope": "Unhealthy (ALL)",
-        "action": "Everyone indoors; cut heavy outdoor effort"
-      },
-      {
-        "role": "3 · AQI 201+",
-        "scope": "Very Unhealthy+",
-        "action": "Close house; HEPA clean room; watch breath"
-      }
-    ],
-    "trigger": "Long-range smoke plumes 500+ miles away still drive dangerous PM2.5 lungs"
+    "type": "w2c_artwork"
   },
   "Z15-P33": {
     "type": "cutaway",

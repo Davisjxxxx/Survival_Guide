@@ -42230,11 +42230,11 @@
         ]
       },
       {
-        "text": "Never sit inside a closed parked car in desert sun—cabin temperatures soar past 140°F within minutes; open doors/windows for cross-breeze or rig an external shade tarp beside the vehicle's shaded side off scorching asphalt.",
+        "text": "Never sit inside a closed parked car in the sun: the interior climbs about 40°F within an hour, most of it in the first 30 minutes, and cracked windows do not slow it; rest in shade outside, such as a tarp on the vehicle's shaded side off hot asphalt.",
         "claims": [
+          "E32",
           "X07",
-          "E19",
-          "E26"
+          "E19"
         ]
       },
       {
@@ -42275,8 +42275,8 @@
         "T09"
       ]
     },
-    "diagram": "Closed cabin hits lethal heat | Rig ventilated shade beside car | Stay visible; do NOT walk into heat",
-    "visual": "Failure-mode diagram contrasting fatal greenhouse cabin heat and desert walk-off collapse against ventilated external vehicle shade and signaling. Conceptual, not to scale.",
+    "diagram": "Closed car: about +40°F in an hour | Rig ventilated shade beside car | Stay visible; do NOT walk into heat",
+    "visual": "Left, a parked car's interior heating curve through the study values (about 40 F in an hour, 80 percent of it in the first 30 minutes; cracked windows no help); right, people resting in shade beside a visible disabled car instead of inside it or walking away. Conceptual, not to scale apart from the curve.",
     "reviewer": "Desert safety and search and rescue"
   },
   {
@@ -42287,10 +42287,10 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "The moment blowing dust reduces visibility sharply on a road, pull COMPLETELY off the paved highway and shoulder as far as safely possible, set the parking brake, take your foot OFF the brake pedal and turn ALL exterior lights (headlights AND hazards) OFF—trailing drivers subconsciously steer straight toward glowing taillights and ram parked cars.",
+        "text": "The moment blowing dust reduces visibility sharply on a road, pull COMPLETELY off the paved highway and shoulder as far as safely possible, set the emergency brake, take your foot OFF the brake pedal and turn ALL exterior lights (headlights AND hazards) OFF—trailing drivers subconsciously steer straight toward glowing taillights and ram parked cars.",
         "claims": [
-          "X08",
-          "E16"
+          "E33",
+          "X08"
         ]
       },
       {
@@ -42336,8 +42336,8 @@
         "N07"
       ]
     },
-    "diagram": "Pull COMPLETELY off highway | Foot off brake; ALL lights OFF | Wait belted inside until dust clears",
-    "visual": "Failure-mode roadway diagram showing trailing-driver taillight-collision trap versus safe full pull-off with lights off during a dust storm. Conceptual, not to scale.",
+    "diagram": "Pull COMPLETELY off highway | Foot off brake; ALL lights OFF | Wait inside until the dust passes",
+    "visual": "A dust wall over a highway: a car stopped on the shoulder with tail lights lit draws a following driver into it, while a car pulled far off the pavement sits dark with the brake released; the fallback when pulling off is impossible is shown. Conceptual, not to scale.",
     "reviewer": "Transportation safety and meteorology"
   },
   {
@@ -55779,8 +55779,10 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Check live official **AirNow AQI** (PM2.5) readings rather than relying only on haze appearance: **Moderate (51–100)** alerts unusually sensitive groups; **Unhealthy for Sensitive Groups (101–150)** moves children, older adults, pregnant individuals, and people with asthma/heart/lung disease indoors; **Unhealthy (151–200)** and **Very Unhealthy / Hazardous (201+)** require EVERYONE to move indoors, close windows, and cancel heavy outdoor exertion.",
+        "text": "Check live official **AirNow AQI** (PM2.5) readings, not haze appearance, and follow EPA's activity guide (figure): sensitive groups (heart or lung disease, older adults, children and teens, outdoor workers) shorten and ease outdoor activity from **101**, avoid long or intense activity from **151** and avoid all outdoor activity from **201**; everyone else reduces long or intense activity from **151**, avoids it from **201** and avoids all outdoor activity from **301**.",
         "claims": [
+          "D27",
+          "D28",
           "D06"
         ]
       },
@@ -55791,10 +55793,11 @@
         ]
       },
       {
-        "text": "Keep windows, doors, and fresh-air HVAC intakes tightly closed during high-AQI plumes, switching immediately to indoor clean-room filtration and keeping personal prescribed rescue inhalers at hand.",
+        "text": "Keep windows, doors and fresh-air HVAC intakes closed during high-AQI plumes, run indoor clean-room filtration and keep prescribed rescue inhalers at hand; without air conditioning in extreme heat a closed house can itself be dangerous, so go to a cooled space.",
         "claims": [
           "D06",
           "D07",
+          "D27",
           "M08"
         ]
       }
@@ -55826,8 +55829,8 @@
         "T02"
       ]
     },
-    "diagram": "AQI 101–150: protect sensitive groups | AQI 151+: ALL move indoors & halt exertion | Close windows; activate HEPA clean room",
-    "visual": "Three-tier AirNow AQI escalation ladder linking Moderate/USG, Unhealthy, and Very Unhealthy/Hazardous PM2.5 bands to concrete indoor protective actions. Conceptual, not to scale.",
+    "diagram": "AQI 101–150: sensitive groups ease off | 151+: everyone cuts long or intense effort; 301+: no outdoor exertion | Close windows; clean room unless too hot",
+    "visual": "The six AirNow AQI categories on a proportional 0 to 500 scale with EPA's actions for sensitive groups and for everyone else, plus the closed-house heat caution. Conceptual, not to scale apart from the AQI bar.",
     "reviewer": "Air quality, pulmonology, and public health"
   },
   {
