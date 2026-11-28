@@ -1,45 +1,4 @@
 {
   "policy": "RT01-06: every receipted tagged proof must be printed from the current manuscripts, figures and print styles (receipt fields page_inputs and style_inputs, scripts/proof_inputs.py). scripts/check_foundations.py fails on a stale proof unless it is listed here with exactly its changed pages. Zone and reconstruction proofs ship in offline packages and are always reprinted, never withheld. Consolidated proofs may be withheld between milestones; a withheld proof is not current and must not be circulated as the edition.",
-  "withheld": {
-    "encyclopedia-a4.pdf": {
-      "reason": "Consolidated proof withheld until the next milestone reprint",
-      "pages": [
-        "Z12-P17",
-        "Z12-P18",
-        "Z12-P19",
-        "Z12-P22",
-        "Z12-P24",
-        "Z12-P26",
-        "Z12-P27",
-        "Z12-P28",
-        "Z12-P32",
-        "Z12-P33",
-        "Z12-P62",
-        "Z12-P63",
-        "Z12-P64",
-        "Z12-P67",
-        "Z15-P32"
-      ]
-    },
-    "encyclopedia-letter.pdf": {
-      "reason": "Consolidated proof withheld until the next milestone reprint",
-      "pages": [
-        "Z12-P17",
-        "Z12-P18",
-        "Z12-P19",
-        "Z12-P22",
-        "Z12-P24",
-        "Z12-P26",
-        "Z12-P27",
-        "Z12-P28",
-        "Z12-P32",
-        "Z12-P33",
-        "Z12-P62",
-        "Z12-P63",
-        "Z12-P64",
-        "Z12-P67",
-        "Z15-P32"
-      ]
-    }
-  }
+  "withheld": {}
 }

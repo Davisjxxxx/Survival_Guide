@@ -2,7 +2,7 @@
 
 **Publication: HOLD. No qualified human approval was added; every acceptance below is an AI-checked editorial candidate.**
 
-Branch `review/opus-wave-2c-production-20261125` (draft PR #11), stacked on A04 checkpoint `500f11e` (PR #10). Astra's RT01 adversarial review (PR #12) was implemented on this branch. Reported at milestone M3 (2026-11-28), when all 37 tagged proofs were reprinted and none is withheld.
+Branch `review/opus-wave-2c-production-20261125` (draft PR #11), stacked on A04 checkpoint `500f11e` (PR #10). Astra's RT01 adversarial review (PR #12) was implemented on this branch. Reported at milestone M4 (2026-11-28), when all 37 tagged proofs were reprinted and none is withheld.
 
 ## 1. Returned reconstructions
 
@@ -10,7 +10,7 @@ The three plates A04 returned (Z09-P14 bowline, Z09-P15 figure-eight, Z11-R05 co
 
 ## 2. Additional technical plates
 
-48 plates are provisional editorial candidates across ten batches:
+63 plates are provisional editorial candidates across fourteen batches:
 
 | Batch | Plates | Relationship |
 |---|---|---|
@@ -24,16 +24,20 @@ The three plates A04 returned (Z09-P14 bowline, Z09-P15 figure-eight, Z11-R05 co
 | W2C-B07 | Z04-P42, P39, P40, P35, P45, P49 | Water-treatment chain |
 | W2C-B08 | Z13-P33, Z04-P50, Z13-P36, Z13-P43, Z04-P19 | Household water supply |
 | W2C-B09 | Z12-P02, Z15-P11, Z12-P03, Z12-P09, Z12-P10 | Cold, wind and winter storms |
+| W2C-B10 | Z15-P32, Z12-P32, Z12-P33 | Smoke, vehicle heat and dust storms |
+| W2C-B11 | Z12-P17, P18, P19, P22, P24 | Ice safety from the shore |
+| W2C-B12 | Z12-P26, P27, P28 | Desert heat planning, sun and ground heat, hydration |
+| W2C-B13 | Z12-P62, P63, P64, P67 | Life jackets, float plans and radio, marine warnings, distress signals |
 
-Computed plates are checked numerically by their builders: rope topology, compass angles, gauge needle and dial, time bars, temperature scales, refill intervals, jug counts against people x days, nitrate concentration after boiling, and every point of the NWS wind-chill curves against the published formula. Every plate passed `scripts/w2c_label_audit.py` (720 px; clipping, collisions, panel edges) and was inspected by eye at 900 px, in the reader at 390 and 1280 px and in Letter and A4 (grayscale) proofs. The label audit also found and fixed panel-edge defects in the accepted B02 plates Z13-P44 and Z13-P41.
+Computed plates are checked numerically by their builders: rope topology, compass angles, gauge needle and dial, time bars, temperature scales, refill intervals, jug counts against people x days, nitrate concentration after boiling, every point of the NWS wind-chill curves against the published formula, AQI band ranges and proportional widths, a parked car's heating curve at 30 and 60 minutes, an ice-thickness profile against the 4-inch walking line, a 10 a.m. to 4 p.m. shade block and a half-supply water turnaround, NIOSH's hourly drinking band and ceiling, and the Great Lakes wind-tier edges. Every plate passed `scripts/w2c_label_audit.py` (720 px; clipping, collisions, panel edges) and was inspected by eye at 900 px, in the reader at 390 and 1280 px and in Letter and A4 (grayscale) proofs. The label audit also found and fixed panel-edge defects in the accepted B02 plates Z13-P44 and Z13-P41.
 
 ## 3. Accepted, rejected and held
 
-48 provisional editorial candidates; 0 rejected; 0 held in the ledger. The RT01-03 repair item Z10-P26 (chemical and electrical burns) had its generated figure, labels, caption and alt text corrected, but its physical reconstruction stays queued for the burn-care and toxicology reviewer. Z10-P06 likewise had its instruction surfaces corrected while its reconstruction waits in the clinical family.
+63 provisional editorial candidates; 0 rejected; 0 held in the ledger. The RT01-03 repair item Z10-P26 (chemical and electrical burns) had its generated figure, labels, caption and alt text corrected, but its physical reconstruction stays queued for the burn-care and toxicology reviewer. Z10-P06 likewise had its instruction surfaces corrected while its reconstruction waits in the clinical family. Cards whose plates would cross into clinical or cold-water physiology judgement were deliberately not drawn in this run: heat-illness recognition and cooling (Z12-P29, Z12-P30), the cold-water phases (Z12-P20) and staying with a swamped hull (Z12-P65).
 
 ## 4. Remaining technical queue
 
-330 of 378 register items are queued (375 A04 items plus 3 W2C repair items): 139 P1 and 191 P2. Largest families: environmental risk 41, food and garden 34, mechanics and tools 34, map, weather and communications 33, geological specimens 30, shelter 27, disasters 21, combustion 20, wildlife and equipment 19, clinical hold or anatomy 16, utilities 16, water 14.
+315 of 378 register items are queued (375 A04 items plus 3 W2C repair items): 124 P1 and 191 P2. Largest families: food and garden 34, mechanics and tools 34, map, weather and communications 33, geological specimens 30, environmental risk 27, shelter 27, disasters 20, combustion 20, wildlife and equipment 19, clinical hold or anatomy 16, utilities 16, water 14, avoidance and site rules 11.
 
 ## 5. Realistic illustrations
 
@@ -53,7 +57,7 @@ This environment has no built-in image-generation capability, and calling an ext
 
 ## 9. Evidence
 
-55 W2C evidence decisions: 27 new bounded primary supports, 10 unsupported card clauses flagged (removed or not drawn), 2 scope narrowings (U13 by CDC hand-hygiene pages; B07 by the CDPH amatoxin alert, which does not support survival of freezing), 2 partial claims (W13, P17), 2 recorded source conflicts (CDC versus EPA bleach drops for 8.25 percent bleach; 6,500 versus 5,000 ft for the three-minute boil), 1 citation correction and the earlier escalations. Every reader evidence panel now shows the latest A04 or W2C assessment of each cited claim (`evidence/assessments.tsv`; 129 assessments over 116 claims, 56 open, partial, narrowed or not re-verified). Of A04's 29 open or reopened items, B07 is now bounded; N03 was checked against the USGS symbols booklet and stays open; the rest remain open with their A04 limits displayed. Several government pages refuse automated access; their captures are cited with Internet Archive timestamps.
+71 W2C evidence decisions: 31 new bounded primary supports, 18 unsupported card clauses flagged (removed, corrected or not drawn), 5 card scopes flagged against their sources, 2 scope narrowings (U13 by CDC hand-hygiene pages; B07 by the CDPH amatoxin alert), 2 partial claims (W13, P17), 2 recorded source conflicts (CDC versus EPA bleach drops for 8.25 percent bleach; 6,500 versus 5,000 ft for the three-minute boil), 2 cited locators not found (including X06, whose NWS marine portal page carries none of the advisory, sea-state or wind-against-tide text attributed to it), 2 regional occurrence gaps and the earlier escalations and corrections. Since M3 the batches replaced several overstatements with the primary sources' own figures: everyone moving indoors from AQI 151 (EPA's table scales activity by group), cabins passing 140 F within minutes (about 40 F in an hour), 10 inches of ice dropping to 2 inches fifty feet out (a foot to an inch or two a few feet away), double fatalities that "routinely" follow rescues (DNR: most likely two in the water), dark ground at 140-160 F (sand that may reach 150 F) and drinking to thirst (NIOSH: drink before thirst, never over 48 oz an hour). Every reader evidence panel shows the latest A04 or W2C assessment of each cited claim (`evidence/assessments.tsv`; 165 assessments over 146 claims, 68 open, partial, narrowed or not re-verified). Of A04's 29 open or reopened items, B07 is now bounded; N03 was checked against the USGS symbols booklet and stays open; the rest remain open with their A04 limits displayed. Several government pages refuse automated access; they were read in a browser or from Internet Archive captures, which the claims record.
 
 ## 10. Atlas
 
@@ -64,17 +68,19 @@ The 75 original atlas SVGs and all 342 upstream references are preserved. `scrip
 - RT01-C01: early clinician consultation after a high-risk tick bite (Z10-P58).
 - RT01-C02: an offline figure-enlargement route and a real-phone diagram-reading test.
 - Source conflicts W2C-E046 and W2C-E047; regional gaps W2C-E017 and W2C-E050.
-- Unsupported clauses kept in card text pending sources: W2C-E041 (snowbank storage), W2C-E042 (weekly thermometer check), W2C-E053 (frostbite "under 10 minutes").
+- X06 locator not found (W2C-E070): re-point its remaining citations (Z11-P40, Z11-P41, Z12-P54, Z12-P57, Z12-P60, Z12-P68, Z12-P74, Z16-P25) and source or remove wind-against-tide steepening (Z12-P64).
+- Unsupported clauses kept in card text pending sources: W2C-E041 (snowbank storage), W2C-E042 (weekly thermometer check), W2C-E053 (frostbite "under 10 minutes"), W2C-E058 (seat belts while waiting out a dust storm), W2C-E061 (rock test on ice), W2C-E064 (pick cord placement, pea-less whistle), W2C-E067 (desert plant juices, closed-mouth breathing), W2C-E071 (whistle and strobe clipped to the PFD).
+- Scope choices for specialists: Z12-P22 keeps untrained witnesses on shore, stricter than DNR's Row and Go steps; Z12-P27 shows rather than resolves light colours for heat versus darker weaves for UV.
 - Re-point remaining citations of P17 and W13 to their corrected claims.
 
 ## 12. Specialist and owner dependencies
 
-Clinical, food-safety, drinking-water, navigation, rigging, mycology, botany and emergency-dispatch reviews remain pending for every plate and correction. Owner decisions: atlas layout promotion, image-generation authorization, the CDC/EPA edition defaults, and the Bell Museum image rights.
+Clinical, food-safety, drinking-water, navigation, rigging, mycology, botany, emergency-dispatch, air-quality, heat-illness, ice-rescue and boating-safety reviews remain pending for every plate and correction. Owner decisions: atlas layout promotion, image-generation authorization, the CDC/EPA edition defaults, and the Bell Museum image rights.
 
 ## 13. Regression and verification
 
-At M3: 52 control tests (including RT01 linter fixtures, compass mutation, proof-currency and assessment tests), `audit_foundation_vectors.py --fail-layout` (1,016 SVGs, 0 clipped, 0 intersecting), `verify_a04_visual.py` (73 cards at three widths, 79 axe scans), batch visual QA receipts for all ten batches (0 axe violations, offline), gallery QA, `check_foundations.py` with the proof-currency gate (all packages at or under 45 MB), `check_a04.py`, `check_w2c.py` and `check_rt01.py` (11 receipts) pass. The production browser is the system Chrome 155.0.8059.79; the Python environment and axe-core 4.14.1 were rebuilt after a reboot cleared `/tmp`. Field, physical-print, PDF/UA and assistive-device validation remain separate.
+At M4: 52 control tests (including RT01 linter fixtures, compass mutation, proof-currency and assessment tests), `audit_foundation_vectors.py --fail-layout` (1,016 SVGs, 0 clipped, 0 intersecting), `verify_a04_visual.py` (73 cards at three widths, 79 axe scans), batch visual QA receipts for all fourteen batches (0 axe violations, offline), the P02 gallery QA receipt (gallery unchanged since), compact-atlas QA rerun at M4, `check_foundations.py` with the proof-currency gate (all packages at or under 45 MB; the core offline archive is about 40 MB), `check_a04.py`, `check_w2c.py` and `check_rt01.py` (11 receipts) pass. The production browser is the system Chrome 155.0.8059.79; the Python environment and axe-core 4.14.1 were rebuilt after a reboot cleared `/tmp`. Field, physical-print, PDF/UA and assistive-device validation remain separate.
 
 ## 14. Commits
 
-Branch commits after `500f11e`: `ab35bb3` B01, `b75d196` B02, `98c4022` B03 (M1), `8db113d` P01, `d67f320` B04, `84967d7` B05, `0231896` R1 and B06, `ac4bcf2` RT01-06/09 and M2, `05f5c60` B07, `b1884e5` B08, `25ca55c` P02, `a7de61f` B09, `f2b7fd8` atlas candidates, `5cebd05` B07 evidence, then this milestone. Draft PR #11; do not merge.
+Branch commits after `500f11e`: `ab35bb3` B01, `b75d196` B02, `98c4022` B03 (M1), `8db113d` P01, `d67f320` B04, `84967d7` B05, `0231896` R1 and B06, `ac4bcf2` RT01-06/09 and M2, `05f5c60` B07, `b1884e5` B08, `25ca55c` P02, `a7de61f` B09, `f2b7fd8` atlas candidates, `5cebd05` B07 evidence, `bc8cf61` M3, `deb3833` B10, `5972922` B11, `8aa5bb0` B12, `a1be468` B13, then this milestone. Draft PR #11; do not merge.
