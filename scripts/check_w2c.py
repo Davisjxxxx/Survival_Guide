@@ -99,6 +99,7 @@ def check_receipts(provisional):
 def main():
     run('w2c_register.py', '--check')
     run('w2c_assessments.py', '--check')
+    run('w2c_atlas_compact.py', '--check')
     from w2c_register import BUILDERS
     for builder in BUILDERS:
         run(builder, '--check')
