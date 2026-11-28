@@ -41840,24 +41840,29 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Schedule active desert movement strictly during cool pre-dawn and early-morning hours, resting completely in deep shade during peak midday heat (typically late morning through late afternoon).",
+        "text": "Schedule active desert movement for early morning or near sunset and rest in deep shade from 10 a.m. to 4 p.m.; in the hottest low deserts in summer, such as Death Valley, do not hike at all.",
         "claims": [
+          "E40",
+          "E41",
           "X07",
           "E08",
           "E26"
         ]
       },
       {
-        "text": "Carry far more potable water than cool-climate norms—desert exertion in extreme heat drives massive sweat loss where natural springs are often dry, alkaline or miles apart—and turn back BEFORE half your carried water is gone.",
+        "text": "Carry far more potable water than cool-climate norms (about 1 quart per hour of hiking on hot, dry days and at least a gallon a day, since springs are often dry, alkaline or miles apart) and turn back when half your carried water is gone.",
         "claims": [
+          "E40",
+          "E41",
           "X07",
-          "W14",
-          "E08"
+          "W14"
         ]
       },
       {
-        "text": "Check vehicle cooling, tires, fuel and paper maps before leaving paved highways because cell signal is broadly absent across arid backcountry basins.",
+        "text": "Before leaving paved highways, check vehicle cooling, tires and fuel, carry tire-changing gear, extra water and paper maps, and leave your itinerary with someone, because cell signal is broadly absent across arid backcountry basins.",
         "claims": [
+          "E41",
+          "E40",
           "X07",
           "E02",
           "T06"
@@ -41881,6 +41886,7 @@
     "verify": {
       "text": "Confirm early-morning start, midday shade refuge, half-water turnaround rule and verified off-trip contact before entering arid terrain.",
       "claims": [
+        "E40",
         "X07",
         "E08",
         "E01",
@@ -41895,8 +41901,8 @@
         "T05"
       ]
     },
-    "diagram": "Move at dawn; rest midday | Half-water = strict turnaround | Carry full desert water budget",
-    "visual": "Comparative configuration contrasting dawn/cool travel efficiency against midday extreme-heat water depletion and half-water turnaround margins. Conceptual, not to scale.",
+    "diagram": "Move early or near sunset; shade 10–4 | Turn back when half your water is gone | About 1 qt per hour of hiking",
+    "visual": "A summer day from 4 a.m. to 10 p.m. with 10 a.m. to 4 p.m. kept for shade, a 4-quart budget drunk at about 1 quart an hour that turns back at half, and a pre-trip checklist. Conceptual, not to scale apart from the time bar and water chart.",
     "reviewer": "Desert safety and wilderness medicine"
   },
   {
@@ -41907,19 +41913,20 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Cover skin with loose, light-colored, breathable long sleeves, long pants and a wide-brim hat—direct sunlight baking bare skin raises radiant heat gain, causes painful sunburn and impairs normal sweat cooling.",
+        "text": "Cover skin with loose, lightweight, light-colored long sleeves and long pants of tightly woven fabric and a hat with a brim all the way around, plus UV-blocking sunglasses and broad-spectrum SPF 15+ sunscreen on exposed skin; sunburn reduces the body's ability to shed heat.",
         "claims": [
-          "E08",
-          "E19",
-          "X07"
+          "E45",
+          "E44",
+          "E26",
+          "E08"
         ]
       },
       {
-        "text": "Protect against upward ground radiation: light desert sand and slickrock reflect intense solar heat and UV from underneath while dark ground surfaces can exceed 140°F–160°F, burning thin sandals and dog paws.",
+        "text": "Protect against heat and UV from below: sand reflects UV upward, and sunlit sand can reach 150°F on summer afternoons, enough to blister bare feet or the tops of sandaled feet, so wear closed-toe shoes and keep pets off hot sand.",
         "claims": [
-          "X07",
-          "E19",
-          "ED"
+          "E44",
+          "E43",
+          "X07"
         ]
       },
       {
@@ -41961,8 +41968,8 @@
         "E08"
       ]
     },
-    "diagram": "Direct sun + hot ground bounce | Loose light fabric blocks UV | Ventilated shade off hot sand",
-    "visual": "Material/environmental cross-section showing direct solar UV, hot-ground radiant reflection and breathable loose UPF clothing airflow. Conceptual, not to scale.",
+    "diagram": "Sun above, UV off sand below | Loose, light, tightly woven cover | Ventilated shade off hot sand",
+    "visual": "Bare skin and sandals in sun with UV reflected off sand at up to 150°F, against loose, light, tightly woven cover with a full brim, sunglasses and closed-toe shoes, and resting in open-sided shade raised off the sand. Conceptual, not to scale.",
     "reviewer": "Desert safety and dermatological/heat safety"
   },
   {
@@ -41973,19 +41980,22 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Drink safe water steadily to thirst and sweat loss rather than hoarding water in your pack until faint—rationing water while dehydrating impairs judgment and accelerates fatal heat stroke (\"drink your water, don't carry it into collapse\").",
+        "text": "Drink before you feel thirsty, about 1 cup (8 oz) every 15 to 20 minutes in the heat, in small amounts often, rather than hoarding water in your pack until faint; dehydration is a primary contributor to heat exhaustion (\"drink your water, don't carry it into collapse\").",
         "claims": [
+          "E42",
+          "E40",
           "X07",
           "E08",
           "T05"
         ]
       },
       {
-        "text": "Pair high water intake during long hot exertion with regular salty snacks or balanced electrolyte solutions—guzzling huge volumes of plain water over many hours without replacing lost sodium can trigger dangerous hyponatremia (nausea, headache, swelling, confusion).",
+        "text": "Eat regular meals and salty snacks to replace salt lost in sweat, adding balanced electrolyte drinks when sweating lasts several hours (NIOSH does not recommend salt tablets), and never drink more than 48 oz (1½ quarts) an hour: too much water or other fluid can cause a medical emergency from low blood salt.",
         "claims": [
-          "X07",
-          "E08",
-          "ED"
+          "E42",
+          "E41",
+          "E40",
+          "X07"
         ]
       },
       {
@@ -42014,6 +42024,7 @@
     "verify": {
       "text": "Confirm steady safe drinking matched to exertion, regular salty snack intake and strict avoidance of midday heat effort.",
       "claims": [
+        "E42",
         "X07",
         "E08",
         "ED"
@@ -42027,8 +42038,8 @@
         "T02"
       ]
     },
-    "diagram": "Steady sips + salty snacks | Cut sweat via midday shade | Never hoard water into collapse",
-    "visual": "Mechanism diagram balancing sweat fluid/sodium loss against steady safe hydration, electrolyte food intake and midday-shade conservation. Conceptual, not to scale.",
+    "diagram": "Drink before thirst: 1 cup per 15–20 min | Salt from food; never over 48 oz an hour | Never hoard water into collapse",
+    "visual": "An hourly drinking scale in ounces with NIOSH's 1 cup every 15 to 20 minutes (24 to 32 oz), the NPS quart an hour while hiking and the 48 oz ceiling, above hoarding versus drinking early and salt from food. Conceptual, not to scale apart from the ounce scale.",
     "reviewer": "Wilderness medicine and desert safety"
   },
   {
