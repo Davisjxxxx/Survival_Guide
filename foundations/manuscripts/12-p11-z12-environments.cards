@@ -856,42 +856,42 @@ Z12-P62 | Wear a fitted USCG-approved life jacket continuously on cold or open w
 objective: Reduce drowning risk by wearing a correctly fitted life jacket throughout small-craft travel.
 applies: Canoes, kayaks, rowboats, motorboats and paddleboards on lakes, rivers and coastal/maritime waters.
 equipment: Properly sized U.S. Coast Guard-approved Personal Flotation Device (PFD) matched to user weight and activity, plus attached pea-less whistle.
-action: Wear a correctly fitted, buckled USCG-approved life jacket from launch to landing. Cold shock can begin immediately, so a stowed device cannot provide support at capsize. @X04,X02
-action: Check PFD fit snugly at shoulders and waist (it should not ride up over chin or ears when pulled upward at the shoulders), verify buckles/zippers are intact and confirm inflatable PFDs are properly armed and appropriate for the user and water class per label. @X04
+action: Wear a correctly fitted, buckled USCG-approved life jacket from launch to landing. Cold shock can begin immediately, so a stowed device cannot provide support at capsize. @X24,X04,X02
+action: Check that the life jacket fits snugly and cannot ride up above your chin or ears (check the label for weight and chest size and try it in the water), that buckles and zippers are intact, and that an inflatable has a full cylinder with every status indicator green, otherwise it is not serviceable; inflatables are not for weak or non-swimmers. @X24,X04
 action: Clip a pea-less safety whistle and small waterproof strobe/signal light directly onto the PFD chest where hands reach them while floating. @X04,E02,N09
 failure: Sitting on top of a loose life jacket in a calm-looking 48°F northern lake until a sudden wake flips the canoe and cold shock prevents swimming. @X04,X02
-verify: Confirm every passenger (especially children in weight-rated child PFDs) has straps snugly buckled before casting off shore. @X04,ED
+verify: Confirm every passenger has straps snugly buckled before casting off; children under 13 must wear a USCG-approved life jacket while under way unless below decks or in an enclosed cabin (federal law; states may add rules). @X25,X24,X04,ED
 stop: Never launch any small craft on cold, moving or open water with missing, damaged, unbuckled or improperly sized life jackets. @X04,X02
-diagram: Snug USCG-approved PFD fit | Worn continuously dock-to-dock | Chest whistle & waterproof light
-visual: Exploded PFD readiness view highlighting snug shoulder/waist fit check, USCG approval label, inflatable arming check and chest-mounted whistle/light. Conceptual, not to scale.
+diagram: Snug fit: cannot ride above chin | Worn from launch to landing | Inflatable: full cylinder, green indicators
+visual: Four life-jacket checks: a snug fit that cannot ride above the chin, worn rather than stowed in a canoe, the inflatable cylinder and indicators, and the federal under-13 rule. Conceptual, not to scale.
 reviewer: Maritime safety and USCG-aligned water rescue
 
 Z12-P63 | File a marine float plan and monitor VHF Channel 16 and NOAA marine forecasts | USCG boating safety and NOAA marine weather; new manuscript
 objective: Ensure onshore contacts and Coast Guard searchers know your craft, route and overdue time while tracking live marine weather.
 applies: Large inland lakes (Great Lakes, Boundary Waters large basins), coastal bays and offshore small-craft travel.
 equipment: Written float plan left ashore, waterproof marine VHF radio (where lawful/applicable), NOAA Weather Radio and marine charts.
-action: Leave a complete **float plan** with a trusted onshore contact before launching: vessel description/color/registration, number and names of passengers, departure ramp, exact destination, onboard communications/EPIRB/PLB and overdue call-Coast-Guard cutoff time. @X05,T11
-action: Monitor official NOAA Marine Weather forecasts (VHF Weather channels or NOAA NWR) BEFORE and DURING trips—large open water builds hazardous wind waves much faster than sheltered shore trees reveal. @X06,T15,X05
-action: Where carrying a marine VHF radio, know how to hail distress properly on **VHF Channel 16** (and register your MMSI number for one-button VHF-DSC digital distress alerting where equipped) and follow federal marine radio rules. @X05,N05
-failure: Launching a kayak or fishing boat onto Lake Superior with zero float plan, relying solely on a phone that loses signal two miles offshore. @X05,X06,T06
-verify: Confirm onshore contact holds the float plan and overdue time, marine forecast is checked and VHF/weather channels receive cleanly before departure. @X05,X06,T15,ED
-stop: Cancel or postpone launching if marine weather warnings are active, communications fail pre-launch checks or onshore check-in coverage is missing. @X05,X06
+action: Leave a complete **float plan** with a reliable person ashore before launching: vessel description, colors and registration, everyone aboard, launch point, route and destination, radios, MMSI and EPIRB/PLB, and a check-in time after which the holder calls the Coast Guard; update the holder on changes or delays, close the plan when back and never file it with the Coast Guard. @X28,X05,T11
+action: Monitor official NOAA marine forecasts (NOAA Weather Radio broadcasts them continuously, with an alarm tone for severe weather) BEFORE and DURING trips; waves grow with wind speed, duration and fetch, so open water can be far rougher than a sheltered launch suggests. @X30,X31,T15,X05
+action: Where carrying a marine VHF radio, keep a watch on Channel 16 whenever it is on, know the MAYDAY call on **VHF Channel 16** (and register an MMSI for one-button VHF-DSC distress alerting where equipped) and follow federal marine radio rules. @X26,X05,N05
+failure: Launching a kayak or fishing boat onto Lake Superior with zero float plan, relying solely on a phone that loses signal two miles offshore. @X05,X28,T06
+verify: Confirm onshore contact holds the float plan and overdue time, marine forecast is checked and VHF/weather channels receive cleanly before departure. @X28,X05,X30,T15,ED
+stop: Cancel or postpone launching if marine weather warnings are active, communications fail pre-launch checks or onshore check-in coverage is missing. @X05,X29,X28
 diagram: Written float plan ashore | Monitor NOAA Marine & VHF 16 | Registered MMSI / PLB backup
-visual: Exploded maritime communication & float-plan layout uniting onshore contact handoff, marine VHF/NWR monitoring and registered distress beacons. Conceptual, not to scale.
+visual: A float plan left with a reliable person ashore, with its fields and the overdue call, beside a VHF radio on Channel 16 and NOAA Weather Radio marine forecasts. Conceptual, not to scale.
 reviewer: Maritime safety and marine communications
 
 Z12-P64 | Interpret Small Craft Advisories, Gale Warnings and wind-against-tide wave steepening | NOAA Marine Weather Services; new manuscript
 objective: Recognize marine wind/wave warning thresholds and dangerous localized sea-state amplification before launching or crossing open water.
 applies: Great Lakes, large reservoirs, coastal bays, inlets and open marine waters.
 equipment: Official NOAA Marine Zone Forecast, local tide/current tables and sheltered shore bailout chart.
-action: Respect official marine warning tiers strictly: **Small Craft Advisories** signal hazardous wind/wave conditions for smaller vessels; **Gale**, **Storm** and **Hazardous Seas Warnings** signal severe life-threatening open-water conditions—stay in port or off the water. @X06,X05
+action: Respect official marine warning tiers: on the Great Lakes a **Small Craft Advisory** means sustained winds or frequent gusts of 22–33 knots or waves over 4 ft, a **Gale Warning** 34–47 knots, a **Storm Warning** 48–63 knots and a **Hurricane Force Wind Warning** 64 knots or more, while a **Special Marine Warning** covers short-lived thunderstorm gusts of 34 knots or more, large hail or waterspouts; coastal thresholds differ by region, and small craft stay in port or off the water. @X29,X30,X05
 action: Watch for **wind-against-tide / wind-against-current steepening**: when strong wind blows opposite a fast tidal current or river outflow at an inlet bar, waves stack sharply taller, steeper and breaking—capsize danger spikes abruptly even under moderate forecast wind. @X06,X15
-action: Account for **fetch** (the uninterrupted distance wind blows across open water)—crossing the downwind side of a large lake exposes craft to far larger waves than the calm sheltered upwind shoreline launch. @X06,E16
-failure: Launching a canoe from a glassy sheltered upwind bay without realizing 25-knot offshore gusts are building 4-foot whitecaps across the open crossing. @X06,E16
-verify: Check marine zone advisories, wind direction relative to fetch/tides and sheltered shoreline bailouts before pushing off shore. @X06,X05,ED
-stop: Active Small Craft Advisories for light paddlecraft, building whitecaps, darkening squall lines or steep breaking inlet bars require staying ashore or landing immediately at the nearest safe lee shore. @X06,E18,X05
-diagram: Small Craft -> Gale -> Storm | Wind vs tide stacks steep waves | Long fetch builds downwind swell
-visual: Comparative marine-hazard matrix contrasting Small Craft, Gale and Storm warning tiers alongside fetch and wind-against-tide wave steepening. Conceptual, not to scale.
+action: Account for **fetch** (the uninterrupted distance wind blows across open water): waves grow with wind speed, duration and fetch, so the downwind side of a large lake can carry far larger waves than the calm, sheltered upwind launch. @X31,E16
+failure: Launching a canoe from a glassy sheltered upwind bay without realizing 25-knot offshore gusts are building 4-foot whitecaps across the open crossing. @X29,X31,E16
+verify: Check marine zone advisories, wind direction relative to fetch/tides and sheltered shoreline bailouts before pushing off shore. @X29,X05,ED
+stop: Active Small Craft Advisories for light paddlecraft, building whitecaps, darkening squall lines or steep breaking inlet bars require staying ashore or landing immediately at the nearest safe lee shore. @X29,E18,X05
+diagram: Small Craft 22–33 kt, then Gale, Storm | Waves grow with wind, time and fetch | Calm launch, rough far shore
+visual: The Great Lakes warning tiers on a proportional knots scale (Small Craft 22–33, Gale 34–47, Storm 48–63, Hurricane Force 64+) above waves growing across the fetch from a sheltered launch. Conceptual, not to scale apart from the knots scale.
 reviewer: Marine meteorology and maritime safety
 
 Z12-P65 | Stay with a swamped buoyant hull rather than attempting long cold-water swims | USCG boating safety and NWS cold water; new manuscript
@@ -926,14 +926,14 @@ Z12-P67 | Deploy marine distress signals (VHF-DSC, EPIRB/PLB, flares, mirror) le
 objective: Match electronic, visual and pyrotechnic marine distress signals to day/night conditions without causing burns or false alerts.
 applies: Life-threatening maritime distress on large lakes, coastal bays and offshore waters.
 equipment: Marine VHF/DSC radio, registered 406 MHz EPIRB or PLB, USCG-approved day/night visual signals (flares/orange smoke/LED SOS light/mirror).
-action: Activate electronic distress FIRST when in grave danger: broadcast MAYDAY on VHF Channel 16 / trigger VHF-DSC distress AND activate a registered 406 MHz EPIRB or PLB upright to clear sky so rescue centers receive immediate coordinates. @X05,N05
-action: Save visual signals (daylight orange smoke, signal mirror, dye marker; nighttime red flares or USCG-approved electronic LED distress light) for when a rescuing vessel or aircraft is actually in sight—do not burn through finite flares with an empty horizon. @X05,N09,ED
-action: Handle pyrotechnic flares strictly per label downwind over water away from fuel tanks, fiberglass decks, eyes and faces—hot dripping slag causes severe burns and boat fires; check USCG expiration dates regularly. @X05,C02,T01
+action: Activate electronic distress FIRST when in grave danger: broadcast MAYDAY on VHF Channel 16 (or press the VHF-DSC distress key) AND activate a registered 406 MHz EPIRB or PLB with its antenna clear to the sky; GPS-equipped beacons send their position. @X26,X27,X05,N05
+action: Save visual signals (daylight orange smoke, signal mirror, dye marker; nighttime red flares or USCG-approved electronic LED distress light) for when a rescuing vessel or aircraft is actually in sight—do not burn through finite flares with an empty horizon. @X25,X05,N09,ED
+action: Handle pyrotechnic flares strictly per label downwind over water away from fuel tanks, fiberglass decks, eyes and faces—hot dripping slag causes severe burns and boat fires; check USCG expiration dates regularly. @X25,X05,C02,T01
 failure: Firing all three handheld flares at dusk with no boats in sight, or holding a burning flare upwind where hot slag drips onto hands and fuel hoses. @X05,T01
-verify: Confirm current NOAA beacon registration, unexpired USCG visual signals and downwind-over-water handling knowledge before launching. @N05,X05,ED
-stop: Firing marine distress signals or triggering EPIRB/PLB/MAYDAY in non-emergency situations is unlawful and endangers real rescues; cancel any accidental trigger immediately with the Coast Guard. @N05,X05
+verify: Confirm current NOAA beacon registration, unexpired USCG visual signals and downwind-over-water handling knowledge before launching. @X27,X25,N05,X05,ED
+stop: Firing marine distress signals or triggering EPIRB/PLB/MAYDAY in non-emergency situations is unlawful and endangers real rescues; cancel any accidental trigger immediately with the Coast Guard. @X25,X27,N05,X05
 diagram: Electronic SOS first (VHF/PLB) | Save visual flares for sighted craft | Hold flares downwind clear of fuel
-visual: Comparative configuration contrasting electronic 406 MHz/VHF-DSC alerts, daylight smoke/mirror signals and nighttime flare/LED safety rules. Conceptual, not to scale.
+visual: Three distress steps in order (MAYDAY on Channel 16 or DSC, a registered 406 MHz beacon, visual signals once rescuers are in sight) above the federal carriage rules and the ban on false distress signals. Conceptual, not to scale.
 reviewer: Maritime safety and USCG-aligned communications
 
 Z12-P68 | Recognize sea-fog disorientation, shipping lanes and low-visibility vessel collision risks | NWS fog safety and NOAA marine weather; new manuscript
