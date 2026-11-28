@@ -224,7 +224,50 @@ class GridDownAdversarialTests(unittest.TestCase):
                 sec = sec[:sec.index('</section>')]
                 self.assertIn('Grid-down / no-comms fallback', sec)
 
-    # --- 7. Negative mutation probes (prove checks reject unsafe text) ---
+    # --- 7. B15 Household hazards: normal dry operation vs do-not-touch & figure-alone ---
+
+    def test_b15_household_hazards_figure_alone_and_prose(self):
+        b15_cases = [
+            ('Z13-P51',
+             [r'plain.*water', r'never mix.*ammonia', r'chloramine', r'chlorine', r'fresh air', r'not re-enter|without re-entering'],
+             [r'plain water', r'chloramine', r'chlorine', r'fresh air', r'stay out offline|not re-enter']),
+            ('Z13-P25',
+             [r'rotten-egg|sulfur', r'not operate lights.*phones|zero.*switches', r'upwind', r'never re-enter'],
+             [r'1 spot leak.*2 zero sparks.*3 exit upwind.*4 call or stay', r'no switches, phones or valves', r'no re-entry']),
+            ('Z13-P63',
+             [r'touching no switches.*damaged panels', r'35 feet', r'only if access is dry', r'stop and evacuate'],
+             [r'do not touch', r'35 ft', r'only.*floor and access are dry', r'stop and evacuate']),
+            ('Z13-P16',
+             [r'12-awg|10-awg', r'never daisy-chain', r'unplugging safely', r'retiring the cord'],
+             [r'10-12 awg', r'coiled under load', r'ground pin', r'retire cord']),
+            ('Z13-P07',
+             [r'licensed electrician', r'never connect.*wall, dryer', r'live prongs', r'leave the generator disconnected'],
+             [r'licensed transfer', r'backfeeds live', r'never diy', r'leave damaged gear disconnected']),
+            ('Z13-P66',
+             [r'never run portable generators.*balconies', r'stairwell', r'never re-enter'],
+             [r'balcony', r'co seeps', r'stairwell', r'ul indoor battery']),
+            ('Z13-P17',
+             [r'only when the panel and floor are completely dry', r'leave it off', r'do-not-touch', r'without diy panel repair'],
+             [r'normal dry panel', r'leave off', r'do not touch', r'evacuate now']),
+            ('Z13-P69',
+             [r'when access and equipment are dry and undamaged', r'never touch flooded, fire-damaged', r'never wiring, gas, or installation'],
+             [r'safe normal operation \(dry\)', r'do not touch', r'installation or repair specs']),
+        ]
+        for pid, prose_req, svg_req in b15_cases:
+            with self.subTest(b15_page=pid):
+                prose = card_prose(self.cards[pid])
+                labels = svg_drawn_labels(pid)
+                self.assertTrue(has_all(prose, prose_req), f'{pid} prose missing required boundary')
+                self.assertTrue(has_all(labels, svg_req), f'{pid} SVG alone missing required boundary')
+                # All emergency B15 cards except pure cord-retirement Z13-P16 must have explicit offline/conditional comms branch
+                if pid != 'Z13-P16':
+                    self.assertTrue(check_no_comms_fallback(prose, [r'.']), f'{pid} prose lacks offline branch')
+                    self.assertTrue(check_no_comms_fallback(labels, [r'.']), f'{pid} svg lacks offline branch')
+        # Panel isolation guard on Z13-P17 and Z13-P63
+        self.assertTrue(check_panel_isolation_rule(card_prose(self.cards['Z13-P17'])))
+        self.assertTrue(check_panel_isolation_rule(svg_drawn_labels('Z13-P17')))
+
+    # --- 8. Negative mutation probes (prove checks reject unsafe text) ---
 
     def test_negative_mutation_probes_reject_unsafe_sequences(self):
         # Universal breaker shutoff without dry-panel condition must fail

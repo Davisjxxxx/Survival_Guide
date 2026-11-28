@@ -45436,11 +45436,12 @@
       {
         "text": "Use appliance connections permitted by the specific generator manual and rated outdoor cords. Any connection to building wiring requires code-compliant transfer equipment installed by a licensed electrician.",
         "claims": [
-          "U02"
+          "U02",
+          "U28"
         ]
       },
       {
-        "text": "Never connect a portable generator to a wall, dryer or range outlet. Backfeeding can energize utility lines and endanger utility workers and neighbors.",
+        "text": "Never connect a portable generator to a wall, dryer or range outlet. Backfeeding can energize utility lines, expose live prongs on male-to-male cords, and endanger utility workers and neighbors.",
         "claims": [
           "U02"
         ]
@@ -45475,11 +45476,12 @@
       "text": "Do not touch exposed live parts, wet/damaged cords, or enter a hazardous area to stop equipment. Move everyone clear, contact emergency services or a licensed electrician when phones work, and if offline leave the generator disconnected rather than improvising wiring or attempting electrical repair.",
       "claims": [
         "U02",
-        "U15"
+        "U15",
+        "U28"
       ]
     },
-    "diagram": "Direct outdoor cord OR licensed transfer | NEVER backfeed wall or dryer outlets | Conceptual guide ≠ wiring certification",
-    "visual": "Correct versus incorrect electrical connection contrasting isolated licensed transfer switch / direct cords against deadly wall-outlet backfeeding into grid lines. Conceptual, not to scale.",
+    "diagram": "Direct outdoor cord OR licensed transfer | NEVER backfeed wall or dryer outlets | Offline: leave damaged gear disconnected",
+    "visual": "Outdoor generator isolation: direct grounded cord or electrician-installed transfer switch separating house circuits from utility lines, contrasted with lethal wall-outlet backfeeding and live male-to-male prongs. Conceptual, not to scale.",
     "reviewer": "Licensed master electrician and utility line safety"
   },
   {
@@ -45968,22 +45970,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Match cord wire gauge and outdoor wet rating strictly to total connected wattage and cord length (using thick 12-AWG or 10-AWG outdoor-rated grounded cords for refrigerators/freezers—never thin 16-AWG indoor lamp cords) and NEVER daisy-chain multiple light cords or strip plugs together.",
+        "text": "Match cord wire gauge and outdoor wet rating strictly to total connected wattage and cord length (using heavy 12-AWG or 10-AWG outdoor-rated three-prong grounded cords for refrigerators/freezers—never thin 16-AWG indoor cords) and NEVER daisy-chain cords or strip plugs together.",
         "claims": [
+          "U29",
           "U02",
           "U15"
         ]
       },
       {
-        "text": "Route cords smoothly without pinching them inside closed windows/doors, coiling tightly under heavy load (which traps heat), running under rugs, or letting plug junctions rest in snowmelt or puddles.",
+        "text": "Route cords smoothly without pinching them in closed windows/doors, coiling tightly under load (which traps heat), running under rugs, or letting plug junctions rest in snowmelt or puddles.",
         "claims": [
+          "U29",
           "U15",
           "U04"
         ]
       },
       {
-        "text": "Inspect plugs, insulation, and grounding prongs before use—feel cords periodically during operation; ANY warm/soft jacket, scorched prong, or tingling shock sensation demands immediate unplugging and retirement.",
+        "text": "Inspect plugs, insulation, and grounding prongs before every use—feel cords periodically under load; ANY warm/soft jacket, scorched prong, or shock sensation demands unplugging safely from a dry spot and retiring the cord rather than taping or patching it.",
         "claims": [
+          "U29",
           "U02",
           "U04"
         ]
@@ -45998,26 +46003,27 @@
     "failure": {
       "text": "Running a full-size refrigerator and chest freezer off a coiled 16-gauge indoor extension cord pinched under a snow-wet door.",
       "claims": [
-        "U02",
-        "U15"
+        "U29",
+        "U02"
       ]
     },
     "verify": {
-      "text": "Confirm heavy outdoor-rated grounded cord, uncoiled full run, dry elevated junctions, and cool-to-touch jacket under load.",
+      "text": "Confirm heavy outdoor-rated grounded cord, uncoiled full run, dry elevated junctions, intact ground pin, and cool-to-touch jacket under load.",
       "claims": [
-        "U02",
-        "U15"
+        "U29",
+        "U02"
       ]
     },
     "stop": {
-      "text": "Warm cord, burnt plastic odor, cut insulation, missing ground prong, or tripped GFCI requires shutting down and replacing the cord immediately.",
+      "text": "Warm cord, burnt plastic odor, cut insulation, missing ground prong, or tripped GFCI requires unplugging safely (never touching wet/sparking plugs), retiring the cord, and leaving the load off if no rated replacement exists.",
       "claims": [
+        "U29",
         "U02",
         "U15"
       ]
     },
-    "diagram": "Heavy 10–12 AWG outdoor grounded cord | Uncoil fully; never pinch or daisy-chain | Warm jacket or cut sheath -> unplug NOW",
-    "visual": "Failure-mode diagram connecting thin/coiled/pinched cords through heat buildup and insulation melt cues to immediate shutdown and proper heavy-gauge routing. Conceptual, not to scale.",
+    "diagram": "Heavy 10–12 AWG outdoor grounded cord | Uncoil fully; keep plugs dry & elevated | Warm, cut or missing ground -> retire NOW",
+    "visual": "Safe heavy 10–12 AWG uncoiled GFCI outdoor cord with dry elevated junction and intact ground pin, beside four failures: coiled overheating, pinched/under-rug routing, thin/daisy-chained cords, and wet or ungrounded plugs. Conceptual, not to scale.",
     "reviewer": "Licensed electrician and fire safety"
   },
   {
@@ -46028,23 +46034,26 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Keep at least 3 feet of dry, unobstructed clearance in front of the main electrical panel at all times, and NEVER touch a breaker box while standing on wet concrete, in basement floodwater, or with wet hands.",
+        "text": "Keep at least 3 feet of dry, unobstructed clearance in front of the main electrical panel, and NEVER touch a breaker box while standing on wet concrete, in floodwater, or with wet hands.",
         "claims": [
+          "U28",
           "U01",
           "U04",
           "D05"
         ]
       },
       {
-        "text": "If a single branch breaker trips once after overloading an outlet, unplug excess loads and reset it cleanly ONCE—if a breaker trips again immediately, smells burnt, feels hot, buzzes, crackles, or sparks, LEAVE IT OFF and call a licensed electrician.",
+        "text": "ONLY when the panel and floor are completely dry and undamaged, if one branch breaker trips after an overload, unplug excess loads and reset it ONCE—if it trips again, LEAVE IT OFF (do not keep forcing it) and call a licensed electrician when phones work; if offline, leave that circuit off.",
         "claims": [
+          "U28",
           "U01",
           "U04"
         ]
       },
       {
-        "text": "Treat ANY floodwater that reached basement outlets, furnaces, or the main electrical panel as a severe electrocution hazard requiring the electric utility or licensed electrician to shut off and inspect before anyone enters.",
+        "text": "Treat ANY floodwater reaching basement outlets, appliances, or the electrical panel—or any hot, buzzing, crackling, or sparking panel—as a DO-NOT-TOUCH electrocution hazard requiring evacuation and utility/licensed-electrician inspection before re-entry or restoration.",
         "claims": [
+          "U28",
           "D05",
           "U01"
         ]
@@ -46059,26 +46068,28 @@
     "failure": {
       "text": "Repeatedly forcing a humming, hot circuit breaker back ON or wading into ankle-deep flooded basement water to flip the main switch.",
       "claims": [
-        "U04",
-        "D05"
+        "U28",
+        "U04"
       ]
     },
     "verify": {
-      "text": "Confirm panel area stays dry and clear, breaker labels are legible, and any repeating trip or water contact escalates to licensed pros.",
+      "text": "Confirm 3 ft dry clear panel access, legible labels, and strict separation between a dry single reset and do-not-touch wet/arcing lockouts.",
       "claims": [
+        "U28",
         "U14",
         "U04"
       ]
     },
     "stop": {
-      "text": "Buzzing/crackling panels, burnt-fish/plastic odor, smoke, hot breakers, or standing water near wiring mandate immediate evacuation and calling 911/utility.",
+      "text": "Wet, flooded, hot, buzzing, crackling, or sparking panels or burnt-plastic/fish odor prohibit touching the panel—evacuate immediately, call 911/utility when phones work, and stay out without DIY panel repair if offline.",
       "claims": [
+        "U28",
         "U04",
         "D05"
       ]
     },
-    "diagram": "Keep 3 ft dry clear panel access | Repeated trip -> leave OFF, call pro | Flooded/hot/buzzing panel -> exit & 911",
-    "visual": "Escalation ladder distinguishing a single normal overload reset from repeated-trip licensed-electrician lockout and wet/arcing 911 evacuation. Conceptual, not to scale.",
+    "diagram": "Dry 3 ft clear -> 1 overload reset | Repeated trip -> LEAVE OFF, call pro | Flooded/hot/buzzing -> DO NOT TOUCH; exit",
+    "visual": "Three breaker-panel states: normal dry panel with 3 ft clearance (single overload reset), repeated-trip lockout (leave off), and flooded/hot/buzzing/sparking panel (do not touch; evacuate now). Conceptual, not to scale.",
     "reviewer": "Licensed master electrician and fire service"
   },
   {
@@ -46559,7 +46570,7 @@
       ]
     },
     "diagram": "Rotten-egg odor or pipe hiss -> EXIT | Zero switches, flames or phones inside | Call 911 & utility from well outside",
-    "visual": "Four-step gas-leak evacuation plate mapping odor/hiss detection, zero-spark immediate exit, distant 911/utility call, and responder meter clearance. Conceptual, not to scale.",
+    "visual": "Four gas-leak evacuation steps (spot cues, zero sparks/phones/valves, exit upwind, distant 911/utility call or stay out offline) above a cutaway showing crossed-out indoor switches/phones/valves and upwind refuge. Conceptual, not to scale.",
     "reviewer": "Gas utility safety and fire service"
   },
   {
@@ -48071,21 +48082,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Use one cleaning product at a time and follow its label. Never mix bleach with other cleaners or disinfectants.",
+        "text": "Use one cleaning product at a time per its label in a ventilated space, diluting plain unscented bleach ONLY with room-temperature water—NEVER mix bleach with ammonia (glass cleaners, urine) or acids (vinegar, toilet/drain cleaners), which release deadly chloramine or chlorine gas.",
         "claims": [
+          "U31",
           "U19"
         ]
       },
       {
-        "text": "If mixing has already released irritating fumes, move away to fresh air. For trouble breathing or collapse call 911 from safety. Contact Poison Control for exposure-specific advice.",
+        "text": "If mixing releases choking fumes or burning eyes, evacuate immediately to outdoor fresh air; call 911 for breathing trouble or collapse and contact Poison Control from safety when phones work.",
         "claims": [
+          "U31",
           "U19",
           "M15"
         ]
       },
       {
-        "text": "If indoor fumes are present, leave the area. Do not return to ventilate or clean until you have emergency or Poison Control guidance.",
+        "text": "If indoor fumes are present, stay out and do NOT re-enter to ventilate or clean without emergency or Poison Control guidance—if phones are down, stay outside in fresh air and seek medical care if symptoms occur.",
         "claims": [
+          "U31",
           "U19",
           "M15"
         ]
@@ -48100,27 +48114,30 @@
     "failure": {
       "text": "Pouring bleach into an ammonia-cleaned emergency toilet bucket or mixing vinegar and bleach to scrub flood mold in a closed basement.",
       "claims": [
+        "U31",
         "U13",
         "M15"
       ]
     },
     "verify": {
-      "text": "Confirm bleach mixes ONLY with plain water, original labels stay intact, and acidic/ammonia cleaners are stored physically separate.",
+      "text": "Confirm bleach mixes ONLY with plain room-temperature water, original labels stay intact, and ammonia/acid cleaners are stored apart.",
       "claims": [
+        "U31",
         "U13",
         "M15"
       ]
     },
     "stop": {
-      "text": "Sharp choking odor, burning eyes, coughing, or chest tightness while cleaning requires dropping the bucket, evacuating immediately to outdoor fresh air, and calling 911/Poison Control.",
+      "text": "Sharp choking odor, burning eyes, coughing, or chest tightness while cleaning requires dropping the bucket, evacuating immediately to fresh air, calling 911/Poison Control when phones work, and staying out without re-entering if offline.",
       "claims": [
+        "U31",
         "M15",
         "M16",
         "U13"
       ]
     },
-    "diagram": "Dilute bleach ONLY with plain water | NEVER mix bleach + ammonia or vinegar | Choking gas -> exit to fresh air & 911",
-    "visual": "Correct versus incorrect cleaning chemistry contrasting plain-water bleach dilution against deadly chloramine (ammonia) and chlorine (acid/vinegar) gas releases. Conceptual, not to scale.",
+    "diagram": "Dilute bleach ONLY with plain water | NEVER mix bleach + ammonia or acids | Fumes -> exit to fresh air; stay out offline",
+    "visual": "Plain-water bleach dilution in a ventilated space contrasted with deadly chloramine (bleach + ammonia) and chlorine (bleach + acid/vinegar) gas releases and immediate evacuation without re-entry. Conceptual, not to scale.",
     "reviewer": "Toxicology, poison control, and environmental health"
   },
   {
@@ -48809,25 +48826,28 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Evacuate immediately and call 911/utility from outside for ANY gas-leak cue (rotten-egg odor, hissing pipes), electrical-fire cue (burning plastic/fish odor, hot/buzzing breaker panel, sparking outlets, flickering partial voltage), or carbon monoxide alarm.",
+        "text": "Evacuate immediately—touching NO switches, phones, valves, or damaged panels—for ANY gas-leak cue (rotten-egg odor, hissing pipes), CO alarm, or electrical-fire cue (burning plastic/fish odor, hot/buzzing/sparking panel); call 911/utility from outside when phones work, and stay out if offline.",
         "claims": [
           "U11",
+          "U28",
           "U04",
           "C07"
         ]
       },
       {
-        "text": "Treat sagging or downed overhead power lines in the yard or street as energized and LETHAL—stay at least 35+ feet back (never touch fences, puddles, or tree limbs touching a wire) and call 911 and the electric utility immediately.",
+        "text": "Treat sagging or downed overhead power lines as energized and LETHAL—stay at least 35 feet back from the wire and anything touching it (fences, puddles, limbs), never try to move lines with sticks, call 911/utility when phones work, and warn others back if offline.",
         "claims": [
+          "U30",
           "D04",
           "T01"
         ]
       },
       {
-        "text": "Treat sudden water-pressure loss paired with hissing inside walls, bulging wet ceilings, or gurgling basement sewer drains as immediate shutoff/containment triggers to prevent electrical contact and structural collapse.",
+        "text": "For sudden water-pressure loss with wall hissing, bulging wet ceilings, or gurgling sewer drains, shut the main water valve ONLY if access is dry and clear of outlets, and halt plumbing use; if water nears outlets or panels, stop and evacuate.",
         "claims": [
           "U08",
-          "U07"
+          "U07",
+          "U28"
         ]
       }
     ],
@@ -48840,28 +48860,29 @@
     "failure": {
       "text": "Ignoring a faint fishy burnt-plastic smell near a bedroom outlet or walking under a downed storm power line to check a fence.",
       "claims": [
-        "U04",
-        "D04"
+        "U28",
+        "U30"
       ]
     },
     "verify": {
-      "text": "Confirm household members can name the four instant-evacuation utility cues (gas odor, CO alarm, burning/arcing electrical, downed lines).",
+      "text": "Confirm household members name the four immediate-exit utility cues (gas odor, CO alarm, arcing/burning electrical, downed lines ≥35 ft) and dry-only water shutoff rule.",
       "claims": [
         "U11",
-        "C07",
-        "U04"
+        "U28",
+        "U30"
       ]
     },
     "stop": {
-      "text": "Any active sparking, gas smell, CO alarm, downed power line, or water reaching live outlets overrides property checks—get people out immediately.",
+      "text": "Active sparking, gas smell, CO alarm, downed wire (≥35 ft), or water reaching live outlets overrides property checks—evacuate immediately, call 911/utility when phones work, and stay clear if offline.",
       "claims": [
         "U11",
         "C07",
-        "D04"
+        "U30",
+        "U28"
       ]
     },
-    "diagram": "Gas smell / CO / burning wiring -> EXIT | Stay far back from ALL downed power lines | Wall hiss or floor backup -> shut water/drain",
-    "visual": "Failure-mode matrix mapping residential gas, electrical, CO, and water-failure cues to immediate evacuation or shutoff triggers. Conceptual, not to scale.",
+    "diagram": "Gas / CO / arcing panel -> DO NOT TOUCH; EXIT | Downed lines -> stay ≥35 ft back | Water/drain cue -> dry shutoff ONLY",
+    "visual": "Four immediate-exit do-not-touch cues (gas leak, CO alarm, burning/arcing panel, downed wire ≥35 ft) beside dry-only water shutoff and sewer-backup stop boundaries. Conceptual, not to scale.",
     "reviewer": "Fire service, electrical safety, and utility operations"
   },
   {
@@ -49044,7 +49065,7 @@
       ]
     },
     "stop": {
-      "text": "Building fire/CO alarms, stairwell smoke, or freezing upper-floor rooms without heat require immediate evacuation via stairs and calling 911/management.",
+      "text": "Building fire/CO alarms, stairwell smoke, or freezing upper-floor rooms without heat require immediate evacuation via stairs, calling 911/management from outside when phones work, and staying out (never re-entering after a CO or fire alarm) if offline.",
       "claims": [
         "U04",
         "C07",
@@ -49052,7 +49073,7 @@
       ]
     },
     "diagram": "NEVER run generators/grills on balconies | Know 2 stairwell exits; elevators/pumps fail | Use UL indoor batteries & stored water",
-    "visual": "Cutaway multi-story apartment diagram highlighting balcony CO drift into neighboring units, failed elevator/booster pump, and safe stairwell + battery backups. Conceptual, not to scale.",
+    "visual": "Cutaway multi-storey apartment showing balcony generator CO seeping into neighboring units and failed elevators/pumps, beside enclosed stairwells, UL indoor battery power and stored water. Conceptual, not to scale.",
     "reviewer": "Fire prevention, multi-family building safety, and accessibility"
   },
   {
@@ -49188,16 +49209,18 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Restrict homeowner outage actions strictly to non-invasive operation and inspection: operating tagged main shutoffs, testing alarms, plugging UL-listed cords/battery stations within ratings, clearing snow from exterior vents, and switching off damaged circuits.",
+        "text": "Restrict homeowner outage actions strictly to non-invasive steps when access and equipment are dry and undamaged: tagged main water shutoffs or dry breakers, alarm tests, listed cords/UL indoor batteries within ratings, and clearing snow off exterior vents.",
         "claims": [
           "U14",
+          "U28",
           "U02",
           "U12"
         ]
       },
       {
-        "text": "Escalate ALL regulated work to properly licensed, permitted trades: electrical transfer switches/interlocks/panel repairs, gas piping/appliance restoration/relighting, wood-stove/chimney flue installation or sweep repairs, submersible well electrical/disinfection work, and flooded septic inspections.",
+        "text": "NEVER touch flooded, fire-damaged, sparking, or gas-leaking equipment, and escalate ALL regulated work to licensed permitted trades: electrical panels/transfer switches, gas piping/relighting, chimney flues, 240 V well wiring, and flooded septic—even offline.",
         "claims": [
+          "U28",
           "U02",
           "U11",
           "U18",
@@ -49206,7 +49229,7 @@
         ]
       },
       {
-        "text": "Remember that local Minnesota and municipal building/fire codes vary by city, county, and rental lease—always verify permits and manufacturer manuals rather than improvising home systems from diagrams.",
+        "text": "Local Minnesota and municipal building/fire codes vary by city, county, and lease—verify permits and manuals; conceptual diagrams are NEVER wiring, gas, or installation specifications.",
         "claims": [
           "U03",
           "U06",
@@ -49221,29 +49244,31 @@
     "applies": "Every residential electrical, combustion-heating, fuel-piping, domestic well, and onsite wastewater decision in Z13.",
     "equipment": "Printed list of local licensed electrician, HVAC/gas technician, licensed well contractor, plumber, and municipal code-enforcement contacts.",
     "failure": {
-      "text": "Installing an unpermitted home generator panel tie-in or modifying gas furnace vents using internet tutorials during an outage.",
+      "text": "Installing an unpermitted generator panel tie-in or touching a flooded breaker panel during an outage.",
       "claims": [
-        "U02",
-        "U11"
+        "U28",
+        "U02"
       ]
     },
     "verify": {
-      "text": "Confirm licensed contractor contacts sit in the household binder and zero DIY wiring, gas-line, or well-disinfection work is attempted.",
+      "text": "Confirm licensed trade contacts sit on paper and zero DIY wiring, gas, flooded-panel, or well work is attempted.",
       "claims": [
         "U14",
+        "U28",
         "U02",
         "U06"
       ]
     },
     "stop": {
-      "text": "Any code-regulated utility failure or safety-critical repair halts DIY work immediately in favor of safe shutoff/evacuation and licensed professionals.",
+      "text": "Flooded, fire-damaged, arcing, or gas-leaking equipment or regulated utility failure halts DIY work—evacuate if hazardous, call pros/911 when phones work, and leave untouched offline.",
       "claims": [
+        "U28",
         "U02",
         "U11"
       ]
     },
-    "diagram": "Homeowner: shutoffs, alarms, safe cords | Licensed trades: panels, gas, flues, wells | Conceptual diagrams ≠ installation specs",
-    "visual": "Three-tier residential trade boundary ladder separating homeowner outage prep from licensed-trade permitted work and utility/911 emergency response. Conceptual, not to scale.",
+    "diagram": "Normal dry ops: valves, alarms, listed cords | Flooded/damaged/gas -> DO NOT TOUCH | Licensed trades only; diagrams ≠ specs",
+    "visual": "Normal dry homeowner outage actions contrasted with do-not-touch flooded/fire/arcing/gas equipment and code-regulated licensed-trade boundaries. Conceptual, not to scale.",
     "reviewer": "Licensed master electrician, HVAC/gas trades, and residential code specialist"
   },
   {

@@ -4178,19 +4178,7 @@
     "type": "v01_artwork"
   },
   "Z13-P07": {
-    "type": "correct_vs_wrong",
-    "variant": "electrical",
-    "correct_title": "ISOLATED SAFE CONNECTION",
-    "correct_items": [
-      "Manual-approved cords for individual appliances",
-      "Building transfer equipment: licensed electrician"
-    ],
-    "wrong_title": "DEADLY OUTLET BACKFEED",
-    "wrong_items": [
-      "Do not connect a generator to wall or dryer outlets",
-      "Backfeed can energize utility lines"
-    ],
-    "reason": "Connection boundaries only. Licensed review is required for building wiring."
+    "type": "w2c_artwork"
   },
   "Z13-P08": {
     "type": "sequence_plate",
@@ -4306,31 +4294,10 @@
     "callout": "Wi-Fi & cordless phones die instantly — preserve cell battery for 911 & brief SMS"
   },
   "Z13-P16": {
-    "type": "failure_mode",
-    "cause": "Thin 16-AWG coiled cord or pinched door",
-    "cue": "Warm soft jacket, scorched prong or shock",
-    "correction": "Unplug NOW; use uncoiled 10–12 AWG outdoor"
+    "type": "w2c_artwork"
   },
   "Z13-P17": {
-    "type": "escalation_ladder",
-    "tiers": [
-      {
-        "role": "1 · SINGLE TRIP",
-        "scope": "Clear dry floor",
-        "action": "Unplug overload; reset breaker ONCE"
-      },
-      {
-        "role": "2 · REPEAT TRIP",
-        "scope": "Fault persisted",
-        "action": "Leave breaker OFF; call licensed electrician"
-      },
-      {
-        "role": "3 · WET / ARCING",
-        "scope": "Water/heat/buzz",
-        "action": "NEVER touch wet panel; exit & call 911"
-      }
-    ],
-    "trigger": "Keep 3 ft dry clear access in front of breaker panels at all times"
+    "type": "w2c_artwork"
   },
   "Z13-P18": {
     "type": "v02_artwork"
@@ -4393,27 +4360,7 @@
     "hazard": "Blocked vent = indoor CO"
   },
   "Z13-P25": {
-    "type": "sequence_plate",
-    "variant": "evac",
-    "steps": [
-      {
-        "label": "Spot cues",
-        "detail": "Possible gas odor or hissing"
-      },
-      {
-        "label": "Exit now",
-        "detail": "Get everyone away by a safe route"
-      },
-      {
-        "label": "Avoid sparks",
-        "detail": "No switches, engines or phones in leak area"
-      },
-      {
-        "label": "Call outside",
-        "detail": "911 and gas provider from a safe place"
-      }
-    ],
-    "cue": "Never re-enter a suspected gas-leak home until responders clear with meters"
+    "type": "w2c_artwork"
   },
   "Z13-P26": {
     "type": "escalation_ladder",
@@ -4666,19 +4613,7 @@
     "type": "w2c_artwork"
   },
   "Z13-P51": {
-    "type": "correct_vs_wrong",
-    "variant": "canning",
-    "correct_title": "BLEACH + PLAIN WATER ONLY",
-    "correct_items": [
-      "Dilute unscented bleach in cool water only",
-      "Ventilate room; keep original labels intact"
-    ],
-    "wrong_title": "DEADLY CHEMICAL MIXING",
-    "wrong_items": [
-      "Bleach + ammonia = toxic chloramine gas",
-      "Bleach + vinegar/acid = lethal chlorine gas"
-    ],
-    "reason": "Choking odor or burning eyes -> drop bucket, exit to fresh air & call 911"
+    "type": "w2c_artwork"
   },
   "Z13-P52": {
     "type": "system_boundary",
@@ -4835,10 +4770,7 @@
     "threshold": "Repair failing sump pumps and cracked wellheads before spring floods hit"
   },
   "Z13-P63": {
-    "type": "failure_mode",
-    "cause": "Gas leak, arcing panel, CO or downed wire",
-    "cue": "Rotten eggs, hot buzz, alarm or fallen cable",
-    "correction": "Instant exit; stay ≥35 ft from wires & 911"
+    "type": "w2c_artwork"
   },
   "Z13-P64": {
     "type": "escalation_ladder",
@@ -4885,16 +4817,7 @@
     "cue": "Relocate in safe daylight BEFORE whiteouts or flash floods close highways"
   },
   "Z13-P66": {
-    "type": "cutaway",
-    "variant": "enclosure",
-    "layers": [
-      "Balcony/indoor generator BANNED (CO)",
-      "Elevators & water booster pumps fail",
-      "Use 2 stairwell exits & UL indoor battery"
-    ],
-    "callout": "Multi-family limits",
-    "accent": "#f7e6dc",
-    "hazard": "Exhaust enters neighbor vents"
+    "type": "w2c_artwork"
   },
   "Z13-P67": {
     "type": "environment",
@@ -4930,25 +4853,7 @@
     "cue": "Flickering brownout power or burnt odor -> shut circuit OFF & call utility"
   },
   "Z13-P69": {
-    "type": "escalation_ladder",
-    "tiers": [
-      {
-        "role": "1 · HOMEOWNER",
-        "scope": "Non-invasive ops",
-        "action": "Tagged shutoffs, alarm tests, listed cords"
-      },
-      {
-        "role": "2 · LICENSED TRADES",
-        "scope": "Permitted work",
-        "action": "Transfer switch, gas/HVAC, flue, well, septic"
-      },
-      {
-        "role": "3 · UTILITY / 911",
-        "scope": "Active hazard",
-        "action": "Gas leaks, downed lines, CO & flood panels"
-      }
-    ],
-    "trigger": "Conceptual diagrams are NEVER licensed wiring, plumbing or gas install specs"
+    "type": "w2c_artwork"
   },
   "Z13-P70": {
     "type": "escalation_ladder",

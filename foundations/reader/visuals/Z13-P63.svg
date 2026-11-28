@@ -1,13 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Recognize dangerous residential utility failure cues requiring immediate shutoff or exit</title>
-  <desc id="desc">FAILURE-MODE ANALYSIS: Gas smell / CO / burning wiring -&gt; EXIT | Stay far back from ALL downed power lines | Wall hiss or floor backup -&gt; shut water/drain — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z13-P63 · FAILURE-MODE ANALYSIS (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="failure-mode-artwork"><rect x="34" y="52" width="192" height="84" rx="8" fill="#f7e5dc" stroke="#a05332" stroke-width="3"/><rect x="34" y="52" width="192" height="22" rx="6" fill="#a05332"/><text x="130" y="67" font-size="10.5" font-weight="650" fill="#fffdf7" text-anchor="middle">FAILURE CAUSE</text><text x="130" y="92" font-size="11.5" font-weight="650" fill="#5a2310" text-anchor="middle">Gas leak, arcing</text><text x="130" y="107" font-size="11.5" font-weight="650" fill="#5a2310" text-anchor="middle">panel, CO or downed</text><text x="130" y="122" font-size="11.5" font-weight="650" fill="#5a2310" text-anchor="middle">wire</text><path d="M228 94h34" stroke="#a05332" stroke-width="3.5" marker-end="url(#arrow)"/><rect x="266" y="52" width="192" height="84" rx="8" fill="#f6f1d9" stroke="#8a7228" stroke-width="3"/><rect x="266" y="52" width="192" height="22" rx="6" fill="#8a7228"/><text x="362" y="67" font-size="10.5" font-weight="650" fill="#fffdf7" text-anchor="middle">RECOGNIZE CUE</text><text x="362" y="92" font-size="11.5" font-weight="650" fill="#443810" text-anchor="middle">Rotten eggs, hot</text><text x="362" y="107" font-size="11.5" font-weight="650" fill="#443810" text-anchor="middle">buzz, alarm or</text><text x="362" y="122" font-size="11.5" font-weight="650" fill="#443810" text-anchor="middle">fallen cable</text><path d="M460 94h34" stroke="#285345" stroke-width="3.5" marker-end="url(#arrow)"/><rect x="498" y="52" width="192" height="84" rx="8" fill="#dceadf" stroke="#184438" stroke-width="3"/><rect x="498" y="52" width="192" height="22" rx="6" fill="#184438"/><text x="594" y="67" font-size="10.5" font-weight="650" fill="#fffdf7" text-anchor="middle">CORRECT / ABORT</text><text x="594" y="92" font-size="11.5" font-weight="650" fill="#183c31" text-anchor="middle">Instant exit; stay</text><text x="594" y="107" font-size="11.5" font-weight="650" fill="#183c31" text-anchor="middle">≥35 ft from wires &amp;</text><text x="594" y="122" font-size="11.5" font-weight="650" fill="#183c31" text-anchor="middle">911</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Gas smell / CO / burning</text><text x="32" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">wiring -&gt; EXIT</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Stay far back from ALL</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">downed power lines</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Wall hiss or floor</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">backup -&gt; shut</text><text x="498" y="218" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">water/drain</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Utility failure cues: immediate exit versus dry-only water shutoff</title>
+<desc id="desc">Left: four residential failure cues that prohibit touching equipment and require immediate exit or standoff: gas odour or hissing pipe (exit upwind, zero sparks), CO alarm or fumes (fresh air, never re-enter), burning plastic or fish odour or a hot, buzzing or sparking panel (do not touch, exit), and downed power lines (assume live, stay at least 35 feet back from the wire and anything touching it). Right: pressurized water or sewer failure cues where homeowner isolation applies only when access is dry and clear of electrical outlets; if water reaches outlets or panels, stop and evacuate. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z13-P63 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z13-p63-artwork">
+<rect x="24" y="46" width="540" height="290" rx="10" fill="#fbeee7" stroke="#c08a72" stroke-width="1.6"/>
+<text x="40" y="72" class="head warn">✕ EVACUATE / STAND BACK — DO NOT TOUCH</text>
+<rect x="578" y="46" width="298" height="290" rx="10" fill="#e7f0ea" stroke="#7ea08d" stroke-width="1.6"/>
+<text x="594" y="72" class="head ok">✓ WATER CUE (ONLY IF DRY)</text>
+<rect x="40" y="84" width="40" height="32" rx="18" fill="#c4472f" fill-opacity="0.3" stroke="#6b706a" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="60" y="106" class="tiny warn" text-anchor="middle">GAS</text>
+<text x="98" y="98" class="tiny warn" data-cue="gas">Gas odour / hissing pipe</text>
+<text x="98" y="120" class="tiny">exit upwind; zero switches, phones or valves</text>
+<rect x="46" y="147.5" width="28" height="21" rx="3" fill="#ffffff" stroke="#183a30" stroke-width="2"/><text x="60" y="162" class="tiny" text-anchor="middle" font-size="11">CO</text>
+<text x="98" y="156" class="tiny warn" data-cue="co">CO alarm / exhaust fumes</text>
+<text x="98" y="178" class="tiny">fresh air now; never re-enter even offline</text>
+<path d="M60 203.0l3.9000000000000004 9.1 9.1 -2.6 -6.5 7.800000000000001 7.800000000000001 6.5 -10.4 -1.3 -3.9000000000000004 10.4 -3.9000000000000004 -10.4 -10.4 1.3 7.800000000000001 -6.5 -6.5 -7.800000000000001 9.1 2.6z" fill="#f2c94c" stroke="#8b3825" stroke-width="1.4"/>
+<text x="98" y="214" class="tiny warn" data-cue="arc">Burning odour / hot, buzzing panel</text>
+<text x="98" y="236" class="tiny">do NOT touch panel; evacuate immediately</text>
+<path d="M42 262v28M42 266Q64 286 78 286" fill="none" stroke="#183a30" stroke-width="2.4"/>
+<path d="M74 274.0l2.4000000000000004 5.6000000000000005 5.6000000000000005 -1.6 -4.0 4.800000000000001 4.800000000000001 4.0 -6.4 -0.8 -2.4000000000000004 6.4 -2.4000000000000004 -6.4 -6.4 0.8 4.800000000000001 -4.0 -4.0 -4.800000000000001 5.6000000000000005 1.6z" fill="#f2c94c" stroke="#8b3825" stroke-width="1.4"/>
+<text x="98" y="272" class="tiny warn" data-cue="line">Downed power line (≥35 ft)</text>
+<text x="98" y="294" class="tiny">assume live; stay ≥35 ft from wire, fence, puddle</text>
+<path d="M604 126L724 126" fill="none" stroke="#4a5a62" stroke-width="12" stroke-linejoin="round"/><path d="M604 126L724 126" fill="none" stroke="#8fa3ad" stroke-width="9" stroke-linejoin="round"/>
+<rect x="652" y="110" width="16" height="32" rx="3" fill="#205b68" stroke="#183a30" stroke-width="1.8"/>
+<circle cx="744" cy="126" r="11" fill="#fff" stroke="#205b68" stroke-width="2.6"/><path d="M738.5 126L742.9 130.6L749.7 121.6" fill="none" stroke="#205b68" stroke-width="3"/>
+<text x="594" y="174" class="tiny">wall hiss or ceiling bulge:</text>
+<text x="594" y="195" class="tiny">shut main water valve ONLY</text>
+<text x="594" y="216" class="tiny">if floor and access are dry</text>
+<text x="594" y="246" class="tiny">gurgling basement drain:</text>
+<text x="594" y="267" class="tiny">stop indoor plumbing use</text>
+<text x="594" y="296" class="tiny warn">water near live outlets or</text>
+<text x="594" y="317" class="tiny warn">panel: STOP and evacuate</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Gas, CO, arcing wiring, downed wire (≥35 ft) or wet outlets: exit now; call 911 if phones work.</text>
+</g>
 </svg>

@@ -40,7 +40,8 @@ BUILDERS = {'build_w2c_knots.py': ('Z09-P14', 'Z09-P15'), 'build_w2c_navigation.
             'w2c_plates_b11.py': ('Z12-P17', 'Z12-P18', 'Z12-P19', 'Z12-P22', 'Z12-P24'),
             'w2c_plates_b12.py': ('Z12-P26', 'Z12-P27', 'Z12-P28'),
             'w2c_plates_b13.py': ('Z12-P62', 'Z12-P63', 'Z12-P64', 'Z12-P67'),
-            'w2c_plates_b14.py': ('Z14-P23', 'Z14-P24', 'Z14-P25', 'Z14-P26', 'Z14-P27')}
+            'w2c_plates_b14.py': ('Z14-P23', 'Z14-P24', 'Z14-P25', 'Z14-P26', 'Z14-P27'),
+            'w2c_plates_b15.py': ('Z13-P51', 'Z13-P25', 'Z13-P63', 'Z13-P16', 'Z13-P07', 'Z13-P66', 'Z13-P17', 'Z13-P69')}
 REGISTER_FIELDS = ['page_id', 'asset_id', 'priority', 'origin', 'review_family', 'w2c_status', 'batch',
                    'predecessor_sha256', 'revised_sha256', 'physical_relationship', 'source_basis',
                    'geometry_validation', 'inspection', 'card_changes', 'remaining_dependencies',

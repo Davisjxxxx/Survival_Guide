@@ -2,7 +2,7 @@
   "policy": "RT01-06: every receipted tagged proof must be printed from the current manuscripts, figures and print styles (receipt fields page_inputs and style_inputs, scripts/proof_inputs.py). scripts/check_foundations.py fails on a stale proof unless it is listed here with exactly its changed pages. Zone and reconstruction proofs ship in offline packages and are always reprinted, never withheld. Consolidated proofs may be withheld between milestones; a withheld proof is not current and must not be circulated as the edition.",
   "withheld": {
     "encyclopedia-a4.pdf": {
-      "reason": "Consolidated proof withheld until the next milestone reprint after W2C-B15",
+      "reason": "Consolidated proof withheld until the M6 milestone reprint",
       "pages": [
         "Z04-P51",
         "Z10-P26",
@@ -18,6 +18,8 @@
         "Z13-P06",
         "Z13-P07",
         "Z13-P08",
+        "Z13-P16",
+        "Z13-P17",
         "Z13-P20",
         "Z13-P25",
         "Z13-P26",
@@ -27,16 +29,20 @@
         "Z13-P43",
         "Z13-P44",
         "Z13-P48",
+        "Z13-P51",
         "Z13-P54",
         "Z13-P56",
         "Z13-P57",
         "Z13-P60",
+        "Z13-P63",
+        "Z13-P66",
+        "Z13-P69",
         "Z15-P32",
         "Z15-P43"
       ]
     },
     "encyclopedia-letter.pdf": {
-      "reason": "Consolidated proof withheld until the next milestone reprint after W2C-B15",
+      "reason": "Consolidated proof withheld until the M6 milestone reprint",
       "pages": [
         "Z04-P51",
         "Z10-P26",
@@ -52,6 +58,8 @@
         "Z13-P06",
         "Z13-P07",
         "Z13-P08",
+        "Z13-P16",
+        "Z13-P17",
         "Z13-P20",
         "Z13-P25",
         "Z13-P26",
@@ -61,10 +69,14 @@
         "Z13-P43",
         "Z13-P44",
         "Z13-P48",
+        "Z13-P51",
         "Z13-P54",
         "Z13-P56",
         "Z13-P57",
         "Z13-P60",
+        "Z13-P63",
+        "Z13-P66",
+        "Z13-P69",
         "Z15-P32",
         "Z15-P43"
       ]
