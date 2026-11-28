@@ -2437,25 +2437,13 @@
     "type": "v02_artwork"
   },
   "Z12-P17": {
-    "type": "failure_mode",
-    "cause": "Currents, drifts & springs vary thickness sharply in 50 ft",
-    "cue": "Single thick shoreline test hole gives false confidence",
-    "correction": "One hole NEVER clears a route; hikers stay strictly on land"
+    "type": "w2c_artwork"
   },
   "Z12-P18": {
-    "type": "failure_mode",
-    "cause": "Old tracks, tossed rocks, fast sleds & crowds lure walkers",
-    "cue": "Following boot prints or distant shacks onto unverified bays",
-    "correction": "Reject all 6 false cues; choose verified dry land detours"
+    "type": "w2c_artwork"
   },
   "Z12-P19": {
-    "type": "decision_tree",
-    "gates": [
-      "Dogs leashed & kids on land?",
-      "Verified dry shore route?",
-      "Walk safely clear of ice"
-    ],
-    "abort": "PET/CHILD ON ICE: Stay on shore, call 911 — NEVER walk out on thin ice"
+    "type": "w2c_artwork"
   },
   "Z12-P20": {
     "type": "mechanism",
@@ -2470,11 +2458,7 @@
     "type": "v02_artwork"
   },
   "Z12-P22": {
-    "type": "branch",
-    "question": "Can you safely help from land?",
-    "yes": "Reach or throw from stable shore",
-    "no": "Call and direct responders",
-    "stop": "Stay on land and release if pulled"
+    "type": "w2c_artwork"
   },
   "Z12-P23": {
     "type": "decision_tree",
@@ -2486,14 +2470,7 @@
     "abort": "UNRESPONSIVE / NO BREATH: Follow 911 CPR/AED — urgent hospital care"
   },
   "Z12-P24": {
-    "type": "exploded",
-    "components": [
-      "Exterior Neck Ice Picks",
-      "Worn Float Coat / PFD",
-      "Chest Pea-Less Whistle",
-      "Dry-Practiced Throw Bag"
-    ],
-    "callout": "Safety gear NEVER authorizes stepping onto thin or unverified ice"
+    "type": "w2c_artwork"
   },
   "Z12-P25": {
     "type": "decision_tree",

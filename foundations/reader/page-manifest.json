@@ -41259,15 +41259,17 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Recognize that lake and river ice forms unevenly due to shifting wind during freeze-up, varying snowdrifts, underwater currents, springs and depth differences—10 inches near shore can drop to 2 inches fifty feet out.",
+        "text": "Recognize that lake and river ice forms unevenly due to shifting wind during freeze-up, varying snowdrifts, underwater currents, springs and depth differences—ice can be a foot thick in one place and only an inch or two a few feet away.",
         "claims": [
+          "E35",
           "X01",
           "E12"
         ]
       },
       {
-        "text": "Understand that even equipped ice users check continuously every short distance with a heavy chisel/spud bar rather than trusting a single drilled test hole or yesterday's report.",
+        "text": "Understand that even equipped ice users stab the ice ahead with a heavy chisel/spud bar at every step and still stop often to measure with a tape, rather than trusting a single drilled test hole or yesterday's report.",
         "claims": [
+          "E34",
           "X01",
           "E12"
         ]
@@ -41308,8 +41310,8 @@
         "E12"
       ]
     },
-    "diagram": "10 in at shore check | 2 in fifty feet farther out | One hole NEVER clears a route",
-    "visual": "Failure-mode cross-section showing steep underwater thickness drop-off between a thick shoreline test hole and a thin current-eroded mid-lake pocket. Conceptual, not to scale.",
+    "diagram": "Thick at the test hole | An inch or two a few feet away | One hole NEVER clears a route",
+    "visual": "Cross-section of one lake: a test hole reads 8 in while the same ice thins to an inch or two over a spring, under drifted snow and at an inlet current, below DNR's 4 in walking minimum; one hole then straight out versus checking as you go. Conceptual, not to scale.",
     "reviewer": "Ice safety and winter search and rescue"
   },
   {
@@ -41322,13 +41324,18 @@
       {
         "text": "Reject three classic false visual signs: (1) \"it has been freezing for days\" (snow blankets and currents override air temp), (2) \"the surface looks smooth and solid white\" (snow hides slush and holes), and (3) \"a thrown rock did not break it\" (small stone impact ≠ human weight).",
         "claims": [
+          "E35",
+          "E36",
           "X01",
           "E12"
         ]
       },
       {
-        "text": "Reject tracks, observed crossings and other traffic as evidence that your location is safe. Loads and conditions differ and ice strength can vary over short distances.",
+        "text": "Reject tracks, observed crossings and other traffic as evidence that your location is safe, and likewise a foot of old ice, ice near shore or ice that is hard to drill: loads and conditions differ and ice strength can vary over short distances.",
         "claims": [
+          "E36",
+          "E35",
+          "E34",
           "X01",
           "E12"
         ]
@@ -41370,8 +41377,8 @@
         "E12"
       ]
     },
-    "diagram": "Tracks, rocks & crowds mislead | Speed/weight differ sharply | Reject false cues; stay on shore",
-    "visual": "Failure-mode overview debunking six deceptive social and visual ice cues alongside mandatory shore-bound route discipline. Conceptual, not to scale.",
+    "diagram": "Tracks & earlier crossers mislead | Cold, snow, old ice & shore mislead | Reject false cues; stay on shore",
+    "visual": "Six cues people trust, each crossed out with the Minnesota DNR reason it fails: others were out before you, days of cold, a smooth snow cover, a foot of old ice, ice near shore and ice that is hard to drill. Conceptual, not to scale.",
     "reviewer": "Ice safety and search and rescue"
   },
   {
@@ -41382,10 +41389,10 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Keep dogs leashed securely whenever walking near frozen ponds, storm retention basins, creeks or lakes—chasing waterfowl or running onto thin ice is a leading trigger of fatal owner breakthroughs.",
+        "text": "Keep dogs leashed securely whenever walking near frozen ponds, storm retention basins, creeks or lakes so a dog chasing waterfowl cannot run onto thin ice and draw you out after it.",
         "claims": [
           "E12",
-          "X18",
+          "E37",
           "ED"
         ]
       },
@@ -41398,9 +41405,9 @@
         ]
       },
       {
-        "text": "If a pet breaks through ice, NEVER walk or crawl out onto weak ice after it—call local emergency/fire dispatch, call the dog calmly from solid shore and protect human lives first.",
+        "text": "If a pet breaks through ice, NEVER walk or crawl out onto weak ice after it—call 911, call the dog calmly from solid shore and protect human lives first.",
         "claims": [
-          "X18",
+          "E37",
           "E12",
           "T01"
         ]
@@ -41436,7 +41443,7 @@
       ]
     },
     "diagram": "Leash pets & set child bounds | Zero walking on unverified ice | If pet falls in: stay on shore, call 911",
-    "visual": "Decision tree preventing shoreline pet/child ice breakthroughs and blocking fatal owner walk-out attempts. Conceptual, not to scale.",
+    "visual": "Left, a family on land behind a marked boundary well back from a frozen pond, dog on a short leash; right, if a pet falls through: stay on shore, call 911 and call the dog, never walk out after it. Conceptual, not to scale.",
     "reviewer": "Ice safety, public safety and search and rescue"
   },
   {
@@ -41572,22 +41579,25 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "**STOP ON SOLID SHORE AND CALL 911 FIRST:** Never run or walk out onto broken ice toward a struggling victim—untrained rescuer breakthroughs routinely cause double fatalities.",
+        "text": "**STOP ON SOLID SHORE AND CALL 911 FIRST:** Never run or walk out onto broken ice toward a struggling victim—running to the edge of the hole would most likely put two people in the water.",
         "claims": [
+          "E37",
           "X18",
           "T01",
           "T02"
         ]
       },
       {
-        "text": "From stable shore, reassure the person and offer a reach or throw aid only if it can be done safely without entering the hazard.",
+        "text": "From stable shore, shout encouragement that help is coming, then reach with a rope, ladder or jumper cables or throw a rope or something that floats (have them tie the rope around themselves), only if it can be done without entering the hazard.",
         "claims": [
+          "E37",
           "X20"
         ]
       },
       {
         "text": "Let go of a reach aid if you are being pulled in. If safe help is out of reach, remain on shore and report the person’s position to responders.",
         "claims": [
+          "E37",
           "X20",
           "T02"
         ]
@@ -41622,8 +41632,8 @@
         "T01"
       ]
     },
-    "diagram": "Call 911 & stay on solid shore | Reach w/ pole or throw float line | Brace low; NEVER walk out on ice",
-    "visual": "Decision tree enforcing the Reach-Throw-Don't-Go shore-based witness protocol with strict zero-walk-out stop gate. Conceptual, not to scale.",
+    "diagram": "Call 911 & stay on solid shore | Shout, then reach or throw from shore | Let go if pulled; NEVER walk out on ice",
+    "visual": "Four steps from shore (call 911, shout, reach, throw) above a scene with the rescuer on solid shore throwing a line to the person in the hole and a crossed-out figure running out across the ice. Conceptual, not to scale.",
     "reviewer": "Ice rescue specialist and EMS"
   },
   {
@@ -41701,14 +41711,16 @@
       {
         "text": "Wear retractable ice picks on a neck cord OUTSIDE your outer jacket where stiff freezing fingers can pull them immediately—picks buried inside a backpack or zippered pocket are useless in the water.",
         "claims": [
+          "E39",
           "X18",
           "E02",
           "ED"
         ]
       },
       {
-        "text": "Wear a USCG-approved flotation jacket or PFD over winter layers rather than carrying it stowed on a sled, and practice throwing a weighted rescue throw bag accurately on dry land before winter.",
+        "text": "Wear a foam USCG-approved life jacket or a flotation suit over winter layers rather than stowing it on a sled (most people who fall through drown), not an inflatable, which may not inflate in the cold, and never wear flotation inside an enclosed vehicle on the ice; practice throwing a rescue throw bag on dry land before winter.",
         "claims": [
+          "E38",
           "X04",
           "X18",
           "ED"
@@ -41751,8 +41763,8 @@
         "E12"
       ]
     },
-    "diagram": "Exterior neck ice picks | Worn PFD / float jacket | Dry-rehearsed throw bag + whistle",
-    "visual": "Exploded ice-safety personal kit detailing exterior neck-accessible picks, worn flotation, chest whistle and dry-rehearsed throw bag. Conceptual, not to scale.",
+    "diagram": "Picks always within reach | Worn foam PFD or float suit | Whistle at the neck; rehearsed throw bag",
+    "visual": "The personal ice kit after the Minnesota DNR: worn foam flotation (not inflatable), picks within reach, a whistle at the neck, chisel and tape, a trip plan left with someone and a practised throw bag. Conceptual, not to scale.",
     "reviewer": "Ice safety and search and rescue"
   },
   {
