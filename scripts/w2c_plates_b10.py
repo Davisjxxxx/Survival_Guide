@@ -70,8 +70,8 @@ def z15_p32():
         p.text(64, y, f'{name} {lo}-{hi}', 'tiny')
         p.text(300, y, sens, 'tiny')
         p.text(600, y, all_, 'tiny')
-    p.lines(40, 336, ['No air conditioning in extreme heat: a closed house can be dangerous; go to a cooled space.'], 'tiny warn')
-    p.band('Wheezing, chest tightness or shortness of breath in smoke: get to clean air; call 911 if severe.')
+    p.lines(40, 336, ['Offline without AirNow: treat heavy smoke or irritation as severe; no A/C in extreme heat: seek cooled space.'], 'tiny warn')
+    p.band('Wheezing or chest tightness: clean air now, rescue inhaler; call 911 if severe or seek care.')
     return p.svg()
 
 
@@ -113,7 +113,7 @@ def z12_p32():
     p.add(person(760, 272, 50) + person(810, 272, 50))
     p.lines(494, 96, ['shade tarp on the shaded side, off asphalt'], 'tiny')
     p.lines(494, 318, ['hood up, bright cloth: stay visible'], 'tiny')
-    p.band('Never walk away from a disabled car into the heat; call 911 or SOS if heat illness appears.')
+    p.band('Stay in shade beside car, never walk into heat; cool heat illness; call 911/SOS if signal.')
     return p.svg()
 
 

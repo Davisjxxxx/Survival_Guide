@@ -34,7 +34,8 @@ def z13_p44():
               'A main break or shutoff drops supply pressure, so the liquid is pulled back up the hose and into the '
               'house pipes. Right: a hose-bibb vacuum breaker on the faucet vents to air when pressure drops, the hose '
               'end is held above the bucket rim to keep an air gap, and a rain barrel or sump has no hard connection '
-              'to house plumbing. Conceptual drawing, not to scale.')
+              'to house plumbing. If backsiphonage is suspected, stop drinking tap water, switch to stored water and '
+              'keep taps isolated if phones are down until utility and plumbing clearance. Conceptual drawing, not to scale.')
     p.panel(24, 46, 414, 290, 'bad', '✕ HOW BACKSIPHONAGE HAPPENS')
     p.panel(462, 46, 414, 290, 'ok', '✓ BARRIERS THAT STOP IT')
     # --- left: the failure path
@@ -75,7 +76,7 @@ def z13_p44():
     p.add(cross(760, 286, 11))
     p.lines(722, 98, ['rain barrel, sump or', 'untreated pump: no', 'hard connection to', 'house plumbing'], 'tiny')
     p.lead((812, 224), (806, 184))
-    p.band('Suspected backsiphonage: stop drinking tap water; call the utility and a licensed plumber.')
+    p.band('Suspected backsiphonage: stop tap water, stay on stored water; call utility/plumber if able.')
     return p.svg()
 
 
@@ -85,7 +86,8 @@ def z13_p37():
               'filter cartridge and feeds both the icemaker and the door dispenser. The icemaker is switched off, ice '
               'made from advisory water is discarded, and the filter is marked as not making advisory water safe. '
               'Right: a humidifier or CPAP water chamber is filled from a jug of safe water, not from the advisory '
-              'tap. Conceptual drawing, not to scale.')
+              'tap. If utility communications are down and clearance cannot be confirmed, keep the icemaker and '
+              'dispenser off rather than guessing. Conceptual drawing, not to scale.')
     p.panel(24, 46, 520, 290, 'bad', 'WATER-LINE APPLIANCES DURING ANY ADVISORY')
     # house wall and supply valve
     p.add('<rect x="40" y="84" width="12" height="238" fill="#d7d0bd" stroke="#7d7462" stroke-width="1.5"/>')
@@ -129,7 +131,7 @@ def z13_p37():
     p.lines(580, 102, ['bottled, distilled or as', 'directed by the utility'], 'tiny')
     p.lines(712, 306, ['humidifier or CPAP'], 'tiny')
     p.lines(578, 300, ['not advisory', 'tap water'], 'tiny')
-    p.band('Reconnect the icemaker and dispenser only after the utility lifts the advisory.')
+    p.band('Keep icemaker and dispenser off until clearance is confirmed; if offline, never guess.')
     return p.svg()
 
 
@@ -149,7 +151,8 @@ def z13_p48():
               'the soil is saturated; groundwater presses up on its base, the tank lifts from its original seat and '
               'the inlet and outlet pipes break at the joints. Right: the tank is left full and unopened, basement '
               'drains are plugged, indoor water use is cut sharply, and equipment stays off the wet drainfield until '
-              'the water recedes and a professional inspects the system. Conceptual drawing, not to scale.')
+              'the water recedes and a professional inspects the system. If phones are down during backup, stop all '
+              'plumbing use, stay clear and use bucket sanitation or relocate. Conceptual drawing, not to scale.')
     p.panel(24, 46, 414, 290, 'bad', '✕ PUMPED EMPTY IN SATURATED SOIL')
     p.panel(462, 46, 414, 290, 'ok', '✓ WHILE THE YARD IS FLOODED')
     for x0 in (30, 468):
@@ -181,7 +184,7 @@ def z13_p48():
     p.lines(594, 302, ['leave full; do not', 'pump or open it'], 'tiny')
     p.lines(742, 162, ['keep equipment', 'off the wet', 'drainfield'], 'tiny')
     p.lead((790, 222), (790, 210))
-    p.band('Sewage backing up or surfacing: stop using plumbing, keep away, call a septic professional.')
+    p.band('Sewage backup: stop plumbing, stay clear, never pump wet tank; call septic pro if able.')
     return p.svg()
 
 
@@ -191,7 +194,9 @@ def z13_p41():
               'no power, so the pump in the well cannot run or refill the basement pressure tank. The tank pushes out '
               'only its small stored reserve, then the kitchen tap sputters and stops; common tanks deliver about 5 to '
               '16 gallons between pump starts. A side panel shows the plan: stored drinking water, a labelled pump '
-              'breaker, and well cap and pump wiring left to licensed contractors. Conceptual drawing, not to scale.')
+              'breaker, and well cap and pump wiring left to licensed contractors. Switch the well breaker off only if '
+              'the panel is dry and undamaged; if phones are down, stay on stored water and leave the well off. '
+              'Conceptual drawing, not to scale.')
     p.add(ground(30, 150, 560, 182))
     p.add('<rect x="44" y="70" width="252" height="80" fill="#efe9d8" stroke="#183a30" stroke-width="2.4"/>'
           '<rect x="44" y="150" width="252" height="150" fill="#e8e4d6" stroke="#183a30" stroke-width="2.4"/>')
@@ -235,7 +240,7 @@ def z13_p41():
           '<rect x="666" y="252" width="40" height="16" rx="3" fill="#f7e5a6" stroke="#183a30" stroke-width="1.4"/>')
     p.lines(716, 258, ['pump breaker', 'labelled'], 'tiny')
     p.lines(624, 306, ['cap and wiring: licensed', 'contractors only'], 'tiny')
-    p.band('Muddy water, sputtering or a tripping breaker: switch the well off; call a licensed contractor.')
+    p.band('Muddy/tripping well: shut breaker only if panel is dry; use stored water; call pro if able.')
     return p.svg()
 
 

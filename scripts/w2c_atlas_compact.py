@@ -30,6 +30,19 @@ READER = FOUND / 'reader'
 OUT = FOUND / 'visual/w2c_atlas_compact'
 QA = FOUND / 'visual/w2c_technical/qa/ATLAS-COMPACT-QA.json'
 REF = re.compile(r'\bZ(?:0[1-9]|1[0-5])-[PR]\d{2,3}\b')
+GRID_DOWN_ATLAS = {
+    'Z16-P03': 'Grid-down / no-comms fallback: start immediate airway/CPR care within training; call 911 concurrently whenever any phone works; stay off unsafe ice or water even if no help can be reached.',
+    'Z16-P04': 'Grid-down / no-comms fallback: get everyone outside to fresh air immediately; call 911 from outside when phones work; if phones are down, stay outside and never re-enter or touch fuel equipment.',
+    'Z16-P05': 'Grid-down / no-comms fallback: move gently out of wind into dry insulation to protect core warmth immediately; call 911 when phones work; if offline, continue gentle protection and never refreeze frostbite.',
+    'Z16-P06': 'Grid-down / no-comms fallback: begin rapid active cooling in shade immediately alongside calling 911 when communication works; if offline, keep cooling continuously, never force fluids into a confused person and arrange safe transport.',
+    'Z16-P08': 'Grid-down / no-comms fallback: stop exposure immediately and keep any label or sample safely; call 911 for collapse/breathing trouble or Poison Control when phones work; if offline, never induce vomiting or improvise antidotes—move safely to emergency care.',
+    'Z16-P10': 'Grid-down / no-comms fallback: relocate early in daylight before heat, cold or flood hazards trap occupants; never touch flooded panels, run indoor combustion or re-enter after a CO/gas alarm even when utilities are unreachable.',
+    'Z16-P12': 'Grid-down / no-comms fallback: when grid and cell networks fail, execute immediate protective actions on the full upstream card first, stay clear of electrical/gas/ice hazards, use battery NOAA/AM-FM radio or satellite/PLB if equipped, and relocate in daylight when safe.',
+    'Z16-P14': 'Grid-down / no-comms fallback: keep everyone on solid shore; if someone falls through, preserve MN DNR priority (call 911 first when any phone works, then Shout, Reach, Throw from shore)—even without a phone, never go onto ice.',
+    'Z16-P19': 'Grid-down / no-comms fallback: operate only dry, undamaged household shutoffs and listed cords; never touch flooded panels, attempt DIY electrical/gas repairs or turn gas valves back on when utilities cannot be contacted.',
+    'Z16-P26': 'Grid-down / no-comms fallback: on suspected gas leak, CO alarm or chemical fumes, evacuate upwind immediately without touching switches, phones or flames; call 911/utility/Poison Control from safety when phones work; if offline, stay out and never re-enter or manipulate gas valves.',
+    'Z16-P35': 'Grid-down / no-comms fallback: keep generators >=20 ft outdoors with exhaust away, never backfeed wall outlets, never touch wet or arcing panels/cords, and leave damaged equipment disconnected rather than improvising wiring when offline.',
+}
 STYLE = """<style>
 body{font-family:system-ui,sans-serif;color:#183a30;background:#f4f6ed;margin:0;padding:1rem}
 main{max-width:1100px;margin:0 auto}
@@ -47,6 +60,7 @@ figcaption,.note{font-size:.8rem;color:#365c50;margin:.35rem 0 0}
 .routes a{overflow-wrap:anywhere;color:#114c58}
 .routes a:focus-visible,.toc a:focus-visible{outline:3px solid #0b5768;outline-offset:2px}
 .stop{background:#f7e4d8;border-left:4px solid #972f22;padding:.35rem .55rem;font-size:.82rem;color:#6d301f;margin:.4rem 0 0}
+.fallback{background:#eef5f2;border-left:4px solid #205b68;padding:.35rem .55rem;font-size:.82rem;color:#183a30;margin:.4rem 0 0}
 .hold{font-size:.8rem;font-weight:700;color:#8c281b;margin:.6rem 0 0}
 .toc{columns:2;font-size:.85rem}@media(max-width:780px){.toc{columns:1}}
 @media print{.compare{grid-template-columns:1fr 1fr}.sheet{break-inside:avoid}.sheet:last-child{page-break-after:auto}.toc{display:none}}
@@ -68,6 +82,8 @@ def routes(card):
 
 def entry(card, by_id):
     links = ''.join(f'<li><a href="sources/{r}.html">{r} · {escape(by_id[r]["title"])}</a></li>' for r in routes(card))
+    fb = GRID_DOWN_ATLAS.get(card['id'])
+    fb_html = f'<p class="fallback"><strong>{escape(fb.split(":", 1)[0])}</strong> · {escape(fb.split(":", 1)[1].strip())}</p>' if fb else ''
     return (f'<section class="sheet" id="{card["id"]}"><header><p class="kicker">{card["id"]} · Z16 Field Reference Atlas · '
             f'Compact candidate (unpromoted)</p><h2>{escape(card["title"])}</h2></header><div class="compare">'
             f'<div class="panel before"><h3>Preserved atlas figure</h3><figure><img alt="Preserved atlas figure for '
@@ -77,7 +93,7 @@ def entry(card, by_id):
             f'<p class="meta"><strong>Applies</strong> · {escape(card["applies"])}</p>'
             f'<p class="meta"><strong>Equipment</strong> · {escape(card["equipment"])}</p>'
             f'<ol class="routes">{links}</ol>'
-            f'<p class="stop"><strong>Stop or change course</strong> · {escape(card["stop"]["text"])}</p></div></div>'
+            f'<p class="stop"><strong>Stop or change course</strong> · {escape(card["stop"]["text"])}</p>{fb_html}</div></div>'
             f'<p class="hold">Owner design decision pending · Authoritative edition unchanged · Publication HOLD</p></section>')
 
 

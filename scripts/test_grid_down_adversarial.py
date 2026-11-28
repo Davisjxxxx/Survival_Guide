@@ -1,0 +1,245 @@
+"""Focused adversarial scenario tests for B14.5 Grid-Down Safety Cleanup and B15 Household Hazards.
+
+Tests every affected card across eight adversarial conditions:
+  1. Grid electricity unavailable
+  2. Cellular communication unavailable
+  3. Emergency responders delayed or unreachable
+  4. No trained personnel present
+  5. Darkness or poor visibility
+  6. Flooded or damaged electrical equipment
+  7. Multiple simultaneous hazards
+  8. Reader following only the illustration instead of the prose
+
+A card does not pass merely by containing generic keywords like 'call 911', 'warning',
+'do not', or 'safe'. Every test verifies concrete decision-sequence invariants across
+manuscript prose, captions, alt text, standalone SVG drawn labels, and atlas summaries,
+plus negative mutation probes confirming the checks reject unsafe regressions.
+"""
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+from xml.etree import ElementTree
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+
+from build_foundations import FOUND, load_cards, load_evidence
+
+READER = FOUND / 'reader'
+NS = '{http://www.w3.org/2000/svg}'
+
+
+def load_all():
+    _, claims = load_evidence()
+    return load_cards(sorted((FOUND / 'manuscripts').glob('*.cards')), claims)
+
+
+def svg_drawn_labels(page):
+    root = ElementTree.parse(READER / 'visuals' / f'{page}.svg').getroot()
+    return ' | '.join(' '.join(''.join(t.itertext()).split()) for t in root.iter(NS + 'text') if ''.join(t.itertext()).strip())
+
+
+def svg_desc(page):
+    root = ElementTree.parse(READER / 'visuals' / f'{page}.svg').getroot()
+    d = root.find(NS + 'desc')
+    return (d.text or '').strip() if d is not None else ''
+
+
+def html_alt(page):
+    text = (READER / f'{page}.html').read_text(encoding='utf-8')
+    m = re.search(r'<img src="visuals/[^"]+" alt="([^"]*)"', text)
+    return m.group(1) if m else ''
+
+
+def card_prose(card):
+    rows = [*card['action'], card['verify'], card['stop']]
+    if 'failure' in card:
+        rows.append(card['failure'])
+    return ' '.join(r['text'] for r in rows)
+
+
+def has_all(text, patterns):
+    low = text.lower()
+    return all(re.search(p, low) for p in patterns)
+
+
+def check_panel_isolation_rule(text):
+    """Verify electrical panel shutoff is conditioned on dry, undamaged access—never universal."""
+    low = text.lower()
+    # Reject unconditional shutoff when wet/flooded/buzzing/damaged
+    if re.search(r'switch the well off;\s*call', low):
+        return False
+    if re.search(r'shut off affected breakers or main switch if safe\b', low) and 'dry' not in low:
+        return False
+    return bool(re.search(r'only if.*dry|never touch.*wet|not touch.*wet|panel is dry|standing water', low))
+
+
+def check_no_comms_fallback(text, patterns):
+    """Verify explicit safe fallback when phones, cell service, internet, or utilities are unavailable."""
+    low = text.lower()
+    has_offline_branch = bool(re.search(
+        r'if phones are down|if offline|when phones work|if phones work|if signal|without (?:a )?phone|without signal|'
+        r'no signal|no phone|offline|if able|in-person|cannot be confirmed|unreachable|cannot be contacted|communications are down',
+        low,
+    ))
+    return has_offline_branch and has_all(text, patterns)
+
+
+class GridDownAdversarialTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.cards = load_all()
+
+    # --- 1. Emergency activation preserved & concurrent; no-comms fallback explicit ---
+
+    def test_z11_p63_rt01_01_preserved_with_no_signal_fallback(self):
+        c = self.cards['Z11-P63']
+        prose = card_prose(c)
+        labels = svg_drawn_labels('Z11-P63')
+        # Immediate concurrent activation preserved (RT01-01)
+        self.assertIn('call, text or press SOS now; do not stop to write notes first', prose)
+        # No-signal fallback present in both prose and standalone SVG labels
+        self.assertTrue(check_no_comms_fallback(prose, [r'stay with an unstable casualty', r'within your training', r'never attempt unverified']))
+        self.assertTrue(check_no_comms_fallback(labels, [r'location first', r'no signal', r'within training|in training']))
+
+    def test_z12_p22_mn_dnr_order_preserved_with_no_phone_fallback(self):
+        c = self.cards['Z12-P22']
+        prose = card_prose(c)
+        labels = svg_drawn_labels('Z12-P22')
+        # MN DNR sequence 1..4 preserved
+        self.assertRegex(labels, r'1 CALL 911.*2 SHOUT.*3 REACH.*4 THROW')
+        # Concurrent/conditional activation + explicit no-phone fallback without entering ice
+        self.assertTrue(check_no_comms_fallback(prose, [r'solid shore', r'shout.*reach.*throw', r'do not enter the water or go onto ice']))
+        self.assertTrue(check_no_comms_fallback(labels, [r'if none.*keep shore steps|even without a phone', r'stay on solid shore', r'let go']))
+
+    def test_z12_p19_pet_on_ice_no_signal_stays_on_shore(self):
+        prose = card_prose(self.cards['Z12-P19'])
+        labels = svg_drawn_labels('Z12-P19')
+        self.assertTrue(check_no_comms_fallback(prose, [r'stay on solid shore', r'never walk or crawl']))
+        self.assertTrue(check_no_comms_fallback(labels, [r'stay on shore', r'never walk or crawl|never walk onto ice', r'even without signal|if able']))
+
+    # --- 2. Carbon monoxide, fire, gas, and fuel: immediate exit, no re-entry when offline ---
+
+    def test_co_and_outage_evacuation_cards_prohibit_reentry_offline(self):
+        for pid in ('Z13-P20', 'Z13-P56', 'Z15-P43'):
+            with self.subTest(page=pid):
+                prose = card_prose(self.cards[pid])
+                labels = svg_drawn_labels(pid)
+                self.assertTrue(check_no_comms_fallback(prose, [r'outside|fresh air|relocate', r'never re-enter|without re-entering']), pid)
+                self.assertTrue(check_no_comms_fallback(labels, [r'outside|exit|relocate', r'never re-enter|stay out|if able']), pid)
+
+    def test_z13_p57_fire_extinguisher_evacuation_first_offline(self):
+        prose = card_prose(self.cards['Z13-P57'])
+        labels = svg_drawn_labels('Z13-P57')
+        self.assertTrue(check_no_comms_fallback(prose, [r'evacuate first', r'close doors', r'never stay inside']))
+        self.assertTrue(check_no_comms_fallback(labels, [r'leave first', r'clear escape route', r'close doors|get out']))
+
+    def test_gas_and_fuel_cards_zero_spark_no_reentry_no_valve_diy(self):
+        for pid in ('Z13-P25', 'Z13-P26', 'Z13-P60'):
+            with self.subTest(page=pid):
+                prose = card_prose(self.cards[pid])
+                self.assertTrue(check_no_comms_fallback(prose, [r'leave|evacuat', r'never re-enter|never turn it back on|never move a leaking']))
+        labels_p60 = svg_drawn_labels('Z13-P60')
+        self.assertTrue(check_no_comms_fallback(labels_p60, [r'leave upwind', r'no switches', r'never move']))
+
+    # --- 3. Flooded / damaged electrical equipment: NO universal isolation steps ---
+
+    def test_flooded_or_damaged_electrical_boundaries(self):
+        # Z13-P41 (W2C plate + prose): breaker shutoff ONLY if panel is dry
+        self.assertTrue(check_panel_isolation_rule(card_prose(self.cards['Z13-P41'])))
+        self.assertTrue(check_panel_isolation_rule(svg_drawn_labels('Z13-P41')))
+        self.assertTrue(check_no_comms_fallback(svg_drawn_labels('Z13-P41'), [r'only if panel is dry', r'stored water']))
+        # Z13-P05 (prose): conditional dry/undamaged panel shutoff; evacuate if wet/hot/buzzing
+        self.assertTrue(check_panel_isolation_rule(card_prose(self.cards['Z13-P05'])))
+        self.assertTrue(check_no_comms_fallback(card_prose(self.cards['Z13-P05']), [r'only if the panel is dry', r'do not touch the panel', r'without diy wiring']))
+        # Z13-P04, Z13-P06, Z13-P07, Z13-P08, Z13-P54
+        for pid, req in [
+            ('Z13-P04', [r'battery led', r'never candles', r'without touching damaged']),
+            ('Z13-P06', [r'fresh outdoor air', r'not re-enter']),
+            ('Z13-P07', [r'not touch exposed live', r'leave the generator disconnected']),
+            ('Z13-P08', [r'keep away from wet or sparking', r'stay outside without re-entering']),
+            ('Z13-P54', [r'do not enter a flooded basement', r'stay completely out']),
+        ]:
+            with self.subTest(page=pid):
+                self.assertTrue(check_no_comms_fallback(card_prose(self.cards[pid]), req), pid)
+
+    def test_z10_p26_electrical_chemical_burn_boundary_offline(self):
+        prose = card_prose(self.cards['Z10-P26'])
+        self.assertTrue(check_no_comms_fallback(prose, [
+            r'stay back from energized',
+            r'never touch an energized victim',
+            r'rather than improvising wetting|never improvise wetting',
+        ]))
+        # RT01-03 surface requirements preserved
+        self.assertIn('confirmed safe', svg_drawn_labels('Z10-P26'))
+        self.assertIn('Poison Control', svg_drawn_labels('Z10-P26'))
+        self.assertIn('stay back until confirmed safe', html_alt('Z10-P26'))
+
+    # --- 4. Water, sanitation, and septic: never guess clearance offline ---
+
+    def test_water_and_septic_offline_isolation_and_no_guessing(self):
+        cases = [
+            ('Z04-P51', [r'ready-to-feed', r'bottled'], [r'ready-to-feed', r'bottled']),
+            ('Z13-P36', [r'never guess', r'full precautions'], [r'never guess', r'precaution']),
+            ('Z13-P37', [r'icemaker', r'rather than guessing'], [r'icemaker', r'never guess']),
+            ('Z13-P43', [r'never boil', r'stored or bottled'], [r'safe water', r'nitrate']),
+            ('Z13-P44', [r'stop.*tap', r'do not assume boiling'], [r'stop tap water', r'stored water']),
+            ('Z13-P48', [r'never pump', r'two-bucket'], [r'stop plumbing', r'never pump']),
+        ]
+        for pid, prose_req, svg_req in cases:
+            with self.subTest(page=pid):
+                self.assertTrue(check_no_comms_fallback(card_prose(self.cards[pid]), prose_req), f'{pid} prose')
+                self.assertTrue(check_no_comms_fallback(svg_drawn_labels(pid), svg_req), f'{pid} svg')
+
+    # --- 5. Weather, multi-hazard, darkness, desert, and smoke offline resilience ---
+
+    def test_weather_and_multi_hazard_offline_fallbacks(self):
+        cases = [
+            ('Z12-P09', [r'stay with the vehicle', r'whiteout', r'tailpipe'], [r'tailpipe', r'never walk blind']),
+            ('Z12-P10', [r'downed power line', r'never touch, move or drive'], [r'never go near a downed', r'never touch or clear']),
+            ('Z15-P32', [r'heavy visible smoke', r'closed house.*dangerous|cooled space'], [r'offline without airnow', r'cooled space']),
+            ('Z12-P32', [r'shade', r'never.*closed parked car', r'rather than walking'], [r'shade beside', r'never walk into heat']),
+            ('Z12-P28', [r'shade', r'cooling', r'never force fluids'], [r'cool now', r'no fluids if vomiting']),
+        ]
+        for pid, prose_req, svg_req in cases:
+            with self.subTest(page=pid):
+                self.assertTrue(check_no_comms_fallback(card_prose(self.cards[pid]), prose_req), f'{pid} prose')
+                self.assertTrue(check_no_comms_fallback(svg_drawn_labels(pid), svg_req), f'{pid} svg')
+
+    # --- 6. Atlas summaries and assessment layer ---
+
+    def test_atlas_compact_and_evidence_panel_carry_grid_down_fallbacks(self):
+        atlas_pages = ['Z16-P03', 'Z16-P04', 'Z16-P05', 'Z16-P06', 'Z16-P08',
+                       'Z16-P10', 'Z16-P12', 'Z16-P14', 'Z16-P19', 'Z16-P26', 'Z16-P35']
+        compact = (FOUND / 'visual/w2c_atlas_compact/index.html').read_text(encoding='utf-8')
+        for pid in atlas_pages:
+            with self.subTest(atlas=pid):
+                # Authoritative Z16 page shows W2C-E078 in evidence panel
+                html = (READER / f'{pid}.html').read_text(encoding='utf-8')
+                self.assertIn('Current assessment</strong> · W2C-E078', html)
+                # Compact atlas candidate carries explicit Grid-down / no-comms fallback block
+                sec = compact[compact.index(f'id="{pid}"'):]
+                sec = sec[:sec.index('</section>')]
+                self.assertIn('Grid-down / no-comms fallback', sec)
+
+    # --- 7. Negative mutation probes (prove checks reject unsafe text) ---
+
+    def test_negative_mutation_probes_reject_unsafe_sequences(self):
+        # Universal breaker shutoff without dry-panel condition must fail
+        self.assertFalse(check_panel_isolation_rule(
+            'Muddy water, sputtering or a tripping breaker: switch the well off; call a licensed contractor.'
+        ))
+        self.assertFalse(check_panel_isolation_rule(
+            'Shut off affected breakers or main switch if safe and report to your utility.'
+        ))
+        # Call-only wording without offline fallback must fail even with 'call 911', 'warning', 'do not', 'safe'
+        self.assertFalse(check_no_comms_fallback(
+            'Warning: do not stay inside. Get to a safe area and call 911 immediately.',
+            [r'outside|safe'],
+        ))
+
+
+if __name__ == '__main__':
+    unittest.main()

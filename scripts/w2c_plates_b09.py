@@ -173,7 +173,7 @@ def z12_p09():
         p.arrow(f'M{640 + k * 18} {236 - k * 4}q20-30 {50 - k * 6}-22', 'reverse', 2.2)
     p.add(cross(830, 112, 12))
     p.lines(594, 96, ['snow-blocked tailpipe:', 'exhaust and CO enter'], 'tiny warn')
-    p.band('Car in a traffic lane, floodwater or fire, or exhaust smell or dizziness: get out to safety; call 911.')
+    p.band('Traffic, flood, fire or CO smell: exit to off-road refuge; call 911 if signal; never walk blind.')
     return p.svg()
 
 
@@ -196,14 +196,14 @@ def z12_p10():
     p.add(person(520, 300, 56))
     p.add(cross(476, 270, 11))
     p.lines(40, 98, ['heavy ice brings down', 'trees, poles and lines'], 'tiny')
-    p.lines(232, 196, ['never go near a downed', 'line; report it to', 'police or 911'], 'tiny warn')
+    p.lines(232, 196, ['never go near a downed', 'line; warn others, call', '911/police if phones work'], 'tiny warn')
     p.add('<path d="M640 230l40-40 40 40v70h-80z" fill="#e9e4d8" stroke="#183a30" stroke-width="2"/>')
     p.add('<rect x="652" y="246" width="20" height="20" fill="#f2c94c"/>')
     p.add(person(704, 296, 40))
     p.add(f'<path d="M760 300h24v-10h24v-10h24" fill="none" stroke="{INK}" stroke-width="2"/><path d="M760 300h72" stroke="{ICE}" stroke-width="5" stroke-opacity=".9"/>')
     p.lines(614, 96, ['stay indoors; the', 'outage can last days'], 'tiny')
     p.lines(614, 160, ['even small amounts of', 'ice: icy steps, roads'], 'tiny')
-    p.band('Snapping limbs, downed lines, glare ice or wet shivering: stay inside substantial shelter.')
+    p.band('Snapping limbs, downed lines or glare ice: stay indoors; never touch or clear downed wires.')
     return p.svg()
 
 

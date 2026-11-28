@@ -178,15 +178,15 @@ def z12_p19():
     p.arrow('M600 136L650 176', 'flow', 3)
     p.arrow('M520 136L500 176', 'reverse', 3)
     p.add(check(690, 192, 12), cross(486, 192, 12))
-    p.lines(624, 230, ['stay on shore', 'call 911', 'call the dog from shore'], 'tiny ok')
+    p.lines(624, 230, ['stay on shore', 'call 911 if able', 'call the dog from shore'], 'tiny ok')
     p.lines(470, 230, ['never walk or', 'crawl out after it'], 'tiny warn')
     p.lines(470, 300, ['MN DNR: do not risk your life', 'to save a pet or other animal'], 'tiny mute')
-    p.band('Never walk onto ice after a pet: stay on shore and call 911.')
+    p.band('Never walk onto ice after a pet even without signal: stay on shore; call 911 if able.')
     return p.svg()
 
 
 # ---------------------------------------------------------------- Z12-P22 shore rescue
-STEPS = [('1 CALL 911', ['call 911 first;', 'someone nearby may', 'have a phone']),
+STEPS = [('1 CALL 911', ['call 911 first if any', 'phone works; if none,', 'keep shore steps going']),
          ('2 SHOUT', ['encourage them;', 'help is on the way']),
          ('3 REACH', ['from shore: a rope,', 'ladder or jumper', 'cables; let go if it', 'pulls you in']),
          ('4 THROW', ['a rope or something', 'that floats; have', 'them tie the rope', 'around themselves'])]
@@ -194,12 +194,13 @@ STEPS = [('1 CALL 911', ['call 911 first;', 'someone nearby may', 'have a phone'
 
 def z12_p22():
     p = Plate('Z12-P22', 'Help from shore: call, shout, reach, throw; never walk out',
-              'Four steps for a witness when someone falls through ice: call 911 first; shout encouragement that help is '
-              'on the way; reach from shore with a rope, ladder or jumper cables, letting go if it starts to pull you in; '
-              'throw a rope or something that floats and have them tie the rope around themselves. Below, the rescuer '
-              'stays on solid shore and throws a line to the person in the hole; a figure running out across the ice is '
-              'crossed out, because running to the edge of the hole would most likely put two people in the water. '
-              'Conceptual, not to scale.')
+              'Four steps for a witness when someone falls through ice: call 911 first when any phone works (or have a '
+              'bystander call concurrently), and if no phone or signal is available keep executing shore steps without '
+              'going onto the ice; shout encouragement that help is on the way; reach from shore with a rope, ladder or '
+              'jumper cables, letting go if it starts to pull you in; throw a rope or something that floats and have '
+              'them tie the rope around themselves. Below, the rescuer stays on solid shore and throws a line to the '
+              'person in the hole; a figure running out across the ice is crossed out, because running to the edge of '
+              'the hole would most likely put two people in the water. Conceptual, not to scale.')
     w = (852 - 24) / 4
     for i, (title, rows) in enumerate(STEPS):
         x0 = 24 + i * (w + 8)
@@ -220,7 +221,7 @@ def z12_p22():
     p.add(cross(470, 182 + 46, 11))
     p.lines(40, 222, ['✓ stay on solid shore'], 'tiny ok')
     p.lines(360, 300, ['✕ running out to the edge: most likely', 'two people in the water'], 'tiny warn')
-    p.band('Stay on shore; let go of any reach aid that pulls you toward the hole.')
+    p.band('Stay on shore even without a phone; let go of any reach aid that pulls you toward the hole.')
     return p.svg()
 
 

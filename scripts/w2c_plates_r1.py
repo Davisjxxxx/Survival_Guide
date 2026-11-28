@@ -42,12 +42,13 @@ def z11_p63():
               'Left: a caller kneels beside a person who is unresponsive, breathing abnormally or bleeding severely, '
               'calls at once on a phone and keeps giving care while talking, saying the location first: trail, '
               'landmark or coordinates with their format. Centre: if the call drops, dispatch already has the '
-              'location. Right: a six-item report card filled in before the trip (location and last known point, '
-              'people and injuries, breathing, bleeding and warmth, access hazards, shelter, water and battery, '
-              'stay-put plan and callback number) and completed while help is on the way; it is never a reason to '
-              'delay the call. Conceptual, not to scale.')
+              'location; if no signal works at all, keep giving safe care within training, protect warmth and send a '
+              'runner only when safe without abandoning an unstable person. Right: a six-item report card filled in '
+              'before the trip (location and last known point, people and injuries, breathing, bleeding and warmth, '
+              'access hazards, shelter, water and battery, stay-put plan and callback number) and completed while help '
+              'is on the way; it is never a reason to delay the call. Conceptual, not to scale.')
     p.panel(24, 46, 300, 290, 'ok', '✓ LIFE THREAT: CALL NOW')
-    p.panel(338, 46, 232, 290, 'neutral', 'IF THE CALL DROPS')
+    p.panel(338, 46, 232, 290, 'neutral', 'DROPPED / NO SIGNAL')
     p.panel(584, 46, 292, 290, 'ok', '✓ REPORT CARD READY')
     # casualty on the ground and kneeling caller
     p.add('<path d="M40 300H308" stroke="#8a7350" stroke-width="3"/>')
@@ -78,8 +79,8 @@ def z11_p63():
           '<circle cx="521" cy="146" r="4" fill="#ffffff"/>')
     p.lines(488, 114, ['dispatch'], 'tiny')
     p.add(check(552, 128, 10))
-    p.lines(354, 232, ['location given first', 'is already received:', 'dispatch still knows', 'where to send help'],
-            'tiny', pitch=21)
+    p.lines(354, 224, ['location given first', 'stays with dispatch;', 'no signal: stay with', 'unstable casualty, care', 'within training'],
+            'tiny', pitch=20)
     # report card
     p.add('<rect x="600" y="86" width="260" height="176" rx="6" fill="#fffdf4" stroke="#183a30" stroke-width="2"/>')
     rows = ['location, last known point', 'people and injuries', 'breathing, bleeding, warmth',
@@ -90,7 +91,7 @@ def z11_p63():
               f'<text x="618" y="{y}" class="tiny inv" text-anchor="middle" font-size="12">{i + 1}</text>')
         p.text(634, y, row, 'tiny')
     p.lines(600, 288, ['filled in before the trip,', 'finished while help comes'], 'tiny')
-    p.band('Never hang up until the dispatcher says so; follow their instructions within your training.')
+    p.band('Never hang up until dispatch says so; no signal: protect/care in training, send runner if safe.')
     return p.svg()
 
 
@@ -169,7 +170,7 @@ def z04_p51():
           '<path d="M497 312v8" stroke="#3d7186" stroke-width="3"/>')
     p.add(cross(488, 316, 10))
     p.lines(522, 306, ['no tap contact: no drinking, bathing,', 'dishwashing or skin contact'], 'tiny')
-    p.band('No safe water for formula or wounds: use ready-to-feed and get public-health or medical help.')
+    p.band('No safe water: use ready-to-feed/bottled; call if able or seek in-person care offline.')
     return p.svg()
 
 

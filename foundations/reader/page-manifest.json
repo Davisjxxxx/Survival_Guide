@@ -10590,7 +10590,7 @@
       ]
     },
     "stop": {
-      "text": "If safe water cannot be secured for infant formula or wound care, prioritize ready-to-feed liquid formula and request immediate public-health or medical assistance.",
+      "text": "Without safe water for formula or wounds, stay on ready-to-feed or bottled water (never raw, flood or advisory tap), call for help if able, or seek in-person care offline.",
       "claims": [
         "P26",
         "W29",
@@ -32601,14 +32601,14 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Stay back from energized equipment, floodwater or downed lines. Call 911 and approach only after qualified personnel or the dispatcher confirm the area is safe.",
+        "text": "Stay back from energized equipment, floodwater or downed lines. Call 911 when able and approach only after qualified personnel or dispatch confirm safety; if offline, never touch an energized victim or wade into floodwater.",
         "claims": [
           "M07",
           "T02"
         ]
       },
       {
-        "text": "For chemical skin exposure, keep yourself clear of contamination, start decontamination as directed by the product label, Safety Data Sheet or Poison Control, and remove contaminated clothing if safe. For many liquid splashes, start rinsing promptly with running water unless that guidance says otherwise. Identify dry or water-reactive material to dispatch rather than improvising its treatment.",
+        "text": "For chemical skin exposure, avoid contamination, follow the product label, Safety Data Sheet or Poison Control, and remove contaminated clothing if safe. Rinse many liquid splashes promptly with water unless guided otherwise. Report dry or water-reactive material rather than improvising wetting (if offline, follow label/SDS only).",
         "claims": [
           "M32",
           "M15",
@@ -32616,7 +32616,7 @@
         ]
       },
       {
-        "text": "Call 911 for serious electrical injury, breathing difficulty or collapse. Contact Poison Control promptly for substance-specific skin or eye instructions. Read the label from a safe location.",
+        "text": "Call 911 for serious electrical injury, breathing trouble or collapse, and contact Poison Control promptly when able; if offline, read the label safely, stay clear of hazards and arrange safe emergency transport.",
         "claims": [
           "M15",
           "M16",
@@ -32639,7 +32639,7 @@
       ]
     },
     "verify": {
-      "text": "Confirm qualified personnel or the dispatcher declared the area safe, rescuers avoided contamination, and exact chemical identity or voltage context is logged for EMS.",
+      "text": "Confirm qualified personnel or dispatch declared safety, rescuers avoided contamination, and chemical identity or voltage context is logged for EMS.",
       "claims": [
         "M07",
         "M16",
@@ -32647,7 +32647,7 @@
       ]
     },
     "stop": {
-      "text": "Any electrical contact, loss of consciousness, chest pain, or chemical eye/airway exposure requires immediate emergency medical evaluation.",
+      "text": "Electrical contact, collapse, chest pain or chemical eye/airway exposure requires urgent medical care; offline, stay clear of live current and fumes and seek care safely.",
       "claims": [
         "M07",
         "M18",
@@ -39869,7 +39869,7 @@
     "applies": "Calling or texting 911 or sending a satellite SOS during any outdoor or disaster emergency; the report card is filled in before the trip and completed while help is on the way.",
     "equipment": "Phone or satellite communicator, map, and a report card or pre-typed message draft prepared before the trip.",
     "failure": {
-      "text": "Delaying the call to write out a checklist while a companion is unresponsive or bleeding, or spending two minutes on how the trip started before stating the park name, trailhead or injury.",
+      "text": "Delaying the call to write a checklist while someone is unresponsive or bleeding, or narrating the trip before giving location or injury.",
       "claims": [
         "T17",
         "T06",
@@ -39877,7 +39877,7 @@
       ]
     },
     "verify": {
-      "text": "Confirm the dispatcher has your location and callback number, then add the remaining report items as you learn them or as the dispatcher asks.",
+      "text": "Confirm dispatch has location and callback number, then add details as asked.",
       "claims": [
         "T06",
         "T02",
@@ -39885,13 +39885,14 @@
       ]
     },
     "stop": {
-      "text": "Never hang up on 911 until the dispatcher instructs you to, and follow all dispatcher safety and medical instructions strictly within your training.",
+      "text": "Never hang up until dispatch says so; follow instructions within your training. If no signal works, stay with an unstable casualty, give safe care within your training, send a runner only when safe and never attempt unverified care.",
       "claims": [
-        "T02"
+        "T02",
+        "T17"
       ]
     },
-    "diagram": "Life threat: call now, location first | Report card: six items prepared ahead | Add details while help is on the way",
-    "visual": "Call-first sequence: an immediate call that leads with location for any life threat, beside a six-item report card prepared before the trip and completed while help is on the way. Conceptual, not to scale.",
+    "diagram": "Life threat: call now, location first | Report card: six items prepared ahead | Dropped/no signal: care in training",
+    "visual": "Call-first sequence: immediate call with location first, dropped-call and no-signal fallback (safe care in training), and six-item report card prepared ahead. Conceptual, not to scale.",
     "reviewer": "Emergency dispatch and search and rescue"
   },
   {
@@ -40753,7 +40754,7 @@
         ]
       },
       {
-        "text": "If stranded in a blizzard with no immediately visible safe building, STAY WITH THE VEHICLE, call 911/contact with mile marker or road name, tie a bright cloth to the antenna or door when wind permits and rely on dry layers first.",
+        "text": "If stranded in a blizzard with no immediately visible safe building, STAY WITH THE VEHICLE, call 911 or an emergency contact with mile marker or road name when signal works, tie a bright cloth to the antenna or door when wind permits and rely on dry layers first; if no signal works, stay inside with visible markers until the storm clears or responders arrive rather than walking into whiteout blindness.",
         "claims": [
           "E14",
           "E28",
@@ -40784,7 +40785,7 @@
       ]
     },
     "verify": {
-      "text": "Confirm winter cabin kit is accessible, phone/contacts are notified and tailpipe clearance is physically checked before any brief engine use.",
+      "text": "Confirm winter cabin kit is accessible, phone/contacts are notified if signal works, bright visibility cloth is ready and tailpipe clearance is physically checked before any brief engine use.",
       "claims": [
         "E14",
         "E25",
@@ -40792,14 +40793,14 @@
       ]
     },
     "stop": {
-      "text": "If the vehicle sits in an active traffic lane, floodwater, fire risk or suspected CO buildup, exit immediately to the safest off-road clear refuge and call 911.",
+      "text": "If the vehicle sits in an active traffic lane, floodwater, fire risk or suspected CO buildup, exit immediately to the safest off-road clear refuge, call 911 when signal works and stay out of the hazard even if offline.",
       "claims": [
         "E14",
         "C07",
         "T01"
       ]
     },
-    "diagram": "Cabin blankets, shovel & light | Stay w/ safe vehicle & call 911 | Keep tailpipe clear; zero CO sleep",
+    "diagram": "Cabin blankets, shovel & light | Stay w/ safe vehicle; 911 if signal | Keep tailpipe clear; zero CO sleep",
     "visual": "A car stranded in snow: occupants stay inside with the kit in the cabin, a bright cloth on the antenna, the exhaust pipe dug clear, a window open a little and the engine run about 10 minutes each hour; a snow-blocked tailpipe sending exhaust into the cabin is crossed out. Conceptual, not to scale.",
     "reviewer": "Winter response and carbon monoxide safety"
   },
@@ -40819,7 +40820,7 @@
         ]
       },
       {
-        "text": "Stay out of timbered woods and away from ice-loaded trees and lines; never go near a downed power line, and report it to the police or 911.",
+        "text": "Stay out of timbered woods and away from ice-loaded trees and lines; never go near a downed power line, report it to police, 911 or the utility when phones work, and if phones are down warn others back and never touch, move or drive over a downed wire.",
         "claims": [
           "E31",
           "E30",
@@ -40859,7 +40860,7 @@
       ]
     },
     "stop": {
-      "text": "Snapping ice-loaded branches, downed power lines, unwalkable glare ice or wet shivering chills require staying inside substantial shelter immediately.",
+      "text": "Snapping ice-loaded branches, downed power lines, unwalkable glare ice or wet shivering chills require staying inside substantial shelter immediately and never attempting to clear or move downed wires even when utilities cannot be reached.",
       "claims": [
         "E13",
         "E25",
@@ -41405,7 +41406,7 @@
         ]
       },
       {
-        "text": "If a pet breaks through ice, NEVER walk or crawl out onto weak ice after it—call 911, call the dog calmly from solid shore and protect human lives first.",
+        "text": "If a pet breaks through ice, NEVER walk or crawl out onto weak ice after it—stay on solid shore, call 911 when communication is available, call the dog calmly from shore and protect human lives first even if no phone or signal works.",
         "claims": [
           "E37",
           "E12",
@@ -41442,8 +41443,8 @@
         "X01"
       ]
     },
-    "diagram": "Leash pets & set child bounds | Zero walking on unverified ice | If pet falls in: stay on shore, call 911",
-    "visual": "Left, a family on land behind a marked boundary well back from a frozen pond, dog on a short leash; right, if a pet falls through: stay on shore, call 911 and call the dog, never walk out after it. Conceptual, not to scale.",
+    "diagram": "Leash pets & set child bounds | Zero walking on unverified ice | Pet falls in: stay on shore; 911 if able",
+    "visual": "Left, a family on land behind a marked boundary well back from a frozen pond, dog on a short leash; right, if a pet falls through: stay on shore, call 911 if able and call the dog from shore, never walk out after it even without signal. Conceptual, not to scale.",
     "reviewer": "Ice safety, public safety and search and rescue"
   },
   {
@@ -41579,7 +41580,7 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "**STOP ON SOLID SHORE AND CALL 911 FIRST:** Never run or walk out onto broken ice toward a struggling victim—running to the edge of the hole would most likely put two people in the water.",
+        "text": "**STOP ON SOLID SHORE AND CALL 911 FIRST (when any phone works):** Never run or walk out onto broken ice toward a struggling victim—running to the edge of the hole would most likely put two people in the water. If a second bystander is present, have them call 911 concurrently while shore assistance begins; if no phone or signal works, stay on solid shore and proceed immediately with Shout, Reach and Throw.",
         "claims": [
           "E37",
           "X18",
@@ -41595,7 +41596,7 @@
         ]
       },
       {
-        "text": "Let go of a reach aid if you are being pulled in. If safe help is out of reach, remain on shore and report the person’s position to responders.",
+        "text": "Let go of a reach aid if you are being pulled in. If safe help is out of reach, remain on shore, send another bystander for help if available, and report the person’s position to responders when communication is available.",
         "claims": [
           "E37",
           "X20",
@@ -41617,7 +41618,7 @@
       ]
     },
     "verify": {
-      "text": "Confirm 911 is activated first, rescuers remain anchored on solid land and only dry-rehearsed reach/throw aids are deployed.",
+      "text": "Confirm 911 is activated first whenever any phone works, rescuers remain anchored on solid land even without signal, and only dry-rehearsed reach/throw aids are deployed.",
       "claims": [
         "X18",
         "T01",
@@ -41626,14 +41627,14 @@
       ]
     },
     "stop": {
-      "text": "Stay on land. Do not enter the water or go onto ice to perform an improvised rescue.",
+      "text": "Stay on land even when no phone or responders can be reached. Do not enter the water or go onto ice to perform an improvised rescue.",
       "claims": [
         "X20",
         "T01"
       ]
     },
-    "diagram": "Call 911 & stay on solid shore | Shout, then reach or throw from shore | Let go if pulled; NEVER walk out on ice",
-    "visual": "Four steps from shore (call 911, shout, reach, throw) above a scene with the rescuer on solid shore throwing a line to the person in the hole and a crossed-out figure running out across the ice. Conceptual, not to scale.",
+    "diagram": "Call 911 if able & stay on solid shore | Shout, reach or throw from shore | Let go if pulled; NEVER walk out on ice",
+    "visual": "Four steps from shore (call 911 first if any phone works, shout, reach, throw) above a scene with the rescuer on solid shore throwing a line to the person in the hole and a crossed-out figure running out across the ice; shore-only rule holds even without a phone. Conceptual, not to scale.",
     "reviewer": "Ice rescue specialist and EMS"
   },
   {
@@ -42031,7 +42032,7 @@
       ]
     },
     "stop": {
-      "text": "Persistent vomiting, inability to keep fluids down, confusion, staggering or fainting requires stopping immediately in shade, cooling and calling 911.",
+      "text": "Persistent vomiting, inability to keep fluids down, confusion, staggering or fainting requires stopping immediately in shade, beginning rapid cooling and calling 911/SOS when communication is available; if offline, keep cooling continuously in shade, never force fluids into a confused or vomiting person and arrange safe transport without walking into peak heat.",
       "claims": [
         "T05",
         "T09",
@@ -42291,7 +42292,7 @@
       ]
     },
     "stop": {
-      "text": "Never leave a disabled vehicle on a traveled road unless a verified occupied building is plainly visible within a short safe walk; call 911/SOS immediately if heat illness appears.",
+      "text": "Never leave a disabled vehicle on a traveled road unless a verified occupied building is plainly visible within a short safe walk; begin immediate shade and cooling if heat illness appears, call 911/SOS when signal works, and if no signal works stay visible beside the shaded vehicle rather than walking into midday heat.",
       "claims": [
         "X07",
         "T06",
@@ -45249,7 +45250,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Switch immediately to battery LED flashlights or lanterns—never candles—check whether neighbors also lost power, and report the outage to your utility via phone or outage line.",
+        "text": "Switch immediately to battery LED flashlights or lanterns—never candles—check whether neighbors also lost power, and report the outage to your utility when phone or outage lines work.",
         "claims": [
           "U01",
           "U04",
@@ -45293,7 +45294,7 @@
       ]
     },
     "stop": {
-      "text": "Smell of burning wiring, sizzling electrical panels, gas odors, or downed lines outside requires immediate evacuation and calling 911/utility from outside.",
+      "text": "Smell of burning wiring, sizzling electrical panels, gas odors, or downed lines outside requires immediate evacuation to a safe distance, calling 911/utility from outside when phones work, and staying out without touching damaged equipment if phones are down.",
       "claims": [
         "U11",
         "U04",
@@ -45325,7 +45326,7 @@
         ]
       },
       {
-        "text": "Treat dim glowing lights, rhythmic flickering, humming motors, or hot outlets during partial restoration as hazardous brownout/open-neutral electrical faults—shut off affected breakers or main switch if safe and report to your utility/electrician immediately.",
+        "text": "Treat dim glowing lights, rhythmic flickering, humming motors, or hot outlets during partial restoration as hazardous brownout/open-neutral electrical faults—shut off affected breakers or the main switch ONLY if the panel is dry, clear and undamaged; if wet, hot, buzzing or sparking, do NOT touch the panel, evacuate and report to your utility or licensed electrician when phones work (if offline, keep circuits off and stay clear until inspected).",
         "claims": [
           "U01",
           "U02"
@@ -45353,7 +45354,7 @@
       ]
     },
     "stop": {
-      "text": "Burning electrical odor, sparking outlets, or persistent half-voltage flickering requires switching off power if safe, exiting, and calling the utility or fire service.",
+      "text": "Burning electrical odor, sparking outlets, hot/buzzing panels, or persistent half-voltage flickering requires leaving the panel untouched if wet or arcing, evacuating immediately, calling the utility or fire service when phones work, and staying out without DIY wiring repairs if phones are down.",
       "claims": [
         "U01",
         "U04"
@@ -45415,7 +45416,7 @@
       ]
     },
     "stop": {
-      "text": "If a CO alarm sounds or poisoning is suspected, get everyone to fresh outdoor air immediately and call 911 from outside. Do not delay to switch off the generator or investigate.",
+      "text": "If a CO alarm sounds or poisoning is suspected, get everyone to fresh outdoor air immediately and call 911 from outside when phones work; if phones are down, stay outside in fresh air and do not re-enter or delay to switch off the generator or investigate.",
       "claims": [
         "C07",
         "C06"
@@ -45471,7 +45472,7 @@
       ]
     },
     "stop": {
-      "text": "Do not touch exposed live parts or enter a hazardous area to stop equipment. Move away and contact emergency services or a licensed electrician as appropriate.",
+      "text": "Do not touch exposed live parts, wet/damaged cords, or enter a hazardous area to stop equipment. Move everyone clear, contact emergency services or a licensed electrician when phones work, and if offline leave the generator disconnected rather than improvising wiring or attempting electrical repair.",
       "claims": [
         "U02",
         "U15"
@@ -45531,7 +45532,7 @@
       ]
     },
     "stop": {
-      "text": "Keep away from wet or sparking equipment and leaking fuel. If exhaust enters a building or a CO alarm sounds, evacuate and call 911 before any equipment action.",
+      "text": "Keep away from wet or sparking equipment and leaking fuel. If exhaust enters a building or a CO alarm sounds, evacuate everyone to fresh air immediately, call 911 from outside when phones work before any equipment action, and if phones are down stay outside without re-entering.",
       "claims": [
         "U15",
         "C07"
@@ -46259,7 +46260,7 @@
       ]
     },
     "stop": {
-      "text": "Any headache, dizziness, nausea, or CO alarm activation near an indoor fuel source demands instant outdoor evacuation and 911 activation.",
+      "text": "Any headache, dizziness, nausea, or CO alarm activation near an indoor fuel source demands instant outdoor evacuation to fresh air, calling 911 from outside when phones work, and staying outside without re-entering to shut off equipment if phones are down.",
       "claims": [
         "C07",
         "C16"
@@ -46521,13 +46522,13 @@
         ]
       },
       {
-        "text": "Leave immediately with everyone who can exit safely. Do not operate lights, appliances, vehicles, garage controls or phones in the suspected leak area. Call 911 and the gas utility from a safe location.",
+        "text": "Leave immediately with everyone who can exit safely. Do not operate lights, appliances, vehicles, garage controls or phones in the suspected leak area. Call 911 and the gas utility from a safe upwind location when communication is available.",
         "claims": [
           "U11"
         ]
       },
       {
-        "text": "Walk well away from the structure (upwind if outdoors) and call 911 AND your gas/propane utility emergency line from a safe distance; NEVER re-enter until fire/utility responders clear the building with gas meters.",
+        "text": "Walk well away from the structure (upwind if outdoors), call 911 AND your gas/propane utility emergency line from a safe distance when phones work, and if phones are down stay well away upwind, warn others clear, and NEVER re-enter, search for the leak, or manipulate gas valves yourself until fire/utility responders clear the building with gas meters.",
         "claims": [
           "U11"
         ]
@@ -46546,13 +46547,13 @@
       ]
     },
     "verify": {
-      "text": "Confirm zero switches/phones touched indoors, all occupants accounted for well outside, and 911 + gas utility notified.",
+      "text": "Confirm zero switches/phones touched indoors, all occupants accounted for well outside upwind, and 911 + gas utility notified when communication is available.",
       "claims": [
         "U11"
       ]
     },
     "stop": {
-      "text": "Any persistent sulfur odor, pipe hissing, or dizziness near gas appliances mandates instant zero-spark evacuation.",
+      "text": "Any persistent sulfur odor, pipe hissing, or dizziness near gas appliances mandates instant zero-spark evacuation and staying well outside even when utilities cannot be contacted.",
       "claims": [
         "U11"
       ]
@@ -46576,13 +46577,13 @@
         ]
       },
       {
-        "text": "If you smell leaking gas, hear hissing or suspect damaged gas piping, leave immediately. Call 911 and the gas utility from a safe location. Leave valve manipulation and restoration to authorized responders.",
+        "text": "If you smell leaking gas, hear hissing or suspect damaged gas piping, leave immediately without touching switches or valves. Call 911 and the gas utility from a safe location when phones work; if phones are down, stay well away upwind and leave all valve manipulation and restoration to authorized responders.",
         "claims": [
           "U11"
         ]
       },
       {
-        "text": "Once a main natural-gas or propane tank valve has been turned off, NEVER turn it back on yourself—only the gas utility or a licensed gas technician may inspect appliances, purge air safely, and restore service.",
+        "text": "Once a main natural-gas or propane tank valve has been turned off, NEVER turn it back on yourself—only the gas utility or a licensed gas technician may inspect appliances, purge air safely, and restore service, even during an extended grid-down outage.",
         "claims": [
           "U11"
         ]
@@ -46601,13 +46602,13 @@
       ]
     },
     "verify": {
-      "text": "Keep the utility emergency number available. Follow its instructions from a safe location and wait for clearance before returning.",
+      "text": "Keep the utility emergency number available on paper. Follow official instructions from a safe location when phones work and wait for qualified clearance before returning.",
       "claims": [
         "U11"
       ]
     },
     "stop": {
-      "text": "Any doubt about gas piping integrity, flood-submerged gas appliances, or odor requires evacuating and waiting strictly for utility/licensed technicians.",
+      "text": "Any doubt about gas piping integrity, flood-submerged gas appliances, or odor requires evacuating immediately and staying out until utility/licensed technicians inspect—never improvise gas-system work when offline.",
       "claims": [
         "U11"
       ]
@@ -47201,7 +47202,7 @@
       ]
     },
     "stop": {
-      "text": "Never guess when an advisory ends—maintain full precautions until the water utility announces formal laboratory-tested clearance.",
+      "text": "Never guess when an advisory ends—if utility notices are offline or unreachable, maintain full precautions (stored/bottled water or boiled water for Boil Water only; alternate safe supply for Do Not Drink/Do Not Use) until formal laboratory-tested clearance is confirmed.",
       "claims": [
         "W07",
         "D12"
@@ -47262,7 +47263,7 @@
       ]
     },
     "stop": {
-      "text": "Do not reconnect icemakers or drink filtered fridge water until utility clearance AND post-advisory pipe flushing are complete.",
+      "text": "Do not reconnect icemakers or drink filtered fridge water until utility clearance AND post-advisory pipe flushing are confirmed; if utility communications are down, keep the icemaker and dispenser off and stay on stored or treated safe water rather than guessing.",
       "claims": [
         "D12",
         "W07"
@@ -47503,7 +47504,7 @@
       ]
     },
     "stop": {
-      "text": "Loss of well pressure paired with muddy water, air sputtering, or electrical breaker tripping requires shutting off the well breaker and calling a licensed well contractor.",
+      "text": "Loss of well pressure paired with muddy water, air sputtering, or electrical breaker tripping requires switching off the well breaker ONLY if the panel is dry and undamaged (never touch a wet or arcing panel), staying on stored potable water, never opening the well cap or splicing wiring, and contacting a licensed well contractor when phones work.",
       "claims": [
         "U06"
       ]
@@ -47625,7 +47626,7 @@
       ]
     },
     "stop": {
-      "text": "Any positive E. coli/coliform test or chemical exceedance (nitrate/arsenic/lead) triggers immediate safe-water substitution and health-department/contractor action.",
+      "text": "Any positive E. coli/coliform test, chemical exceedance (nitrate/arsenic/lead), or flood-submerged well triggers immediate switch to stored or bottled safe water (never boil high-nitrate or chemical-suspect water) and keeping the well off-limits until certified lab clearance; contact health officials or a licensed contractor when phones work (if offline, keep the well off-limits).",
       "claims": [
         "W36",
         "W37",
@@ -47690,7 +47691,7 @@
       ]
     },
     "stop": {
-      "text": "Suspected chemical or sewage backsiphonage into home pipes requires immediate Do Not Drink isolation, flushing guidance, and licensed plumbing/health review.",
+      "text": "Suspected chemical or sewage backsiphonage into home pipes requires stopping tap-water use immediately, switching to stored/bottled potable water (do not assume boiling removes chemicals), isolating the hose if safe, and contacting the utility and a licensed plumber when phones work—if offline, keep taps off-limits until cleared.",
       "claims": [
         "W01",
         "U08"
@@ -47928,7 +47929,7 @@
       ]
     },
     "stop": {
-      "text": "Sewage surfacing in the yard or backing into basement tubs requires halting plumbing use, isolating contaminated areas, and using temporary containment or relocating.",
+      "text": "Sewage surfacing in the yard or backing into basement tubs requires halting all indoor plumbing use immediately, keeping people and pets clear, leaving the tank full and unopened (never pumping in saturated soil), using two-bucket sanitation (see Z13-P49) or relocating if offline, and contacting a licensed septic professional when phones work.",
       "claims": [
         "U07",
         "U13"
@@ -48250,7 +48251,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Do not enter a flooded basement or touch switches in or near standing water. Call the utility or a licensed electrician to confirm isolation from a safe location. Leave immediately if you suspect a gas leak.",
+        "text": "Do not enter a flooded basement or touch switches or breakers in or near standing water. Call the utility or a licensed electrician to confirm isolation from a safe dry location when phones work; if phones are down, stay completely out of the flooded basement and leave immediately if you suspect a gas leak.",
         "claims": [
           "U20",
           "U11"
@@ -48419,7 +48420,7 @@
       ]
     },
     "stop": {
-      "text": "Any steady CO alarm (exit to fresh air + 911 immediately), smoke alarm with fire, or end-of-life chirp requires immediate safety action or same-day unit replacement.",
+      "text": "Any steady CO alarm requires getting everyone outside to fresh air immediately, calling 911 from outside when phones work, and staying outside without re-entering to silence the alarm or inspect appliances if phones are down; any smoke alarm with fire or end-of-life chirp requires immediate evacuation or same-day unit replacement.",
       "claims": [
         "C07",
         "U12"
@@ -48444,7 +48445,7 @@
         ]
       },
       {
-        "text": "Evacuate everyone FIRST and call 911; consider using an extinguisher ONLY if the fire is tiny and confined (wastebasket size), your back is squarely toward an unobstructed exit door, smoke is NOT filling the room, and you know PASS (Pull pin, Aim at base, Squeeze handle, Sweep side to side).",
+        "text": "Alert others and evacuate FIRST, calling 911 from safety when phones work; use an extinguisher ONLY if the fire is tiny (wastebasket size), your exit is clear behind you, smoke is not filling the room and you know PASS (Pull, Aim at base, Squeeze, Sweep). If phones are down, evacuation still comes first—never stay inside fighting a growing fire.",
         "claims": [
           "U23",
           "U04"
@@ -48478,13 +48479,13 @@
       ]
     },
     "stop": {
-      "text": "Smoke banking down from the ceiling, spreading flames, blocked exit, or empty extinguisher mandates instant evacuation and 911 from outside.",
+      "text": "Smoke banking down, spreading flames, blocked exit, or empty extinguisher mandates instant exit, closing doors if safe, staying out if offline, and calling 911 when able.",
       "claims": [
         "U23",
         "U04"
       ]
     },
-    "diagram": "Evacuate & call 911 FIRST; back to exit | Tiny fire only: Pull, Aim base, Squeeze, Sweep | Smoke, spread or no way out: leave",
+    "diagram": "Evacuate FIRST & call 911 if able | Tiny fire only: Pull, Aim base, Squeeze, Sweep | Smoke, spread or no way out: leave",
     "visual": "Room elevation of a user with a clear exit behind them spraying the base of a fire confined to one pan, the four PASS steps, and the smoke, spread and escape conditions that mean leaving. Conceptual, not to scale.",
     "reviewer": "Fire service and residential fire safety"
   },
@@ -48662,7 +48663,7 @@
       ]
     },
     "stop": {
-      "text": "For a strong fuel odor, active leak or hissing cylinder, leave the area. Avoid switches, engines and flames. Call the fire service or supplier from a safe location. Do not move a leaking cylinder yourself.",
+      "text": "Strong fuel odor, active leak or hissing cylinder: leave upwind immediately, avoid switches/engines/flames, never move a leaking cylinder, call fire/supplier if able, or stay clear offline.",
       "claims": [
         "U11",
         "U04"
@@ -55830,7 +55831,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Check live official **AirNow AQI** (PM2.5) readings, not haze appearance, and follow EPA's activity guide (figure): sensitive groups (heart or lung disease, older adults, children and teens, outdoor workers) shorten and ease outdoor activity from **101**, avoid long or intense activity from **151** and avoid all outdoor activity from **201**; everyone else reduces long or intense activity from **151**, avoids it from **201** and avoids all outdoor activity from **301**.",
+        "text": "Check live **AirNow AQI** (PM2.5) when online and follow EPA's guide (figure): sensitive groups ease off at **101**, avoid long/intense effort at **151**, avoid all outdoor activity at **201**; everyone else reduces long/intense effort at **151**, avoids it at **201**, avoids all outdoor activity at **301**. Offline, treat heavy visible smoke, ashfall or airway irritation as severe smoke and move to a clean room or cooled clean-air space.",
         "claims": [
           "D27",
           "D28",
@@ -55866,22 +55867,22 @@
       ]
     },
     "verify": {
-      "text": "Confirm official AirNow AQI checked, outdoor exertion scaled back/cancelled at thresholds, windows shut, and vulnerable members monitored.",
+      "text": "Confirm AirNow AQI checked when online (or conservative severe-smoke rules offline), exertion scaled back, windows shut, and vulnerable members monitored.",
       "claims": [
         "D06",
         "D07"
       ]
     },
     "stop": {
-      "text": "Wheezing, persistent cough, chest tightness, shortness of breath, or dizziness during smoke events requires clean indoor air immediately and 911/clinical evaluation.",
+      "text": "Wheezing, chest tightness, shortness of breath or dizziness requires clean air immediately, prescribed rescue inhaler, calling 911 when severe and phones work, or moving safely to care offline.",
       "claims": [
         "D06",
         "M08",
         "T02"
       ]
     },
-    "diagram": "AQI 101–150: sensitive groups ease off | 151+: everyone cuts long or intense effort; 301+: no outdoor exertion | Close windows; clean room unless too hot",
-    "visual": "The six AirNow AQI categories on a proportional 0 to 500 scale with EPA's actions for sensitive groups and for everyone else, plus the closed-house heat caution. Conceptual, not to scale apart from the AQI bar.",
+    "diagram": "AQI 101–150: sensitive groups ease off | Offline/heavy smoke: treat as severe | Close windows; clean room unless too hot",
+    "visual": "Six AirNow AQI categories (0–500) with EPA actions, offline heavy-smoke fallback and closed-house heat caution. Conceptual, not to scale apart from AQI bar.",
     "reviewer": "Air quality, pulmonology, and public health"
   },
   {
@@ -56540,7 +56541,7 @@
       ]
     },
     "stop": {
-      "text": "Any indoor CO alarm, unsafe cold/heat indoors, or exhausted medical power ends home sheltering immediately in favor of relocation or 911.",
+      "text": "Any indoor CO alarm, unsafe cold/heat indoors, or exhausted medical power ends home sheltering immediately—get everyone to fresh air or relocate early in daylight, call 911 when phones work, and if phones are down never re-enter after a CO alarm or improvise indoor heat.",
       "claims": [
         "C07",
         "U17"

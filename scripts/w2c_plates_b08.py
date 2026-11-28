@@ -133,7 +133,7 @@ def z13_p36():
     p.lines(616, 226, ['any contact may harm:', 'bottled water for', 'every purpose'], 'tiny')
     p.panel(24, 300, 852, 38, 'neutral')
     p.lines(40, 325, ['Any advisory: no water or ice from refrigerator dispensers.'], 'tiny')
-    p.band('Keep every precaution until the utility or health officials say the advisory has ended.')
+    p.band('Keep every precaution until clearance is confirmed; if notices are offline, never guess.')
     return p.svg()
 
 
@@ -176,7 +176,7 @@ def z13_p43():
     p.lines(596, 98, ['before'], 'tiny')
     p.lines(740, 98, ['after boiling'], 'tiny')
     p.lines(594, 238, ['same nitrate, less water;', 'above 10 mg/L use bottled', 'water, above all for formula', 'for babies under 6 months'], 'tiny')
-    p.band('Coliform, or nitrate, arsenic or lead above the limit: switch to safe water; call health officials.')
+    p.band('High coliform, nitrate, arsenic, lead or flood: use safe water; call health officials if able.')
     return p.svg()
 
 

@@ -845,11 +845,11 @@ equipment: Phone or satellite communicator, map, and a report card or pre-typed 
 action: For unresponsiveness, abnormal breathing, severe bleeding or any doubt, call, text or press SOS now; do not stop to write notes first. With a phone, keep giving care while you talk to the dispatcher and follow the dispatcher's instructions. @T17,T02
 action: Lead with LOCATION FIRST when speaking or texting (place name, trail or road, coordinates with their format, or your last known point) so that if the call drops, dispatch still knows where to send help. @T06,T02,N09
 action: Keep a six-item report ready as an aid, not a precondition: (1) location format and last known point, (2) people and injuries, (3) red flags (responsiveness, breathing, bleeding, cold or heat), (4) access hazards, (5) shelter, water and battery, (6) stay-put plan and callback number. Fill it in before the trip and complete it while help is on the way or when the dispatcher asks. @T06,T11,N09
-failure: Delaying the call to write out a checklist while a companion is unresponsive or bleeding, or spending two minutes on how the trip started before stating the park name, trailhead or injury. @T17,T06,T02
-verify: Confirm the dispatcher has your location and callback number, then add the remaining report items as you learn them or as the dispatcher asks. @T06,T02,ED
-stop: Never hang up on 911 until the dispatcher instructs you to, and follow all dispatcher safety and medical instructions strictly within your training. @T02
-diagram: Life threat: call now, location first | Report card: six items prepared ahead | Add details while help is on the way
-visual: Call-first sequence: an immediate call that leads with location for any life threat, beside a six-item report card prepared before the trip and completed while help is on the way. Conceptual, not to scale.
+failure: Delaying the call to write a checklist while someone is unresponsive or bleeding, or narrating the trip before giving location or injury. @T17,T06,T02
+verify: Confirm dispatch has location and callback number, then add details as asked. @T06,T02,ED
+stop: Never hang up until dispatch says so; follow instructions within your training. If no signal works, stay with an unstable casualty, give safe care within your training, send a runner only when safe and never attempt unverified care. @T02,T17
+diagram: Life threat: call now, location first | Report card: six items prepared ahead | Dropped/no signal: care in training
+visual: Call-first sequence: immediate call with location first, dropped-call and no-signal fallback (safe care in training), and six-item report card prepared ahead. Conceptual, not to scale.
 reviewer: Emergency dispatch and search and rescue
 
 Z11-P64 | Communicate accurate coordinates, datum and last-known-point uncertainty | USGS US Topo and NPS emergency plan; new manuscript

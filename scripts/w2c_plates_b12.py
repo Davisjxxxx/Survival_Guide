@@ -191,7 +191,7 @@ def z12_p28():
     p.lines(328, 262, ['by thirst you are already', 'behind; small drinks often', 'beat big ones rarely'], 'tiny')
     p.panel(600, 214, 276, 122, 'ok', '✓ SALT FROM FOOD')
     p.lines(616, 262, ['meals and salty snacks replace', 'salt; electrolyte drinks if', 'sweating for hours; no tablets'], 'tiny')
-    p.band('Dizzy, sick or headachy: get out of the sun and drink; confusion: call 911.')
+    p.band('Dizzy or sick: shade and drink; confusion: cool now, call 911 if signal; no fluids if vomiting.')
     return p.svg()
 
 

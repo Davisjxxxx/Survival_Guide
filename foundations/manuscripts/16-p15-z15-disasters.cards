@@ -422,14 +422,14 @@ Z15-P32 | Use live AirNow AQI categories to protect lungs from regional wildfire
 objective: Scale outdoor exertion, indoor filtration, and vulnerable-person protections objectively using official PM2.5 Air Quality Index readings.
 applies: Local wildfires AND long-range Canadian/western smoke plumes routinely blanketing Minnesota and the Upper Midwest.
 equipment: Official AirNow.gov / local air-quality alerts, indoor clean-room HEPA purifier, and own prescribed asthma/heart inhalers.
-action: Check live official **AirNow AQI** (PM2.5) readings, not haze appearance, and follow EPA's activity guide (figure): sensitive groups (heart or lung disease, older adults, children and teens, outdoor workers) shorten and ease outdoor activity from **101**, avoid long or intense activity from **151** and avoid all outdoor activity from **201**; everyone else reduces long or intense activity from **151**, avoids it from **201** and avoids all outdoor activity from **301**. @D27,D28,D06
+action: Check live **AirNow AQI** (PM2.5) when online and follow EPA's guide (figure): sensitive groups ease off at **101**, avoid long/intense effort at **151**, avoid all outdoor activity at **201**; everyone else reduces long/intense effort at **151**, avoids it at **201**, avoids all outdoor activity at **301**. Offline, treat heavy visible smoke, ashfall or airway irritation as severe smoke and move to a clean room or cooled clean-air space. @D27,D28,D06
 action: Cut heavy outdoor running, yard work, and sports immediately as AQI climbs—strenuous breathing pulls deep fine PM2.5 particles far deeper into lung alveoli and bloodstream than quiet indoor rest. @D06
 action: Keep windows, doors and fresh-air HVAC intakes closed during high-AQI plumes, run indoor clean-room filtration and keep prescribed rescue inhalers at hand; without air conditioning in extreme heat a closed house can itself be dangerous, so go to a cooled space. @D06,D07,D27,M08
 failure: Holding outdoor youth soccer practice or heavy wood-splitting in Purple "Very Unhealthy" (AQI 230) smoke haze because "the fire is 500 miles away." @D06
-verify: Confirm official AirNow AQI checked, outdoor exertion scaled back/cancelled at thresholds, windows shut, and vulnerable members monitored. @D06,D07
-stop: Wheezing, persistent cough, chest tightness, shortness of breath, or dizziness during smoke events requires clean indoor air immediately and 911/clinical evaluation. @D06,M08,T02
-diagram: AQI 101–150: sensitive groups ease off | 151+: everyone cuts long or intense effort; 301+: no outdoor exertion | Close windows; clean room unless too hot
-visual: The six AirNow AQI categories on a proportional 0 to 500 scale with EPA's actions for sensitive groups and for everyone else, plus the closed-house heat caution. Conceptual, not to scale apart from the AQI bar.
+verify: Confirm AirNow AQI checked when online (or conservative severe-smoke rules offline), exertion scaled back, windows shut, and vulnerable members monitored. @D06,D07
+stop: Wheezing, chest tightness, shortness of breath or dizziness requires clean air immediately, prescribed rescue inhaler, calling 911 when severe and phones work, or moving safely to care offline. @D06,M08,T02
+diagram: AQI 101–150: sensitive groups ease off | Offline/heavy smoke: treat as severe | Close windows; clean room unless too hot
+visual: Six AirNow AQI categories (0–500) with EPA actions, offline heavy-smoke fallback and closed-house heat caution. Conceptual, not to scale apart from AQI bar.
 reviewer: Air quality, pulmonology, and public health
 
 Z15-P33 | Assemble and run an indoor HEPA clean room during prolonged wildfire smoke | US EPA Create a Clean Room; new manuscript
@@ -581,7 +581,7 @@ action: Enforce ZERO indoor combustion compromises across every day of the outag
 action: Track household health, indoor room temperature, water supply, and fuel/battery burn rate daily so you relocate cleanly to powered shelter or community hubs BEFORE reserves hit zero. @U17,D18
 failure: Staying disciplined on day one of a blackout, then pulling a generator into the garage on day four out of fatigue and rain frustration. @C06,C16
 verify: Confirm zero indoor combustion, active battery CO/smoke alarms, logged fridge/freezer temps, and daily reserve tracking. @C06,U12,F04
-stop: Any indoor CO alarm, unsafe cold/heat indoors, or exhausted medical power ends home sheltering immediately in favor of relocation or 911. @C07,U17
+stop: Any indoor CO alarm, unsafe cold/heat indoors, or exhausted medical power ends home sheltering immediately—get everyone to fresh air or relocate early in daylight, call 911 when phones work, and if phones are down never re-enter after a CO alarm or improvise indoor heat. @C07,U17
 diagram: LED low-mode, shut cold doors & unplug surges | Zero indoor gens/stoves/ovens EVERY day | Track daily temp & reserves; move early
 visual: Scaled plan of a home in an outage: generator outside at least 20 ft from windows, doors and the attached garage with exhaust pointed away, LED lanterns, closed refrigerator and freezer, unplugged electronics and a CO alarm, with cold-holding times and exit triggers. Conceptual plan.
 reviewer: Emergency management and electrical/CO safety

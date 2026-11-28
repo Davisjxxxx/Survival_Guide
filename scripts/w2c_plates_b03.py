@@ -22,7 +22,8 @@ def z13_p20():
               'Left: a closed room heated with an open gas oven, a charcoal grill and a camp stove. Carbon monoxide '
               'spreads through the room and reaches a person asleep on a couch; it is colourless and odourless and a '
               'cracked window does not clear it. Right: when home heat fails, people stay in warm layers in one '
-              'interior room and go early to a warming centre or another place with power. Conceptual, not to scale.')
+              'interior room and go early to a warming centre or another place with power. On CO symptoms or alarm, '
+              'get everyone outside immediately, call 911 if phones work, and if offline never re-enter. Conceptual, not to scale.')
     p.panel(24, 46, 470, 290, 'bad', '✕ IMPROVISED INDOOR HEAT')
     p.panel(512, 46, 364, 290, 'ok', '✓ WHEN HOME HEAT FAILS')
     p.add(room(40, 84, 438, 238))
@@ -61,7 +62,7 @@ def z13_p20():
           '<rect x="786" y="222" width="28" height="40" fill="#cfe0e6" stroke="#183a30" stroke-width="1.6"/>')
     p.arrow('M690 236H738', 'flow', 4)
     p.lines(718, 284, ['go early to a', 'warming centre or', 'a place with power'], 'tiny')
-    p.band('Headache, dizziness, nausea or a CO alarm: get everyone outside now, then call 911.')
+    p.band('CO alarm or symptoms: get outside now; call 911 if phones work; if offline, never re-enter.')
     return p.svg()
 
 
@@ -71,7 +72,8 @@ def z13_p56():
               'the basement, and a carbon monoxide alarm sits in the hallway outside the bedrooms. No carbon monoxide '
               'alarm is placed in the kitchen or directly above the furnace. A side panel notes that the test button '
               'checks circuitry rather than sensor accuracy, smoke alarms are replaced every ten years or as the maker '
-              'directs, and carbon monoxide alarms at the replacement age the maker gives. Conceptual, not to scale.')
+              'directs, and carbon monoxide alarms at the replacement age the maker gives. On a steady CO alarm, get '
+              'everyone outside immediately, call 911 from outside if phones work, and if offline never re-enter. Conceptual, not to scale.')
     # house section
     p.add('<path d="M40 128L250 56L460 128" fill="#e9e2cf" stroke="#183a30" stroke-width="2.4"/>')
     for y0, label in ((128, 'bedroom level'), (204, 'main level')):
@@ -102,7 +104,7 @@ def z13_p56():
     p.add(cross(500, 202, 11))
     p.lines(522, 200, ['no CO alarm in the kitchen or', 'right above fuel-burning gear'], 'tiny')
     p.lines(492, 262, ['test button checks circuitry,', 'not CO sensor accuracy', 'replace: smoke 10 yr or per', 'maker; CO at maker\'s age'], 'tiny')
-    p.band('Steady CO alarm: get everyone outside to fresh air, then call 911 from outside.')
+    p.band('Steady CO alarm: get outside to fresh air; call 911 if phones work; if offline, stay out.')
     return p.svg()
 
 
@@ -153,7 +155,7 @@ def z15_p43():
     p.add(cross(588, 194, 11))
     p.lines(606, 198, ['generators, camp stoves and', 'charcoal grills stay outdoors,', '20 ft from windows'], 'tiny')
     p.lines(578, 290, ['leave for a place with power if', 'heat or cold becomes extreme'], 'tiny')
-    p.band('CO alarm, unsafe indoor cold or heat, or medical power running out: relocate or call 911.')
+    p.band('CO alarm, unsafe cold/heat or low medical battery: exit or relocate early; call 911 if able.')
     return p.svg()
 
 
@@ -196,19 +198,19 @@ def z13_p60():
     p.lines(582, 196, ['away from living', 'quarters and sparks'], 'tiny')
     p.lines(734, 190, ['vented; sealed,', 'approved cans'], 'tiny')
     p.lines(724, 324, ['cylinder upright'], 'tiny')
-    p.band('Strong fuel odour or a hissing cylinder: leave, avoid switches and flames, call from outside.')
+    p.band('Fuel odour or hissing cylinder: leave upwind, no switches/flames, never move; call if able.')
     return p.svg()
 
 
 def z13_p57():
     p = Plate('Z13-P57', 'When a portable extinguisher is an option, and when to leave',
               'Left: a small fire confined to one pan or wastebasket. The user has alerted others, the fire department '
-              'has been called, the user stands with a clear escape route behind them and sprays at the base of the '
+              'is called if phones work, the user stands with a clear escape route behind them and sprays at the base of the '
               'fire. Below, the four PASS steps: pull the pin, aim low at the base, squeeze slowly and evenly, sweep '
               'side to side. Right: smoke filling the room, fire spreading beyond one object, or no clear escape route '
-              'means leaving and calling 911. Conceptual, not to scale.')
+              'means leaving, closing doors behind you, staying out even if phones are down, and calling 911 if able. Conceptual, not to scale.')
     p.panel(24, 46, 470, 290, 'ok', '✓ ONLY IF ALL ARE TRUE')
-    p.panel(512, 46, 364, 290, 'bad', '✕ LEAVE, THEN CALL 911')
+    p.panel(512, 46, 364, 290, 'bad', '✕ LEAVE FIRST; CALL 911 IF ABLE')
     p.add('<rect x="40" y="88" width="438" height="148" fill="#f5f2e8" stroke="#183a30" stroke-width="2.2"/>'
           '<rect x="40" y="228" width="438" height="8" fill="#cbbf9f"/>')
     p.add('<rect x="46" y="128" width="30" height="100" fill="#b6c9b9" stroke="#183a30" stroke-width="2"/>'
@@ -231,7 +233,7 @@ def z13_p57():
         p.add(f'<circle cx="{x + 13}" cy="{y - 6}" r="12" fill="#183a30"/>'
               f'<text x="{x + 13}" y="{y}" class="small inv" text-anchor="middle">{letter}</text>')
         p.lines(x + 32, y, [label], 'tiny')
-    p.lines(44, 324, ['also: others alerted, 911 called, able, safe from smoke'], 'tiny')
+    p.lines(44, 324, ['also: others alerted, 911 called if able, safe from smoke'], 'tiny')
     # right: conditions to leave
     p.add('<rect x="530" y="88" width="330" height="150" fill="#f5f2e8" stroke="#183a30" stroke-width="2.2"/>')
     p.add('<path d="M530 88h330v54H530z" fill="#6f6f6f" fill-opacity=".55"/>')
@@ -239,7 +241,7 @@ def z13_p57():
     p.lines(560, 120, ['smoke filling the room'], 'tiny inv')
     p.lines(744, 176, ['fire beyond', 'one object'], 'tiny')
     p.lines(532, 264, ['no clear way out', 'extinguisher empty or fire', 'not out at once'], 'tiny')
-    p.band('If unsure, or the fire is not small and contained: alert others, get out, call 911.')
+    p.band('Unsure or fire not tiny: alert others, get out, close doors; call 911 if phones work.')
     return p.svg()
 
 
