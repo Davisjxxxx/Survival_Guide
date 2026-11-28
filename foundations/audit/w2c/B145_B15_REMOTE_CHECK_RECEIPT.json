@@ -1,0 +1,97 @@
+{
+  "baseline": "34c75e89f29dc1e4cbae61cd8b962777d06e5140",
+  "review_branch": "review/w2c-b145-grid-down-b15-20261128",
+  "scope": "Repository-only, read-only verification of the source anchors and new review assets; no local Opus filesystem access",
+  "b145": {
+    "page_ids": [
+      "Z13-P04",
+      "Z13-P05",
+      "Z13-P16",
+      "Z13-P17",
+      "Z13-P28",
+      "Z13-P29",
+      "Z13-P54",
+      "Z13-P63",
+      "Z13-P69",
+      "Z15-P43",
+      "Z15-P46",
+      "Z12-P22",
+      "Z11-P63"
+    ],
+    "source_anchor_checks": {
+      "executed": true,
+      "result": "PASS",
+      "total": 13,
+      "matched": 13,
+      "input": "M5 canonical manuscript blocks via GitHub"
+    },
+    "decision_fields": {
+      "executed": true,
+      "result": "PASS",
+      "required": [
+        "immediate_protection",
+        "emergency_activation",
+        "no_communications",
+        "prohibited",
+        "escalation"
+      ],
+      "scenario_categories_defined": 8
+    },
+    "ice_dispatch": {
+      "executed": true,
+      "result": "PRESERVED",
+      "page": "Z12-P22",
+      "original": "STOP ON SOLID SHORE AND CALL 911 FIRST",
+      "external_source": "https://www.dnr.state.mn.us/safety/ice/saving.html"
+    },
+    "rt01": {
+      "executed": true,
+      "result": "HISTORICAL REVIEW PRESERVED",
+      "findings": 11,
+      "followups_open": [
+        "RT01-C01",
+        "RT01-C02"
+      ]
+    },
+    "publication_promoted": false
+  },
+  "b15": {
+    "svg_candidate_count": 7,
+    "svg_checks": {
+      "executed": true,
+      "technique": "GitHub blob text/metadata inspection (not XML parser or rasterization)",
+      "result": "PASS",
+      "test_cases": [
+        "1 svg root-open/close pair",
+        "title and desc",
+        "HOLD/review-only labels",
+        "three decision stages plus prohibitions",
+        "metadata official HTTPS source links",
+        "balanced group elements"
+      ]
+    },
+    "source_page_ids": [
+      "Z13-P51",
+      "Z13-P25",
+      "Z13-P63",
+      "Z13-P16",
+      "Z13-P06",
+      "Z13-P17",
+      "Z13-P54"
+    ],
+    "publication_promoted": false
+  },
+  "not_executed": [
+    "Python checker scripts in the production environment",
+    "full 1,016-page semantic decision review",
+    "field scenario simulation for each page and figure",
+    "SVG XML/raster visual proof at phone size",
+    "offline reader and ZIP regeneration",
+    "atlas cross-link propagation",
+    "Letter/A4 proof reprinting",
+    "PDF/UA, assistive-device, actual device or physical field review",
+    "qualified clinical/fire/electrical/ice/food specialists"
+  ],
+  "disposition": "EDITORIAL_CANDIDATE_ONLY_PUBLICATION_HOLD",
+  "no_existing_batches_replaced": true
+}
