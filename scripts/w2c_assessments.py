@@ -98,10 +98,10 @@ def build():
         raise SystemExit('Duplicate assessment id')
     buf = StringIO()
     writer = csv.DictWriter(buf, fieldnames=FIELDS, delimiter='\t', lineterminator='\n', quoting=csv.QUOTE_NONE,
-                            escapechar=None)
+                            quotechar=None, escapechar=None)
     writer.writeheader()
     for row in sorted(out, key=lambda r: (r['claim_id'], r['checked'], r['assessment_id'])):
-        if any('\t' in v for v in row.values()):
+        if any('\t' in v or v.startswith('"') for v in row.values()):
             raise SystemExit(f"Tab in assessment {row['assessment_id']}")
         writer.writerow(row)
     return buf.getvalue(), out

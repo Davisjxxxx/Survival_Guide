@@ -2305,24 +2305,10 @@
     "callout": "Clear sky + wind still creates blinding ground blizzards"
   },
   "Z12-P02": {
-    "type": "mechanism",
-    "nodes": [
-      "Subfreezing Air + Strong Wind",
-      "Stripped Warm Skin Boundary",
-      "Rapid Frostbite Window"
-    ],
-    "callout": "Seal face/cuff/neck gaps & buddy-check cheeks frequently",
-    "accent": "#4c8094"
+    "type": "w2c_artwork"
   },
   "Z12-P03": {
-    "type": "mechanism",
-    "nodes": [
-      "Start Cool & Vent on Climb",
-      "Keep Inner Wool/Synth Dry",
-      "Seal Vents & Add Dry Parka at Rest"
-    ],
-    "callout": "Sweat-soaked base layers chill core rapidly when movement stops",
-    "accent": "#5a8698"
+    "type": "w2c_artwork"
   },
   "Z12-P04": {
     "type": "cross_section",
@@ -2383,20 +2369,10 @@
     "accent": "#5f8fa4"
   },
   "Z12-P09": {
-    "type": "exploded",
-    "components": [
-      "Cabin Blankets & Boots",
-      "Shovel & Scraper",
-      "Bright Mirror Cloth",
-      "Clear Tailpipe Check"
-    ],
-    "callout": "Stay with safe stranded vehicle; NEVER sleep with idling engine"
+    "type": "w2c_artwork"
   },
   "Z12-P10": {
-    "type": "failure_mode",
-    "cause": "Freezing rain glazes trees, power lines & ground at ~32°F",
-    "cue": "Snapping ice-heavy limbs, downed wires, wet chilled layers",
-    "correction": "Stay indoors; treat ALL downed wires live & avoid woods"
+    "type": "w2c_artwork"
   },
   "Z12-P11": {
     "type": "failure_mode",
@@ -6287,25 +6263,7 @@
     "callout": "Ice storms break poles across regions -> plan 3–14 day blackout"
   },
   "Z15-P11": {
-    "type": "escalation_ladder",
-    "tiers": [
-      {
-        "role": "1 · COLD ADVISORY",
-        "scope": "Brisk sub-zero",
-        "action": "Layer windproof dry wool; check pipes"
-      },
-      {
-        "role": "2 · EXTREME COLD",
-        "scope": "-25°F to -50°F WC",
-        "action": "Cover 100% skin; brief essential tasks only"
-      },
-      {
-        "role": "3 · FROSTBITE / LOSS",
-        "scope": "Numb skin / no heat",
-        "action": "Stop exposure NOW; pets in; check elders"
-      }
-    ],
-    "trigger": "Exposed skin & bare metal contact freeze in minutes during polar outbreaks"
+    "type": "w2c_artwork"
   },
   "Z15-P12": {
     "type": "decision_tree",

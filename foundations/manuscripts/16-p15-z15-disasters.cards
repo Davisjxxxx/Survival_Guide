@@ -128,14 +128,14 @@ Z15-P11 | Respond safely to extreme wind-chill warnings and sub-zero cold emerge
 objective: Prevent rapid frostbite (under 10 minutes on exposed skin) and vehicle/home mechanical failures during Arctic polar-vortex outbreaks.
 applies: Extreme Cold Warnings / Wind Chill Warnings (air and wind chills plunging minus 25°F to minus 50°F across the Upper Midwest).
 equipment: Windproof layered outerwear covering every inch of skin, insulated boots/mittens, indoor warmth plan, and neighbor wellness-check list.
-action: Restrict outdoor exposure strictly to brief essential tasks during Extreme Cold Warnings—wind chill below minus 30°F freezes exposed cheeks, nose tips, and bare fingers in minutes, while metal door handles and bare fuel nozzles cause instant contact frostbite. @E15,T04
+action: Restrict outdoor exposure strictly to brief essential tasks during Extreme Cold Warnings—wind chill below minus 30°F freezes exposed cheeks, nose tips, and bare fingers in minutes, while metal door handles and bare fuel nozzles cause instant contact frostbite. @E29,E15,T04
 action: Cover 100% of exposed skin before stepping outside (windproof shell, insulated mittens over gloves, face mask/balaclava, goggles, warm hat, dry wool socks), buddy-check faces frequently, and bring pets indoors into heated shelter. @E15,D17
 action: Watch vulnerable plumbing pipes, check that car batteries crank before urgent trips, check on elderly/solo neighbors by phone or safe daytime knock, and never let anyone venture out alone in extreme cold without a check-in time. @U10,U14,E15
 failure: Stepping outside bare-handed in minus 35°F wind chill to shovel snow or pump gas for "just five minutes," freezing fingertips white and numb. @E15,T04
 verify: Confirm zero exposed skin during brief outdoor tasks, pets sheltered warm, exterior-wall sink cabinets open, and vulnerable neighbors checked. @E15,U10,D17
 stop: Tingling/numb white skin, shivering/clumsiness, or outdoor work that can wait until midday warmth halts exposure immediately. @E15,T04,E06
 diagram: Extreme cold freezes skin in minutes | Cover 100% skin; mittens + face/eye shield | Bring pets in; check pipes & solo neighbors
-visual: Escalation ladder linking cold advisories to Extreme Cold Warnings (100% skin cover, brief essential tasks only, pet/pipe/neighbor protection). Conceptual, not to scale.
+visual: Wind chill computed with the NWS formula for air at 10, 0 and -10 F against wind speed, marking the NWS example (0 F and 15 mph give -19 F; exposed skin can freeze in 30 minutes), with full skin cover and brief essential tasks. Conceptual, not to scale apart from the curves.
 reviewer: Cold-weather safety and wilderness medicine
 
 Z15-P12 | Make conservative winter highway abort decisions before whiteouts trap vehicles | NWS Winter Storm and MN HSEM; new manuscript

@@ -40296,8 +40296,9 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Understand wind chill accurately: wind strips away the body's thin warm boundary layer, speeding skin cooling and frostbite onset dramatically (while NOT lowering the freezing temperature of inanimate gear below air temperature).",
+        "text": "Understand wind chill accurately: wind speeds heat loss from exposed skin, so skin cools and can freeze sooner, while gear and water only cool to the air temperature, never below it.",
         "claims": [
+          "E29",
           "E15"
         ]
       },
@@ -40347,8 +40348,8 @@
         "T03"
       ]
     },
-    "diagram": "Wind strips warm air film | Rapid exposed-skin cooling | Seal gaps & buddy-check faces",
-    "visual": "Mechanism diagram illustrating convective boundary-layer stripping under high wind chill alongside loose windproof skin-protection barriers. Conceptual, not to scale.",
+    "diagram": "Wind speeds skin heat loss | Rapid exposed-skin cooling | Seal gaps & buddy-check faces",
+    "visual": "Calm versus wind on the same exposed face: wind speeds heat loss from the skin, a water bottle cools only to the air temperature, and covered skin with goggles and buddy checks limits exposure. Conceptual, not to scale.",
     "reviewer": "Cold-weather operations and wilderness medicine"
   },
   {
@@ -40361,8 +40362,8 @@
       {
         "text": "Start slightly cool (\"be bold, start cold\") and open collar/pit vents or strip an insulating mid-layer BEFORE heavy exertion starts sweating into your base fabric.",
         "claims": [
-          "E10",
-          "E15"
+          "E28",
+          "E10"
         ]
       },
       {
@@ -40412,7 +40413,7 @@
       ]
     },
     "diagram": "Vent early before sweating | Hold steady moderate pace | Seal vents & add dry layer at rest",
-    "visual": "Mechanism diagram mapping work-phase ventilation versus rest-phase wind sealing and dry-reserve insulation deployment. Conceptual, not to scale.",
+    "visual": "Work and rest phases on one winter route: vents open and a layer off while climbing so sweat stays low; vents closed, out of the wind and a dry layer on at rest; a sweat-soaked parka shivering at a stop crossed out. Conceptual, not to scale.",
     "reviewer": "Cold-weather shelter and wilderness medicine"
   },
   {
@@ -40751,18 +40752,17 @@
         ]
       },
       {
-        "text": "If stranded in a blizzard with no immediately visible safe building, STAY WITH THE VEHICLE, call 911/contact with mile marker or road name, tie a bright cloth to the mirror/antenna when wind permits and rely on dry layers first.",
+        "text": "If stranded in a blizzard with no immediately visible safe building, STAY WITH THE VEHICLE, call 911/contact with mile marker or road name, tie a bright cloth to the antenna or door when wind permits and rely on dry layers first.",
         "claims": [
           "E14",
-          "T06",
-          "E05"
+          "E28",
+          "T06"
         ]
       },
       {
-        "text": "Keep the exhaust tailpipe completely cleared of drifting snow before any brief awake engine run; NEVER run a vehicle in a drifted snowbank or garage and shut off immediately if exhaust odor or dizziness occurs.",
+        "text": "Run the engine only about 10 minutes each hour for heat, after clearing snow from the exhaust pipe and with a window open a little; never run a vehicle in a garage or with a blocked tailpipe, and shut it off immediately if exhaust odor or dizziness occurs.",
         "claims": [
-          "E14",
-          "E25",
+          "E28",
           "C16",
           "C07"
         ]
@@ -40799,7 +40799,7 @@
       ]
     },
     "diagram": "Cabin blankets, shovel & light | Stay w/ safe vehicle & call 911 | Keep tailpipe clear; zero CO sleep",
-    "visual": "Exploded winter-vehicle emergency kit and stranded safety layout emphasizing cabin-accessible insulation, bright marker and tailpipe clearance. Conceptual, not to scale.",
+    "visual": "A car stranded in snow: occupants stay inside with the kit in the cabin, a bright cloth on the antenna, the exhaust pipe dug clear, a window open a little and the engine run about 10 minutes each hour; a snow-blocked tailpipe sending exhaust into the cabin is crossed out. Conceptual, not to scale.",
     "reviewer": "Winter response and carbon monoxide safety"
   },
   {
@@ -40812,17 +40812,17 @@
       {
         "text": "Delay travel and stay inside substantial shelter during freezing rain—heavy glaze ice coats roads, steps and tree canopies rapidly, snapping thick live branches and power lines without warning.",
         "claims": [
+          "E30",
           "E25",
-          "E13",
-          "E16"
+          "E13"
         ]
       },
       {
-        "text": "Stay far out of timbered woods and completely away from downed power lines or sagged utility limbs; treat EVERY downed wire as live and lethal, reporting it to 911 and utility dispatch.",
+        "text": "Stay out of timbered woods and away from ice-loaded trees and lines; never go near a downed power line, and report it to the police or 911.",
         "claims": [
-          "E13",
-          "T01",
-          "T02"
+          "E31",
+          "E30",
+          "E13"
         ]
       },
       {
@@ -40867,7 +40867,7 @@
       ]
     },
     "diagram": "Glaze loads limbs & wires | Wet 32°F rain speeds hypothermia | Stay indoors; zero downed-wire touch",
-    "visual": "Failure-mode diagram showing glaze-ice limb snap, energized downed-wire danger and wet-cold hypothermia risk with indoor-shelter response. Conceptual, not to scale.",
+    "visual": "Glaze coating a tree and a power line until a limb breaks and the line comes down; nobody goes near the downed line, icy steps are avoided and people wait indoors through an outage that can last days. Conceptual, not to scale.",
     "reviewer": "Emergency management and winter safety"
   },
   {
@@ -54505,6 +54505,7 @@
       {
         "text": "Restrict outdoor exposure strictly to brief essential tasks during Extreme Cold Warnings—wind chill below minus 30°F freezes exposed cheeks, nose tips, and bare fingers in minutes, while metal door handles and bare fuel nozzles cause instant contact frostbite.",
         "claims": [
+          "E29",
           "E15",
           "T04"
         ]
@@ -54555,7 +54556,7 @@
       ]
     },
     "diagram": "Extreme cold freezes skin in minutes | Cover 100% skin; mittens + face/eye shield | Bring pets in; check pipes & solo neighbors",
-    "visual": "Escalation ladder linking cold advisories to Extreme Cold Warnings (100% skin cover, brief essential tasks only, pet/pipe/neighbor protection). Conceptual, not to scale.",
+    "visual": "Wind chill computed with the NWS formula for air at 10, 0 and -10 F against wind speed, marking the NWS example (0 F and 15 mph give -19 F; exposed skin can freeze in 30 minutes), with full skin cover and brief essential tasks. Conceptual, not to scale apart from the curves.",
     "reviewer": "Cold-weather safety and wilderness medicine"
   },
   {
