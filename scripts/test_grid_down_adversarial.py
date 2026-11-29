@@ -337,6 +337,37 @@ class GridDownAdversarialTests(unittest.TestCase):
         for text in (card_prose(self.cards['Z13-P09']), svg_drawn_labels('Z13-P09'), html_alt('Z13-P09')):
             self.assertNotRegex(text, r'1,500|1,800|35 minutes')
 
+    def test_b17_food_safety_and_pantry_figure_alone_and_prose(self):
+        b17_cases = [
+            ('Z14-P36',
+             [r'running.*potable water', r'never wash.*soap.*bleach', r'boil water|do not drink'],
+             [r'running.*potable water', r'no dish soap', r'no bleach', r'boil/do-not-drink']),
+            ('Z14-P42',
+             [r'zero visible mold|zero.*odor', r'never taste', r'≤40°f', r'isolating.*from people and animals'],
+             [r'≤40°f', r'≤2 hr', r'zero odor', r'do not taste', r'isolate from people']),
+            ('Z14-P43',
+             [r'lowest refrigerator shelf', r'separate cutting boards', r'soap and safe water', r'unwashed platter'],
+             [r'lowest shelf', r'separate boards', r'raw-meat platter', r'soap-water hands']),
+            ('Z14-P75',
+             [r'50–70°f', r'whole grains.*rancid', r'silk webbing', r'discarding'],
+             [r'50–70°f', r'faster rancidity', r'silk webbing', r'discard']),
+            ('Z14-P76',
+             [r'bulging/swollen', r'dented on a top, bottom, or side seam', r'heavily rusted', r'without tasting'],
+             [r'bulging / swollen', r'seam dent', r'pitted, heavy, seam', r'never taste']),
+            ('Z14-P77',
+             [r'infant formula', r'use-by', r'12–18 months', r'2–5 years'],
+             [r'infant formula', r'use-by', r'12–18 mo', r'2–5 yr']),
+        ]
+        for pid, prose_req, svg_req in b17_cases:
+            with self.subTest(b17_page=pid):
+                prose = card_prose(self.cards[pid])
+                labels = svg_drawn_labels(pid)
+                self.assertTrue(has_all(prose, prose_req), f'{pid} prose missing required boundary')
+                self.assertTrue(has_all(labels, svg_req), f'{pid} SVG alone missing required boundary')
+        # W2C-E084: no unsourced 0 F 3-to-4-day egg-kill freezing claim on Z14-P75
+        for text in (card_prose(self.cards['Z14-P75']), svg_drawn_labels('Z14-P75'), html_alt('Z14-P75')):
+            self.assertNotRegex(text, r'3 to 4 days|pantry-moth/weevil eggs')
+
     # --- 8. Negative mutation probes (prove checks reject unsafe text) ---
 
     def test_negative_mutation_probes_reject_unsafe_sequences(self):

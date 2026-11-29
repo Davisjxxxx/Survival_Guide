@@ -5280,19 +5280,7 @@
     "cue": "Perishables left 40\u00b0F\u2013140\u00b0F >2 h (>1 h >90\u00b0F) cannot be saved by reheating"
   },
   "Z14-P36": {
-    "type": "correct_vs_wrong",
-    "variant": "canning",
-    "correct_title": "RUNNING POTABLE WATER",
-    "correct_items": [
-      "Rinse produce right before cutting/peeling",
-      "Scrub firm rinds with clean brush; dry clean"
-    ],
-    "wrong_title": "SOAP OR BLEACH SOAKING",
-    "wrong_items": [
-      "Porous skins absorb toxic soap/detergent",
-      "Bleach baths are unsafe for fresh produce"
-    ],
-    "reason": "During Boil Water notices, wash ready-to-eat produce with boiled/bottled water"
+    "type": "w2c_artwork"
   },
   "Z14-P37": {
     "type": "w2c_artwork"
@@ -5330,27 +5318,10 @@
     "type": "w2c_artwork"
   },
   "Z14-P42": {
-    "type": "correct_vs_wrong",
-    "variant": "canning",
-    "correct_title": "TIME, TEMP & PROCESS LOGS",
-    "correct_items": [
-      "Rely strictly on \u226440\u00b0F/2 h & tested guides",
-      "Zero tasting of questionable canned jars"
-    ],
-    "wrong_title": "SMELL OR TASTE TEST",
-    "wrong_items": [
-      "Deadly botulinum & Salmonella have NO odor",
-      "One microscopic fork taste can be fatal"
-    ],
-    "reason": "When time, temperature or tested process history is uncertain -> throw it out"
+    "type": "w2c_artwork"
   },
   "Z14-P43": {
-    "type": "system_boundary",
-    "variant": "cold_chain",
-    "zone_a": "READY-TO-EAT ZONE\nUpper shelves, clean produce & cooked plates",
-    "barrier": "SEPARATE BOARDS\nWash hands & knives",
-    "zone_b": "RAW MEAT & DIRT\nLowest fridge tray & muddy crates",
-    "hazard": "Never return cooked food onto the unwashed platter that held raw meat"
+    "type": "w2c_artwork"
   },
   "Z14-P44": {
     "type": "sequence_plate",
@@ -5695,59 +5666,13 @@
     "callout": "Ready-to-feed formula needs ZERO mixing water during Boil Water notices"
   },
   "Z14-P75": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Whole Grains/Nuts",
-        "note": "Natural oils turn rancid in warm rooms",
-        "limit": "Chill/freeze longer"
-      },
-      {
-        "name": "White Rice/Beans",
-        "note": "Low-fat dry staples keep well bone-dry",
-        "limit": "50\u201370\u00b0F airtight"
-      },
-      {
-        "name": "Pest Barrier",
-        "note": "Rigid glass/metal/HDPE off floor",
-        "limit": "Check webbing/odor"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z14-P76": {
-    "type": "correct_vs_wrong",
-    "variant": "canning",
-    "correct_title": "INTACT FLAT-END CANS",
-    "correct_items": [
-      "Flat unswollen ends & clean intact seams",
-      "Wipe lid clean before opening; clean blade"
-    ],
-    "wrong_title": "COMPROMISED CANS (DUMP)",
-    "wrong_items": [
-      "Bulging, spurting or pitted-rust cans",
-      "Sharp dents right on top/bottom/side seams"
-    ],
-    "reason": "Seam dents break hermetic double seals \u2014 discard cleanly with ZERO tasting"
+    "type": "w2c_artwork"
   },
   "Z14-P77": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Infant Formula",
-        "note": "STRICT hard Use-By safety/nutrition limit",
-        "limit": "NEVER use expired"
-      },
-      {
-        "name": "Acidic Cans",
-        "note": "Tomatoes/fruit corrode linings faster",
-        "limit": "~12\u201318 mo quality"
-      },
-      {
-        "name": "Low-Acid / Home",
-        "note": "Intact cans ~2\u20135 yr; home-canned ~1 yr",
-        "limit": "No 25-yr guarantees"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z14-P78": {
     "type": "correct_vs_wrong",
