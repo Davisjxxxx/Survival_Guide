@@ -526,6 +526,23 @@ class GridDownAdversarialTests(unittest.TestCase):
                 with self.subTest(evidence_panel=pid, token=tok):
                     self.assertIn(tok, ev, f'{pid} evidence panel missing {tok}')
 
+    def test_b21_storage_drying_and_pickling_figure_alone_and_prose(self):
+        b21_cases = [
+            ('Z14-P30', [r'50–60°f', r'curing winter squash is unnecessary', r'45°f', r'cubed only'], [r'50–60°f', r'table queen', r'45°f', r'cubed only']),
+            ('Z14-P31', [r'50–60°f', r'perforated bags', r'32°f'], [r'50–60°f', r'perf bag', r'32°f']),
+            ('Z14-P32', [r'¼-inch', r'32°f', r'wet-wipe'], [r'1/4-in', r'>32°f', r'wet-wipe']),
+            ('Z14-P51', [r'hot-pack', r'raw-pack', r'never add unauthorized thickeners', r'cubed'], [r'~180°f', r'~140°f', r'pureed pumpkin', r'freeze']),
+            ('Z14-P66', [r'case-hardening', r'low ambient humidity', r'condition dried fruits'], [r'wet core', r'low humidity', r'condition dried fruit']),
+            ('Z14-P70', [r'5% acidity vinegar', r'never dilute', r'≤40°f'], [r'5%', r'never dilute', r'≤40°f']),
+        ]
+        for pid, prose_req, svg_req in b21_cases:
+            with self.subTest(b21_page=pid):
+                self.assertTrue(has_all(card_prose(self.cards[pid]), prose_req), f'{pid} prose missing required boundary')
+                self.assertTrue(has_all(svg_drawn_labels(pid), svg_req), f'{pid} SVG alone missing required boundary')
+        # W2C-E120: no unverified universal 3-band drying temperature table on Z14-P66
+        for text in (card_prose(self.cards['Z14-P66']), svg_drawn_labels('Z14-P66'), html_alt('Z14-P66')):
+            self.assertNotRegex(text, r'95–115|125–135')
+
     # --- 8. Negative mutation probes (prove checks reject unsafe text) ---
 
     def test_negative_mutation_probes_reject_unsafe_sequences(self):
