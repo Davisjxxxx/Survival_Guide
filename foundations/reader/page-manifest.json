@@ -24654,22 +24654,22 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Distinguish unsorted clay-to-boulder glacial till from sorted stratified sand and gravel outwash deposited by meltwater streams.",
+        "text": "Till is an unsorted mix deposited directly from ice. Outwash can form beds of sand and gravel deposited by meltwater streams.",
         "claims": [
+          "R25",
           "R02"
         ]
       },
       {
-        "text": "Expect Canadian Shield granite, iron-formation cobbles, and chert nodules far south of their source bedrock due to ice-sheet transport.",
+        "text": "Glacial transport can leave stones far from their source. A loose cobble alone does not identify its place of origin.",
         "claims": [
           "R02",
-          "R05"
+          "R25"
         ]
       },
       {
-        "text": "Keep clear of steep gravel-pit walls and undercut stream banks because unconsolidated glacial drift slumps rapidly without warning.",
+        "text": "Observe from stable ground. Keep away from steep gravel cuts, overhangs and undercut banks.",
         "claims": [
-          "R02",
           "R11",
           "R16"
         ]
@@ -24681,8 +24681,8 @@
     "objective": "Interpret mixed glacial sediments so cobble composition, drainage behavior, and excavation instability are not misread.",
     "applies": "Moraines, eskers, outwash gravel plains, and glacial lake basins across the Upper Midwest.",
     "equipment": "Surficial geology map, hand lens, metric scale.",
-    "diagram": "Note unsorted till vs sorted sand | Recognize transported erratics | Avoid undercut gravel banks",
-    "visual": "Conceptual contrast between unsorted clay-boulder glacial till and layered well-drained glacial outwash sands.",
+    "diagram": "Compare clasts in matrix | Observe separate sediment beds | Keep provenance provisional",
+    "visual": "A cutaway of till contains large and small clasts together in a fine matrix. In the adjacent outwash cutaway, gravel and sand occur in separate beds. The examples describe deposition, not the exact origin of any single stone. Conceptual, not to scale.",
     "failure": {
       "text": "Digging into steep glacial sand banks or assuming sorted cobbles reflect uniform local bedrock causes bank collapse and misidentification.",
       "claims": [
@@ -24895,22 +24895,21 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that oxidation rinds, moss, lichen, and stream algae routinely mask true rock color, grain texture, and mineral cleavage.",
+        "text": "Record the visible surface, including coatings, lichen or a weathered rind that may obscure the underlying rock.",
         "claims": [
-          "R03",
-          "R04"
-        ]
-      },
-      {
-        "text": "Treat fine-grained dark rocks—including basalt, dark chert, diabase, and argillite—as provisional field calls unless natural unweathered fractures confirm diagnostic traits.",
-        "claims": [
-          "R03",
-          "R05",
+          "R26",
           "R19"
         ]
       },
       {
-        "text": "Document uncertain specimens as unidentified rather than guessing composition, chemical safety, or tool suitability.",
+        "text": "Compare with a naturally exposed interior if one is already visible. A color difference alone cannot establish composition.",
+        "claims": [
+          "R26",
+          "R19"
+        ]
+      },
+      {
+        "text": "Document uncertainty rather than inferring chemical safety, identity or tool suitability from the surface.",
         "claims": [
           "R04",
           "R14",
@@ -24924,8 +24923,8 @@
     "objective": "Prevent false rock identification caused by rust staining, lichen cover, desert/river varnish, and fine-grained dark textures.",
     "applies": "All field geology screening where laboratory petrography and chemical assay are unavailable.",
     "equipment": "10x hand lens, water drop for dust-free observation, notebook.",
-    "diagram": "Separate surface rind from interior | Recognize fine-grained overlap | Record uncertainty honestly",
-    "visual": "Conceptual side-by-side showing weathered orange iron rind hiding a dark fine-grained rock core.",
+    "diagram": "Observe the exterior | Compare with a natural exposure | Record unresolved identity",
+    "visual": "A rounded cobble has a mottled exterior. A drawn section of the same example reveals a thin differently colored outer rind around a darker core. Layer thickness is enlarged. Color is an observation, not a mineral or chemical identification. Conceptual, not to scale.",
     "failure": {
       "text": "Smashing protected outcrops to see fresh rock or assuming rusty surface patina proves iron ore damages resources and misleads identification.",
       "claims": [
@@ -25134,20 +25133,21 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Separate soft calcite (Mohs 3, scratched by copper coin) and dolostone (Mohs 3.5–4, scratched by steel) from hard quartz veins that scratch steel.",
+        "text": "On the Mohs reference scale calcite is 3 and quartz is 7. The numbers order scratch resistance and are not equal intervals of hardness.",
         "claims": [
-          "R04",
-          "R16"
-        ]
-      },
-      {
-        "text": "Inspect crystal veins for slanted three-direction rhombohedral cleavage flashes without carrying hazardous strong laboratory acids into the field.",
-        "claims": [
+          "R27",
           "R04"
         ]
       },
       {
-        "text": "Exclude carbonate stone from high-heat fire linings or heated cookware contact because intense heat calcines lime and causes cracking and caustic dust.",
+        "text": "Cleavage can form a rhombohedral fragment in calcite. Dolomite is a mineral; dolostone is a rock. A single face or color does not establish the identity of a mixed rock.",
+        "claims": [
+          "R27",
+          "R04"
+        ]
+      },
+      {
+        "text": "Do not heat or use an unidentified stone for cooking. Hardness does not establish thermal behavior or food-contact suitability.",
         "claims": [
           "R13",
           "R16"
@@ -25157,27 +25157,28 @@
     "batch": "17-p16-z08-materials",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Recognize soft carbonate minerals and rocks by rhombohedral cleavage and low hardness while avoiding field acid misuse and thermal failure.",
+    "objective": "Read reference hardness values and recognize how a calcite cleavage fragment can look, without assigning an unknown rock an identity or heat rating.",
     "applies": "Southeastern Minnesota limestone beds, glacial pebbles, and mineralized veins.",
-    "equipment": "Copper coin, steel nail, hand lens.",
-    "diagram": "Check low hardness below steel | Spot rhombohedral cleavage flashes | Exclude carbonates from high heat",
-    "visual": "Conceptual mineral comparison contrasting Mohs 3 calcite cleavage with Mohs 7 quartz hardness.",
+    "equipment": "Mineral reference chart, hand lens and observation notes.",
+    "diagram": "Compare reference ranks | Observe cleavage in a reference fragment | Withhold use of an unverified stone",
+    "visual": "An ordinal Mohs scale locates calcite at rank three and quartz at rank seven. Numbered position shows scratch-hardness order; the spaces do not represent equal differences in hardness. A separate rhombohedral calcite cleavage fragment is illustrative and cannot identify a field rock. Conceptual, not to scale.",
     "failure": {
-      "text": "Confusing white calcite veins with quartz leads to rapid tool failure, while overheating damp limestone creates exploding chips and caustic quicklime ash.",
+      "text": "A fragment with flat faces can be misidentified, and a scratch rank cannot establish suitability for heating or food contact.",
       "claims": [
+        "R27",
         "R04",
-        "R13",
-        "R16"
+        "R13"
       ]
     },
     "verify": {
-      "text": "Hardness check against steel and copper cleanly separates soft carbonate minerals from hard silica.",
+      "text": "The comparison names the mineral, the observed property and the limits of the observation. It makes no field identification or heat-safety claim.",
       "claims": [
+        "R27",
         "R04"
       ]
     },
     "stop": {
-      "text": "Stop heating carbonate stones or using unverified acid tests without protective eye gear and controlled laboratory protocols.",
+      "text": "Do not heat a suspect stone or perform field acid tests. Leave uncertain identification to a qualified geologist.",
       "claims": [
         "R04",
         "R13"
@@ -25488,23 +25489,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Distinguish hardness (resistance to scratching) from toughness (resistance to shattering under impact or bending); quartz is hard yet brittle.",
+        "text": "Hardness describes resistance to scratching. Toughness describes resistance to breaking or chipping. A high scratch rank does not establish impact resistance.",
         "claims": [
-          "R04",
-          "R05"
+          "R28",
+          "R04"
         ]
       },
       {
-        "text": "Recognize that hidden micro-cracks, inclusions, and cleavage planes cause sudden catastrophic brittle failure under leverage or prying.",
+        "text": "A surface groove and a through-fracture are different forms of damage. Hidden flaws can affect failure, and the drawing cannot predict it.",
         "claims": [
-          "R04",
+          "R28",
           "R05",
           "R16"
         ]
       },
       {
-        "text": "Separate conceptual material-property comparisons from engineering ratings or permission to improvise load-bearing stone components.",
+        "text": "Do not use a visual or hardness comparison to assign a structural load or approve prying with a rock.",
         "claims": [
+          "R28",
           "R05",
           "R16"
         ]
@@ -25516,8 +25518,8 @@
     "objective": "Distinguish scratch hardness from impact toughness so brittle high-hardness minerals are not expected to survive bending or shock loads.",
     "applies": "Evaluating rocks, minerals, and manufactured steel tools conceptually.",
     "equipment": "Reference chart, hand lens.",
-    "diagram": "Separate hardness from toughness | Expect brittle fracture under shock | Never imply load certification",
-    "visual": "Conceptual comparison showing high-hardness brittle quartz cracking under bending versus tough fibrous wood or tempered steel.",
+    "diagram": "Distinguish groove and fracture | Separate hardness from toughness | Withhold load ratings",
+    "visual": "In one section a shallow groove interrupts only the surface and stops above the bottom. In another a branched fracture runs through the depth and separates two pieces. These are different damage modes. No applied force, hardness value or structural capacity is inferred. Conceptual, not to scale.",
     "failure": {
       "text": "Assuming high scratch hardness equals shock resistance leads to sudden shattering and sharp splinter injuries.",
       "claims": [
@@ -25670,20 +25672,20 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that soils near pre-1978 painted structures, busy roads, railways, smelters, and mine tailings frequently contain elevated lead or arsenic.",
+        "text": "Older lead-based paint and historical vehicle emissions can contribute lead to nearby soil. Industrial and mining history also warrant investigation.",
         "claims": [
           "R12",
           "R14"
         ]
       },
       {
-        "text": "Accept that sight, smell, and texture cannot detect dissolved metals, petroleum residues, pesticides, or industrial contaminants in clay or soil.",
+        "text": "Lead content cannot be established by ordinary appearance or smell. Use appropriate testing and follow local health guidance for the actual site.",
         "claims": [
           "R12"
         ]
       },
       {
-        "text": "Keep unverified wild soil and clay strictly out of cookware, water vessels, food pits, and bare-hand contact; wash hands after soil fieldwork.",
+        "text": "Keep suspect soil away from food, mouths and drinking vessels. Wash hands after soil contact and avoid carrying contaminated dust indoors.",
         "claims": [
           "R12",
           "R14"
@@ -25696,8 +25698,8 @@
     "objective": "Exclude contaminated urban, roadside, and mining-impacted soils and clays from handling, shelter daubing, and food-related uses.",
     "applies": "Sites near pre-1978 structures, highways, railways, orchards, landfills, or northern mine tailings.",
     "equipment": "Site history notes, gloves, soap and clean water.",
-    "diagram": "Map nearby historical pollutant sources | Reject suspect soil and clay | Wash hands and tools thoroughly",
-    "visual": "Conceptual spatial exclusion map isolating roadway runoff, old painted structures, and mine tailings from clean-soil zones.",
+    "diagram": "Check possible source areas | Treat unsampled ground as unknown | Use testing and local guidance",
+    "visual": "A plan view marks an older painted wall and its adjacent soil, a road edge and a separate area of unknown soil quality. Paint-chip and road symbols indicate places to investigate, not measured contamination. No part of the map is cleared by color, distance or lack of visible debris. Conceptual, not to scale.",
     "failure": {
       "text": "Assuming rural or riverbank clay is chemically pure exposes users to lead, arsenic, or upstream agricultural and industrial runoff.",
       "claims": [
@@ -25706,9 +25708,10 @@
       ]
     },
     "verify": {
-      "text": "Historical pollutant screening excludes suspect corridors and keeps wild soil separate from food and drinking water.",
+      "text": "Document the suspected source, any relevant test or advisory, and what remains unknown. No untested area is labeled clean.",
       "claims": [
-        "R12"
+        "R12",
+        "R14"
       ]
     },
     "stop": {
@@ -26952,23 +26955,23 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Understand that water expanding roughly nine percent upon freezing drives progressive frost wedging along rock joints and sedimentary bedding planes.",
+        "text": "Water entering an existing rock joint can freeze and contribute to its widening. Frost wedging is one of several weathering processes.",
         "claims": [
-          "R13",
+          "R29",
+          "R13"
+        ]
+      },
+      {
+        "text": "Rockfall can occur without warning. A thaw or visible crack does not establish when a particular piece will fall.",
+        "claims": [
+          "R29",
           "R16"
         ]
       },
       {
-        "text": "Expect peak rockfall and bluff slumping during spring melt and mid-winter thaw-refreeze swings even on calm sunny days.",
+        "text": "Observe from a safe location outside the fall area. Follow posted closures and do not approach unstable blocks or ledges for inspection.",
         "claims": [
-          "R13",
-          "R16"
-        ]
-      },
-      {
-        "text": "Inspect stacked trail cairns, stone fire rings, and bluff ledges for freshly cracked or spalled fragments before approaching.",
-        "claims": [
-          "R13",
+          "R29",
           "R16"
         ]
       }
@@ -26979,8 +26982,8 @@
     "objective": "Recognize frost-wedging expansion in Upper Midwest bedrock and boulders that destabilizes cliffs, talus slopes, and stone stacks.",
     "applies": "Late autumn, winter thaw, and spring runoff across bluffs and rocky shorelines.",
     "equipment": "Visual inspection from safe setback.",
-    "diagram": "Spot water-filled rock fractures | Anticipate spring thaw rockfall | Keep camp clear of fractured cliffs",
-    "visual": "Conceptual cross-section illustrating water freezing and expanding inside bedrock joints to wedge loose rock slabs.",
+    "diagram": "Water enters a joint | Ice can act against its faces | No failure time is predicted",
+    "visual": "Two enlarged sections show the same example joint. Water occupies part of the opening. In the later section ice is shown between the faces with opposing arrows toward the rock, illustrating one possible weathering process. The drawing predicts neither failure time nor safe approach. Conceptual, not to scale.",
     "failure": {
       "text": "Assuming cold frozen rock is permanently locked in place exposes travelers to sudden afternoon thaw rockfall.",
       "claims": [
@@ -26989,8 +26992,9 @@
       ]
     },
     "verify": {
-      "text": "Camps and rest stops stay clear of fractured bluff walls and active talus aprons during freeze-thaw seasons.",
+      "text": "The observation identifies a possible process. It gives no prediction of failure time and no assurance of safe access.",
       "claims": [
+        "R29",
         "R16"
       ]
     },

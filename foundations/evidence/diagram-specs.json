@@ -5657,24 +5657,7 @@
     "hazard": "Freeze-thaw rockfall & rapid runoff"
   },
   "Z08-P10": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Glacial till",
-        "note": "Unsorted clay, silt & boulders",
-        "limit": "Poor drainage; mixed provenance"
-      },
-      {
-        "name": "Meltwater outwash",
-        "note": "Sorted sand & rounded gravel",
-        "limit": "Loose banks collapse rapidly"
-      },
-      {
-        "name": "Lake-plain silt",
-        "note": "Flat fine clay & silt beds",
-        "limit": "Shrinks/swells; holds ponding"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z08-P11": {
     "type": "mineral_test_plate",
@@ -5720,19 +5703,7 @@
     ]
   },
   "Z08-P14": {
-    "type": "correct_vs_wrong",
-    "variant": "materials",
-    "correct_title": "Bounded Field Screening",
-    "correct_items": [
-      "Log rind, texture & uncertainty",
-      "Use existing natural clean faces"
-    ],
-    "wrong_title": "Unsafe Identification Errors",
-    "wrong_items": [
-      "Guess composition from surface color",
-      "Hammer protected outcrops for core"
-    ],
-    "reason": "Visual field cues never prove chemical or structural safety"
+    "type": "w2c_artwork"
   },
   "Z08-P15": {
     "type": "mineral_test_plate",
@@ -5762,19 +5733,7 @@
     "hazard": "Skip crumbly metallic or toxic crusts"
   },
   "Z08-P18": {
-    "type": "correct_vs_wrong",
-    "variant": "carbonate",
-    "correct_title": "Safe Carbonate Screening",
-    "correct_items": [
-      "Use copper/steel hardness steps",
-      "Keep limestone away from high heat"
-    ],
-    "wrong_title": "Hazardous Shortcuts",
-    "wrong_items": [
-      "Assume white vein equals quartz",
-      "Heat damp limestone in fire ring"
-    ],
-    "reason": "Carbonates are soft, porous, and spall or calcine in fire"
+    "type": "w2c_artwork"
   },
   "Z08-P19": {
     "type": "mineral_test_plate",
@@ -5824,24 +5783,7 @@
     "reason": "Quartz dust harms lungs and irregular grit damages edges"
   },
   "Z08-P24": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Chert / Quartz",
-        "note": "High scratch hardness (~7)",
-        "limit": "Brittle under bending/impact"
-      },
-      {
-        "name": "Calcite / Shale",
-        "note": "Low hardness; planar splits",
-        "limit": "Crushes & cleaves easily"
-      },
-      {
-        "name": "Tempered steel",
-        "note": "Engineered toughness balance",
-        "limit": "Requires inspection & care"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z08-P25": {
     "type": "geological_strata",
@@ -5878,15 +5820,7 @@
     "cue": "Texture check never proves chemical purity or firing strength"
   },
   "Z08-P27": {
-    "type": "hazard_exclusion_map",
-    "variant": "soil",
-    "zones": [
-      "Roadway, old paint & tailings: reject soil",
-      "Downslope runoff wash: suspect metals",
-      "Verified clean site: non-food study only"
-    ],
-    "buffer": "Sight/smell never detect soil lead",
-    "report": "Use lab soil testing before food use"
+    "type": "w2c_artwork"
   },
   "Z08-P28": {
     "type": "failure_mode",
@@ -6074,27 +6008,7 @@
     "abort": "ABORT: Any NO or doubt -> leave intact & use tested gear"
   },
   "Z08-P48": {
-    "type": "seasonal_timeline",
-    "variant": "frost_wedge",
-    "phases": [
-      {
-        "window": "Rain/melt",
-        "focus": "Water fills rock joints"
-      },
-      {
-        "window": "Hard freeze",
-        "focus": "Ice expands & widens crack"
-      },
-      {
-        "window": "Spring thaw",
-        "focus": "Ice bond releases slab"
-      },
-      {
-        "window": "Rockfall",
-        "focus": "Sudden bluff detachment"
-      }
-    ],
-    "threshold": "STOP: Stay clear of thawing bluffs and fresh talus"
+    "type": "w2c_artwork"
   },
   "Z08-P49": {
     "type": "mineral_test_plate",
