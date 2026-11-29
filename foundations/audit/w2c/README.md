@@ -62,3 +62,21 @@ $PY scripts/check_rt01.py
 ```
 
 The production browser is the system Google Chrome (155.0.8059.79 on this machine), which the scripts select with `which google-chrome`; the Python environment needs Playwright, PyMuPDF, Beautiful Soup and Pillow, and axe-core 4.14.1 supplies the accessibility engine.
+
+## Resuming illustration production after M9
+
+Use the existing review worktree and fetch its upstream branch before reserving work. The production register keeps its historical dispositions. W2C_WORK_EVENTS.json records reservations, failed checks, corrections and specialist dependencies. W2C_COMPLETION.json gives the last packaged checkpoint for all 381 tasks. Between checkpoints, the controller's report command also reflects journal events.
+
+Run these commands with the production Python environment from the worktree root.
+
+```sh
+python scripts/w2c_controller.py resume
+python scripts/w2c_controller.py next
+python scripts/w2c_controller.py next --group garden
+```
+
+For a source-checked group, run `reserve PAGE... --group MECHANISM --basis SOURCE_SECTION`. The reservation is atomic across its page IDs. Resume an existing reservation before selecting another group. Record unresolved dependencies with `record PAGE... --state specialist_blocked|source_blocked|external_asset_blocked --basis REASON`, using one state per invocation. Use `validation_failed` and describe the failed check and required correction when a plate fails. To reopen a blocked task, record `queued` with the resolving evidence.
+
+Draw the plates, preserve predecessors, update the ledger and register, and run the reader, proof and visual checks above. After actual inspection, record `reviewed` with the inspection evidence. This binds the review to the revised asset hash. Refresh the offline specialist sections with `python scripts/w2c_specialist_packets.py --write`. Run `python scripts/w2c_controller.py checkpoint` before committing. Checkpoint validates the batch, saves the report and verifies the rebuilt packages. An interrupted package refresh is rolled back to the prior controller state on the next invocation. Keep the working drawings and retry after correcting the cause.
+
+The offline core contains the [25 specialist packets](specialist-review/index.html). The M9 consolidated edition includes B23. Consult [proof currency](../../proofs/PROOF-CURRENCY.json) for subsequent batches before circulating any PDF.

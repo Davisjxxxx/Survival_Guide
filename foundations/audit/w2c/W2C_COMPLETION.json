@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "970ef540ba12e733da947d98765e8519313dab4af65dcfc5b4b4cd1f8d570005",
+  "register_sha256": "c37a41fce3d5f7485efe8367b08b8e4ed26b397d57899ae19bb5d21c74707493",
   "counts": {
-    "completed_editorial_candidate": 120,
-    "queued": 254,
+    "completed_editorial_candidate": 126,
+    "queued": 248,
     "specialist_blocked": 7
   },
   "tasks": {
@@ -1321,17 +1321,17 @@
       "revised_sha256": ""
     },
     "Z14-P02": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden planning, storage and rotation",
       "mechanism": "Check county last-spring & 1st-fall frost / Match seed maturity days + 2-wk buffer / Pick short-season northern staples",
       "source_dependencies": "P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P19 §Season Extension, Cold Frames, Seed Saving Limits, and Succession Planting",
-      "source_basis": "P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P19 §Season Extension, Cold Frames, Seed Saving Limits, and Succession Planting",
-      "batch": "",
+      "source_basis": "P01/P19: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-vegetables-in-midsummer-for-fall-harvest — Know the average first frost date in your area; crop maturity and hardiness table.",
+      "batch": "W2C-B24",
       "reviewer": "University Extension horticulture specialist",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "University Extension horticulture specialist review pending.",
       "predecessor_sha256": "c594506f5c27c6084ec72b1a7846297ce9a842504a9578d97ffbcc07c6cc5b7f",
-      "revised_sha256": ""
+      "revised_sha256": "20cf7f6a132fad58e7531bab37e510165edd8d014ff11619978ceb5315eaa999"
     },
     "Z14-P05": {
       "state": "queued",
@@ -1412,30 +1412,30 @@
       "revised_sha256": "851e01d8f9aefe819fa75d284230cf9c21f75dbf8bc9ac8bbbaece33fab5884d"
     },
     "Z14-P13": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden planning, storage and rotation",
       "mechanism": "Map beds by botanical family yearly / Tomatoes/potatoes/peppers = 1 family / Rotate 3+ yrs; remove diseased vines",
       "source_dependencies": "P03 §Watering, Mulching, Crop Rotation, and Integrated Pest Management | P02 §Soil Preparation, Testing, Compost, and Safe Fertility",
-      "source_basis": "P03 §Watering, Mulching, Crop Rotation, and Integrated Pest Management | P02 §Soil Preparation, Testing, Compost, and Safe Fertility",
-      "batch": "",
+      "source_basis": "P03: https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden — Rotate crops; The tomato family includes.",
+      "batch": "W2C-B24",
       "reviewer": "Extension plant pathology and horticulture",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Extension plant pathology and horticulture review pending.",
       "predecessor_sha256": "cdd139e94b2ce7436c34e696ffd56c0c52ce6a6641e5ed8ce803f527bfb20387",
-      "revised_sha256": ""
+      "revised_sha256": "dd3ee6ad7bb912298221703156e171674dec6cd158b1b263300a07482587ecf8"
     },
     "Z14-P14": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden planning, storage and rotation",
       "mechanism": "Balance fresh greens + storage calories / Potatoes, winter squash, dry beans, roots / Match harvest volume to storage/canning",
       "source_dependencies": "P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P04 §Harvesting Maturity, Curing, and Post-Harvest Handling | P05 §Root-Cellar and Cold-Storage Temperature/Humidity Zones",
-      "source_basis": "P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P04 §Harvesting Maturity, Curing, and Post-Harvest Handling | P05 §Root-Cellar and Cold-Storage Temperature/Humidity Zones",
-      "batch": "",
+      "source_basis": "P04: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/harvesting-and-storing-home-garden-vegetables — Storage conditions; Squash, winter.",
+      "batch": "W2C-B24",
       "reviewer": "Extension horticulture and food systems",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Extension horticulture and food systems review pending.",
       "predecessor_sha256": "811c28e91b8360f35eed2f41b07ddcd22b5f866c5e97f2aa9090026d0c025de7",
-      "revised_sha256": ""
+      "revised_sha256": "2d4d08d35e6ac7d02a817d5eb5e1646c9e85eb023b0471112406dc2c637948e4"
     },
     "Z14-P16": {
       "state": "completed_editorial_candidate",
@@ -1464,17 +1464,17 @@
       "revised_sha256": "7a9b5d65a25f27474ffb6ad05b0e77fd47d999960643ea3a4536c58d42fbd2a3"
     },
     "Z14-P18": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden planning, storage and rotation",
       "mechanism": "Save ONLY open-pollinated (not F1 hybrid) / Start with self-pollinating beans/peas/tomato / Cool-dry fully; test germination pre-spring",
       "source_dependencies": "P19 §Season Extension, Cold Frames, Seed Saving Limits, and Succession Planting | M15 §First aid for swallowed, inhaled, skin and eye exposure; when to call 911 | P18 §Dry Grain, Legume, and Pantry Pest/Moisture Protection",
-      "source_basis": "P19 §Season Extension, Cold Frames, Seed Saving Limits, and Succession Planting | M15 §First aid for swallowed, inhaled, skin and eye exposure; when to call 911 | P18 §Dry Grain, Legume, and Pantry Pest/Moisture Protection",
-      "batch": "",
+      "source_basis": "P19: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/saving-vegetable-seeds — Plant types > Open-pollinated plants and Hybrid plants; Storing seeds.",
+      "batch": "W2C-B24",
       "reviewer": "Extension horticulture and seed-production specialist",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Extension horticulture and seed-production specialist review pending.",
       "predecessor_sha256": "05c4e0dfe809662a6bd304e13a7a092c49d2b114f10d0280d800c111acf6bcad",
-      "revised_sha256": ""
+      "revised_sha256": "5c1097ccefc8e6d2be02d83d2ff23335bcec84bbef30865017bd0661de30275e"
     },
     "Z14-P23": {
       "state": "completed_editorial_candidate",
@@ -1581,17 +1581,17 @@
       "revised_sha256": "9d51712181aa9aae95fb88e8c966289dc3b28f3dec69ea8c1a266839a1ea0f6e"
     },
     "Z14-P33": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden planning, storage and rotation",
       "mechanism": "Inspect storage crates every 7–10 days / Pull soft/weeping items immediately / Preserve sound surplus before spring warm",
       "source_dependencies": "P04 §Harvesting Maturity, Curing, and Post-Harvest Handling | P05 §Root-Cellar and Cold-Storage Temperature/Humidity Zones | P15 §Emergency Food Inventory > Non-Perishable Rotation, Dietary Needs, and Tools",
-      "source_basis": "P04 §Harvesting Maturity, Curing, and Post-Harvest Handling | P05 §Root-Cellar and Cold-Storage Temperature/Humidity Zones | P15 §Emergency Food Inventory > Non-Perishable Rotation, Dietary Needs, and Tools",
-      "batch": "",
+      "source_basis": "P04: https://www.extension.iastate.edu/keokuk/files/documents/Harvesting%20and%20Storing%20vegetables.pdf — Iowa State University, Harvesting and Storing Vegetables > Sanitation of storage room.",
+      "batch": "W2C-B24",
       "reviewer": "Post-harvest horticulture specialist",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Post-harvest horticulture specialist review pending.",
       "predecessor_sha256": "534cdc1178a6af6a8d39d2536e4fc4535ca77205a7227ebff4583ff99316f6d5",
-      "revised_sha256": ""
+      "revised_sha256": "e6574ac11489572fb11a7f3ec5c19b68cbbacc8192326d5814ee931456dc5c5a"
     },
     "Z14-P36": {
       "state": "completed_editorial_candidate",
@@ -1880,17 +1880,17 @@
       "revised_sha256": "5c999bed02921bca19d15a250a8570c1c2368427f471a732cd369faf0149358b"
     },
     "Z14-P79": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden planning, storage and rotation",
       "mechanism": "Spring: soil, plant & gauge check / Summer/Fall: cure, freeze, dry & tested can / Winter: weekly cellar culls & FIFO pantry",
       "source_dependencies": "P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P04 §Harvesting Maturity, Curing, and Post-Harvest Handling | P14 §Altitude Adjustments, Dial-Gauge Testing, and Extension Verification",
-      "source_basis": "P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P04 §Harvesting Maturity, Curing, and Post-Harvest Handling | P14 §Altitude Adjustments, Dial-Gauge Testing, and Extension Verification",
-      "batch": "",
+      "source_basis": "P15: https://extension.usu.edu/preserve-the-harvest/research/food-storage-in-home — Utah State University Extension, Food Storage in Home > storage room and shelf rotation.",
+      "batch": "W2C-B24",
       "reviewer": "University Extension food systems and preparedness",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "University Extension food systems and preparedness review pending.",
       "predecessor_sha256": "45a453cb581478304f3be02ff99e4d5ebf3baf95956acdc4332eca92ee21a2e3",
-      "revised_sha256": ""
+      "revised_sha256": "60ae0a492483fb4cf113ea0a41ff7bbb7f38bd022e982407338c47fe2eb3d80c"
     },
     "Z13-P01": {
       "state": "completed_editorial_candidate",
@@ -4962,7 +4962,7 @@
     }
   },
   "remaining_by_priority": {
-    "P1": 70,
+    "P1": 64,
     "P2": 191
   },
   "specialist_holds": [

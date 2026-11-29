@@ -4749,27 +4749,7 @@
     "trigger": "Publication remains HOLD \u2014 zero qualified human trade approvals granted"
   },
   "Z14-P02": {
-    "type": "seasonal_timeline",
-    "variant": "crop_frost",
-    "phases": [
-      {
-        "window": "Last Frost",
-        "focus": "County spring frost date (May MN)"
-      },
-      {
-        "window": "Growth Span",
-        "focus": "Match packet maturity days + 2 wk"
-      },
-      {
-        "window": "First Frost",
-        "focus": "Sept/Oct northern killing freeze"
-      },
-      {
-        "window": "Short Staples",
-        "focus": "Potatoes, squash, dry beans, roots"
-      }
-    ],
-    "threshold": "Pick short-season northern cultivars \u2014 long warm crops freeze unripe"
+    "type": "w2c_artwork"
   },
   "Z14-P03": {
     "type": "environment",
@@ -4873,34 +4853,10 @@
     "type": "w2c_artwork"
   },
   "Z14-P13": {
-    "type": "exploded",
-    "components": [
-      "Yr 1: Nightshades (tomato/spud)",
-      "Yr 2: Legumes (beans/peas)",
-      "Yr 3: Brassicas & greens",
-      "Yr 4: Roots & winter squash"
-    ],
-    "callout": "Group by botanical family \u2014 rotate 3+ years & remove blighted vines off-site"
+    "type": "w2c_artwork"
   },
   "Z14-P14": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Long Staples",
-        "note": "Potatoes, winter squash, dry beans, roots",
-        "limit": "Months cool storage"
-      },
-      {
-        "name": "Preserve Crops",
-        "note": "Tomatoes, green beans, berries, cabbage",
-        "limit": "Match can/freeze cap"
-      },
-      {
-        "name": "Fresh Greens",
-        "note": "Lettuce, spinach, herbs, radishes",
-        "limit": "Short eat-fresh life"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z14-P15": {
     "type": "escalation_ladder",
@@ -4930,24 +4886,7 @@
     "type": "w2c_artwork"
   },
   "Z14-P18": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Easy Self-Pollinate",
-        "note": "OP peas, beans, lettuce & heirloom tomato",
-        "limit": "Grows true cleanly"
-      },
-      {
-        "name": "Cross-Pollinators",
-        "note": "Squash, corn & brassicas cross easily",
-        "limit": "Never eat bitter squash"
-      },
-      {
-        "name": "F1 Hybrids",
-        "note": "Safe to grow but traits split unpredictably",
-        "limit": "Not true-to-type"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z14-P19": {
     "type": "cutaway",
@@ -5071,27 +5010,7 @@
     "type": "w2c_artwork"
   },
   "Z14-P33": {
-    "type": "seasonal_timeline",
-    "variant": "crop_frost",
-    "phases": [
-      {
-        "window": "October",
-        "focus": "Cure, cull & bin sound crops by zone"
-      },
-      {
-        "window": "Nov\u2013Jan",
-        "focus": "Inspect every 7\u201310 d; pull soft spots"
-      },
-      {
-        "window": "Feb\u2013Mar",
-        "focus": "Monitor dormancy break & early sprouts"
-      },
-      {
-        "window": "Spring",
-        "focus": "Can/freeze/dry sound surplus before rot"
-      }
-    ],
-    "threshold": "One hidden rotting vegetable spreads soft rot across the entire crate"
+    "type": "w2c_artwork"
   },
   "Z14-P34": {
     "type": "environment",
@@ -5507,27 +5426,7 @@
     "reason": "Never heat food on fuel stoves or charcoal indoors or in garages"
   },
   "Z14-P79": {
-    "type": "seasonal_timeline",
-    "variant": "crop_frost",
-    "phases": [
-      {
-        "window": "Spring",
-        "focus": "Soil test, plant, Extension gauge check"
-      },
-      {
-        "window": "Summer",
-        "focus": "Water/IPM, blanch-freeze & dehydrate"
-      },
-      {
-        "window": "Autumn",
-        "focus": "Cure staples, tested USDA can & bin"
-      },
-      {
-        "window": "Winter",
-        "focus": "Weekly cellar culls & FIFO pantry meals"
-      }
-    ],
-    "threshold": "Layer gardening + tested preservation + rotated pantry \u2014 share excess fresh"
+    "type": "w2c_artwork"
   },
   "Z14-P80": {
     "type": "escalation_ladder",

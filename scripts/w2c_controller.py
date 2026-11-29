@@ -3,7 +3,7 @@
 next previews a group. reserve PAGE... --basis SECTION --group MECHANISM claims
 source-reviewed work. Each reservation survives restart. record PAGE... --state
 STATE --basis REASON records a failure, correction request or dependency.
-Use queued to reopen. checkpoint verifies register, artwork and batch receipts
+Use queued to reopen or reviewed to attest a rendered revision after inspection. checkpoint verifies register, artwork and batch receipts
 before accepting finished reservations and atomically saving the current report.
 All commands run from the existing production worktree.
 """
@@ -57,17 +57,28 @@ def main():
     parser.add_argument("pages", nargs="*")
     parser.add_argument("--group", default="")
     parser.add_argument("--basis", default="")
-    parser.add_argument("--state", choices=sorted(BLOCKERS | {"queued"}))
+    parser.add_argument("--state", choices=sorted(BLOCKERS | {"queued", "reviewed"}))
     args = parser.parse_args()
     gitdir = subprocess.check_output(
         ["git", "rev-parse", "--absolute-git-dir"], cwd=ROOT, text=True
     ).strip()
     with (Path(gitdir) / "w2c-controller.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        run(args)
+        recovery = Path(gitdir) / "w2c-checkpoint-recovery.json"
+        if recovery.exists():
+            # An interrupted package refresh has not validated the candidate.
+            previous = json.loads(recovery.read_text())
+            save(REPORT, previous["report"])
+            save(JOURNAL, previous["events"])
+            recovery.unlink()
+            print(
+                "Recovered pre-checkpoint state. Re-run checkpoint after correcting any failed check.",
+                file=sys.stderr,
+            )
+        run(args, recovery)
 
 
-def run(args):
+def run(args, recovery):
     register = rows(AUDIT / "W2C_PRODUCTION_REGISTER.csv")
     queue = {r["page_id"]: r for r in queue_rows()}
     if len(register) != len(queue) or {r["page_id"] for r in register} != queue.keys():
@@ -95,7 +106,7 @@ def run(args):
         )
     if args.action == "resume":
         for pid, task in tasks.items():
-            if task["state"] in {"in_progress", "validation_failed"}:
+            if task["state"] in {"in_progress", "reviewed", "validation_failed"}:
                 print(pid, task["state"], task["group"], task["source_basis"])
         return
     if args.action == "next":
@@ -165,17 +176,49 @@ def run(args):
                 states[pid] != "QUEUED" or tasks[pid]["state"] != "queued"
             ):
                 raise SystemExit(f"{pid} unavailable")
+            if args.state == "reviewed" and (
+                not tasks[pid]["revised_sha256"]
+                or states[pid] != "PROVISIONAL_EDITORIAL_CANDIDATE"
+            ):
+                raise SystemExit(f"{pid} has no integrated candidate")
             events.append(
                 dict(
                     page=pid,
                     state="in_progress" if args.action == "reserve" else args.state,
                     group=args.group or tasks[pid]["group"],
                     basis=args.basis,
+                    reviewed_sha256=tasks[pid]["revised_sha256"]
+                    if args.state == "reviewed"
+                    else None,
                 )
             )
         save(JOURNAL, events)
         return
     if args.action == "checkpoint":
+        revised = []
+        for row in register:
+            pid = row["page_id"]
+            if (
+                pid not in latest
+                or row["w2c_status"] != "PROVISIONAL_EDITORIAL_CANDIDATE"
+            ):
+                continue
+            if tasks[pid]["state"] == "completed_editorial_candidate":
+                continue
+            if (
+                latest[pid]["state"] != "reviewed"
+                or latest[pid].get("reviewed_sha256") != row["revised_sha256"]
+                or "pending" in row["inspection"].lower()
+            ):
+                raise SystemExit(
+                    f"{pid}: record rendered inspection of this revision before checkpoint"
+                )
+            revised.append(str(FOUND / "visual/w2c_technical/revised" / (pid + ".svg")))
+        if revised:
+            subprocess.run(
+                [sys.executable, str(ROOT / "scripts/w2c_label_audit.py"), *revised],
+                check=True,
+            )
         for script in (
             "check_w2c.py",
             "test_foundation_controls.py",
@@ -232,6 +275,13 @@ def run(args):
         ),
     )
     if args.action == "checkpoint":
+        save(
+            recovery,
+            dict(
+                events=json.loads(JOURNAL.read_text()),
+                report=json.loads(REPORT.read_text()),
+            ),
+        )
         save(JOURNAL, events)
         save(REPORT, report)
         # The core archive embeds both JSON files, so package the final state.
@@ -243,6 +293,7 @@ def run(args):
             ],
             check=True,
         )
+        recovery.unlink()
         print(counts)
     else:
         print(json.dumps(report, indent=2))

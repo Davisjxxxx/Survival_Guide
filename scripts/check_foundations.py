@@ -354,6 +354,8 @@ def main():
     verify_zip_entries(BUNDLE, entries, enforce_size_limit=True)
     manifest = write_or_verify_zone_packages(write=args.write_package)
     if args.assemble_complete:
+        withheld = json.loads((FOUND / 'proofs/PROOF-CURRENCY.json').read_text())['withheld']
+        require(not withheld, f'Complete archive requires current consolidated proofs: {sorted(withheld)}')
         full_entries = package_payload(include_consolidated_pdfs=True)
         for pdf in sorted((FOUND / 'proofs').glob('Z*-*.pdf')):
             full_entries[f'proofs/{pdf.name}'] = pdf.read_bytes()
