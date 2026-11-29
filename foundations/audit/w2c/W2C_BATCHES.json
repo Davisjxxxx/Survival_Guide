@@ -2502,6 +2502,112 @@
           "remaining_dependencies": "Outdoor education, navigation and search and rescue review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B39",
+      "theme": "Shelter choice, moisture and heat exposure, and routes to safety",
+      "relationship": "Hazard-specific refuge and access, separation of wet gear and dry bedding, solar shadow, airflow and rain runoff at a shelter, clear exit and route geometry",
+      "plates": [
+        {
+          "page_id": "Z02-P13",
+          "physical_relationship": "An open tarp and a tent show the difference between overhead cover and an enclosed sleep space. A plan of the tent includes two sleeping positions and a clear door opening. The footprint is an example only. Neither shape certifies storm performance or accessibility. Conceptual, not to scale.",
+          "source_basis": "E20/E09/T10: https://www.nps.gov/subjects/camping/what-to-bring.htm \u2014 The Basics: Tent and sleeping pad. https://www.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm \u2014 set up according to manufacturer instructions. The two-bed plan illustrates usable floor space only. No season, structural load or accessible fit is certified.",
+          "construction": "scripts/w2c_plates_b39.py",
+          "geometry_validation": "Constructed plans and side sections, with actual openings, surface flow and light-ray direction. No dimensional or load rating, guaranteed protection or terrain clearance is inferred.",
+          "inspection": "Inspected each 390 and 1280 px reader and actual Letter color and A4 grayscale proof. After repair, perimeter paths stop at both door jambs with no diagonal closure through the beds or interior room. Verified dry and wet separation, exit storage, light rays and ground shadow, runoff between footprint and floor, hazard-specific refuges and the example route entirely on dry land.",
+          "card_changes": "Drew an actual tent footprint and clear access instead of assigning weather ratings to shapes.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Shelter equipment and cold-weather shelter specialist review pending."
+        },
+        {
+          "page_id": "Z02-P20",
+          "physical_relationship": "A substantial building and a fully enclosed, metal-topped car with closed windows are examples of lightning refuge. A fabric tent has a rejection mark. The comparison concerns lightning only; other hazards require different choices. Conceptual, not to scale.",
+          "source_basis": "E07/E14/E24: https://www.weather.gov/safety/lightning-tips \u2014 When you hear thunder: substantial building with electricity or plumbing or enclosed metal-topped vehicle with windows up. Tent excluded. This comparison applies to lightning only; NWS winter vehicle guidance is a different scenario.",
+          "construction": "scripts/w2c_plates_b39.py",
+          "geometry_validation": "Constructed plans and side sections, with actual openings, surface flow and light-ray direction. No dimensional or load rating, guaranteed protection or terrain clearance is inferred.",
+          "inspection": "Inspected each 390 and 1280 px reader and actual Letter color and A4 grayscale proof. After repair, perimeter paths stop at both door jambs with no diagonal closure through the beds or interior room. Verified dry and wet separation, exit storage, light rays and ground shadow, runoff between footprint and floor, hazard-specific refuges and the example route entirely on dry land.",
+          "card_changes": "Removed universal refuge rankings and differentiated the winter-stranding case.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Emergency management and wilderness shelter review pending."
+        },
+        {
+          "page_id": "Z02-P21",
+          "physical_relationship": "A lowest-floor plan marks a small interior room away from exterior windows for a tornado. A separate room section shows a closed exterior window and portable air cleaner for wildfire smoke. The smoke-room exit stays usable. Chemical-release orders are incident-specific. Conceptual, not to scale.",
+          "source_basis": "E17/D07/E24: https://www.weather.gov/safety/tornado-during \u2014 At your house: lowest floor, small interior room, away from windows. https://www.epa.gov/emergencies-iaq/create-clean-room-protect-indoor-air-quality-during-wildfire \u2014 Close windows and doors, stay cool, filter air, keep exit available. Utility-specific chemical-release directions stay separate.",
+          "construction": "scripts/w2c_plates_b39.py",
+          "geometry_validation": "Constructed plans and side sections, with actual openings, surface flow and light-ray direction. No dimensional or load rating, guaranteed protection or terrain clearance is inferred.",
+          "inspection": "Inspected each 390 and 1280 px reader and actual Letter color and A4 grayscale proof. After repair, perimeter paths stop at both door jambs with no diagonal closure through the beds or interior room. Verified dry and wet separation, exit storage, light rays and ground shadow, runoff between footprint and floor, hazard-specific refuges and the example route entirely on dry land.",
+          "card_changes": "Replaced universal HVAC shutdown with EPA-mode-specific smoke guidance and incident-specific chemical orders.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Emergency management and structural safety review pending."
+        },
+        {
+          "page_id": "Z02-P29",
+          "physical_relationship": "A shelter plan shows wet boots and a rain shell in a gear area apart from dry clothes and a sleeping bag. A clear passage leads to the door. This arrangement reduces transfer of moisture onto the bedding. It is not an insulation or warmth rating. Conceptual, not to scale.",
+          "source_basis": "E05/E10/E20: https://www.nps.gov/subjects/camping/what-to-bring.htm \u2014 Dress for the weather and sleeping equipment. https://www.nps.gov/articles/winterweather.htm \u2014 clothing and staying dry. Wet and dry storage locations are illustrative and deliberately leave a clear passage.",
+          "construction": "scripts/w2c_plates_b39.py",
+          "geometry_validation": "Constructed plans and side sections, with actual openings, surface flow and light-ray direction. No dimensional or load rating, guaranteed protection or terrain clearance is inferred.",
+          "inspection": "Inspected each 390 and 1280 px reader and actual Letter color and A4 grayscale proof. After repair, perimeter paths stop at both door jambs with no diagonal closure through the beds or interior room. Verified dry and wet separation, exit storage, light rays and ground shadow, runoff between footprint and floor, hazard-specific refuges and the example route entirely on dry land.",
+          "card_changes": "Used a plan view to show actual moisture-transfer separation and removed an overly rigid timing rule.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-weather shelter and wilderness medicine review pending."
+        },
+        {
+          "page_id": "Z02-P30",
+          "physical_relationship": "Parallel sunlight arrows meet an elevated opaque tarp. A darker patch on the ground is shifted away from the sun. Horizontal arrows show possible air movement through the open sides. A tarp supplies shade but cannot guarantee cooling or storm protection. Conceptual, not to scale.",
+          "source_basis": "E45/E08/E26: NWS During a Heat Wave \u2014 Outdoor activities: limit strenuous activity and seek shade. Constructed side view uses parallel rays and a ground shadow displaced away from the source; airflow arrows indicate possibility, not guaranteed cooling.",
+          "construction": "scripts/w2c_plates_b39.py",
+          "geometry_validation": "Constructed plans and side sections, with actual openings, surface flow and light-ray direction. No dimensional or load rating, guaranteed protection or terrain clearance is inferred.",
+          "inspection": "Inspected each 390 and 1280 px reader and actual Letter color and A4 grayscale proof. After repair, perimeter paths stop at both door jambs with no diagonal closure through the beds or interior room. Verified dry and wet separation, exit storage, light rays and ground shadow, runoff between footprint and floor, hazard-specific refuges and the example route entirely on dry land.",
+          "card_changes": "Separated illustrated shade geometry from heat-protection claims.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Heat safety and shelter design review pending."
+        },
+        {
+          "page_id": "Z02-P48",
+          "physical_relationship": "A side cutaway shows a tent floor above a footprint that projects beyond the fly drip line. Rain falling onto the exposed lip can run between the sheet and the tent floor. The water path is one possible cause of a wet floor, not a leak diagnosis. Conceptual, not to scale.",
+          "source_basis": "E04/E20/T16: https://www.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm \u2014 Step-by-step tent setup: fold excess groundcloth under the tent so it does not collect water. https://www.weather.gov/safety/flood-during \u2014 Move to higher ground. Runoff along an exposed lip is one possible mechanism, not a diagnosis.",
+          "construction": "scripts/w2c_plates_b39.py",
+          "geometry_validation": "Constructed plans and side sections, with actual openings, surface flow and light-ray direction. No dimensional or load rating, guaranteed protection or terrain clearance is inferred.",
+          "inspection": "Inspected each 390 and 1280 px reader and actual Letter color and A4 grayscale proof. After repair, perimeter paths stop at both door jambs with no diagonal closure through the beds or interior room. Verified dry and wet separation, exit storage, light rays and ground shadow, runoff between footprint and floor, hazard-specific refuges and the example route entirely on dry land.",
+          "card_changes": "Removed the inference that a wet corner establishes hydrostatic material failure.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Shelter equipment and flood safety review pending."
+        },
+        {
+          "page_id": "Z02-P53",
+          "physical_relationship": "A plan view shows two beds, an unobstructed central passage, a break in the tent perimeter for the door, and footwear and a light on one side. A directional arrow passes through the actual opening. Gear stays outside the exit path. Conceptual, not to scale.",
+          "source_basis": "E20/E02/T12: https://www.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm \u2014 Manufacturer-specific tent setup. https://www.nps.gov/articles/10essentials.htm \u2014 Illumination. Clear lane and equipment placement are illustrative, no minimum width, capacity or product certification.",
+          "construction": "scripts/w2c_plates_b39.py",
+          "geometry_validation": "Constructed plans and side sections, with actual openings, surface flow and light-ray direction. No dimensional or load rating, guaranteed protection or terrain clearance is inferred.",
+          "inspection": "Inspected each 390 and 1280 px reader and actual Letter color and A4 grayscale proof. After repair, perimeter paths stop at both door jambs with no diagonal closure through the beds or interior room. Verified dry and wet separation, exit storage, light rays and ground shadow, runoff between footprint and floor, hazard-specific refuges and the example route entirely on dry land.",
+          "card_changes": "Removed suggestion to use roof vents as exits and retained accessible egress.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Shelter safety and emergency management review pending."
+        },
+        {
+          "page_id": "Z02-P54",
+          "physical_relationship": "Two side sections illustrate different emergency changes of position. For flooding, high ground is separated from a rising stream. For a tornado, a person is already inside the lowest interior room of a sturdy building. No route through floodwater or generic refuge is shown. Conceptual, not to scale.",
+          "source_basis": "E17/T16/E07: https://www.weather.gov/safety/tornado-during \u2014 At your house, vehicle and outside; https://www.weather.gov/safety/flood-during \u2014 move to higher ground and stay out of floodwater. https://www.weather.gov/safety/lightning-tips \u2014 safe lightning shelter. Panels show separate hazards; no common evacuation path is implied.",
+          "construction": "scripts/w2c_plates_b39.py",
+          "geometry_validation": "Constructed plans and side sections, with actual openings, surface flow and light-ray direction. No dimensional or load rating, guaranteed protection or terrain clearance is inferred.",
+          "inspection": "Inspected each 390 and 1280 px reader and actual Letter color and A4 grayscale proof. After repair, perimeter paths stop at both door jambs with no diagonal closure through the beds or interior room. Verified dry and wet separation, exit storage, light rays and ground shadow, runoff between footprint and floor, hazard-specific refuges and the example route entirely on dry land.",
+          "card_changes": "Drew separate destination geometries and retained hazard-specific official orders.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Emergency management and weather safety review pending."
+        },
+        {
+          "page_id": "Z02-P55",
+          "physical_relationship": "A schematic map shows a campsite and a refuge on the same side of a river. A continuous checked route between them stays on land. A separate flooded crossing is crossed out. The site and route are invented; this figure cannot establish that a real evacuation route is clear. Conceptual, not to scale.",
+          "source_basis": "T13/T07/E11/T06: https://www.weather.gov/safety/flood-during \u2014 Avoid floodwaters and heed evacuation orders. https://www.nps.gov/articles/gtgemergencyplan.htm \u2014 Stay together, Seek help and report location. The dry route and marked flooded crossing are constructed, not field-tested.",
+          "construction": "scripts/w2c_plates_b39.py",
+          "geometry_validation": "Constructed plans and side sections, with actual openings, surface flow and light-ray direction. No dimensional or load rating, guaranteed protection or terrain clearance is inferred.",
+          "inspection": "Inspected each 390 and 1280 px reader and actual Letter color and A4 grayscale proof. After repair, perimeter paths stop at both door jambs with no diagonal closure through the beds or interior room. Verified dry and wet separation, exit storage, light rays and ground shadow, runoff between footprint and floor, hazard-specific refuges and the example route entirely on dry land.",
+          "card_changes": "Removed a generalized high-ground instruction for every hazard and kept no-communications fallback.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Emergency management and search and rescue review pending."
+        }
+      ]
     }
   ]
 }

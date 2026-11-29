@@ -341,24 +341,7 @@
     "abort": "EMERGENCY: Confusion, heat illness or no safe water -> Call 911 / SAR"
   },
   "Z02-P13": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Tarp / Bivy",
-        "note": "Light cover; demands dry pad & high skill",
-        "limit": "Limited storm protection"
-      },
-      {
-        "name": "3-Season Tent",
-        "note": "Rain, wind & bug protection in rated season",
-        "limit": "Not for heavy snow/gales"
-      },
-      {
-        "name": "Building / Hard Car",
-        "note": "Sturdy refuge for lightning & severe storms",
-        "limit": "Verify safe access route"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z02-P14": {
     "type": "environment",
@@ -414,33 +397,10 @@
     "callout": "Keep all food, trash and stoves out of tents and vestibules"
   },
   "Z02-P20": {
-    "type": "decision_tree",
-    "gates": [
-      "Sturdy building reachable?",
-      "Safe car or rated tent?",
-      "Use highest-grade refuge"
-    ],
-    "abort": "LAST RESORT: Improvised windbreak + dry insulation & signal"
+    "type": "w2c_artwork"
   },
   "Z02-P21": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Tornado / Wind",
-        "note": "Basement or lowest interior room away from glass",
-        "limit": "Never shelter in tents/cars"
-      },
-      {
-        "name": "Smoke / Hazmat",
-        "note": "Interior room; close windows & shut HVAC off",
-        "limit": "Follow official all-clear"
-      },
-      {
-        "name": "Winter Outage",
-        "note": "Conserve heat in interior room with dry layers",
-        "limit": "Zero indoor fuel burning"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z02-P22": {
     "type": "environment",
@@ -494,34 +454,10 @@
     "callout": "Thin foil alone conducts ground cold and tears near flames"
   },
   "Z02-P29": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Cotton (Avoid)",
-        "note": "Holds water; chills skin rapidly when wet",
-        "limit": "Omit from cold/wet kits"
-      },
-      {
-        "name": "Wool / Synthetic",
-        "note": "Retains loft & wicks moisture far better",
-        "limit": "Still protect from wind"
-      },
-      {
-        "name": "Wet Outer Shell",
-        "note": "Shake snow & isolate outside dry bedding",
-        "limit": "Never pack on dry bag"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z02-P30": {
-    "type": "mechanism",
-    "nodes": [
-      "Elevated High-Pitch Shade Tarp",
-      "Open Cross-Breeze Airflow",
-      "Lower Solar Heat Strain"
-    ],
-    "callout": "Zipped sunny tents overheat; monitor for heat stroke",
-    "accent": "#c8863c"
+    "type": "w2c_artwork"
   },
   "Z02-P31": {
     "type": "comparison",
@@ -682,10 +618,7 @@
     "correction": "Relieve tension, splint safely & downgrade storm margin"
   },
   "Z02-P48": {
-    "type": "failure_mode",
-    "cause": "Active runoff, low pad or protruding tarp floods floor",
-    "cue": "Cold corner puddles, wet seepage under sleeping pad",
-    "correction": "Bag dry insulation immediately & move to higher ground"
+    "type": "w2c_artwork"
   },
   "Z02-P49": {
     "type": "v02_artwork"
@@ -709,32 +642,13 @@
     "abort": "CO ALARM OR SYMPTOMS: Exit to fresh air immediately & call 911"
   },
   "Z02-P53": {
-    "type": "exploded",
-    "components": [
-      "Clear Exit Lane",
-      "Staged Headlamp",
-      "Footwear & Shell",
-      "Briefed 2nd Exit"
-    ],
-    "callout": "Stage night-egress gear by touch before turning lights off"
+    "type": "w2c_artwork"
   },
   "Z02-P54": {
-    "type": "decision_tree",
-    "gates": [
-      "Tornado/flood/wildfire clear?",
-      "Zero thunder or limb fall?",
-      "Monitor weather alerts"
-    ],
-    "abort": "WARNING / HAZARD: Abandon tent for sturdy building or open exit"
+    "type": "w2c_artwork"
   },
   "Z02-P55": {
-    "type": "decision_tree",
-    "gates": [
-      "Grab-bag & head count set?",
-      "Exit route free of flood/fire?",
-      "Relocate together & report"
-    ],
-    "abort": "ROUTE BLOCKED: Take safest high/clear refuge & call 911 immediately"
+    "type": "w2c_artwork"
   },
   "Z03-P13": {
     "type": "v02_artwork"
