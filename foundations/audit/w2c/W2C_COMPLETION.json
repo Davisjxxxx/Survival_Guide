@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "d9642af26e8bc210c7a0fac701869ee82f01183e290236cf79a483b02d749887",
+  "register_sha256": "471ec2473c49ca817e08089b012feff7295fa43183f60fb44eb16a76ca60c84b",
   "counts": {
-    "completed_editorial_candidate": 111,
-    "queued": 270
+    "completed_editorial_candidate": 114,
+    "queued": 267
   },
   "tasks": {
     "Z11-R05": {
@@ -436,17 +436,17 @@
       "revised_sha256": "e95a69a18d79067e2df2bdb53137c26657fce1e26a12a1b7dc890ec94856ed33"
     },
     "Z15-P07": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Disaster condition and response",
+      "group": "Evacuation staging and transport",
       "mechanism": "Buddy plans + spare Rx/mobility/hearing / Carriers, tags & food staged for ALL pets / Leave EARLY when access needs add time",
       "source_dependencies": "T10 §People with Disabilities > Make a Plan and Build a Kit | D17 §Pet, Service-Animal, and Vulnerable-Member Accountability | P15 §Emergency Food Inventory > Non-Perishable Rotation, Dietary Needs, and Tools",
-      "source_basis": "T10 §People with Disabilities > Make a Plan and Build a Kit | D17 §Pet, Service-Animal, and Vulnerable-Member Accountability | P15 §Emergency Food Inventory > Non-Perishable Rotation, Dietary Needs, and Tools",
-      "batch": "",
+      "source_basis": "T10 FEMA Preparing for Disaster, personal support network and accessible exits, https://www.fema.gov/pdf/library/pfd_all.pdf ; D17 FEMA Prepare Your Pets for Disasters, Make a Plan and Build a Kit for your Pet, https://www.fema.gov/sites/default/files/documents/fema_hm-prepare-your-pets-for-disasters_english.pdf",
+      "batch": "W2C-B22",
       "reviewer": "Accessible emergency management and animal welfare",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Accessible emergency management and animal welfare review pending.",
       "predecessor_sha256": "255c8162b6fe05a9c62f7a8f1d7aa61001e6f9e56d5c90d76d830fea7c848507",
-      "revised_sha256": ""
+      "revised_sha256": "5d5745f68fc087dc1f625514e0c60ccb06407a2239e643ff45a1cd1ed47b8019"
     },
     "Z15-P08": {
       "state": "completed_editorial_candidate",
@@ -566,17 +566,17 @@
       "revised_sha256": ""
     },
     "Z15-P30": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Disaster condition and response",
+      "group": "Evacuation staging and transport",
       "mechanism": "READY: kits & 2 routes / SET: nose-out car loaded / GO: leave NOW on official open route",
       "source_dependencies": "D08 §Stay safe during wildfire; evacuate when directed | D14 §Before, during and after evacuation | C18 §Red Flag Warning and Fire Weather Watch Definitions",
-      "source_basis": "D08 §Stay safe during wildfire; evacuate when directed | D14 §Before, during and after evacuation | C18 §Red Flag Warning and Fire Weather Watch Definitions",
-      "batch": "",
+      "source_basis": "D08 CAL FIRE Get Ready to Go, Before evacuation and When immediate evacuation is necessary, https://www.fire.ca.gov/prepare/get-ready-to-go ; LA County Fire Ready! Set! Go! Wildfire Action Plan, How to Get There, p.13. D14 official route selection.",
+      "batch": "W2C-B22",
       "reviewer": "Wildland fire management and emergency services",
-      "dependencies": "Generic escalation_ladder box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Wildland fire management and emergency services review pending.",
       "predecessor_sha256": "d6f0a6bf561aa9bc39deb0d574598542ed1a65c35cc9031e2691c6d3b9255bca",
-      "revised_sha256": ""
+      "revised_sha256": "48faa515ec6f34b531b4a3d7b6a62c0afe974f667b7f2db245a97f5b7eb1e24b"
     },
     "Z15-P32": {
       "state": "completed_editorial_candidate",
@@ -670,17 +670,17 @@
       "revised_sha256": ""
     },
     "Z15-P55": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Disaster condition and response",
+      "group": "Evacuation staging and transport",
       "mechanism": "Stage carriers, leashes, IDs & vaccine papers / Map pet-friendly hotels & county pet shelters / Move livestock EARLY; never re-enter fire lines",
       "source_dependencies": "D17 §Pet, Service-Animal, and Vulnerable-Member Accountability | D14 §Before, during and after evacuation | D08 §Stay safe during wildfire; evacuate when directed",
-      "source_basis": "D17 §Pet, Service-Animal, and Vulnerable-Member Accountability | D14 §Before, during and after evacuation | D08 §Stay safe during wildfire; evacuate when directed",
-      "batch": "",
+      "source_basis": "D17 FEMA Prepare Your Pets for Disasters, Make a Plan and Build a Kit for your Pet, https://www.fema.gov/sites/default/files/documents/fema_hm-prepare-your-pets-for-disasters_english.pdf ; FEMA Are you Petpared for Disasters?, Large animals and Evacuation, https://www.fema.gov/print/pdf/node/615613",
+      "batch": "W2C-B22",
       "reviewer": "Animal emergency management and Extension",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Animal emergency management and Extension review pending.",
       "predecessor_sha256": "0ce71ad7cb1cb93c0a9d4735f36e5cb94f9cb191e21fb49825e21c743dc1add9",
-      "revised_sha256": ""
+      "revised_sha256": "0a9f239a31b1b34457d55f1a09e3bcb6bb714e1a77165ff97892540dfad2c212"
     },
     "Z15-P59": {
       "state": "queued",

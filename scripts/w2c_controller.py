@@ -87,14 +87,18 @@ def run(args):
             raise SystemExit('reserve requires --group and record requires --state')
         states = {r['page_id']:r['w2c_status'] for r in register}
         for pid in args.pages:
-            if states.get(pid) != 'QUEUED' or (args.action == 'reserve' and tasks[pid]['state'] != 'queued'):
+            if pid not in tasks or tasks[pid]['state'] == 'completed_editorial_candidate':
+                raise SystemExit(f'{pid} unavailable')
+            if args.action == 'reserve' and (states[pid] != 'QUEUED' or tasks[pid]['state'] != 'queued'):
                 raise SystemExit(f'{pid} unavailable')
             events.append(dict(page=pid, state='in_progress' if args.action=='reserve' else args.state,
                                group=args.group or tasks[pid]['group'], basis=args.basis))
         save(JOURNAL, events)
         return
     if args.action == 'checkpoint':
-        subprocess.run([sys.executable, str(ROOT / 'scripts/check_w2c.py')], check=True)
+        for script in ('check_w2c.py', 'test_foundation_controls.py', 'test_grid_down_adversarial.py',
+                       'check_foundations.py', 'check_a04.py', 'check_rt01.py'):
+            subprocess.run([sys.executable, str(ROOT / 'scripts' / script)], check=True)
         for r in register:
             pid = r['page_id']
             if r['w2c_status'] != 'QUEUED' and pid in latest:
