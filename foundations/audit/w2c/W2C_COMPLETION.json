@@ -1,10 +1,10 @@
 {
   "publication": "HOLD",
-  "register_sha256": "6c1ebfc4f9dbabfa1aeadb2d0267660d3095f087e2bee78bcad850ce62a94114",
+  "register_sha256": "6b46299c518e757948025b22fc73e94c002a60163e7c27cec282f07d53193a7e",
   "counts": {
-    "completed_editorial_candidate": 139,
-    "queued": 229,
-    "specialist_blocked": 13
+    "completed_editorial_candidate": 143,
+    "queued": 218,
+    "specialist_blocked": 20
   },
   "tasks": {
     "Z11-R05": {
@@ -236,12 +236,12 @@
     },
     "Z10-P15": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "Secure all loose gear early / Shield patient & hold well clear / Wait for explicit flight-crew direction",
       "source_dependencies": "N13 §Visitor protection > Search and rescue | T01 §First Aid Steps > Check the scene; check the person",
-      "source_basis": "N13 §Visitor protection > Search and rescue | T01 §First Aid Steps > Check the scene; check the person",
+      "source_basis": "SAR aviation and wilderness EMS must qualify the rotor and aircraft approach exclusion geometry for this landing-zone diagram; the crew controls all movement.",
       "batch": "",
       "reviewer": "SAR aviation and wilderness EMS",
       "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
@@ -348,12 +348,12 @@
     },
     "Z10-P69": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "Kids/elders lose heat & fluids faster / Lower turn-back & shelter thresholds / Early clinical review; blood thinners flag",
       "source_dependencies": "E06 §Recognizing and treating hypothermia | E08 §Protect yourself from heat | M17 §Dehydration Recognition, Oral Rehydration, and Red Flags",
-      "source_basis": "E06 §Recognizing and treating hypothermia | E08 §Protect yourself from heat | M17 §Dehydration Recognition, Oral Rehydration, and Red Flags",
+      "source_basis": "Pediatric, geriatric and wilderness medicine review required to qualify age-specific deterioration and escalation cues.",
       "batch": "",
       "reviewer": "Pediatrics, geriatrics, and wilderness medicine",
       "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
@@ -362,12 +362,12 @@
     },
     "Z10-P70": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "Screen physical red flags FIRST / Shelter, slow breath & clear short cues / Buddy-pair always; block impulsive flight",
       "source_dependencies": "M05 §Recognizing Circulatory Shock and Positioning | M11 §Danger signs in adults; Danger signs in children | T03 §Warning signs; What to do",
-      "source_basis": "M05 §Recognizing Circulatory Shock and Positioning | M11 §Danger signs in adults; Danger signs in children | T03 §Warning signs; What to do",
+      "source_basis": "Behavioral emergency and wilderness medicine reviewers must validate the medical exclusion and escalation branches before illustrating a distressed patient.",
       "batch": "",
       "reviewer": "Behavioral emergency response and wilderness medicine",
       "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -404,17 +404,17 @@
     },
     "Z10-P75": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Clinical hold or anatomy",
+      "group": "Household equipment inspection and coordinated access",
       "mechanism": "Match gear strictly to real training / Waterproof barriers, gauze, tweezers, log / Inspect & restock before every trip",
       "source_dependencies": "M20 §Lay First-Aid Scope, Kit Readiness, and Documentation | E02 §Navigation; insulation; emergency shelter; emergency food and water | T12 §Build a Kit > Basic Disaster Supplies Kit and Maintenance",
-      "source_basis": "M20 §Lay First-Aid Scope, Kit Readiness, and Documentation | E02 §Navigation; insulation; emergency shelter; emergency food and water | T12 §Build a Kit > Basic Disaster Supplies Kit and Maintenance",
-      "batch": "",
+      "source_basis": "M20/T12: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/anatomy-of-a-first-aid-kit.html — Whether you buy a first aid kit or put one together; family kit contents. Regular checks and replacement of used or expired stock.",
+      "batch": "W2C-B28",
       "reviewer": "Wilderness EMS and field education",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Wilderness EMS and field education review pending.",
       "predecessor_sha256": "6957565558668f35af265035a46a645c84f2471622b01fd87e1f48a8926107f9",
-      "revised_sha256": ""
+      "revised_sha256": "0da3171686ecff6d3deb06906b8b00dac925b0aa67d1f25d2a533e7b56b5064f"
     },
     "Z10-P78": {
       "source_findings": [],
@@ -677,12 +677,12 @@
     },
     "Z15-P41": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Disaster condition and response",
       "mechanism": "Heat + confusion/slur/collapse = 911 NOW / Cool aggressively NOW (cold water + fan) / Zero forced oral fluids; hospital mandatory",
       "source_dependencies": "T09 §Heat stroke > Symptoms and First aid | T05 §Heat stroke > First aid | D09 §Extreme Heat Waves, Heat Domes, and Power-Outage Cooling Plans",
-      "source_basis": "T09 §Heat stroke > Symptoms and First aid | T05 §Heat stroke > First aid | D09 §Extreme Heat Waves, Heat Domes, and Power-Outage Cooling Plans",
+      "source_basis": "Emergency medicine and heat illness reviewers must check altered consciousness, cooling and airway relationships before clinical diagram production.",
       "batch": "",
       "reviewer": "Emergency medicine and heat-illness specialist",
       "dependencies": "Generic escalation_ladder box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -754,17 +754,17 @@
     },
     "Z15-P53": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Disaster condition and response",
+      "group": "Household equipment inspection and coordinated access",
       "mechanism": "Register at desk & notify out-of-area relay / Bring own Rx, chargers, formula & comfort gear / ADA service animals IN; pets -> pet shelter",
       "source_dependencies": "D14 §Before, during and after evacuation | T10 §People with Disabilities > Make a Plan and Build a Kit | D17 §Pet, Service-Animal, and Vulnerable-Member Accountability",
-      "source_basis": "D14 §Before, during and after evacuation | T10 §People with Disabilities > Make a Plan and Build a Kit | D17 §Pet, Service-Animal, and Vulnerable-Member Accountability",
-      "batch": "",
+      "source_basis": "D14/D17: https://www.redcross.org/get-help/disaster-relief-and-recovery-services/find-an-open-shelter.html — What should I pack; Can I bring my pets. Red Cross shelter scope; household pet arrangements vary by site.",
+      "batch": "W2C-B28",
       "reviewer": "Shelter operations, ADA accessibility, and emergency management",
-      "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
+      "dependencies": "Shelter operations, ADA accessibility, and emergency management review pending.",
       "predecessor_sha256": "d89680ccddf934de729c051c35a714e30d52b9fc35dcc4bcb0a0598018d730c7",
-      "revised_sha256": ""
+      "revised_sha256": "2a05b528ae5884be6ac8167c232aa3c05d430e29208448318e6b122aa3cd0d36"
     },
     "Z15-P55": {
       "source_findings": [],
@@ -798,17 +798,17 @@
     },
     "Z15-P61": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Disaster condition and response",
+      "group": "Household equipment inspection and coordinated access",
       "mechanism": "Pair home reserves + trusted neighbor aid / Use county water/charging POD hubs early / Help safely; NEVER self-deploy to rescue scenes",
       "source_dependencies": "D18 §Extended 30-Day Resilience, Supply Pacing, and Mutual Aid | U14 §Household Emergency Planning, Utility Maps, and Outage Checklists | D14 §Before, during and after evacuation",
-      "source_basis": "D18 §Extended 30-Day Resilience, Supply Pacing, and Mutual Aid | U14 §Household Emergency Planning, Utility Maps, and Outage Checklists | D14 §Before, during and after evacuation",
-      "batch": "",
+      "source_basis": "D18: https://www.fema.gov/sites/default/files/documents/fema_milton-post-landfall-toolkit.pdf — How to Help, coordinated distribution and volunteering with established organizations; local officials announce individual relief openings.",
+      "batch": "W2C-B28",
       "reviewer": "Community emergency management specialist",
-      "dependencies": "Generic escalation_ladder box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Community emergency management specialist review pending.",
       "predecessor_sha256": "989aaebdc906daf0f0c7cdb7dd6e481e53fe66076986a9f92dd44b23b086181e",
-      "revised_sha256": ""
+      "revised_sha256": "0f3ac674529082a0ad52d837d810d4fdde2f9a3f3f2794dfd542a84ae7c683e1"
     },
     "Z15-P62": {
       "source_findings": [
@@ -831,17 +831,17 @@
       "source_findings": [
         "A04-U12"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Disaster condition and response",
+      "group": "Household equipment inspection and coordinated access",
       "mechanism": "Spring & Fall 30-min check (clocks/seasons) / Test alarms, NOAA, water, FIFO & Rx lists / Walk 1 simple drill: tornado spot / rally / shutoffs",
       "source_dependencies": "T12 §Build a Kit > Basic Disaster Supplies Kit and Maintenance | U12 §Home Alarms > Smoke, Carbon Monoxide, and Battery Backup Readiness | D02 §State overview; temperature and precipitation extremes",
-      "source_basis": "T12 §Build a Kit > Basic Disaster Supplies Kit and Maintenance | U12 §Home Alarms > Smoke, Carbon Monoxide, and Battery Backup Readiness | D02 §State overview; temperature and precipitation extremes",
-      "batch": "",
+      "source_basis": "T11/T12: https://www.ready.gov/sites/default/files/2020-03/family-emergency-communication-planning-document.pdf — Practice and review/update annually or when information changes. Red Cross Make a Plan, Practice Your Plan, emergency kit and route rehearsal.",
+      "batch": "W2C-B28",
       "reviewer": "Emergency management and family preparedness",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Emergency management and family preparedness review pending.",
       "predecessor_sha256": "21b0c18d4aca501d5a4721960555b060597aa8d039f8c326166d03ae95c42f8c",
-      "revised_sha256": ""
+      "revised_sha256": "d24b62caaaaadbbc300eda2acf107635dd869536fabcca0f2763cb0e45deecab"
     },
     "Z12-P02": {
       "source_findings": [
@@ -1257,12 +1257,12 @@
       "source_findings": [
         "W2C-E089"
       ],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Environmental risk",
       "mechanism": "Ascend sleeping height slowly / Headache + nausea/fatigue = AMS / NEVER ascend with symptoms",
       "source_dependencies": "X09 §Travel to High Altitudes > Acclimatization, AMS, HAPE and HACE | X10 §Annual Climate Conditions; seasonal descriptions | E11 §Plan your hike; Stay together",
-      "source_basis": "X09 §Travel to High Altitudes > Acclimatization, AMS, HAPE and HACE | X10 §Annual Climate Conditions; seasonal descriptions | E11 §Plan your hike; Stay together",
+      "source_basis": "Mountain medicine reviewer must qualify symptom-based altitude decisions and descent or rescue triggers before illustrating the ascent profile.",
       "batch": "",
       "reviewer": "Mountain medicine and high-altitude safety",
       "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
@@ -2114,12 +2114,12 @@
     },
     "Z14-P72": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Food and garden systems",
       "mechanism": "Healthy: crisp, tangy, clear/fizzy submerged / Spoiled: fuzzy mold, slime, pink/dark, foul / Mold penetrates brine -> discard entire batch",
       "source_dependencies": "P13 §Fermenting and Pickling > Salt Ratios, Vinegar Acidity, and Submerged Brine | P10 §Identifying and Handling Spoiled Canned Food | P16 §Clean, Separate, Cook, Chill > Produce Washing and Cross-Contamination",
-      "source_basis": "P13 §Fermenting and Pickling > Salt Ratios, Vinegar Acidity, and Submerged Brine | P10 §Identifying and Handling Spoiled Canned Food | P16 §Clean, Separate, Cook, Chill > Produce Washing and Cross-Contamination",
+      "source_basis": "Food microbiology reviewer must bound visual spoilage cues and whole-batch discard conditions; an appearance or absence of mold cannot establish safety for consumption.",
       "batch": "",
       "reviewer": "Food microbiology specialist",
       "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
@@ -3998,12 +3998,12 @@
     },
     "Z11-P66": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Map, weather and communications",
       "mechanism": "Check scene safety FIRST / Call 911 & stay on solid ground / Reach/throw only; zero blind entry",
       "source_dependencies": "T01 §First Aid Steps > Check the scene; check the person | X18 §Self-rescue after falling in | E12 §Ice Safety > basic precautions",
-      "source_basis": "T01 §First Aid Steps > Check the scene; check the person | X18 §Self-rescue after falling in | E12 §Ice Safety > basic precautions",
+      "source_basis": "Swiftwater and ice rescue instructors must qualify scene boundaries, shore reach/throw geometry and rescuer exposure before drawing.",
       "batch": "",
       "reviewer": "Technical rescue, swiftwater/ice rescue and EMS",
       "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -5726,7 +5726,7 @@
     }
   },
   "remaining_by_priority": {
-    "P1": 51,
+    "P1": 47,
     "P2": 191
   },
   "specialist_holds": [

@@ -132,9 +132,10 @@ def package_members(include_consolidated_pdfs=False):
         pdf = FOUND / 'proofs' / pdf_name
         if pdf.exists():
             files.append(pdf)
-    receipt = FOUND / 'proofs/tagged-print-qa.json'
-    if receipt.is_file():
-        files.append(receipt)
+    for name in ('tagged-print-qa.json', 'PROOF-CURRENCY.json'):
+        receipt = FOUND / 'proofs' / name
+        if receipt.is_file():
+            files.append(receipt)
     entries = {path.relative_to(FOUND).as_posix(): path.read_bytes() for path in sorted(set(files))}
     if PILOT_DIR.is_dir() and not include_consolidated_pdfs:
         pilot_notice = ('<!doctype html><html lang="en"><meta charset="utf-8"><title>V01 companion archive</title>'
@@ -265,6 +266,23 @@ def verify_zip_entries(zip_path, entries, enforce_size_limit=True):
         )
 
 
+def companion_volumes(zip_name, directory):
+    volumes = {}
+    for path in sorted(directory.rglob('*')):
+        if not path.is_file():
+            continue
+        relative = path.relative_to(directory)
+        volume = zip_name
+        if zip_name == 'w2c-context.zip':
+            # The historical proof volume is near the repository size ceiling.
+            batch = re.fullmatch(r'W2C-B(\d+)', relative.parts[0])
+            if batch and int(batch[1]) >= 28:
+                first = 28 + (int(batch[1]) - 28) // 8 * 8
+                volume = f'w2c-context-b{first}-b{first + 7}.zip'
+        volumes.setdefault(volume, {})[relative.as_posix()] = path.read_bytes()
+    return volumes
+
+
 def write_or_verify_zone_packages(write=False):
     cards = json.loads((FOUND / 'reader/page-manifest.json').read_text(encoding='utf-8'))
     zones = sorted({c['zone'] for c in cards if c['id'][4] == 'P'})
@@ -308,17 +326,15 @@ def write_or_verify_zone_packages(write=False):
         }
     for zip_name, comp_dir, comp_scope in VISUAL_COMPANION_DIRS:
         if comp_dir.is_dir():
-            cpath = PACKAGES_DIR / zip_name
-            centries = {p.relative_to(comp_dir).as_posix(): p.read_bytes()
-                        for p in sorted(comp_dir.rglob('*')) if p.is_file()}
-            if centries:
+            for volume, centries in companion_volumes(zip_name, comp_dir).items():
+                cpath = PACKAGES_DIR / volume
                 centries['PACKAGE-SHA256.txt'] = ''.join(
                     f'{hash_bytes(data)}  {name}\n' for name, data in centries.items()
                 ).encode('utf-8')
                 if write:
                     write_deterministic_zip(cpath, centries)
                 verify_zip_entries(cpath, centries)
-                manifest[f'packages/{zip_name}'] = {
+                manifest[f'packages/{volume}'] = {
                     'scope': comp_scope,
                     'members': len(centries) - 1,
                     'bytes': cpath.stat().st_size,
