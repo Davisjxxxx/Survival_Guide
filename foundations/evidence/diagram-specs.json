@@ -4357,16 +4357,7 @@
     "reason": "Closed-wall freezes or cracked/dripping pipes require shutting main valve & plumber"
   },
   "Z13-P31": {
-    "type": "cutaway",
-    "variant": "enclosure",
-    "layers": [
-      "Warm attic leak forms eave ice dam",
-      "Safe ground-level roof snow rake zone",
-      "Overhead electrical service drop exclusion"
-    ],
-    "callout": "Rake from GROUND",
-    "accent": "#d4e5ec",
-    "hazard": "Jammed doors/sag -> exit NOW"
+    "type": "w2c_artwork"
   },
   "Z13-P32": {
     "type": "w2c_artwork"
@@ -5772,27 +5763,7 @@
     "type": "w2c_artwork"
   },
   "Z15-P09": {
-    "type": "seasonal_timeline",
-    "variant": "storm_lead",
-    "phases": [
-      {
-        "window": "Watch -24 h",
-        "focus": "Fuel cars, fill Rx, stock water & pantry"
-      },
-      {
-        "window": "Pre-Storm",
-        "focus": "Charge all power banks; bring shovel in"
-      },
-      {
-        "window": "Safety Check",
-        "focus": "Test CO/smoke alarms & note PVC vents"
-      },
-      {
-        "window": "Warning Hit",
-        "focus": "Cancel ALL non-essential highway travel"
-      }
-    ],
-    "threshold": "Dot No-Travel & Blizzard Warnings close highways faster than plows clear"
+    "type": "w2c_artwork"
   },
   "Z15-P10": {
     "type": "environment",
@@ -5808,13 +5779,7 @@
     "type": "w2c_artwork"
   },
   "Z15-P12": {
-    "type": "decision_tree",
-    "gates": [
-      "DOT 511 open & clear?",
-      "Fuel >1/2 + winter trunk kit?",
-      "Visibility & traction safe?"
-    ],
-    "abort": "ABORT EARLY: Exit at nearest safe town \u2014 NEVER drive past Road Closed gates"
+    "type": "w2c_artwork"
   },
   "Z15-P13": {
     "type": "v02_artwork"
@@ -5843,25 +5808,7 @@
     "cue": "Wet heavy snow shoveling in freezing air spikes heart-attack risk sharply"
   },
   "Z15-P15": {
-    "type": "escalation_ladder",
-    "tiers": [
-      {
-        "role": "1 \u00b7 WARM ROOM",
-        "scope": "Safe indoor temp",
-        "action": "Seal 1 room, zero indoor fuel, track temp"
-      },
-      {
-        "role": "2 \u00b7 DAYLIGHT MOVE",
-        "scope": "Temp falling",
-        "action": "Check 211/radio open overnight shelter; go"
-      },
-      {
-        "role": "3 \u00b7 TRAPPED COLD",
-        "scope": "Roads closed + cold",
-        "action": "Call 911 rescue \u2014 never drive in whiteout"
-      }
-    ],
-    "trigger": "Leave during safe daylight BEFORE roads close or indoor air freezes"
+    "type": "w2c_artwork"
   },
   "Z15-P16": {
     "type": "v02_artwork"

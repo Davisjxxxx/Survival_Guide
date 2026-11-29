@@ -436,6 +436,26 @@ class GridDownAdversarialTests(unittest.TestCase):
                 with self.subTest(b19_banned=pid):
                     self.assertNotRegex(text.lower(), banned)
 
+    def test_b20_winter_readiness_figure_alone_and_prose(self):
+        b20_cases = [
+            ('Z13-P31', [r'non-metallic', r'solid ground', r'evacuate'], [r'non-metal rake', r'evacuate promptly', r'never climb']),
+            ('Z15-P09', [r'12–48 hours', r'find shelter right away', r'stay off roads'], [r'12–48 h', r'12–24 h', r'find shelter right away']),
+            ('Z15-P12', [r'full tank', r'pull over and stop', r'stay in the car', r'10 minutes each hour'], [r'pull over & stop', r'stay in the vehicle', r'10 of 60 min']),
+            ('Z15-P15', [r'community location with power', r'daylight', r'call 911 if phones work', r'never heat with a stove, oven or grill'],
+             [r'leave in daylight', r'call 911 if phones work', r'no stove/oven/grill heat']),
+        ]
+        for pid, prose_req, svg_req in b20_cases:
+            with self.subTest(b20_page=pid):
+                self.assertTrue(has_all(card_prose(self.cards[pid]), prose_req), f'{pid} prose missing required boundary')
+                self.assertTrue(has_all(svg_drawn_labels(pid), svg_req), f'{pid} SVG alone missing required boundary')
+        # W2C-E099 to E109: corrected or unsourced statements stay out of prose, labels and alt text.
+        for pid, banned in (('Z13-P31', r'aluminum|fiberglass'), ('Z15-P09', r'gutter|plows can clear'),
+                            ('Z15-P12', r'half-full|half-tank|>half|follow tail lights blindly|clear blue sky'),
+                            ('Z15-P15', r'coordinated emergency rescue')):
+            for text in (card_prose(self.cards[pid]), svg_drawn_labels(pid), html_alt(pid)):
+                with self.subTest(b20_banned=pid):
+                    self.assertNotRegex(text.lower(), banned)
+
     # --- 8. Negative mutation probes (prove checks reject unsafe text) ---
 
     def test_negative_mutation_probes_reject_unsafe_sequences(self):

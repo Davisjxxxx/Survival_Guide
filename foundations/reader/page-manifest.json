@@ -46904,23 +46904,23 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Watch for dangerous roof-overload warning signs after deep snow or rain-on-snow storms: doors or windows suddenly sticking/jamming, new drywall cracks, creaking/popping ceiling rafters, or visibly sagging roof ridges—evacuate the building immediately if structural distress appears.",
+        "text": "Watch for roof-overload warning signs during and after heavy snow or rain on snow: sagging ceilings or roof lines, popping, cracking or creaking noises, doors or windows that suddenly will not open or close, new wall cracks or severe roof leaks—evacuate the building promptly if any appear.",
         "claims": [
-          "U10",
-          "U17"
+          "U32"
         ]
       },
       {
-        "text": "Clear lower roof eaves from SOLID GROUND ONLY using a long-handled fiberglass/aluminum roof rake while staying completely clear of overhead electrical service drop wires and falling snow avalanches—NEVER climb onto an icy sloped roof or chop ice dams with axes/picks (which punctures shingles and causes fatal falls).",
+        "text": "If you clear snow at all, work from SOLID GROUND with a long-handled non-metallic roof rake on the lower eaves and leave a few inches of snow, keeping the rake clear of overhead service wires and sliding snow—NEVER climb onto an icy sloped roof or chop ice dams with picks or axes.",
         "claims": [
-          "U10",
-          "K08"
+          "U32",
+          "ED"
         ]
       },
       {
-        "text": "Treat chronic ice dams (caused by warm attic air melting snow that refreezes at cold eaves) with long-term attic air-sealing and insulation upgrades via qualified contractors rather than dangerous DIY roof climbing.",
+        "text": "Expect ice dams where snow melts and refreezes at the eaves, concentrating weight there; long-term fixes such as insulation and air sealing are contractor work, never a reason to climb the roof.",
         "claims": [
-          "U10"
+          "U32",
+          "ED"
         ]
       }
     ],
@@ -46933,25 +46933,25 @@
     "failure": {
       "text": "Climbing an extension ladder onto an ice-glazed roof with a metal shovel near an energized overhead electrical service drop.",
       "claims": [
-        "U10",
-        "D04"
+        "U32",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm any roof-rake work stays strictly on solid ground well clear of overhead power wires and falling snow paths.",
+      "text": "Confirm any roof-rake work uses a non-metallic rake from solid ground, well clear of overhead wires and sliding-snow paths.",
       "claims": [
-        "U10"
+        "U32",
+        "ED"
       ]
     },
     "stop": {
-      "text": "Sticking doors, cracking plaster, loud structural popping, or visible roof sag mandates immediate building evacuation and professional structural inspection.",
+      "text": "Doors or windows that stop opening or closing, cracking walls, popping or creaking framing, or a visible roof sag mean evacuate promptly and have a qualified design professional inspect before re-entry.",
       "claims": [
-        "U10",
-        "U17"
+        "U32"
       ]
     },
-    "diagram": "Stick doors/cracks/sag -> evacuate NOW | Rake lower eaves from GROUND ONLY | Stay clear of power drops & icy roofs",
-    "visual": "Cutaway winter roof profile showing attic heat loss forming eave ice dams, safe ground-level raking zone, and overhead power-drop exclusion. Conceptual, not to scale.",
+    "diagram": "Sag, creaks, stuck doors -> evacuate | Non-metal rake from GROUND only | Never climb icy roofs; no picks",
+    "visual": "Roof cross-section showing snow load, an eave ice dam and overload warning signs beside a ground-level non-metallic rake zone and the never-climb boundary. Conceptual, not to scale.",
     "reviewer": "Structural safety and cold-weather residential trades"
   },
   {
@@ -54508,25 +54508,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Complete errands EARLY on Winter Storm Watch days: top off vehicle fuel tanks, fill critical prescription refills, stage stored drinking water and no-cook pantry foods, fully charge all phones/power banks/medical batteries, and bring a snow shovel and ice-melt/sand inside near the door.",
+        "text": "Use Winter Storm Watch lead time (usually 12–48 hours): fill the vehicle tank, refill critical prescriptions, stage water and no-cook food for several days without power, charge phones, power banks and medical batteries, and bring a shovel and sand inside near the door.",
         "claims": [
-          "D10",
+          "D29",
           "U01",
-          "U10"
+          "ED"
         ]
       },
       {
-        "text": "Clear gutters/downspouts before freezing-rain ice storms, check exterior furnace/dryer vent locations, test smoke and CO alarms, and confirm family warming-center backup options before whiteouts begin.",
+        "text": "Test smoke and CO alarms (with battery backups), note where outdoor appliance vents are so drifts can be cleared, and check with local officials which heating locations will open near you.",
         "claims": [
-          "D10",
+          "D29",
           "U12",
-          "U17"
+          "D30"
         ]
       },
       {
-        "text": "Cancel non-essential travel completely once a Blizzard Warning or Ice Storm Warning takes effect—highway closures and multi-vehicle pileups trap drivers far faster than plows can clear drifts.",
+        "text": "Under a Winter Storm, Blizzard or Ice Storm Warning, find shelter right away and stay off roads if at all possible—cancel non-essential travel.",
         "claims": [
-          "D10"
+          "D29"
         ]
       }
     ],
@@ -54539,24 +54539,26 @@
     "failure": {
       "text": "Driving to the grocery store after freezing rain begins coating overhead tree limbs and roadways, sliding into a ditch as power lines snap.",
       "claims": [
-        "D10"
+        "D29"
       ]
     },
     "verify": {
-      "text": "Confirm vehicle fueled, meds/water/batteries topped off, alarms tested, and non-essential trips cancelled pre-onset.",
+      "text": "Confirm vehicle fueled, meds/water/batteries topped off, alarms tested, heating locations known, and non-essential trips cancelled before onset.",
       "claims": [
-        "D10",
+        "D29",
+        "D30",
         "U12"
       ]
     },
     "stop": {
-      "text": "Active Blizzard Warnings, freezing-rain glaze, or state DOT \"No Travel Advised\" orders halt road departure immediately.",
+      "text": "An active Blizzard or Ice Storm Warning, freezing-rain glaze, or a state \"No Travel Advised\" notice halts road departure immediately.",
       "claims": [
-        "D10"
+        "D29",
+        "ED"
       ]
     },
-    "diagram": "Watch day: fuel, Rx, charge, shovel in | Clear vents & test CO/smoke alarms | Warning issued -> cancel ALL non-essential drive",
-    "visual": "Four-step pre-blizzard staging timeline covering 24-hour Watch supply run, alarm/vent check, battery charging, and strict Warning travel halt. Conceptual, not to scale.",
+    "diagram": "Watch (12–48 h): fuel, Rx, charge, supplies | Test smoke/CO alarms; know warming sites | Warning: shelter now; stay off roads",
+    "visual": "Proportional lead-time bar placing the usual Watch (12–48 h) and Warning (12–24 h) windows before storm onset, with staging tasks under the Watch and shelter-in under the Warning. Conceptual, not to scale apart from the hours axis.",
     "reviewer": "Cold-weather emergency management"
   },
   {
@@ -54696,25 +54698,27 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Check live state DOT road reports (such as Minnesota 511) AND NWS forecasts BEFORE leaving—Remember clear blue sky plus 35 mph wind over open farmland still generates zero-visibility ground blizzards and black-ice whiteouts.",
+        "text": "Check NWS forecasts and warnings and your state's road reports (such as Minnesota 511) BEFORE leaving, and tell someone your route—ground blizzards can form with little or no new snow when strong wind lifts snow already on the ground into whiteouts.",
         "claims": [
-          "D10",
-          "D02",
-          "N07"
+          "D29",
+          "D32",
+          "D33",
+          "ED"
         ]
       },
       {
-        "text": "Keep winter gas tanks above HALF-FULL at all times and pack a real winter trunk kit (wool blankets/sleeping bags, dry hats/mittens, metal shovel, traction sand/cat litter, tow strap, jumper pack, headlamp, snacks, water, high-visibility cloth).",
+        "text": "Keep a full tank of gas in winter and carry a car kit (jumper cables, sand, flashlight, warm clothes, blankets, bottled water and snacks), plus a charged phone and car charger.",
         "claims": [
-          "D10",
+          "D29",
+          "D32",
           "T12"
         ]
       },
       {
-        "text": "Exit early into a safe open town, motel, or rest stop the moment visibility drops, wipers freeze solid, or plows pull off the road—NEVER push past closed-road gates or follow tail lights blindly into whiteouts.",
+        "text": "If you have trouble seeing, pull over and stop until visibility improves, with lights off and the parking brake set so no one follows your tail lights; never drive past a closed-road gate.",
         "claims": [
-          "D10",
-          "N07"
+          "D32",
+          "ED"
         ]
       }
     ],
@@ -54727,24 +54731,28 @@
     "failure": {
       "text": "Driving past a \"Road Closed\" winter gate on a rural highway at dusk trying to beat a blizzard home, getting buried in a six-foot snowdrift.",
       "claims": [
-        "D10"
+        "D29",
+        "D33"
       ]
     },
     "verify": {
-      "text": "Confirm 511 road status open, fuel >half-tank, full winter trunk kit loaded, and someone knows your route and ETA before departing.",
+      "text": "Confirm forecast and road reports checked, full tank, car kit loaded, phone charged, and someone knows your route before departing.",
       "claims": [
-        "D10",
+        "D29",
+        "D32",
         "E01"
       ]
     },
     "stop": {
-      "text": "Freezing rain glaze, zero-visibility whiteout, or DOT \"No Travel Advised\" / closed gates mandate halting immediately at the nearest safe town.",
+      "text": "Zero visibility, freezing-rain glaze or a closed road means stop: pull off and wait, or if stuck stay in the car—run the motor about 10 minutes each hour with a window cracked and keep the exhaust pipe clear of snow.",
       "claims": [
-        "D10"
+        "D32",
+        "D29",
+        "ED"
       ]
     },
-    "diagram": "Check 511 roads + keep fuel >half-tank | Pack shovel, warm bags, light & traction | Visibility drops -> exit early at safe town",
-    "visual": "Decision tree screening DOT 511 road status, fuel/kit readiness, and whiteout visibility to trigger early safe-town stops. Conceptual, not to scale.",
+    "diagram": "Check forecast & roads; full tank; tell route | Kit: blankets, sand, light, water, food | Can't see: pull over, lights off; stuck: stay in car",
+    "visual": "Three-stage winter drive plate: plan before leaving, pull over when visibility fails, and stay with a stuck car, with a proportional 10-minutes-per-hour engine bar. Conceptual, not to scale apart from the time bar.",
     "reviewer": "Winter transportation safety and emergency management"
   },
   {
@@ -54876,24 +54884,27 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Monitor county emergency management, local AM/FM radio, or dial **211** (where active) as soon as a prolonged winter outage begins so you know exact community warming-center addresses, hours (daytime vs overnight), accessibility features, and pet policies BEFORE nightfall.",
+        "text": "As soon as a prolonged winter outage begins, check with local officials (battery radio, or 211 where active) about heating locations open near you—addresses, overnight hours, accessibility and pet policies—before nightfall.",
         "claims": [
-          "U17",
-          "D10",
-          "D14"
+          "D30",
+          "D31",
+          "D14",
+          "ED"
         ]
       },
       {
-        "text": "Trigger departure proactively during safe daylight if indoor temperatures trend steadily downward toward unsafe cold (especially with infants, older adults, or medically fragile occupants) rather than waiting for midnight emergencies.",
+        "text": "Go to a community location with power if the cold becomes extreme, leaving early enough—ideally in daylight—to avoid being trapped by severe weather, especially with infants, older adults or medically fragile occupants.",
         "claims": [
-          "U17",
-          "D10"
+          "D30",
+          "D31",
+          "D29"
         ]
       },
       {
-        "text": "Shut off home space heaters/stoves, protect water lines if freezing is imminent, pack medications/chargers/warm bedding/IDs, and check in with your out-of-area relay upon arrival.",
+        "text": "Turn off space heaters and stoves, protect water lines if freezing is likely, take your emergency kit, medications, chargers and IDs, and bring pets (public shelters may admit only service animals).",
         "claims": [
-          "U17",
+          "D31",
+          "D29",
           "U10",
           "D14"
         ]
@@ -54908,27 +54919,29 @@
     "failure": {
       "text": "Waiting until indoor temperature hits 36°F at 2 a.m. in a blizzard only to find the nearest daytime library warming center closed at 6 p.m.",
       "claims": [
-        "U17",
-        "D10"
+        "D30",
+        "D31"
       ]
     },
     "verify": {
       "text": "Confirm shelter hours/overnight status verified, roads passable, home shutoffs secured, and medications/IDs/pets accounted for.",
       "claims": [
-        "U17",
+        "D30",
+        "D31",
         "D14",
         "D17"
       ]
     },
     "stop": {
-      "text": "If impassable blizzard roads make driving unsafe while indoor heat fails and life safety is threatened, call 911 for coordinated emergency rescue rather than driving into whiteouts.",
+      "text": "If roads are impassable and indoor heat fails, do not drive into whiteouts: gather everyone in one small room with layers and blankets, never heat with a stove, oven or grill indoors, and call 911 if phones work.",
       "claims": [
-        "D10",
-        "U17"
+        "D29",
+        "D32",
+        "ED"
       ]
     },
-    "diagram": "Verify open overnight shelter via radio/211 | Leave in safe daylight BEFORE deep cold | Secure water/heaters; grab Rx, IDs & pets",
-    "visual": "Three-tier winter shelter transition ladder separating manageable warm-room hold, daylight warming-center move, and 911 impassable-road rescue. Conceptual, not to scale.",
+    "diagram": "Ask officials which warming sites are open | Leave early, in daylight, before deep cold | Heaters off; take kit, meds, IDs & pets",
+    "visual": "Daylight move from a cooling home to a community warming location, with a night departure crossed out, a departure checklist and a stay-put fallback when roads are impassable. Conceptual, not to scale.",
     "reviewer": "Emergency management and cold-weather operations"
   },
   {
