@@ -1576,6 +1576,47 @@
           "remaining_dependencies": "University Extension food systems and preparedness review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B25",
+      "theme": "Winter travel equipment",
+      "relationship": "Clearance at the foot and contact between footwear and snow; direct and reflected UV at the lens",
+      "plates": [
+        {
+          "page_id": "Z12-P04",
+          "physical_relationship": "A side cutaway shows the socked foot inside the insulated boot, with room ahead of and above the toes. A spare pair of dry socks is sealed separately. Tight layers that squeeze the foot defeat the fit check. Conceptual, not to scale.",
+          "source_basis": "E10/T04: https://www.nps.gov/articles/winterweather.htm \u2014 Wear layers, Gloves/Mittens and Footwear; spare dry clothing in a sealed bag. T04 and E10 card-specific fit and heat boundaries.",
+          "construction": "scripts/w2c_plates_b25.py",
+          "geometry_validation": "Conceptual section. Check toe clearance, flotation comparison and UV ray directions in rendered proofs.",
+          "inspection": "Reviewed final boot clearance, sole contact with snow, equal load arrows and reflected ray with clear label. Inspected mobile/desktop, color/grayscale and both paper sizes after repairs.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wilderness medicine and cold-weather operations review pending."
+        },
+        {
+          "page_id": "Z12-P07",
+          "physical_relationship": "Two side sections compare the same traveler in loose snow over land. A bare boot sinks into a narrow hole. A boot attached to a longer snowshoe deck spreads the weight over more snow and sinks less. Depths are illustrative. Conceptual, not to scale.",
+          "source_basis": "E10: https://www.nps.gov/dena/planyourvisit/mountaingear.htm \u2014 Snowshoes or Skis: flotation and weight distribution only. Diagram limited to deep snow over land.",
+          "construction": "scripts/w2c_plates_b25.py",
+          "geometry_validation": "Conceptual section. Check toe clearance, flotation comparison and UV ray directions in rendered proofs.",
+          "inspection": "Reviewed final boot clearance, sole contact with snow, equal load arrows and reflected ray with clear label. Inspected mobile/desktop, color/grayscale and both paper sizes after repairs.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Winter travel safety and outdoor leadership review pending."
+        },
+        {
+          "page_id": "Z12-P08",
+          "physical_relationship": "One ray travels directly from sunlight toward the eye. Another reaches the snow first and is reflected upward toward the eye from below. UV-blocking glasses or snow goggles shield the eyes. Symptoms may be delayed. Conceptual, not to scale.",
+          "source_basis": "E48: https://www.aao.org/eye-health/diseases/photokeratitis-snow-blindness \u2014 Snow blindness, Symptoms, Prevention; bounded source already reconciled at W2C-E115.",
+          "construction": "scripts/w2c_plates_b25.py",
+          "geometry_validation": "Conceptual section. Check toe clearance, flotation comparison and UV ray directions in rendered proofs.",
+          "inspection": "Reviewed final boot clearance, sole contact with snow, equal load arrows and reflected ray with clear label. Inspected mobile/desktop, color/grayscale and both paper sizes after repairs.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wilderness medicine and winter travel safety review pending.",
+          "intermediate_commit": "28b8150f850be8b48d7c4110e583151e132b042e"
+        }
+      ]
     }
   ]
 }

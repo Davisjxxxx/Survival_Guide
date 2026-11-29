@@ -51,7 +51,8 @@ BUILDERS = {'build_w2c_knots.py': ('Z09-P14', 'Z09-P15'), 'build_w2c_navigation.
             'w2c_plates_b21.py': ('Z14-P30', 'Z14-P31', 'Z14-P32', 'Z14-P51', 'Z14-P66', 'Z14-P70'),
             'w2c_plates_b22.py': ('Z15-P07', 'Z15-P30', 'Z15-P55'),
             'w2c_plates_b23.py': ('Z14-P07', 'Z14-P08', 'Z14-P10', 'Z14-P12', 'Z14-P16', 'Z14-P17'),
-            'w2c_plates_b24.py': ('Z14-P02', 'Z14-P13', 'Z14-P14', 'Z14-P18', 'Z14-P33', 'Z14-P79')}
+            'w2c_plates_b24.py': ('Z14-P02', 'Z14-P13', 'Z14-P14', 'Z14-P18', 'Z14-P33', 'Z14-P79'),
+            'w2c_plates_b25.py': ('Z12-P04', 'Z12-P07', 'Z12-P08')}
 REGISTER_FIELDS = ['page_id', 'asset_id', 'priority', 'origin', 'review_family', 'w2c_status', 'batch',
                    'predecessor_sha256', 'revised_sha256', 'physical_relationship', 'source_basis',
                    'geometry_validation', 'inspection', 'card_changes', 'remaining_dependencies',
@@ -101,6 +102,10 @@ def manifest(plates):
         if plate['disposition'] == 'PROVISIONAL_EDITORIAL_CANDIDATE':
             record.update(revised=f'revised/{page}.svg', revised_sha256=digest(revised),
                           active_reader_sha256=digest(active))
+        if plate.get('intermediate_commit'):
+            intermediate = f'intermediate/{page}.svg'
+            record.update(intermediate=intermediate, intermediate_commit=plate['intermediate_commit'],
+                          intermediate_sha256=digest(W2C / intermediate))
         a04 = candidates.get(page)
         if a04 and (a04['disposition'] == 'RECONSTRUCTION_REQUIRED' or plate.get('supersession_basis')):
             record['supersedes_a04_candidate_sha256'] = a04['candidate_sha256']

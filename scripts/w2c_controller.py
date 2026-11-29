@@ -9,7 +9,8 @@ All commands run from the existing production worktree.
 """
 
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
+import csv
 import fcntl
 import json
 import os
@@ -83,6 +84,11 @@ def run(args, recovery):
     queue = {r["page_id"]: r for r in queue_rows()}
     if len(register) != len(queue) or {r["page_id"] for r in register} != queue.keys():
         raise SystemExit("Queue and production register disagree")
+    packaged = json.loads(REPORT.read_text())["tasks"]
+    assessments = defaultdict(list)
+    with (FOUND / "evidence/assessments.tsv").open(newline="") as stream:
+        for item in csv.DictReader(stream, delimiter="\t"):
+            assessments[item["claim_id"]].append(item)
     events = json.loads(JOURNAL.read_text()) if JOURNAL.exists() else []
     latest = {e["page"]: e for e in events}
     tasks = {}
@@ -90,7 +96,23 @@ def run(args, recovery):
         pid = r["page_id"]
         event = latest.get(pid, {})
         state = event.get("state", STATES[r["w2c_status"]])
+        cited = re.findall(r"(?:^|\|)\s*([A-Z]+[0-9]+)\s*§", queue[pid]["sources"])
+        findings = [
+            a["assessment_id"]
+            for c in cited
+            for a in assessments[c]
+            if (a["pages"] == "*" or pid in a["pages"].split())
+            and a["status"].startswith(
+                ("Open:", "Not re-verified", "Partial", "Reopened:")
+            )
+        ]
+        if (
+            state == "completed_editorial_candidate"
+            and packaged.get(pid, {}).get("revised_sha256") != r["revised_sha256"]
+        ):
+            state = "review_required"
         tasks[pid] = dict(
+            source_findings=findings,
             state=state,
             priority=r["priority"],
             group=event.get("group") or r["review_family"],
@@ -106,7 +128,12 @@ def run(args, recovery):
         )
     if args.action == "resume":
         for pid, task in tasks.items():
-            if task["state"] in {"in_progress", "reviewed", "validation_failed"}:
+            if task["state"] in {
+                "in_progress",
+                "reviewed",
+                "validation_failed",
+                "review_required",
+            }:
                 print(pid, task["state"], task["group"], task["source_basis"])
         return
     if args.action == "next":
@@ -116,7 +143,7 @@ def run(args, recovery):
                 for k, v in tasks.items()
                 if v["state"] == "queued" and v["source_dependencies"]
             ),
-            key=lambda k: (tasks[k]["priority"], k),
+            key=lambda k: (tasks[k]["priority"], bool(tasks[k]["source_findings"]), k),
         )
         if args.group:
             pending = [
@@ -135,10 +162,13 @@ def run(args, recovery):
                 and tasks[k]["priority"] == first["priority"]
             ]
             related.sort(
-                key=lambda k: -len(
-                    terms.intersection(
-                        re.findall(r"[a-z]{4,}", tasks[k]["mechanism"].lower())
-                    )
+                key=lambda k: (
+                    bool(tasks[k]["source_findings"]),
+                    -len(
+                        terms.intersection(
+                            re.findall(r"[a-z]{4,}", tasks[k]["mechanism"].lower())
+                        )
+                    ),
                 )
             )
             for k in related[:12]:
@@ -195,6 +225,11 @@ def run(args, recovery):
         save(JOURNAL, events)
         return
     if args.action == "checkpoint":
+        missing = [p for p, t in tasks.items() if t["state"] == "review_required"]
+        if missing:
+            raise SystemExit(
+                f"Changed revisions require a fresh rendered inspection: {missing}"
+            )
         revised = []
         for row in register:
             pid = row["page_id"]

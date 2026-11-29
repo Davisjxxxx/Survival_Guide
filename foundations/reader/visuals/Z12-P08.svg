@@ -1,13 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Prevent snow blindness and UV eye injury on bright winter plains</title>
-  <desc id="desc">MECHANISM DIAGRAM: Sun + UV reflected off snow &amp; ice | Eye damage shows up only later | Wear 99%-UV glasses or snow goggles — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z12-P08 · MECHANISM DIAGRAM (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="mechanism-artwork"><rect x="38" y="54" width="168" height="68" rx="10" fill="#d3e3dc" stroke="#285345" stroke-width="3"/><text x="122" y="84" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Sun + UV Reflected</text><text x="122" y="99" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Off Snow</text><path d="M208 88h56" stroke="#285345" stroke-width="4" marker-end="url(#arrow)"/><ellipse cx="360" cy="88" rx="88" ry="42" fill="#5f8fa4" fill-opacity="0.28" stroke="#5f8fa4" stroke-width="3.5"/><text x="360" y="84" font-size="12" font-weight="700" fill="#183c31" text-anchor="middle">Eye Damage Shows</text><text x="360" y="99" font-size="12" font-weight="700" fill="#183c31" text-anchor="middle">Up Later</text><path d="M450 88h56" stroke="#285345" stroke-width="4" marker-end="url(#arrow)"/><rect x="514" y="54" width="168" height="68" rx="10" fill="#e5ebd8" stroke="#285345" stroke-width="3"/><text x="598" y="84" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Wrap-Around 99% UV</text><text x="598" y="99" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Glasses / Goggles</text><path d="M360 130v14" stroke="#a05332" stroke-width="3"/><rect x="215" y="136" width="290" height="20" rx="4" fill="#faeee5" stroke="#a05332"/><text x="360" y="150" font-size="10.5" font-weight="650" fill="#7a2f15" text-anchor="middle">Wear UV-blocking eye protection on snow and ice</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Sun + UV reflected off</text><text x="32" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">snow &amp; ice</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Eye damage shows up only</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">later</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Wear 99%-UV glasses or</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">snow goggles</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Snow reflects ultraviolet light toward the eyes</title>
+<desc id="desc">One ray travels directly from sunlight toward the eye. Another reaches the snow first and is reflected upward toward the eye from below. UV-blocking glasses or snow goggles shield the eyes. Symptoms may be delayed. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z12-P08 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z12-p08-artwork">
+<rect x="24" y="48" width="852" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="74" class="head">Exposure comes from above and from snow below</text>
+<circle cx="121" cy="112" r="26" fill="#eac777" stroke="#866b38" stroke-width="3"/><path d="M75 264H655V292H75Z" fill="#dcebf1" stroke="#6993a3" stroke-width="2"/><path d="M650 164q37 -34 75 0q-37 32 -75 0Z" fill="white" stroke="#495c51" stroke-width="3"/><circle cx="686" cy="164" r="12" fill="#516d67"/><path d="M636 135q-8 27 4 59" stroke="#416a7b" fill="none" stroke-width="8"/>
+<path d="M154 112L627 157" fill="none" stroke="#205b68" stroke-width="3" marker-end="url(#m-flow)"/>
+<path d="M151 130L354 264" fill="none" stroke="#205b68" stroke-width="3" marker-end="url(#m-flow)"/>
+<path d="M355 264L627 172" fill="none" stroke="#205b68" stroke-width="3" marker-end="url(#m-flow)"/>
+<text x="357" y="108" class="small">Direct UV</text>
+<text x="359" y="204" class="tiny">Reflected UV</text>
+<text x="601" y="235" class="small">UV-blocking lens</text>
+<path class="lead" d="M655 216L640 194"/>
+<text x="85" y="312" class="small">Snow surface</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Use goggles designed to block UV or sunglasses blocking at least 99% of UV.</text>
+</g>
 </svg>

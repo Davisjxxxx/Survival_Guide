@@ -94,13 +94,18 @@ def main():
     cards = {c['id']: c for c in json.loads((READER / 'page-manifest.json').read_text(encoding='utf-8'))}
     report = dict(batch=args.batch, pages=pages, widths=[390, 1280], network_requests=[], javascript_errors=[],
                   axe_violations={}, axe_incomplete={}, figure_alt={}, outputs={})
+    custody = {r['page_id']: r for r in json.loads((W2C / 'MANIFEST.json').read_text())}
+    report['comparison_inputs'] = {}
     compare, compare_gray, phone, desktop = [], [], [], []
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=which('google-chrome') or which('chromium'))
         report['chromium'] = browser.version
         scratch = browser.new_page(offline=True, viewport={'width': 1000, 'height': 900})
         for pid in pages:
-            before = render_svg(scratch, W2C / 'original' / f'{pid}.svg', 600)
+            record = custody[pid]
+            predecessor = record.get('intermediate', record['predecessor'])
+            report['comparison_inputs'][pid] = dict(path=predecessor, sha256=sha256((W2C / predecessor).read_bytes()).hexdigest())
+            before = render_svg(scratch, W2C / predecessor, 600)
             after = render_svg(scratch, W2C / 'revised' / f'{pid}.svg', 600)
             compare += [(f'{pid} preserved predecessor', before), (f'{pid} W2C revision', after)]
             compare_gray += [(f'{pid} predecessor (grayscale)', ImageOps.grayscale(before).convert('RGB')),

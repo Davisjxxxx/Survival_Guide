@@ -66,6 +66,12 @@ def check_records():
         require(digest(pred) == r['predecessor_sha256']
                 and pred.read_bytes() == at_checkpoint(f'foundations/reader/visuals/{page}.svg'),
                 f'W2C predecessor is not the checkpoint figure: {page}')
+        if 'intermediate_commit' in r:
+            rel = f'foundations/reader/visuals/{page}.svg'
+            historical = subprocess.check_output(['git', 'show', f"{r['intermediate_commit']}:{rel}"], cwd=ROOT)
+            intermediate = W2C / r['intermediate']
+            require(intermediate.read_bytes() == historical and digest(intermediate) == r['intermediate_sha256'],
+                    f'Intermediate predecessor mismatch: {page}')
         if r['disposition'] == 'PROVISIONAL_EDITORIAL_CANDIDATE':
             provisional.add(page)
             active = FOUND / 'reader/visuals' / f'{page}.svg'
@@ -90,6 +96,12 @@ def check_receipts(provisional):
         require(receipt['pages'] == pages and not any(receipt['axe_violations'].values())
                 and not receipt['network_requests'] and not receipt['javascript_errors'],
                 f"Visual QA receipt incomplete for {batch['batch']}")
+        for p in batch['plates']:
+            if p.get('intermediate_commit'):
+                page = p['page_id']
+                rel = f'intermediate/{page}.svg'
+                require(receipt.get('comparison_inputs', {}).get(page) == dict(path=rel, sha256=digest(W2C / rel)),
+                        f'{page}: comparison input does not match intermediate revision')
         for rel, info in receipt['outputs'].items():
             require(digest(FOUND / rel) == info['sha256'], f'QA output changed after inspection: {rel}')
         batches += 1

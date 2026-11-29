@@ -27,6 +27,15 @@ def build():
     photos = rows(FOUND / "visual/DIAGNOSTIC_PHOTOGRAPHY_ACQUISITION_REGISTER.csv")
     briefs = rows(FOUND / "audit/a04/REALISTIC_ILLUSTRATION_QUALIFICATION.csv")
     register = rows(AUDIT / "W2C_PRODUCTION_REGISTER.csv")
+    latest = {
+        e["page"]: e for e in json.loads((AUDIT / "W2C_WORK_EVENTS.json").read_text())
+    }
+    for plate in register:
+        event = latest.get(plate["page_id"], {})
+        if plate["w2c_status"] == "QUEUED" and event.get("state", "").endswith(
+            "_blocked"
+        ):
+            plate["w2c_status"] = event["state"] + " · " + event["basis"]
     cards = json.loads((FOUND / "reader/page-manifest.json").read_text())
     zones = sorted({c["zone"] for c in cards})
     files = {}
