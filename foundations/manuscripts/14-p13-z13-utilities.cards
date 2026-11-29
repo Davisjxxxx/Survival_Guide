@@ -2,14 +2,14 @@ Z13-P01 | Map residential utility shutoffs and household outage roles before sto
 objective: Ensure every adult in the home can locate main shutoffs, emergency contacts, and outage checklists in the dark without guesswork.
 applies: Single-family homes, duplexes, rentals, and cabins preparing for electrical, gas, or water interruptions.
 equipment: Printed household utility map, waterproof tag labels on valves/panels, flashlight, and offline utility phone list.
-action: Walk the home in daylight with all capable household members to locate and clearly tag the main water shutoff valve (dry safe access only) and the dry, undamaged main electrical panel; note the exterior gas meter location without operating gas valves yourself. @U14,U08,U11,U28
-action: Write down electric, gas, water, propane, and local emergency numbers on paper kept near LED flashlights—remembering Wi-Fi routers and online billing portals fail during blackouts. @U14,U16
-action: Assign explicit outage roles (checking CO/smoke alarms, monitoring fridge/freezer times, checking vulnerable neighbors, and tracking battery charge) before severe weather arrives. @U14,U12,T11
-failure: Searching a dark freezing basement for the main water shutoff while a burst pipe floods the floor or wading near a wet electrical panel. @U14,U08,U28
-verify: Confirm shutoff locations are tagged, paper utility phone numbers sit with working LED flashlights, and every adult knows the plan. @U14,ED
-stop: Never touch flooded, wet, hot or buzzing electrical panels, disassemble panels, or operate/restore gas valves yourself—evacuate if gas or arcing is suspected, call 911/utility when reachable, and stay clear offline. @U11,U28
-diagram: Tag main water & dry panel in daylight | Keep paper contacts & LEDs ready | Never touch wet panels or gas valves
-visual: Four-zone pre-storm residential utility map showing tagged dry main water valve, clear dry electrical panel, exterior gas meter do-not-turn boundary, and paper outage contact binder. Conceptual, not to scale.
+action: Walk the home in daylight with capable adults to tag the main water valve (dry safe access) and dry undamaged breaker panel; note the gas meter or propane valve, record your provider's written shutoff rule on the map, and never practice turning a gas valve. @U14,U08,U34,U35,U28
+action: Write electric, gas, water, propane, and local emergency numbers on paper near LED flashlights—Wi-Fi routers and online portals fail in blackouts. @U14,U16
+action: Assign explicit outage roles (CO/smoke alarms, fridge/freezer times, vulnerable neighbors, battery reserves) before severe weather arrives. @U14,U12,T11
+failure: Searching a dark freezing basement for the main water shutoff during a burst pipe or wading near a wet electrical panel. @U14,U08,U28
+verify: Confirm shutoffs tagged, paper utility numbers sit with LED flashlights, and every adult knows the plan. @U14,ED
+stop: Never touch flooded, wet, hot or buzzing panels, operate a gas meter not cleared by your provider, or turn gas back on yourself—evacuate if gas or arcing is suspected, call 911 and the utility from safety if able, and stay clear offline. @U34,U35,U28
+diagram: Tag main water & dry panel in daylight | Keep paper contacts & LEDs ready | Gas meter: provider's rule; never restore yourself
+visual: Four-zone pre-storm utility map: tagged dry water valve, clear dry panel, gas meter with provider shutoff rule and never-restore boundary, and paper outage contact binder. Conceptual, not to scale.
 reviewer: Residential emergency management and utility safety
 
 Z13-P02 | Plan redundant backup power for electrically dependent medical devices | FEMA Ready.gov Power Outages and People with Disabilities; new manuscript
@@ -18,10 +18,10 @@ applies: Any household where an occupant depends on grid electricity for life-su
 equipment: Written personal medical power plan, UL-listed backup batteries matched to device wattage, insulated medication cooler, and utility priority-registry paperwork.
 action: Contact your electric utility BEFORE storm season to enroll voluntarily in any available medical-priority restoration registry—while remembering registries do NOT guarantee uninterrupted power or instant repair during widespread ice storms. @T10,U01,U14
 action: Calculate exact device wattage and runtime needs with the medical equipment supplier to stage UL-listed battery backups, spare oxygen cylinders, or pre-arranged hospital/shelter relocation before storms arrive. @T10,U01,U09
-action: Pre-identify an accessible facility with verified backup generation (hospital, relative's home, or designated medical shelter) and leave BEFORE battery reserves drop into critical margins. @T10,U17
+action: Pre-identify an accessible facility with verified backup generation (hospital, relative's home, or designated medical shelter) and leave BEFORE battery reserves drop into critical margins. @T10,D30
 failure: Assuming a utility medical-priority sticker prevents outage disconnection during a regional freezing-rain blackout and waiting until batteries die. @T10,U14
-verify: Confirm medical device runtime calculations, backup batteries tested charged, and pre-agreed relocation trigger logged on paper. @T10,U01,U17
-stop: Reaching the pre-set battery reserve floor without confirmed imminent grid restoration triggers immediate relocation to powered medical support or 911 assistance. @T10,U17
+verify: Confirm medical device runtime calculations, backup batteries tested charged, and pre-agreed relocation trigger logged on paper. @T10,U01,D30
+stop: Reaching the pre-set battery reserve floor without confirmed imminent grid restoration triggers immediate relocation to powered medical support or 911 assistance. @T10,D30
 diagram: Register priority (never a guarantee) | Verify device watts & UL battery hours | Relocate early before reserves run low
 visual: Three-tier medical-power escalation ladder separating home UL battery runtime from early relocation and urgent 911 medical-power support. Conceptual, not to scale.
 reviewer: Accessible emergency management and clinical home-care safety
@@ -35,7 +35,7 @@ action: Record the exact power-loss clock time on paper, keep refrigerator and f
 action: Turn off or unplug sensitive electronics and high-draw heating/cooling appliances (leaving one single interior lamp switched on as a restoration indicator) to prevent overload or voltage-spike damage when power returns. @U01
 failure: Lighting open-flame candles near curtains while opening the refrigerator repeatedly to see what is inside. @U04,F04
 verify: Confirm outage time is logged, candles are absent, fridge/freezer doors remain closed, and sensitive loads are unplugged. @U01,F04,U04
-stop: Smell of burning wiring, sizzling electrical panels, gas odors, or downed lines outside requires immediate evacuation to a safe distance, calling 911/utility from outside when phones work, and staying out without touching damaged equipment if phones are down. @U11,U04,D04
+stop: Smell of burning wiring, sizzling electrical panels, gas odors, or downed lines outside requires immediate evacuation to a safe distance, calling 911/utility from outside when phones work, and staying out without touching damaged equipment if phones are down. @U35,U04,D04
 diagram: Use LED lights (zero candles) | Log outage time; keep cold doors shut | Unplug surge-sensitive loads; leave 1 lamp
 visual: Four-step first-hour blackout stabilization plate mapping LED lighting, utility reporting/time logging, cold-door closure, and surge unplugging. Conceptual, not to scale.
 reviewer: Residential emergency management and electrical safety
@@ -133,7 +133,7 @@ action: Keep metal tools, jewelry, and loose wires off battery terminals (a drop
 action: Never lift cracked or leaking battery cases without acid-resistant protection; treat conceptual battery-bank schematics strictly as hazard-awareness guides rather than DIY electrical wiring designs. @U09,U02,M07
 failure: Charging two flooded marine batteries on a basement shelf three feet from a gas water-heater pilot flame. @U09,U04
 verify: Confirm adequate ventilation away from ignition sources, covered terminals, zero loose metal overhead, and intact dry casings. @U09,U04
-stop: If a battery case is hot, hissing, leaking or giving off an unusual odor, leave the area without operating nearby switches or disconnecting terminals. Seek emergency or qualified help from a safe location. @U09,U11
+stop: If a battery case is hot, hissing, leaking or giving off an unusual odor, leave the area without operating nearby switches or disconnecting terminals. Seek emergency or qualified help from a safe location. @U09,ED
 diagram: Charging lead-acid vents hydrogen gas | Keep far from flames, sparks & bedrooms | Cover terminals; licensed fusing required
 visual: System boundary diagram separating ventilated fuse-protected battery enclosures from ignition sources (pilot flames/switches) and living rooms. Conceptual, not to scale.
 reviewer: Licensed electrician and fire safety
@@ -143,12 +143,12 @@ objective: Prevent relying solely on small foldable solar panels during short cl
 applies: Households pairing foldable solar panels with portable battery power stations across seasons.
 equipment: Manufacturer-compatible solar panels, charge cables, battery station, and clear south-facing snow-free mounting spot.
 action: Match panel open-circuit voltage (Voc) and connector limits strictly to your power station manual—exceeding input voltage destroys internal charge controllers permanently. @U09
-action: Plan honestly for seasonal sun limits: in northern Minnesota December–February, low sun angle, short 8-to-9-hour daylight, cloud cover, and snow accumulation often cut portable solar output to a tiny fraction of summer nameplate wattage. @U09,U10
-action: Keep the battery power station itself indoors at safe room temperature while routing only the low-voltage solar cord outdoors to clear, south-facing, snow-brushed panels, and always maintain grid-precharged or fuel-alternative backups for winter storms. @U09,U10
-failure: Expecting a 100-watt foldable panel during an overcast January snowstorm to run a household refrigerator and medical equipment continuously. @U09,U10
-verify: Confirm panel voltage compatibility, battery stored warm indoors, and non-solar backup planned for multi-day winter overcast periods. @U09,U10
+action: Plan honestly for seasonal sun limits: in a northern Minnesota winter, low sun, short days, cloud cover and snow on panels can cut portable solar output far below the panel's rated wattage. @U01,ED
+action: Keep the battery power station indoors within the temperature range its manual allows, run only the low-voltage solar cable outdoors to clear, snow-brushed panels, and keep charged or fuel-based backups for winter storms. @U09,ED
+failure: Expecting a 100-watt foldable panel during an overcast January snowstorm to run a household refrigerator and medical equipment continuously. @ED
+verify: Confirm panel and station compatibility per the manuals, the station kept within its rated temperature, and a non-solar backup planned for multi-day overcast periods. @U09,ED
 stop: Damaged solar cables, melted connectors, or battery temperatures below manufacturer charging thresholds require disconnecting immediately. @U09
-diagram: Match Voc limits to battery manual | Winter clouds & short days slash watts | Keep battery warm indoors; plan backup
+diagram: Match panel to the station manual | Winter clouds & short days cut output | Keep station in rated range; plan backup
 visual: Seasonal solar-yield timeline contrasting high summer charging windows against short low-angle Upper Midwest winter clouds and battery cold-charge limits. Conceptual, not to scale.
 reviewer: Renewable electrical systems and cold-weather preparedness
 
@@ -189,7 +189,7 @@ action: Power a battery or hand-crank NOAA Weather Radio and local AM/FM radio t
 action: Keep a printed paper card with local sheriff/dispatch non-emergency numbers, utility hotlines, medical contacts, fixed meeting points, and an out-of-area family relay contact taped inside the outage kit. @U16,T11,D13
 failure: Relying on a cordless landline handset and cloud-only phone numbers during an ice-storm blackout when both home power and cell data collapse. @U16,T11
 verify: Confirm NOAA/AM-FM radio receives local stations cleanly with fresh batteries, phones stay charged, and paper contact cards are current. @U16,T15
-stop: When grid and cellular service fail so severe-weather alerts or 911 cannot be reached for a medically fragile occupant, follow your pre-planned relocation route early in daylight to verified service or staffed support. @U16,U17
+stop: When grid and cellular service fail so severe-weather alerts or 911 cannot be reached for a medically fragile occupant, follow your pre-planned relocation route early in daylight to verified service or staffed support. @U16,D31
 diagram: Cordless & Wi-Fi fail at once | Use NOAA/AM-FM radio & SMS texts | Keep paper contacts & out-of-area relay
 visual: Two-panel home outage communications plate contrasting grid-dependent Wi-Fi, VoIP, and AC cordless bases against independent NOAA/AM-FM radio, low-power SMS cell + bank, and paper relay contacts. Conceptual, not to scale.
 reviewer: Emergency communications specialist
@@ -226,12 +226,12 @@ Z13-P18 | Consolidate household heat into one safe insulated interior room | FEM
 objective: Preserve survivable indoor warmth safely during multi-day winter blackouts without resorting to hazardous indoor combustion.
 applies: Sub-zero Upper Midwest or winter residential heating failures while awaiting restoration or safe daylight evacuation.
 equipment: Interior small room (ideally south-facing/minimal windows), blankets/quilts, sleeping bags, insulated pads/mattresses, dry wool layers, and indoor thermometer.
-action: Close off unused rooms early while the house still holds residual heat, moving all household members and pets into one small, well-insulated interior room with minimal exterior glass; hang thick blankets over windows and roll towels tightly along door bottoms to cut drafts. @U10,E05
-action: Pitch a small fabric tent or blanket canopy over mattresses/sleeping pads inside the room to trap body heat safely WITHOUT any fuel-burning heat inside, dressing everyone in dry layered wool/synthetic clothing, hats, and warm socks. @U10,E05,E10
-action: Track actual indoor room temperature continuously with a thermometer and monitor infants, older adults, and medically vulnerable occupants closely—abandoning to a heated warming center BEFORE indoor temperatures plunge toward freezing or hypothermia risk. @U10,U17,T03
-failure: Spreading family members across cold drafty bedrooms overnight or lighting a camp stove inside an indoor tent to "take the chill off." @U10,C05
-verify: Confirm unused rooms shut off, draft barriers hung, zero combustion devices inside, and thermometer watched against pre-set evacuation temperature. @U10,U17,C16
-stop: Indoor room dropping toward unsafe cold levels (especially with infants/elders) or any signs of shivering/confusion triggers prompt relocation to heated shelter. @U10,U17,T03
+action: If the heat goes out, close off unneeded rooms early while the house still holds heat and gather everyone and pets in one room; stuff towels or rags in cracks under doors and close blinds or curtains, or hang blankets over windows, to keep heat in. @D34
+action: Dress everyone in layers of loose, warm clothing with hats and warm socks, and use blankets or a small blanket canopy over the sleeping area to hold body heat—WITHOUT any fuel-burning heat inside; remove layers before sweating. @D34,C16,ED
+action: Track indoor temperature with a thermometer and watch infants, older adults and medically vulnerable people closely; move early to a heated location (ask local officials where heating locations are open) before the room gets dangerously cold or anyone shows hypothermia warning signs. @D30,T03,D31
+failure: Spreading family members across cold drafty bedrooms overnight or lighting a camp stove inside an indoor tent to "take the chill off." @D34,C05
+verify: Confirm unused rooms are shut off, draft barriers are up, no combustion device is inside, and the thermometer is checked against the household's own move-out temperature. @D34,C16,ED
+stop: A room dropping toward unsafe cold (especially with infants or older adults) or any shivering or confusion triggers prompt relocation to a heated location. @D30,T03,D31
 diagram: Close off house into 1 small warm room | Seal drafts, layer dry & use indoor tent | Zero indoor fuel heat; leave before freeze
 visual: Cutaway residential thermal-zone layout showing sealed outer unheated buffer rooms protecting one central insulated sleeping room with zero combustion. Conceptual, not to scale.
 reviewer: Cold-weather emergency management and residential safety
@@ -256,9 +256,9 @@ applies: Homes, apartments, mobile homes, and cabins experiencing furnace or ele
 equipment: Working CO/smoke alarms, non-combustion insulation layers, and warming-center evacuation plan.
 action: NEVER turn on a gas or electric kitchen oven or stovetop burners to heat a living space—gas ovens generate silent lethal carbon monoxide and burn hazards, while open oven doors cause severe fire and child-scald injuries. @C22,U03,C16,C05
 action: NEVER bring charcoal grills, hibachis, camp stoves, propane turkey fryers, or patio heaters indoors, into attached garages, or onto enclosed porches—glowing charcoal produces massive lethal carbon monoxide even without visible smoke. @C22,C16,C05
-action: When home heating fails and indoor insulation cannot maintain safe temperatures, relocate early to a public warming center, hotel, or powered friend/relative rather than improvising indoor combustion. @U25,U17,U10
+action: When home heating fails and the house cannot hold a safe temperature, go early to a heating location, a hotel, or a friend's or relative's home with power rather than improvising indoor combustion. @U25,D30,U39
 failure: Bringing a glowing charcoal kettle grill into a living room during an ice storm to warm children, killing occupants silently while they sleep. @C16,C05
-verify: Confirm zero ovens, ranges, grills, or camp stoves are used for space heating and household evacuation warming options are ready. @U03,C16,U17
+verify: Confirm zero ovens, ranges, grills, or camp stoves are used for space heating and household evacuation warming options are ready. @U03,C16,D30
 stop: Any headache, dizziness, nausea, or CO alarm activation near an indoor fuel source demands instant outdoor evacuation to fresh air, calling 911 from outside when phones work, and staying outside without re-entering to shut off equipment if phones are down. @C07,C16
 diagram: NEVER use ovens, grills or camp stoves | Charcoal emits massive odorless CO | Relocate to warming center instead
 visual: Room section showing carbon monoxide from an open oven, a charcoal grill and a camp stove reaching a sleeper despite a cracked window, beside warm layers in one interior room and early relocation to a warming centre. Conceptual, not to scale.
@@ -320,45 +320,45 @@ diagram: Map all low sidewall PVC vents early | Clear snowdrifts & icicles every
 visual: Cutaway exterior foundation wall showing snowdrift burying low sidewall PVC furnace intake/exhaust pipes and cleared airflow path. Conceptual, not to scale.
 reviewer: Licensed HVAC technician and carbon monoxide safety
 
-Z13-P25 | Evacuate immediately on suspected natural gas or propane leaks | FEMA Ready.gov Hazardous Materials; new manuscript
-objective: Prevent catastrophic residential gas explosions through zero-spark immediate evacuation and utility dispatch from outside.
+Z13-P25 | Evacuate immediately on suspected natural gas or propane leaks | PHMSA, Ready.gov Safety Skills, CenterPoint Energy and PERC; new manuscript
+objective: Prevent gas explosions by leaving at the first cue with zero sparks, keeping everyone far away, and reporting from a safe place.
 applies: Any home, basement, or yard heated by piped natural gas or exterior propane (LP) tanks.
-equipment: Outdoor meeting point and utility emergency phone number accessible from outside the home.
-action: Recognize gas-leak warning signs immediately: distinctive rotten-egg/sulfur odor (mercaptan), hissing or whistling sound near pipes/appliances, blowing dirt/bubbling water outside, or dead vegetation over a buried gas line. @U11
-action: Leave immediately with everyone who can exit safely. Do not operate lights, appliances, vehicles, garage controls or phones in the suspected leak area. Call 911 and the gas utility from a safe upwind location when communication is available. @U11
-action: Walk well away from the structure (upwind if outdoors), call 911 AND your gas/propane utility emergency line from a safe distance when phones work, and if phones are down stay well away upwind, warn others clear, and NEVER re-enter, search for the leak, or manipulate gas valves yourself until fire/utility responders clear the building with gas meters. @U11
-failure: Flipping on a basement light switch to look for the source of a rotten-egg smell near the furnace, triggering an explosion. @U11
-verify: Confirm zero switches/phones touched indoors, all occupants accounted for well outside upwind, and 911 + gas utility notified when communication is available. @U11
-stop: Any persistent sulfur odor, pipe hissing, or dizziness near gas appliances mandates instant zero-spark evacuation and staying well outside even when utilities cannot be contacted. @U11
-diagram: Rotten-egg odor or pipe hiss -> EXIT | Zero switches, flames or phones inside | Call 911 & utility from well outside
-visual: Four gas-leak evacuation steps (spot cues, zero sparks/phones/valves, exit upwind, distant 911/utility call or stay out offline) above a cutaway showing crossed-out indoor switches/phones/valves and upwind refuge. Conceptual, not to scale.
+equipment: Outdoor meeting point at least 350 feet away, paper list of 911, gas provider and propane retailer numbers, and the provider's written rule on emergency meter or tank shutoff.
+action: Treat any gas cue as a leak: a rotten-egg or sulfur odor, hissing, whistling or roaring near pipes, meters or appliances, or blowing dirt, bubbling water or dead vegetation over a buried line. Some people cannot smell the odorant and odor can fade, so a cue without odor still counts. @U35,U33
+action: Leave immediately on foot with everyone and pets; do not stop for belongings or to open windows. Zero sparks inside: no phones, switches, lights, appliances, flames, vehicles or garage-door openers, and do not look for the leak. @U35,U33,U37
+action: Move at least 350 feet away and upwind, keep others back, and call 911 and your gas provider or propane retailer from a neighbor's home or other safe place when phones work. If phones are down, keep everyone away, warn neighbors by knocking, and send word to responders in person from outside the area; close an outside valve only under the Z13-P26 rules and never go back in or toward the smell to reach one. @U35,U33,U34,U37,ED
+failure: Flipping on a basement light switch to look for the source of a rotten-egg smell near the furnace, triggering an explosion. @U33,U35
+verify: Confirm no switches or phones were used inside, everyone is accounted for at least 350 feet away upwind, and 911 and the gas provider were called once phones worked. @U35,U33
+stop: Any gas odor, hissing at a meter or tank, or dizziness near gas appliances means leave now with zero sparks, and never re-enter—even if the smell fades or no one can be reached—until a responder, your gas provider or a qualified technician says it is safe. @U35,U37,U34
+diagram: Gas cue -> LEAVE NOW on foot | Zero sparks: no phones, switches or flames | Call from 350 ft upwind or stay out offline
+visual: Four gas-leak steps (spot cues, zero sparks inside, leave on foot at least 350 feet upwind, call from a safe place or stay out offline) above a cutaway with crossed-out indoor switches, phones and flames, a no-re-entry boundary, and a note that any outside shutoff follows the provider's rule in Z13-P26. Conceptual, not to scale.
 reviewer: Gas utility safety and fire service
 
-Z13-P26 | Respect natural-gas and propane shutoff boundaries and utility restoration rules | FEMA Ready.gov and NFPA Heating Safety; new manuscript
-objective: Clarify when gas valves should be left alone versus closed externally and why homeowners NEVER turn gas service back on themselves.
+Z13-P26 | Respect natural-gas and propane shutoff boundaries and utility restoration rules | Ready.gov Safety Skills, CenterPoint Energy, PERC and PHMSA; new manuscript
+objective: Separate provider-owned natural-gas meters from propane tank valves, allow outside shutoff only where permitted and safe, and keep restoration with qualified professionals.
 applies: Post-storm, earthquake, flood, or appliance-leak utility decisions in gas-heated homes.
-equipment: Appropriate wrench stored outside ONLY if local utility instructs homeowner emergency shutoff, plus utility emergency phone list.
-action: Do NOT shut off your main home gas meter casually "just in case" during a routine electrical outage—unnecessary shutoffs leave homes unheated for days waiting for utility technicians to pressure-test lines and relight every pilot safely. @U11,U14
-action: If you smell leaking gas, hear hissing or suspect damaged gas piping, leave immediately without touching switches or valves. Call 911 and the gas utility from a safe location when phones work; if phones are down, stay well away upwind and leave all valve manipulation and restoration to authorized responders. @U11
-action: Once a main natural-gas or propane tank valve has been turned off, NEVER turn it back on yourself—only the gas utility or a licensed gas technician may inspect appliances, purge air safely, and restore service, even during an extended grid-down outage. @U11
-failure: Turning the main gas meter back on yourself after a flood without pressure-testing, filling a basement with unburned gas from an extinguished pilot. @U11
-verify: Keep the utility emergency number available on paper. Follow official instructions from a safe location when phones work and wait for qualified clearance before returning. @U11
-stop: Any doubt about gas piping integrity, flood-submerged gas appliances, or odor requires evacuating immediately and staying out until utility/licensed technicians inspect—never improvise gas-system work when offline. @U11
-diagram: Skip unnecessary routine gas shutoffs | Evacuate first if leak or hissing | ONLY utility/licensed pro restores gas
-visual: Escalation ladder separating routine outage leave-alone status from exterior emergency safety and mandatory utility-only restoration. Conceptual, not to scale.
-reviewer: Licensed gas utility technician and fire service
+equipment: Gas provider's written shutoff rule, propane retailer and utility numbers on paper, and outdoor meeting point.
+action: Leave natural gas ON during routine power outages and storm prep: CenterPoint Energy tells Minnesota customers not to shut off natural gas, and once turned off only a qualified professional can turn it back on. @U36,U34
+action: Natural-gas meters belong to the provider, and CenterPoint says do not shut off your meter unless trained. Ready.gov allows closing the outside main valve in a leak if you can—do so ONLY if your provider permits customers to, you know the procedure, and you reach it outdoors without approaching hissing or odor; otherwise leave it alone. @U35,U34,U33
+action: At a propane tank, PERC says turn the main supply valve clockwise ONLY if safe to do so; never approach a hissing, frosted, damaged, or leaking tank or walk back through odor—leave and get everyone away. @U37,ED
+failure: Walking toward a hissing meter or propane tank to shut a valve, or turning gas back on yourself after a flood. @U34,U35,U37
+verify: Confirm the provider's shutoff rule and emergency numbers are on paper, no one practices turning valves, and restoration awaits qualified clearance. @U34,U37
+stop: Gas odor, hissing, flood-submerged appliances or doubtful piping mean leave and stay out: never re-enter, relight, repair or turn gas back on yourself, even offline, until the provider, retailer, responder or qualified technician clears the system. @U34,U37,U35
+diagram: Routine outage: leave gas ON | Leak: leave first; valve ONLY if provider allows & safe | Never turn gas back on yourself
+visual: Three-panel shutoff boundary: routine outage (leave meter ON); suspected leak (provider-owned meter closed only if permitted & safe outdoors vs PERC propane valve excluding leaking tanks); qualified-pro-only restoration even offline. Conceptual, not to scale.
+reviewer: Licensed gas utility technician, propane retailer safety and fire service
 
 Z13-P27 | Prevent frozen residential plumbing pipes during sub-zero cold snaps | FEMA Ready.gov Winter Weather; new manuscript
 objective: Protect vulnerable exterior-wall, crawlspace, and garage water lines from freezing and bursting during severe Minnesota cold spells.
 applies: Homes during sub-zero temperatures (especially wind chills/air below 20°F) or partial heating loss.
 equipment: Foam pipe sleeves, cabinet access, disconnected exterior garden hoses, and indoor thermometer.
-action: Disconnect, drain, and store all outdoor garden hoses BEFORE the first autumn freeze and shut off interior frost-free sillcock isolation valves if installed; insulate exposed pipes in unheated garages, crawlspaces, attics, and rim joists. @U10
-action: During severe sub-zero cold snaps while heat is running, open kitchen and bathroom sink cabinet doors along exterior walls so warm room air reaches pipes, keep garage doors closed tightly, and keep thermostats steady day and night. @U10
-action: Where local utility guidance recommends it during extreme cold on vulnerable exterior-wall lines, allow a thin slow trickle of cold/warm water from the farthest faucet—stopping immediately if drainage freezes or septic/water rationing is active. @U10,U07
-failure: Leaving a garden hose screwed onto an exterior faucet through November so trapped ice splits the copper pipe inside the basement wall. @U10
-verify: Confirm outdoor hoses removed pre-winter, exterior-wall cabinets open during sub-zero nights, and main water shutoff location known. @U10,U08
-stop: Sudden drop in faucet flow to a trickle on a freezing morning signals a frozen pipe—locate the main shutoff immediately before a burst thaws and floods the house. @U10,U08
-diagram: Disconnect hoses & sleeve cold pipes | Open exterior-wall sink cabinets in cold | Flow drops to trickle -> prep shutoff NOW
+action: Before the first freeze, remove, drain and store outdoor hoses, close the inside valves feeding outdoor hose bibs and open the outside bibs to drain, and insulate pipes in unheated garages, crawl spaces, attics and basements. @U40
+action: In severe cold, open kitchen and bathroom cabinet doors so warmer air reaches the pipes (move cleaners out of children's reach), keep garage doors closed if water lines run there, and keep the thermostat at the same temperature day and night. @U40
+action: When it is very cold, let cold water drip from the faucet served by exposed pipes; stop if a drain or septic system cannot take the flow or water must be rationed. @U40,U07,ED
+failure: Leaving a garden hose screwed onto an exterior faucet through November so trapped ice splits the copper pipe inside the basement wall. @U40
+verify: Confirm outdoor hoses removed before winter, exterior-wall cabinets open on sub-zero nights, and the main water shutoff location known. @U40,U34
+stop: A faucet that gives only a trickle on a freezing morning signals a frozen pipe—keep the faucet open, know where the main water shutoff is before the ice thaws, and thaw it only as Z13-P30 describes. @U41,U34
+diagram: Drain hoses, close hose-bib valves & insulate pipes | Open exterior-wall sink cabinets in cold | Trickle flow -> frozen pipe; keep faucet open
 visual: Cutaway exterior house wall showing vulnerable rim-joist/sink plumbing, open cabinet warm-air flow, and disconnected outdoor hose bib. Conceptual, not to scale.
 reviewer: Licensed plumber and cold-weather residential safety
 
@@ -368,39 +368,39 @@ applies: Every house, townhome, or cabin with municipal water or a pressurized p
 equipment: Tagged main shutoff valve (ball valve or gate valve), adjustable wrench or curb-key if applicable, and flashlight.
 action: Identify the exact main water shutoff valve (typically where the supply line enters the basement/crawlspace on the street or well side, plus the well pump breaker for private wells) and tag it with a bright waterproof label. @U08,U14,U06
 action: Know your valve type gently: a quarter-turn lever ball valve closes perpendicular (90°) to the pipe, while a round wheel gate valve closes clockwise ("righty-tighty")—never force a seized old gate valve with excessive cheater-bar leverage that snaps the stem. @U08,ED
-action: If a pipe bursts, shut off the main water valve immediately (and switch off the well pump breaker on private wells), turn off power to any electric water heater so dry elements do not burn out, and open the lowest faucet to relieve residual pressure. @U08,U10
+action: If a pipe bursts, shut off the main water valve if you can reach it from a dry floor, keep clear of outlets and panels near the water, and call a licensed plumber; for a well pump or water heater follow its manual or a licensed professional. @U34,U28,ED
 failure: Watching hundreds of gallons of pressurized water cascade through ceiling drywall into light fixtures while hunting for an untagged shutoff valve. @U08,U14
 verify: Confirm valve location is cleared of stored boxes, tagged brightly, and every adult knows whether it turns 90° or clockwise. @U08,U14
 stop: Water flooding near electrical outlets, breakers, or appliances requires shutting off electricity safely from a dry zone (or exiting and calling the utility/fire department) before wading in. @U08,D05
-diagram: Tag main valve + well breaker early | Ball = 90° turn; Gate = clockwise gently | Burst pipe -> shut valve & water-heater power
-visual: Exploded residential water-entry diagram illustrating municipal main shutoff vs well-pump breaker, water-heater power kill, and lowest-tap pressure relief. Conceptual, not to scale.
+diagram: Tag main valve early | Ball = 90° turn; Gate = clockwise gently | Burst pipe -> shut valve from dry floor & call plumber
+visual: Exploded residential water-entry diagram illustrating the main shutoff valve types (quarter-turn ball and wheel gate) and their close directions. Conceptual, not to scale.
 reviewer: Licensed plumber and electrical safety
 
 Z13-P29 | Follow controlled water-line draining limits during prolonged winter heating loss | FEMA Ready.gov Winter Weather; new manuscript
-objective: Reduce catastrophic pipe-burst damage when abandoning an unheated sub-zero home while avoiding boiler, water-heater, or gas-appliance damage.
+objective: Limit freeze damage when a home may lose heat for days in sub-zero weather without improvising plumbing work.
 applies: Prolonged winter power/furnace outages where indoor temperatures approach freezing and occupants must relocate.
-equipment: Main water shutoff access, water-heater/boiler manufacturer manuals, buckets, and licensed plumber contact.
-action: If indoor heat cannot be maintained and indoor air drops toward freezing before evacuation, shut off the main water supply (and private well pump breaker), turn off electricity or gas pilot/supply to the water heater per its manual, and open all faucets from the highest floor down to the lowest basement tap to drain gravity lines. @U10,U08
-action: Flush toilets once to empty tanks (leaving bowl water traps per local winterization advice—never pour toxic automotive antifreeze into household plumbing; only food-grade RV/potable plumbing antifreeze is rated for drain traps if used). @U10,U08
-action: Do NOT attempt improvised draining of pressurized hydronic hot-water heating boilers, radiant floor loops, or steam systems without exact manufacturer or licensed HVAC/plumber procedures—improper draining cracks cast-iron sections and damages pumps. @U10,U11
-failure: Abandoning an unheated Minnesota house for three days at minus 15°F without shutting off the main water supply, or pouring toxic ethylene-glycol car antifreeze into kitchen sinks. @U10,U08
-verify: Confirm main supply shut off, water-heater power/heat secured per manual, faucets opened top-to-bottom, and complex boilers escalated to HVAC pros. @U10,U08
-stop: Already-frozen main valves, leaking gas water heaters, or pressurized hydronic boilers require licensed plumbing/HVAC intervention rather than forceful DIY wrenching. @U10,U11
-diagram: Shut main water & heater power first | Open taps top-to-bottom; zero car antifreeze | Hydronic boilers -> licensed HVAC pro
-visual: Four-step emergency home drain-down plate showing main shutoff, heater power-off, top-down gravity draining, and licensed-trade boiler boundary. Conceptual, not to scale.
+equipment: Main water shutoff access, water-heater and boiler manuals, and a licensed plumber's written winterization steps if the home may have to be left unheated.
+action: If you must leave during cold weather and the heat can stay on, leave it on no lower than 55°F, and know where the main water valve is and that it closes completely. @U40,U34
+action: If the house will lose heat for days in freezing weather, closing the main water valve limits what a burst pipe can release, but draining lines, the water heater and toilets is plumbing work: follow a licensed plumber's written winterization steps or the heater manual, and never pour antifreeze into water lines unless a plumber directs it. @U34,U40,ED
+action: Do not drain hydronic boilers, radiant floor loops or steam systems yourself; leave them to the manufacturer procedure or a licensed HVAC technician. @U40,ED
+failure: Leaving an unheated Minnesota house for three days at minus 15°F without arranging heat or closing the main water valve, or pouring car antifreeze into household drains. @U40,U34
+verify: Confirm the main water valve location and full closure, any heat left on at 55°F or above, and the plumber's written winterization steps kept with the heater manuals. @U40,U34,ED
+stop: A gas smell at the water heater means leave the home (Z13-P25); pipes you cannot thaw or reach, a stuck main valve or a pressurized boiler need a licensed plumber or HVAC technician rather than forceful DIY wrenching. @U35,U41,ED
+diagram: Heat on at 55°F or above if you can | Know & close the main water valve | Drain-down & boilers -> licensed pro steps
+visual: Three-step freeze-protection plate: keep heat at or above 55°F when possible, close the tagged main water valve, and hand drain-down and boilers to a licensed plumber or HVAC technician. Conceptual, not to scale.
 reviewer: Licensed plumber and HVAC specialist
 
 Z13-P30 | Thaw frozen pipes safely without open flames or concealed wall fires | FEMA Ready.gov Winter Weather and NFPA; new manuscript
 objective: Restore flow in accessible frozen pipes safely while preventing structural fires and scalding bursts.
 applies: Suspected frozen accessible interior water pipes once heat is restored.
-equipment: Hair dryer, warm wet towels, space heater at safe 3-foot clearance (never unattended), dry bucket, and main shutoff access.
-action: If an accessible pipe is frozen without signs of rupture, open the affected faucet before applying gentle heat. Know how to shut off the water if a leak develops. @U10
-action: Use warm towels or another method specifically advised by a plumber for the accessible pipe and site. Keep electrical devices away from wet surfaces. Never use a flame, torch or unapproved heater. @U10
-action: NEVER use a propane blowtorch, kerosene/propane heater, charcoal stove, or open flame to thaw pipes—open flames ignite concealed wood framing and insulation silently inside wall cavities. @U10,U03,U04
-failure: Aiming a handheld propane torch into a basement joist bay to thaw a frozen copper pipe, igniting hidden dust and dry framing inside the wall. @U10,U04
-verify: Confirm faucet is open, main shutoff is ready, gentle non-flame heat is used, and zero water drips appear as ice melts. @U10,U08
-stop: Pipes frozen inside closed walls, visible split/bulged copper/PEX, or dripping water as ice thaws require shutting off the main water valve immediately and calling a licensed plumber. @U10,U08
-diagram: Open faucet & guard main shutoff | Hair dryer or warm towels ONLY | NEVER blowtorch or open flame near walls
+equipment: Electric heating pad, hair dryer or warm wet towels, a space heater kept away from flammable materials (never unattended), dry bucket, and main shutoff access.
+action: If an accessible pipe is frozen without signs of rupture, open the affected faucet before applying heat, and know how to shut off the water if a leak develops. @U41,U34
+action: Apply heat with an electric heating pad wrapped around the pipe, a hair dryer, a space heater kept away from anything flammable, or towels soaked in hot water until full water pressure returns; keep electrical devices away from wet surfaces. @U41,ED
+action: NEVER use a blowtorch, kerosene or propane heater, charcoal stove or any open flame to thaw pipes—flame near pipes, walls and framing is a fire hazard. @U41,U03,U04
+failure: Aiming a handheld propane torch into a basement joist bay to thaw a frozen copper pipe, igniting hidden dust and dry framing inside the wall. @U41,U04
+verify: Confirm the faucet is open, the main shutoff is ready, only non-flame heat is used, no new drips appear as the ice melts, and other faucets are checked for more frozen pipes. @U41,U34
+stop: Pipes frozen inside closed walls or out of reach, pipes you cannot thaw, visible split or bulged pipe, or dripping as ice thaws require shutting off the main water valve and calling a licensed plumber. @U41,U34
+diagram: Open faucet & guard main shutoff | Heating pad, hair dryer or hot towels ONLY | NEVER blowtorch or open flame
 visual: Correct versus incorrect pipe thawing contrasting open-faucet hair-dryer/warm-towel thawing against propane torches that ignite concealed framing. Conceptual, not to scale.
 reviewer: Fire service and licensed plumber
 
@@ -422,12 +422,12 @@ Z13-P32 | Reduce indoor heat loss and manage condensation during cold-weather ou
 objective: Retain residential thermal mass safely while preventing unhealthy indoor moisture, mold, and frozen window locks.
 applies: Multi-day cold-weather outages where mechanical HVAC fans and dehumidifiers are offline.
 equipment: Heavy drapes/blankets, rolled draft-stopper towels, indoor thermometer/hygrometer if owned, and dry cloths.
-action: Maximize passive solar gain by opening south-facing window shades during bright winter midday sun, then closing heavy blinds, curtains, or pinned blankets tightly before sunset to cut radiant glass heat loss. @U10
-action: Block cold infiltration around exterior door sweeps, pet doors, attic hatches, and unused fireplace dampers (ONLY once the fireplace is verified completely stone-cold and unused). @U10,U18
-action: Monitor indoor condensation buildup when several occupants share one small closed room—wipe wet window sills dry daily and air briefly during warmest midday hours if moisture pools heavily, with ZERO indoor charcoal, camp stoves, or unvented fuel heaters. @U10,C16
+action: On sunny days open window coverings to let the sun warm the room, then close blinds, curtains or hung blankets at night to keep the warmth in. @U42,D34
+action: Block cold drafts at door bottoms, pet doors and attic hatches with towels or rags, and close the fireplace damper only once the fireplace is completely stone-cold and unused. @D34,U42,U18
+action: When several people share one closed room, wipe condensation off window sills and air the room briefly at the warmest part of the day if moisture builds up, with ZERO indoor charcoal, camp stoves or unvented fuel heaters. @C16,ED
 failure: Closing a fireplace damper while live embers remain in the firebox, or running a camp stove indoors with a cracked window, filling the home with lethal carbon monoxide. @U18,C07,C16
-verify: Confirm passive south-sun/night-curtain cycle active, fireplace 100% stone-cold before closing damper, zero indoor combustion, and condensation wiped dry. @U10,U18,C16
-stop: Any CO alarm requires immediate evacuation to fresh air (call 911 if reachable; stay out offline); dropping indoor temperatures approaching freezing or persistent damp chill triggers early daylight relocation to heated shelter. @U10,U17,C07
+verify: Confirm passive south-sun/night-curtain cycle active, fireplace 100% stone-cold before closing damper, zero indoor combustion, and condensation wiped dry. @U42,U18,C16,D34
+stop: Any CO alarm requires immediate evacuation to fresh air (call 911 if reachable; stay out offline); dropping indoor temperatures approaching freezing or persistent damp chill triggers early daylight relocation to heated shelter. @C07,D30,D31
 diagram: Midday south sun & dusk heavy drapes | Damper shut ONLY when firebox stone-cold | Zero indoor combustion; near-freeze -> leave
 visual: Cutaway heat-retention plate contrasting passive midday solar gain, dusk drapes, door sweep sealing, and daily sill wiping against ember-CO damper closure and forbidden indoor combustion. Conceptual, not to scale.
 reviewer: Building science and cold-weather emergency management
@@ -465,7 +465,7 @@ objective: Distinguish legitimate emergency indoor potable reserves (properly is
 applies: Sudden municipal main break or supply cut when stored bottled water runs short.
 equipment: Water-heater electric breaker/gas shutoff access, short clean food-grade hose/bucket, and written tank manual.
 action: Recognize legitimate emergency indoor potable sources ONLY when municipal/well supply was confirmed safe before shutoff: melted ice cubes, liquid packed in canned fruits/vegetables, and clean residential water-heater tank water. @U08,W06
-action: Use tank water only if the supply was safe and the utility and heater manufacturer allow recovery. Have the safe shutdown, cooling and draining procedure ready in advance. Do not use a hot, damaged, pressurized or gas-leaking appliance. @U08,U11
+action: Use tank water only if the supply was safe and the utility and heater manufacturer allow recovery. Have the safe shutdown, cooling and draining procedure ready in advance. Do not use a hot, damaged, pressurized or gas-leaking appliance. @U08,U35
 action: Default to stored or officially supplied potable water when appliance instructions, system condition or advisory status are uncertain. @U08,D12
 failure: Draining a hot electric water heater with the breaker still ON (burning out heating elements) or drinking chemically treated toilet-tank water. @U08,W01
 verify: Confirm supply was safe pre-outage, water-heater power/gas is OFF before draining, sediment flushed clear, and zero radiator/chemical-tank water used. @U08
@@ -605,7 +605,7 @@ objective: Use roof rain barrels safely for gardening or non-potable flushing wh
 applies: Homes and homesteads collecting roof rainwater in barrels or cisterns.
 equipment: Mosquito-screened opaque rain barrels, clearly stenciled NON-POTABLE labels, and complete physical separation from house plumbing.
 action: Treat residential roof rainwater collected from asphalt shingles, metal flashing, gutters, and bird-visited roofs strictly as **NON-POTABLE** water suitable for ornamental watering or emergency toilet flushing—NOT drinking without validated multi-barrier treatment and contaminant screening. @W03,W30
-action: Cover rain barrels tightly with fine mosquito mesh and solid child-safe lids (preventing drowning hazards and mosquito breeding), label barrels boldly **NON-POTABLE**, and disconnect/drain barrels before Upper Midwest autumn freezes split plastic tanks. @W03,W30,U10
+action: Cover rain barrels tightly with fine mosquito mesh and solid child-safe lids (preventing drowning hazards and mosquito breeding), label barrels boldly **NON-POTABLE**, and disconnect/drain barrels before Upper Midwest autumn freezes split plastic tanks. @W03,W30,ED
 action: Never splice a rain-barrel pump into household drinking pipes; any dedicated potable rainwater system requires engineered roof materials, first-flush filtration, disinfection, lab testing, and local health-code approval. @W03,U08
 failure: Drinking untreated rainwater straight from a green sunlit gutter barrel containing bird droppings and asphalt shingle grit. @W03,W30
 verify: Confirm barrels have mosquito mesh, child-safe lids, bold NON-POTABLE labels, zero pipe cross-connections, and winter draindown. @W03,W30
@@ -634,7 +634,7 @@ applies: Rural and suburban homes served by onsite septic tanks, mound systems, 
 equipment: Septic system diagram (gravity vs pump-assisted), water-conservation routine, and licensed septic pumper/installer contact.
 action: Know BEFORE an outage whether your septic system is pure gravity-flow OR uses an electrical lift pump, mound pump, or aerobic treatment unit—pump-assisted tanks have limited emergency reserve volume and back raw sewage directly into basements if normal water use continues without power. @U07,U14
 action: Cut household water volume drastically during any power outage: pause laundry, dishwashers, and long showers, capture sink rinse water in a bucket to toss outdoors safely away from wells, and minimize toilet flushes until power returns. @U07
-action: Never drive vehicles, park heavy trailers, or pile plowed snowbanks over the septic tank lid or drainfield (compacted snow drives frost deep into Upper Midwest drainfields and crushes buried pipes). @U07,U10
+action: Never drive vehicles, park heavy trailers, or pile plowed snowbanks over the septic tank lid or drainfield, because the weight can damage buried pipes and the drainfield. @U07,ED
 failure: Running three loads of laundry and taking long showers during a power outage on a mound septic system with a dead lift pump until sewage overflows the basement floor drain. @U07
 verify: Confirm household knows gravity vs pump septic type, pauses high-water appliances during blackouts, and keeps vehicles/plows off the drainfield. @U07,U14
 stop: Gurgling drains, slow basement floor drains, sewage odors, or septic alarm buzzers require stopping ALL indoor water draining immediately and calling a licensed septic pro. @U07
@@ -665,7 +665,7 @@ action: Snap tight lids closed immediately after every use, keep emergency waste
 action: NEVER pour untreated human waste into storm drains, creeks, lakes, or vegetable gardens; tie double-bagged waste securely in a lidded outdoor metal/plastic bin and follow exact county public-health disposal instructions once services resume. @U13,W01
 failure: Dumping unlined bucket waste near a backyard wellhead or vegetable garden, contaminating both groundwater and household produce. @U13,U05
 verify: Confirm double heavy-duty liners, tight lids, dedicated soap handwashing right beside the station, and zero contact with water/garden zones. @U13,F01
-stop: Overflowing uncontained waste, leaking bags, or household diarrheal illness during prolonged sewer loss triggers relocation to functioning sanitary facilities. @U13,U17
+stop: Overflowing uncontained waste, leaking bags, or household diarrheal illness during prolonged sewer loss triggers relocation to functioning sanitary facilities. @U13,ED
 diagram: Double-line sturdy bucket + tight lid | Separate liquid/solid; cover with sawdust | Soap-and-water handwash; local disposal rules
 visual: Two-bucket sanitation station: a double-lined solid-waste bucket with cover material and a tight lid, a separate liquid bucket, and a soap-and-water handwashing station beside it, kept away from food, wells and gardens. Conceptual, not to scale.
 reviewer: Environmental health and sanitation specialist
@@ -730,7 +730,7 @@ Z13-P54 | Isolate basement sewage backups and floodwater hazards before any clea
 objective: Prevent electrocution, gas explosions, infectious illness, and toxic mold exposure when water or sewage enters a basement.
 applies: Storm flooding, sump-pump failure during blackouts, or municipal/septic sewer backups into lower home levels.
 equipment: Utility shutoff confirmation, heavy rubber boots/gloves, NIOSH N95 respirator, eye protection, and professional remediation/insurance documentation.
-action: Do not enter a flooded basement or touch switches or breakers in or near standing water. Call the utility or a licensed electrician to confirm isolation from a safe dry location when phones work; if phones are down, stay completely out of the flooded basement and leave immediately if you suspect a gas leak. @U20,U11
+action: Do not enter a flooded basement or touch switches or breakers in or near standing water. Call the utility or a licensed electrician to confirm isolation from a safe dry location when phones work; if phones are down, stay completely out of the flooded basement and leave immediately if you suspect a gas leak. @U20,U35
 action: Treat ALL floodwater and basement backup water as potentially contaminated with raw sewage, fuel oil, and sharp hidden debris—keep children and pets completely out, wear waterproof boots, heavy gloves, eye protection, and N95 masks during any safe shallow inspection, and document damage with photos before discarding ruined porous items. @D05,U13
 action: Begin controlled drying within 24 to 48 hours once safe power/ventilation returns, discarding soaked carpet padding, drywall, and porous furnishings that cannot be cleaned and dried thoroughly—never run a fuel-powered dewatering pump inside an enclosed basement (lethal CO). @C16,D05,U13
 failure: Running a gasoline trash pump down in a flooded basement with a basement window cracked, overcoming occupants with odorless carbon monoxide. @C16,C07
@@ -745,11 +745,11 @@ objective: Ensure contaminated home supply and waste lines are professionally ve
 applies: Post-flood, post-freeze-burst, or post-sewer-backup recovery across municipal and rural residences.
 equipment: Utility clearance notices, licensed plumber/septic/well contacts, and written restoration checklist.
 action: Keep municipal/septic/well restoration sequenced logically: confirm structural/electrical/gas clearance FIRST, verify wastewater/septic drain clearance SECOND (so flushed water has a safe exit), and verify potable supply testing/flushing THIRD. @D05,U07,D12
-action: Escalate cracked supply risers, compromised backflow valves, submerged water heaters/furnaces (flooded gas valves corrode silently), and broken sewer lines to licensed plumbers and HVAC technicians rather than temporary tape patches. @U08,U11,U07
+action: Escalate cracked supply risers, compromised backflow valves, flood-submerged water heaters or furnaces, and broken sewer lines to licensed plumbers and HVAC technicians rather than temporary tape patches; indoor gas appliances are the owner's to have repaired by licensed professionals. @U08,U35,U07,U20
 action: Sanitize hard non-porous surfaces that contacted flood/sewage water strictly with labeled dilute bleach-and-water solutions (never mixed with ammonia/acids) after removing mud and debris. @U13,M15
 failure: Turning main water back on to test a thawed basement before discovering a split upstairs pipe and a flooded sewer trap. @U08,U07
-verify: Confirm electrical/gas safe, drains clear, licensed repairs inspected, and potable lab/utility clearance received. @D12,U07,U11
-stop: Unresolved leaks, corroded submerged gas controls, or failed water quality tests keep normal plumbing out of service until licensed trades sign off. @U11,W18
+verify: Confirm electrical/gas safe, drains clear, licensed repairs inspected, and potable lab/utility clearance received. @D12,U07,U20
+stop: Unresolved leaks, flood-submerged gas appliances, or failed water quality tests keep plumbing and appliances out of service until licensed trades sign off; any gas smell means leave (Z13-P25). @U20,U35,W18
 diagram: 1: Power/gas -> 2: Drains -> 3: Potable | Replace flooded gas controls via pros | Never rely on tape for burst pressure pipes
 visual: Three-tier residential plumbing recovery ladder ordering electrical/gas clearance, wastewater drain verification, and certified potable restoration. Conceptual, not to scale.
 reviewer: Licensed plumber, HVAC trades, and environmental health
@@ -791,7 +791,7 @@ action: Keep a simple battery AM/FM radio tuned to local emergency-alert broadca
 action: Preserve smartphone battery aggressively (airplane mode between scheduled check-ins, dimmed screen, text SMS instead of streaming video) so phones stay alive for true 911 emergencies and brief family text check-ins. @U16,D13
 failure: Draining every family smartphone to 0% scrolling social media during the first four hours of a three-day winter blackout. @U16,D13
 verify: Confirm NOAA SAME county code tested, AM/FM station list printed, spare batteries fresh, and phone power-saving discipline agreed. @T15,U16
-stop: Total communications isolation combined with approaching severe weather or vulnerable household health triggers proactive relocation while roads remain open. @U16,U17
+stop: Total communications isolation combined with approaching severe weather or vulnerable household health triggers proactive relocation while roads remain open. @U16,D31
 diagram: Program NOAA SAME county alert code | Keep battery AM/FM + printed frequencies | Conserve phone for 911 & brief SMS texts
 visual: Three-tier home communications resilience ladder linking NOAA/AM-FM broadcast reception, low-power SMS check-ins, and physical neighbor/rally fallbacks. Conceptual, not to scale.
 reviewer: Emergency communications specialist
@@ -819,7 +819,7 @@ action: Use ONLY approved, tightly sealed, properly color-coded safety fuel cont
 action: Date fuel cans clearly, add fuel stabilizer per label if storing gasoline seasonally, rotate old fuel into vehicles every 6 to 12 months, and discard rusted, dented, or leaking propane cylinders safely via certified exchange/hazmat facilities. @U04,T12
 failure: Storing three five-gallon plastic cans of gasoline and two spare 20-lb propane tanks in a basement mechanical room next to a gas furnace. @U04,U03
 verify: Confirm zero fuel cans or propane cylinders inside living spaces/basements, upright outdoor ventilated storage, and color-coded dated cans. @U04
-stop: Strong fuel odor, active leak or hissing cylinder: leave upwind immediately, avoid switches/engines/flames, never move a leaking cylinder, call fire/supplier if able, or stay clear offline. @U11,U04
+stop: Strong fuel odor, active leak or hissing cylinder: leave upwind immediately, avoid switches/engines/flames, never move a leaking cylinder, call fire/supplier if able, or stay clear offline. @U37,U33,U04,ED
 diagram: ALL gas, kerosene & propane OUTDOORS | Heavy vapors creep to pilot flames/sparks | Sealed approved cans in a vented shed
 visual: Basement section with gasoline vapour creeping across the floor to a water-heater pilot flame, beside sealed approved cans and an upright cylinder in a ventilated outdoor shed away from the home. Conceptual, not to scale.
 reviewer: Fire prevention and hazardous-materials safety
@@ -829,12 +829,12 @@ objective: Catch worn furnace vents, dead alarm batteries, seized shutoffs, and 
 applies: Upper Midwest and winter-climate homes each autumn before hard freezes arrive.
 equipment: Annual maintenance checklist, chimney/HVAC service contacts, fresh alarm batteries, and cold-weather supplies.
 action: Schedule qualified HVAC furnace servicing and certified wood-stove/chimney sweeping in early autumn, change furnace air filters, and clear brush/leaves away from exterior PVC intake/exhaust vents and snow-plow markers around wellheads. @U03,U18,U12,U06
-action: Disconnect and drain all exterior garden hoses, insulate vulnerable crawlspace/garage water lines, test all smoke and CO alarms (replacing expired units), and test-run any outdoor portable generator safely for 15–20 minutes outdoors under light load with fresh stabilized fuel. @U10,U12,C06
+action: Before the first hard freeze, remove and drain outdoor hoses and close the inside hose-bib valves, insulate pipes in unheated crawl spaces and garages, test smoke and CO alarms (replacing expired units), and test-run any portable generator outdoors per its manual. @U40,U12,C06,D29
 action: Refresh stored emergency water (6-month rotation), restock LED flashlight/radio batteries, verify snow shovels and salt/sand are accessible, and confirm printed utility/emergency numbers are current. @W14,U14,U16
-failure: Discovering during a minus 20°F blizzard blackout that the portable generator carburetor is gummed solid from two-year-old stale gasoline. @U10,T12
-verify: Confirm heating serviced, hoses drained, alarms tested, generator test-run outdoors, and water/batteries refreshed before first hard freeze. @U10,U12,W14
+failure: Discovering during a minus 20°F blizzard blackout that the portable generator carburetor is gummed solid from two-year-old stale gasoline. @T12,ED
+verify: Confirm heating serviced, hoses drained, alarms tested, generator test-run outdoors, and water/batteries refreshed before first hard freeze. @U40,U12,W14
 stop: Cracked heat exchangers, damaged chimney liners, leaking fuel lines, or electrical panel faults found in autumn must be repaired by licensed trades before winter use. @U03,U18,U02
-diagram: Service furnace/chimney & mark vents | Drain hoses, test alarms & outdoor gen run | Rotate water & batteries pre-freeze
+diagram: Service furnace/chimney & mark vents | Drain hoses, test alarms & gen per manual | Rotate water & batteries pre-freeze
 visual: Seasonal autumn-to-winter residential utility timeline ordering HVAC/chimney service, hose/pipe prep, alarm/generator tests, and blizzard readiness. Conceptual, not to scale.
 reviewer: Cold-weather emergency management and residential trades
 
@@ -856,12 +856,12 @@ Z13-P63 | Recognize dangerous residential utility failure cues requiring immedia
 objective: Train every household member to spot urgent electrical, gas, water, and combustion anomalies before fires, explosions, or electrocution occur.
 applies: Everyday residential living, severe storms, and utility restoration periods.
 equipment: Printed emergency utility numbers, flashlight, and outdoor family meeting point.
-action: Evacuate immediately—touching NO switches, phones, valves, or damaged panels—for ANY gas-leak cue (rotten-egg odor, hissing pipes), CO alarm, or electrical-fire cue (burning plastic/fish odor, hot/buzzing/sparking panel); call 911/utility from outside when phones work, and stay out if offline. @U11,U28,U04,C07
+action: Evacuate immediately—touching NO switches, phones, indoor gas controls, or damaged panels—for ANY gas-leak cue (rotten-egg odor, hissing pipes), CO alarm, or electrical-fire cue (burning plastic/fish odor, hot/buzzing/sparking panel); call 911/utility from outside when phones work, and stay out if offline; any outside gas shutoff follows Z13-P26. @U35,U33,U28,U04,C07
 action: Treat sagging or downed overhead power lines as energized and LETHAL—stay at least 35 feet back as a minimum only (NOT universally safe; keep much farther back in wet ground, floodwater, or near higher-voltage lines) from the wire and anything touching it (fences, puddles, limbs), never try to move lines with sticks, call 911/utility when phones work, and warn others back if offline. @U30,D04,T01
 action: For sudden water-pressure loss with wall hissing, bulging wet ceilings, or gurgling sewer drains, shut the main water valve ONLY if access is dry and clear of outlets, and halt plumbing use; if water nears outlets or panels, stop and evacuate. @U08,U07,U28
 failure: Ignoring a faint fishy burnt-plastic smell near a bedroom outlet or walking near a downed storm power line on wet ground to check a fence. @U28,U30
-verify: Confirm household members name the four immediate-exit utility cues (gas odor, CO alarm, arcing/burning electrical, downed lines ≥35 ft min—farther if wet) and dry-only water shutoff rule. @U11,U28,U30
-stop: Active sparking, gas smell, CO alarm, downed wire (≥35 ft min; much farther in wet/flooded ground), or water reaching live outlets overrides property checks—evacuate immediately, call 911/utility when phones work, and stay clear if offline. @U11,C07,U30,U28
+verify: Confirm household members name the four immediate-exit utility cues (gas odor, CO alarm, arcing/burning electrical, downed lines ≥35 ft min—farther if wet) and dry-only water shutoff rule. @U35,U28,U30
+stop: Active sparking, gas smell, CO alarm, downed wire (≥35 ft min; much farther in wet/flooded ground), or water reaching live outlets overrides property checks—evacuate immediately, call 911/utility when phones work, and stay clear if offline. @U35,C07,U30,U28
 diagram: Gas / CO / arcing panel -> DO NOT TOUCH; EXIT | Downed lines -> ≥35 ft min (farther if wet) | Water/drain cue -> dry shutoff ONLY
 visual: Four immediate-exit do-not-touch cues (gas leak, CO alarm, burning/arcing panel, downed wire ≥35 ft minimum and much farther in wet/flooded ground) beside dry-only water shutoff and sewer-backup stop boundaries. Conceptual, not to scale.
 reviewer: Fire service, electrical safety, and utility operations
@@ -870,12 +870,12 @@ Z13-P64 | Recognize indoor habitability loss and structural abandonment cues | F
 objective: Establish clear physical red lines when staying in a damaged or unpowered home becomes more dangerous than leaving.
 applies: Prolonged winter freezes, summer heat domes, flood-damaged homes, or storm-impacted structures.
 equipment: Indoor thermometer, CO/smoke alarms, flashlight, and pre-packed household go-bags.
-action: Recognize non-negotiable immediate evacuation cues: persistent or repeated CO alarm activations, unresolved gas/fuel odors, indoor smoke, raw sewage or floodwater in living zones, or visible structural distress (cracked load walls, sagging roofs, jammed doors)—exit immediately without inspecting or re-entering. @U17,C07,U11,U10,D05
-action: Track indoor temperature objectively with a thermometer during multi-day outages—relocating early in daylight BEFORE indoor winter air approaches freezing (especially with infants, older adults, or chronic illness) or before indoor summer heat reaches dangerous levels without cooling. @U17,U10,D09
-action: Never remain inside a flood-damaged or storm-struck building solely to guard belongings when utilities, sanitation, or safe shelter temperatures have failed; move early before roads close or medical batteries near reserve floors. @U17,D05,T10
-failure: Waiting in an unheated home with an elderly parent and failing medical batteries until roads freeze solid and ambulances cannot reach the driveway. @U17,T10
-verify: Confirm objective indoor temperature, air-quality, sanitation, and medical-battery red lines are agreed on paper in advance. @U17,T10
-stop: Immediate air, gas, sewage, flood or structural red lines require exiting now (call 911/utility when reachable; stay clear and never re-enter offline); cold, heat or battery lines trigger orderly daylight departure to pre-planned shelter. @U17,C07,U11
+action: Recognize non-negotiable immediate evacuation cues: persistent or repeated CO alarm activations, unresolved gas/fuel odors, indoor smoke, raw sewage or floodwater in living zones, or visible structural distress (cracked load walls, sagging roofs, jammed doors)—exit immediately without inspecting or re-entering. @C07,U35,U04,D05,U32
+action: Track indoor temperature objectively with a thermometer during multi-day outages—relocating early in daylight BEFORE indoor winter air approaches freezing (especially with infants, older adults, or chronic illness) or before indoor summer heat reaches dangerous levels without cooling. @D30,D31,D09
+action: Never remain inside a flood-damaged or storm-struck building solely to guard belongings when utilities, sanitation, or safe shelter temperatures have failed; move early before roads close or medical batteries near reserve floors. @D31,D05,T10,D30
+failure: Waiting in an unheated home with an elderly parent and failing medical batteries until roads freeze solid and ambulances cannot reach the driveway. @D31,T10
+verify: Confirm objective indoor temperature, air-quality, sanitation, and medical-battery red lines are agreed on paper in advance. @T10,D30,ED
+stop: Immediate air, gas, sewage, flood or structural red lines require exiting now (call 911/utility when reachable; stay clear and never re-enter offline); cold, heat or battery lines trigger orderly daylight departure to pre-planned shelter. @C07,U35,D30,D31,ED
 diagram: CO, gas, sewage, flood or sag -> leave NOW | Track indoor temp & battery floor | Leave in daylight BEFORE roads close
 visual: Three-tier home habitability ladder separating manageable short outage from early daylight relocation (cold/heat/medical battery lines) and immediate life-threat evacuation (CO, gas, sewage, flood, sagging roof). Conceptual, not to scale.
 reviewer: Emergency management and building safety
@@ -884,13 +884,13 @@ Z13-P65 | Execute planned household relocation to warming centers, cooling cente
 objective: Move families, pets, and essential supplies safely to powered shelter before hazardous weather traps occupants at home.
 applies: Extended outages where indoor temperatures, water/sanitation, or medical power needs cross pre-agreed abandonment thresholds.
 equipment: Pre-packed go-bags, prescriptions, vital documents, pet carriers/supplies, fueled vehicle (kept above half-tank), and county shelter contacts.
-action: Identify at least TWO pre-arranged relocation destinations BEFORE storm season (a powered friend/relative outside your immediate utility feeder plus official county/municipal warming or cooling centers announced via local radio/211). @U17,D14,T13
-action: Leave EARLY during safe daylight and passable road conditions rather than waiting until midnight blizzards or flood crests isolate your neighborhood; verify county road closures (e.g., Minnesota 511) before driving. @U17,D14,D10
-action: Before stepping out during a sub-zero departure, execute quick home protection (shut main water valve if freezing is imminent, switch off stove/heaters, grab medications/IDs/pets, and text your out-of-area contact your destination). @U17,U10,D14
-failure: Waiting until 11 p.m. in a whiteout when indoor temperature hits 42°F and getting stranded in a ditch halfway to a closed shelter. @U17,D10
-verify: Confirm shelter destination is open (verify pet/accessibility accommodation), go-bags and meds packed, home shutoffs secured, and contact notified. @U17,D14,D17
-stop: Impassable blizzard whiteouts or active flash floods prohibit driving—hold safely inside until authorities clear roads, or call 911 if an immediate life threat develops indoors. @D10,D05,U17
-diagram: Confirm open shelter & clear roads early | Grab meds, go-bags, IDs & pets in daylight | Secure main water/heaters & text relay
+action: Identify at least TWO pre-arranged relocation destinations BEFORE storm season (a powered friend/relative outside your immediate utility feeder plus official county/municipal warming or cooling centers announced via local radio/211). @U39,D30,D14
+action: Leave EARLY in daylight while roads are passable rather than waiting until a night blizzard or flood crest isolates your neighborhood; check road reports by radio, or 511 when phones work, before driving. @D31,D14,D29
+action: If time allows before leaving: tell your out-of-area contact where you are going, take medications, IDs and pets, switch off space heaters and the stove, leave a note, and close the main water valve if the house will be left without heat in freezing weather; shut off gas only if the home is damaged and you are instructed to. @U38,U34,D14,ED
+failure: Waiting until 11 p.m. in a whiteout when indoor temperature hits 42°F and getting stranded in a ditch halfway to a closed shelter. @D31,D29
+verify: Confirm shelter destination is open (verify pet/accessibility accommodation), go-bags and meds packed, home shutoffs secured, and contact notified. @U39,D14,D17
+stop: Impassable blizzard whiteouts or active flash floods prohibit driving—stay inside until roads are passable, and call 911 when phones work if an immediate life threat develops indoors. @D29,D05
+diagram: Confirm open shelter & passable roads early | Grab meds, go-bags, IDs & pets in daylight | Water off if left unheated; text relay
 visual: Four-step residential relocation plate mapping early threshold decision, shelter/road verification, quick home shutoff/pack, and safe arrival check-in. Conceptual, not to scale.
 reviewer: Emergency management and transportation safety
 
@@ -903,7 +903,7 @@ action: Plan for multi-story building dependencies: elevators fail immediately (
 action: Coordinate proactively with building management on mobility/stair-evacuation plans if anyone uses wheelchairs or medical power, and keep landlord maintenance and local tenant-heating emergency numbers written on paper. @T10,U14
 failure: Running a small camping generator on a third-floor apartment balcony with the sliding door shut while CO pours through adjacent wall vents. @C06,C16
 verify: Confirm zero fuel appliances on balconies/indoors, both stairwell exits walked, indoor battery power sized for comms/lights, and water stored in closets. @C06,U09,U08
-stop: Building fire/CO alarms, stairwell smoke, or freezing upper-floor rooms without heat require immediate evacuation via stairs, calling 911/management from outside when phones work, and staying out (never re-entering after a CO or fire alarm) if offline. @U04,C07,U17
+stop: Building fire/CO alarms, stairwell smoke, or freezing upper-floor rooms without heat require immediate evacuation via stairs, calling 911/management from outside when phones work, and staying out (never re-entering after a CO or fire alarm) if offline. @U04,C07,D30
 diagram: NEVER run generators/grills on balconies | Know 2 stairwell exits; elevators/pumps fail | Use UL indoor batteries & stored water
 visual: Cutaway multi-storey apartment showing balcony generator CO seeping into neighboring units and failed elevators/pumps, beside enclosed stairwells, UL indoor battery power and stored water. Conceptual, not to scale.
 reviewer: Fire prevention, multi-family building safety, and accessibility
@@ -912,13 +912,13 @@ Z13-P67 | Manage rural and small-acreage utility dependencies in Upper Midwest w
 objective: Account for longer rural restoration times, private wells, bulk propane tanks, long snow-blocked driveways, and outbuilding freeze risks.
 applies: Rural homes, hobby farms, lake cabins, and acreage properties across Minnesota and the Upper Midwest.
 equipment: Larger water/fuel reserves, propane-level gauge monitoring, cleared driveway/culvert plan, well/septic logs, and snow-plow/contractor contacts.
-action: Recognize that rural distribution feeders often restore LAST after widespread ice storms and wind events—plan extended drinking-water, sanitation, food, and warming contingencies well beyond urban 72-hour baselines. @D11,U08,U10
-action: Monitor exterior bulk propane (LP) tank levels before peak winter (ordering refills typically around 20%–30% so tanks never run dry and require mandatory leak-checks before relighting), keep tank regulators and driveways plowed clear for delivery trucks and fire/EMS access, and protect private wells/septic fields from plow compaction. @U11,U06,U07
+action: Plan for long rural outages: a winter storm can cut heat, power and communications for days, so keep drinking-water, sanitation, food and warming plans that last well beyond a few days. @D35,D11,U08
+action: Watch the propane tank gauge before peak winter and arrange refills early so the tank never runs dry (ask your retailer what refill level to use and what checks it requires after a run-out); keep the tank area and driveway plowed clear for delivery and fire/EMS access, and protect private wells and septic fields from plow compaction. @U06,U07,ED
 action: Plan livestock/pet water and frost-free hydrant contingencies safely without stretching undersized extension cords hundreds of feet through snow to stock-tank heaters. @U02,D17
-failure: Letting a rural propane tank run empty during a sub-zero week with an unplowed quarter-mile driveway blocking both delivery trucks and ambulances. @U11,U10
-verify: Confirm bulk propane level above refill threshold, driveway/regulator kept plow-clear, extended water stored independently of electric well, and licensed trade contacts printed. @U11,U06,U08
-stop: Exhausted heating fuel, unplowed medical access, or failed well/septic systems during deep cold trigger early relocation to town before storms peak. @U17,U10
-diagram: Rural lines restore last — plan 7–14+ d | Refill bulk LP early; plow truck/EMS path | Isolate well/septic & stock-tank wiring
+failure: Letting a rural propane tank run empty during a sub-zero week with an unplowed quarter-mile driveway blocking both delivery trucks and ambulances. @ED
+verify: Confirm bulk propane level above refill threshold, driveway/regulator kept plow-clear, extended water stored independently of electric well, and licensed trade contacts printed. @U06,U08,ED
+stop: Exhausted heating fuel, unplowed medical access, or failed well/septic systems during deep cold trigger early relocation to town before storms peak. @D31,D30
+diagram: Winter storms can cut power for days | Refill propane early; plow truck/EMS path | Isolate well/septic & stock-tank wiring
 visual: Environmental acreage map illustrating long plowed EMS/LP driveway, exterior LP tank regulator clearance, upland wellhead, and downslope septic drainfield. Conceptual, not to scale.
 reviewer: Rural emergency management, propane safety, and agricultural Extension
 
@@ -941,11 +941,11 @@ objective: Maintain a clear legal and life-safety boundary between safe homeowne
 applies: Every residential electrical, combustion-heating, fuel-piping, domestic well, and onsite wastewater decision in Z13.
 equipment: Printed list of local licensed electrician, HVAC/gas technician, licensed well contractor, plumber, and municipal code-enforcement contacts.
 action: Restrict homeowner outage actions strictly to non-invasive steps when access and equipment are dry and undamaged: tagged main water shutoffs or dry breakers, alarm tests, listed cords/UL indoor batteries within ratings, and clearing snow off exterior vents. @U14,U28,U02,U12
-action: NEVER touch flooded, fire-damaged, sparking, or gas-leaking equipment, and escalate ALL regulated work to licensed permitted trades: electrical panels/transfer switches, gas piping/relighting, chimney flues, 240 V well wiring, and flooded septic—even offline. @U28,U02,U11,U18,U06,U07
+action: NEVER touch flooded, fire-damaged, sparking, or gas-leaking equipment, and escalate ALL regulated work to licensed permitted trades: electrical panels/transfer switches, gas piping/relighting, chimney flues, 240 V well wiring, and flooded septic—even offline. @U28,U02,U34,U35,U18,U06,U07
 action: Local Minnesota and municipal building/fire codes vary by city, county, and lease—verify permits and manuals; conceptual diagrams are NEVER wiring, gas, or installation specifications. @U03,U06,ED
 failure: Installing an unpermitted generator panel tie-in or touching a flooded breaker panel during an outage. @U28,U02
 verify: Confirm licensed trade contacts sit on paper and zero DIY wiring, gas, flooded-panel, or well work is attempted. @U14,U28,U02,U06
-stop: Flooded, fire-damaged, arcing, or gas-leaking equipment or regulated utility failure halts DIY work—evacuate if hazardous, call pros/911 when phones work, and leave untouched offline. @U28,U02,U11
+stop: Flooded, fire-damaged, arcing, or gas-leaking equipment or regulated utility failure halts DIY work—evacuate if hazardous, call pros/911 when phones work, and leave untouched offline. @U28,U02,U35
 diagram: Normal dry ops: valves, alarms, listed cords | Flooded/damaged/gas -> DO NOT TOUCH | Licensed trades only; diagrams ≠ specs
 visual: Normal dry homeowner outage actions contrasted with do-not-touch flooded/fire/arcing/gas equipment and code-regulated licensed-trade boundaries. Conceptual, not to scale.
 reviewer: Licensed master electrician, HVAC/gas trades, and residential code specialist
@@ -956,7 +956,7 @@ applies: Governance, editorial review, and specialist sign-off across all 70 pag
 equipment: Astra A01 specialist review register (H04 and P13 additions), utilities evidence pack (`utilities.md`), and frozen historical records.
 action: Preserve `Z13-R03` explicitly as a labeled `Reconstruction draft` tied to the unrecovered Home Resilience primer while keeping all 69 newly authored Z13 cards bound to current FEMA, CPSC, NFPA, EPA, CDC, and Minnesota Department of Health primary sources. @U01,C09,ED
 action: Treat every Z13 electrical, heating, water-heater, well, and septic diagram strictly as a conceptual safety boundary—NEVER as an engineered installation drawing, wiring schematic, or substitute for local building codes and manufacturer manuals. @U02,U03,U06
-action: Maintain `publication: HOLD` and zero qualified human trade approvals across all 70 Z13 pages until licensed electricians, fire/HVAC/gas specialists, licensed well/septic engineers, and public-health reviewers complete formal sign-off. @U02,U11,U05
+action: Maintain `publication: HOLD` and zero qualified human trade approvals across all 70 Z13 pages until licensed electricians, fire/HVAC/gas specialists, licensed well/septic engineers, and public-health reviewers complete formal sign-off. @U02,U35,U05
 failure: Publishing unreviewed residential utility drafts or presenting conceptual transfer-switch/plumbing schematics as DIY installation blueprints. @U02,ED
 verify: Confirm `Z13-R03` reconstruction label preserved, zero generator backfeeding or indoor combustion permitted, and `publication: HOLD` intact on all 70 cards. @U02,C16,ED
 stop: Do NOT lift `publication: HOLD` or merge into `main` until Astra technical audit and licensed-trade specialist reviews are recorded in the custody ledger. @U02,ED

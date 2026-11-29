@@ -232,8 +232,8 @@ class GridDownAdversarialTests(unittest.TestCase):
              [r'plain.*water', r'never mix.*ammonia', r'chloramine', r'chlorine', r'fresh air', r'not re-enter|without re-entering'],
              [r'plain water', r'chloramine', r'chlorine', r'fresh air', r'stay out offline|not re-enter']),
             ('Z13-P25',
-             [r'rotten-egg|sulfur', r'not operate lights.*phones|zero.*switches', r'upwind', r'never re-enter'],
-             [r'1 spot leak.*2 zero sparks.*3 exit upwind.*4 call or stay', r'no switches, phones or valves', r'no re-entry']),
+             [r'rotten-egg|sulfur', r'zero.*sparks|no.*switches', r'350 feet.*upwind', r'never re-enter', r'z13-p26'],
+             [r'1 spot leak.*2 zero sparks.*3 exit upwind.*4 call or stay', r'no switches, phones or flames inside', r'350 ft\+', r'z13-p26', r'no re-entry']),
             ('Z13-P63',
              [r'touching no switches.*damaged panels', r'35 feet.*minimum only', r'not universally safe', r'wet ground|floodwater', r'only if access is dry', r'stop and evacuate'],
              [r'do not touch', r'≥35 ft min', r'not universally safe', r'wet/flood', r'only.*floor and access are dry', r'stop and evacuate']),
@@ -309,8 +309,8 @@ class GridDownAdversarialTests(unittest.TestCase):
     def test_b16_utility_resilience_figure_alone_and_prose(self):
         b16_cases = [
             ('Z13-P01',
-             [r'dry.*access|dry.*undamaged', r'never touch flooded', r'gas valves.*yourself|operate/restore gas', r'stay clear offline'],
-             [r'only if floor is dry', r'do not touch', r'do not turn', r'zero sparks']),
+             [r'dry.*access|dry.*undamaged', r'never touch flooded', r'provider.*shutoff rule|not cleared by your provider', r'turn gas back on yourself', r'stay clear offline'],
+             [r'only if floor is dry', r'do not touch', r'provider rule', r'only a pro turns gas back on', r'zero sparks']),
             ('Z13-P09',
              [r'continuous.*surge', r'manufacturer', r'heat, swelling', r'stay(?:ing)? clear offline'],
              [r'medical / cpap reserve first', r'continuous \+ surge', r'swelling', r'stay clear offline']),
@@ -455,6 +455,76 @@ class GridDownAdversarialTests(unittest.TestCase):
             for text in (card_prose(self.cards[pid]), svg_drawn_labels(pid), html_alt(pid)):
                 with self.subTest(b20_banned=pid):
                     self.assertNotRegex(text.lower(), banned)
+
+    def test_phase1_three_authority_gas_reconciliation(self):
+        # Z13-P26: three-authority reconciliation on prose, SVG labels, caption, and HTML alt
+        p26_prose = card_prose(self.cards['Z13-P26']).lower()
+        p26_svg = svg_drawn_labels('Z13-P26').lower()
+        p26_alt = html_alt('Z13-P26').lower()
+        for label, txt in (('prose', p26_prose), ('svg', p26_svg), ('alt', p26_alt)):
+            with self.subTest(z13_p26_surface=label):
+                self.assertRegex(txt, r'leave.*gas on|leave meter on', f'Z13-P26 {label} missing routine-outage leave-ON')
+                self.assertRegex(txt, r'provider|trained', f'Z13-P26 {label} missing provider-owned meter restriction')
+                self.assertRegex(txt, r'propane|perc', f'Z13-P26 {label} missing PERC propane tank branch')
+                self.assertRegex(txt, r'qualified pro|pro restores|qualified.*professional', f'Z13-P26 {label} missing pro-only restoration')
+                self.assertRegex(txt, r'offline', f'Z13-P26 {label} missing offline stay-out fallback')
+                # Never grant blanket homeowner permission to shut off utility-owned gas meters
+                self.assertNotRegex(txt, r'always shut off.*gas meter|every homeowner should shut off.*meter')
+        # Propane guidance explicitly excludes approaching a hissing/frosted/damaged/leaking tank
+        self.assertRegex(p26_prose, r'never approach a hissing, frosted, damaged, or leaking tank')
+        self.assertRegex(p26_svg, r'hiss/frost/odor: do not go')
+        # Z13-P25, Z13-P01, Z13-P63, Z13-P69 carry no blanket permission to operate prohibited meters or DIY restore
+        for pid in ('Z13-P25', 'Z13-P26', 'Z13-P01', 'Z13-P63', 'Z13-P69'):
+            with self.subTest(gas_card=pid):
+                prose = card_prose(self.cards[pid]).lower()
+                self.assertNotRegex(prose, r'safe to relight')
+                # Safe directions must never depend on opening external websites
+                self.assertNotRegex(prose, r'https?://|www\.|visit\s+\w+\.(gov|org|com)')
+
+    def test_phase2_five_claim_and_u11_evidence_repair_and_propagation(self):
+        # 1. Zero non-Z16 operational cards may still cite overstated U11, X10, X11, D10, U10, or U17
+        retired = {'U11', 'X10', 'X11', 'D10', 'U10', 'U17'}
+        for mf in sorted((ROOT / 'foundations/manuscripts').glob('*.cards')):
+            if 'z16-atlas' in mf.name:
+                continue
+            text = mf.read_text(encoding='utf-8')
+            for blk in re.split(r'\n\n(?=[A-Z0-9-]+ \|)', text):
+                pid = blk.splitlines()[0].split(' | ')[0].strip() if blk.splitlines() else ''
+                cited = {c for m in re.findall(r'@([A-Z0-9_,]+)', blk) for c in m.split(',')}
+                overlap = retired & cited
+                self.assertFalse(overlap, f'Operational card {pid} still cites repaired claim(s) {sorted(overlap)}')
+        # 2. Removed unsupported language must not survive in repaired figures, captions, or alt text
+        for pid, banned in (
+            ('Z12-P46', r'lower o2|incomplete combustion|lower boil temp'),
+            ('Z12-P37', r'per 1,000 ft'),
+            ('Z12-P44', r'perpendicular'),
+        ):
+            combined = ' | '.join([
+                card_prose(self.cards[pid]),
+                self.cards[pid]['diagram'],
+                self.cards[pid]['visual'],
+                svg_drawn_labels(pid),
+                html_alt(pid),
+            ]).lower()
+            with self.subTest(removed_claim_page=pid):
+                self.assertNotRegex(combined, banned)
+        # 3. Evidence assessments propagate into rendered HTML <details id="evidence"> on citing cards
+        expected_assessments = {
+            'Z13-P25': ['U35', 'W2C-E111'],
+            'Z13-P26': ['U34', 'U37', 'W2C-E111'],
+            'Z13-P29': ['U40', 'W2C-E113'],
+            'Z12-P46': ['C24', 'W2C-E115'],
+            'Z12-P44': ['X37', 'W2C-E116'],
+            'Z15-P42': ['W2C-E119'],
+            'Z16-P05': ['W2C-E106'],
+            'Z16-P12': ['W2C-E110'],
+        }
+        for pid, tokens in expected_assessments.items():
+            html = (ROOT / f'foundations/reader/{pid}.html').read_text(encoding='utf-8')
+            ev = html.split('<details id="evidence"', 1)[1] if '<details id="evidence"' in html else ''
+            for tok in tokens:
+                with self.subTest(evidence_panel=pid, token=tok):
+                    self.assertIn(tok, ev, f'{pid} evidence panel missing {tok}')
 
     # --- 8. Negative mutation probes (prove checks reject unsafe text) ---
 

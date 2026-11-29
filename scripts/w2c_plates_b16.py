@@ -53,14 +53,16 @@ def z13_p01():
     p = Plate('Z13-P01', 'Map residential utility shutoffs and outage roles in daylight',
               'Four-zone residential pre-storm utility map. Top left: main water shutoff valve tagged in '
               'daylight for dry, safe access. Top right: electrical breaker panel with clear dry 3-foot access '
-              'and flashlight; never touch if flooded, wet, hot or buzzing. Bottom left: exterior gas meter '
-              'location noted only; do not turn gas valves casually or restore gas yourself—if gas is smelled, '
-              'evacuate upwind with zero sparks and leave valves to utility or responders. Bottom right: paper '
+              'and flashlight; never touch if flooded, wet, hot or buzzing. Bottom left: gas meter location noted '
+              'with the gas provider\'s written emergency-shutoff rule; never practice by turning it; if gas is '
+              'smelled, leave first upwind with zero sparks; close an outside valve only if the provider permits '
+              'customers to and it can be reached safely outdoors; only a qualified professional turns gas back '
+              'on. Bottom right: paper '
               'utility contact binder with LED light and assigned household roles. Conceptual, not to scale.')
     # 2x2 grid: top row y=46..186 (h=140), bottom row y=196..336 (h=140)
     p.panel(24, 46, 418, 140, 'ok', '1. MAIN WATER VALVE (DRY ACCESS)')
     p.panel(456, 46, 420, 140, 'ok', '2. BREAKER PANEL (DRY ONLY)')
-    p.panel(24, 196, 418, 140, 'bad', '3. EXTERIOR GAS METER — DO NOT TURN')
+    p.panel(24, 196, 418, 140, 'neutral', '3. GAS METER — PROVIDER RULE')
     p.panel(456, 196, 420, 140, 'ok', '4. PAPER CONTACTS & ROLES')
 
     # Panel 1: pipe + red shutoff wheel + tag
@@ -84,11 +86,11 @@ def z13_p01():
     # Panel 3: gas meter + red X
     p.add(f'<rect x="50" y="246" width="58" height="44" rx="5" fill="{STEEL}" stroke="{INK}" stroke-width="2"/>'
           f'<rect x="62" y="256" width="34" height="14" rx="2" fill="#ffffff" stroke="{INK}" stroke-width="1.4"/>'
-          f'<text x="79" y="284" class="tiny" text-anchor="middle" font-size="11">GAS</text>'
-          + cross(108, 250, 12))
-    p.lines(134, 254, ['note location ONLY; never DIY reset',
-                       'gas odor: exit upwind, zero sparks',
-                       'utility/responders operate gas valves'], 'tiny', pitch=24)
+          f'<text x="79" y="284" class="tiny" text-anchor="middle" font-size="11">GAS</text>')
+    p.lines(134, 250, ['note location; never practice turning',
+                       'leak: leave first, zero sparks, upwind',
+                       'close only if provider allows & safe',
+                       'only a pro turns gas back on'], 'tiny', pitch=22)
 
     # Panel 4: paper binder + flashlight
     p.add(f'<rect x="478" y="242" width="48" height="62" rx="4" fill="#ffffff" stroke="{INK}" stroke-width="2"/>'
@@ -100,7 +102,7 @@ def z13_p01():
                        'assign roles: alarms, fridge, batteries',
                        'Wi-Fi & billing apps die in outage'], 'tiny', pitch=24)
 
-    p.band('Tag water & dry panel in daylight; keep paper contacts; never touch wet panels or gas valves')
+    p.band('Tag water & dry panel in daylight; keep paper contacts; gas meter: provider rule; never restore')
     return p
 
 
@@ -402,7 +404,9 @@ def verify_plates():
     for pid, fn in PLATES.items():
         text = fn().svg()
         ElementTree.fromstring(text)
-    assert 'DO NOT TOUCH' in z13_p01().svg() and 'DO NOT TURN' in z13_p01().svg()
+    p01 = z13_p01().svg()
+    assert 'DO NOT TOUCH' in p01 and 'PROVIDER RULE' in p01 and 'never practice turning' in p01
+    assert 'only a pro turns gas back on' in p01 and 'DO NOT TURN' not in p01 and 'operate gas valves' not in p01
     assert '1,500' not in z13_p09().svg() and 'swelling' in z13_p09().svg()
     assert 'NOAA' in z13_p15().svg() and 'SMS' in z13_p15().svg()
     assert 'stone-cold' in z13_p32().svg() and 'ZERO indoor combustion' in z13_p32().svg()

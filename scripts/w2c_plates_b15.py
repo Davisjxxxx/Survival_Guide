@@ -112,21 +112,22 @@ def z13_p51():
 
 # ---------------------------------------------------------------- Z13-P25 gas leak evacuation
 GAS_STEPS = [
-    ('1 SPOT LEAK', ['rotten-egg odour,', 'pipe hiss, bubbles', 'or blowing dirt']),
-    ('2 ZERO SPARKS', ['NO switches, lights,', 'phones, engines,', 'flames or valves']),
-    ('3 EXIT UPWIND', ['leave on foot NOW;', 'move well away', 'upwind of home']),
-    ('4 CALL OR STAY', ['call 911 & utility', 'from safety if able;', 'offline: stay out']),
+    ('1 SPOT LEAK', ['rotten-egg odour,', 'hiss at pipe/meter,', 'bubbles or dirt']),
+    ('2 ZERO SPARKS', ['NO switches, lights,', 'phones, engines', 'or flames inside']),
+    ('3 EXIT UPWIND', ['leave on foot NOW;', '350 ft+ away,', 'upwind of home']),
+    ('4 CALL OR STAY', ['call 911 & provider', 'from safety if able;', 'offline: stay out']),
 ]
 
 
 def z13_p25():
     p = Plate('Z13-P25', 'Suspected gas leak: zero-spark immediate upwind evacuation',
-              'Four steps for a suspected natural gas or propane leak after PHMSA guidance: recognize leak cues '
-              '(rotten-egg odour, hissing pipe, bubbling water, blowing dirt); touch zero switches, appliances, '
-              'phones, vehicles, flames or gas valves; leave immediately on foot and move well away upwind; call 911 '
-              'and the gas utility from a safe distance when phones work, and if phones are down stay well away upwind '
-              'without re-entering or manipulating valves until qualified responders clear the building with gas '
-              'meters. Conceptual, not to scale.')
+              'Four steps for a suspected natural gas or propane leak after PHMSA, CenterPoint Energy, Ready.gov '
+              'and PERC guidance: recognize leak cues (rotten-egg odour, hissing at a pipe, meter or appliance, '
+              'bubbling water, blowing dirt); use zero switches, appliances, phones, vehicles or flames inside; '
+              'leave immediately on foot at least 350 feet away and upwind; call 911 and the gas provider or propane '
+              'retailer from a safe place when phones work, and if phones are down stay away without re-entering. An '
+              'outside meter or tank valve is closed only under the provider rules on Z13-P26 and never by going '
+              'back toward the leak. Conceptual, not to scale.')
     w = (852 - 24) / 4
     for i, (title, rows) in enumerate(GAS_STEPS):
         x0 = 24 + i * (w + 8)
@@ -148,10 +149,10 @@ def z13_p25():
     p.add(cross(74, 258, 10))
     p.add('<rect x="116" y="246" width="16" height="24" rx="3" fill="#2f3b40"/>')
     p.add(cross(124, 258, 10))
-    # exterior meter/valve crossed out for DIY manipulation
+    # exterior meter: provider rule only (Z13-P26), never approached through the leak
     p.add('<rect x="184" y="264" width="24" height="24" rx="3" fill="#9aa59c" stroke="#183a30" stroke-width="1.6"/>')
-    p.add(cross(196, 276, 10))
-    p.lines(44, 324, ['no switches, phones or valves'], 'tiny warn')
+    p.lines(44, 324, ['no switches, phones or flames inside'], 'tiny warn')
+    p.lines(232, 304, ['valve: Z13-P26 rule only'], 'tiny mute')
     # upwind evacuation path
     p.arrow('M230 282H486', 'flow', 4)
     p.lines(286, 268, ['evacuate upwind on foot'], 'tiny ok')
@@ -161,12 +162,12 @@ def z13_p25():
     # safe distance people
     p.add(person(524, 308, 60) + person(562, 308, 52))
     p.add(check(544, 230, 11))
-    p.lines(598, 224, ['safe distance upwind:'], 'tiny ok')
-    p.lines(598, 248, ['call 911 & utility if phones work;', 'offline: warn others & stay out'], 'tiny')
+    p.lines(598, 224, ['350 ft+ away, upwind:'], 'tiny ok')
+    p.lines(598, 248, ['call 911 & provider if phones work;', 'offline: warn others & stay out'], 'tiny')
     p.arrow('M606 306H576', 'reverse', 2.6, dash='4 3')
     p.add(cross(614, 306, 9))
-    p.lines(634, 310, ['no re-entry until meter-cleared'], 'tiny warn')
-    p.band('Gas smell or pipe hiss: exit upwind with zero sparks; never touch valves or re-enter even offline.')
+    p.lines(634, 310, ['no re-entry until cleared'], 'tiny warn')
+    p.band('Gas smell or hiss: leave upwind, zero sparks; never re-enter even offline; valves only per Z13-P26.')
     return p.svg()
 
 
@@ -174,7 +175,8 @@ def z13_p25():
 def z13_p63():
     p = Plate('Z13-P63', 'Utility failure cues: immediate exit versus dry-only water shutoff',
               'Left: four residential failure cues that prohibit touching equipment and require immediate exit or '
-              'standoff: gas odour or hissing pipe (exit upwind, zero sparks), CO alarm or fumes (fresh air, never '
+              'standoff: gas odour or hissing pipe (exit upwind, zero sparks; any outside shutoff only under the '
+              'provider rules on Z13-P26), CO alarm or fumes (fresh air, never '
               're-enter), burning plastic or fish odour or a hot, buzzing or sparking panel (do not touch, exit), and '
               'downed power lines (assume live; stay at least 35 feet back as a minimum only—35 feet is not universally '
               'safe, and wet ground, standing water, floodwater or higher-voltage lines require much greater distance '
@@ -185,7 +187,7 @@ def z13_p63():
     p.panel(578, 46, 298, 290, 'ok', '✓ WATER CUE (ONLY IF DRY)')
     # four hazard rows on left
     rows = [
-        ('gas', 'Gas odour / hissing pipe', 'exit upwind; zero switches, phones or valves'),
+        ('gas', 'Gas odour / hissing pipe', 'exit upwind; no switches, phones or flames'),
         ('co', 'CO alarm / exhaust fumes', 'fresh air now; never re-enter even offline'),
         ('arc', 'Burning odour / hot, buzzing panel', 'do NOT touch panel; evacuate immediately'),
         ('line', 'Downed power line (≥35 ft min; farther if wet)', 'not universally safe; keep much farther in wet/flood'),
@@ -418,7 +420,8 @@ def z13_p69():
               'cords and indoor UL battery stations within ratings, and clearing snow gently from exterior vents. '
               'Right: equipment that must not be touched after flooding, fire, damage, suspected gas leakage or '
               'electrical fault, plus code-regulated work reserved strictly for licensed permitted trades: electrical '
-              'panels and transfer switches, gas piping and relighting, chimneys and flues, 240-volt well wiring and '
+              'panels and transfer switches, gas piping, relighting and turning gas back on, chimneys and flues, '
+              '240-volt well wiring and '
               'flooded septic systems. Conceptual diagrams are never installation specifications. Conceptual, not to '
               'scale.')
     p.panel(24, 46, 404, 290, 'ok', '✓ SAFE NORMAL OPERATION (DRY)')
@@ -437,7 +440,7 @@ def z13_p69():
     p.lines(40, 322, ['only when dry, clear and undamaged'], 'tiny mute')
     bad_rows = [
         ('Flooded / fire / arcing gear', 'DO NOT TOUCH; exit & stay clear offline'),
-        ('Suspected gas leak / valve', 'evacuate upwind; utility restores gas ONLY'),
+        ('Suspected gas leak', 'leave upwind; only a pro turns gas back on'),
         ('Panels & transfer switches', 'licensed electrician & permit required'),
         ('Flues, 240 V wells & septic', 'licensed HVAC, well or septic trade only'),
     ]

@@ -2361,11 +2361,11 @@
   "Z12-P08": {
     "type": "mechanism",
     "nodes": [
-      "Direct Sun + ~80% Snow UV Bounce",
-      "Unprotected Cornea Burns Silently",
-      "Wrap-Around UV Glasses / Goggles"
+      "Sun + UV Reflected Off Snow",
+      "Eye Damage Shows Up Later",
+      "Wrap-Around 99% UV Glasses / Goggles"
     ],
-    "callout": "Pain hits hours later \u2014 wear UV shields even in thin bright haze",
+    "callout": "Wear UV-blocking eye protection on snow and ice",
     "accent": "#5f8fa4"
   },
   "Z12-P09": {
@@ -2520,7 +2520,7 @@
     "zones": [
       "Distant rain on hard dry mesa",
       "Dry slot canyon / wash surge",
-      "Climb high rocky canyon wall"
+      "Climb to high ground out of the wash"
     ],
     "callout": "Flash floods surge miles downstream under clear local desert skies"
   },
@@ -2562,7 +2562,7 @@
   "Z12-P38": {
     "type": "decision_tree",
     "gates": [
-      "Dawn start & before deadline?",
+      "Early start & before turnaround?",
       "Clear sky & zero thunder?",
       "Proceed below storm risk"
     ],
@@ -2607,7 +2607,7 @@
     "zones": [
       "Loose talus & scree fall line",
       "Diagonal/side-by-side spacing",
-      "Stay on switchbacks; shout ROCK"
+      "Stay on switchbacks; warn of falling rock"
     ],
     "callout": "Test boulders gently & keep zero companions directly downhill"
   },
@@ -3571,7 +3571,7 @@
       "Wear wrap-around UV400 cover",
       "Dim shelter if gritty pain hits"
     ],
-    "callout": "Snow glare reflects UV even under clouds"
+    "callout": "Snow and ice reflect UV into the eyes"
   },
   "Z10-P49": {
     "type": "escalation_ladder",
@@ -4187,7 +4187,7 @@
       },
       {
         "window": "MN Winter",
-        "focus": "8\u20139 h dim sun & snow slash output"
+        "focus": "Short dim days & snow cut output"
       },
       {
         "window": "Indoor battery",
@@ -4292,25 +4292,7 @@
     "type": "w2c_artwork"
   },
   "Z13-P26": {
-    "type": "escalation_ladder",
-    "tiers": [
-      {
-        "role": "1 \u00b7 NORMAL OUTAGE",
-        "scope": "No gas odor/leak",
-        "action": "Leave gas meter ON (avoid long relight wait)"
-      },
-      {
-        "role": "2 \u00b7 LEAK / HISS",
-        "scope": "Active hazard",
-        "action": "Evacuate immediately; call 911 & utility"
-      },
-      {
-        "role": "3 \u00b7 RESTORATION",
-        "scope": "After any shutoff",
-        "action": "ONLY licensed utility restores & relights"
-      }
-    ],
-    "trigger": "NEVER turn a shut-off main gas or propane valve back on yourself"
+    "type": "w2c_artwork"
   },
   "Z13-P27": {
     "type": "v02_artwork"
@@ -4323,38 +4305,38 @@
     "variant": "utility",
     "steps": [
       {
-        "label": "Shut main",
-        "detail": "Close main water valve & well breaker"
+        "label": "Heat \u226555\u00b0F",
+        "detail": "Keep heat on at 55\u00b0F or above if you can"
       },
       {
-        "label": "Kill heater",
-        "detail": "Turn off water-heater power/gas first"
+        "label": "Main valve",
+        "detail": "Know & close the tagged main water valve"
       },
       {
-        "label": "Drain top-down",
-        "detail": "Open taps high-to-low; no car antifreeze"
+        "label": "Drain-down",
+        "detail": "Only a licensed plumber's written steps"
       },
       {
         "label": "Boiler limit",
         "detail": "Leave hydronic boilers to licensed HVAC"
       }
     ],
-    "cue": "Never pour toxic automotive antifreeze into household sinks or drain traps"
+    "cue": "Never pour antifreeze into water lines unless a plumber directs it"
   },
   "Z13-P30": {
     "type": "correct_vs_wrong",
     "variant": "thermal",
     "correct_title": "GENTLE NON-FLAME THAW",
     "correct_items": [
-      "Open faucet slightly; guard main shutoff",
-      "Use hair dryer or warm wet towels only"
+      "Open faucet; guard main shutoff",
+      "Heating pad, hair dryer or hot towels only"
     ],
-    "wrong_title": "OPEN FLAME IN WALLS",
+    "wrong_title": "OPEN FLAME",
     "wrong_items": [
-      "Propane torches ignite hidden wall wood",
-      "Thawing sealed pipe traps burst pressure"
+      "No torch, propane heater or charcoal stove",
+      "Flame near walls or framing is a fire risk"
     ],
-    "reason": "Closed-wall freezes or cracked/dripping pipes require shutting main valve & plumber"
+    "reason": "Pipes in closed walls, pipes you cannot thaw or split pipes need the main valve shut & a plumber"
   },
   "Z13-P31": {
     "type": "w2c_artwork"
@@ -4645,7 +4627,7 @@
       },
       {
         "window": "Test Day",
-        "focus": "Check alarms & 15 m outdoor gen run"
+        "focus": "Check alarms & test generator per manual"
       },
       {
         "window": "Winter Ready",
@@ -4689,11 +4671,11 @@
     "steps": [
       {
         "label": "Verify open",
-        "detail": "Check shelter/relative, pets & road 511"
+        "detail": "Check shelter/relative, pets & road report"
       },
       {
         "label": "Quick shutoff",
-        "detail": "Kill main water/heaters if freeze looms"
+        "detail": "Water off if left unheated; gas only if told"
       },
       {
         "label": "Grab essentials",
@@ -4714,10 +4696,10 @@
     "variant": "terrain",
     "zones": [
       "Plowed EMS & LP truck path",
-      "Bulk LP tank (refill 20\u201330%)",
+      "Bulk LP tank (refill early)",
       "Upland well & downslope septic"
     ],
-    "callout": "Rural feeders restore last \u2014 plan 7\u201314+ day reserves"
+    "callout": "Winter storms can cut power for days \u2014 plan long reserves"
   },
   "Z13-P68": {
     "type": "sequence_plate",
@@ -5773,7 +5755,7 @@
       "\u226535 ft downed live-wire exclusion",
       "Interior warm room (zero indoor fuel)"
     ],
-    "callout": "Ice storms break poles across regions -> plan 3\u201314 day blackout"
+    "callout": "Ice storms can cut power, heat & phones for days"
   },
   "Z15-P11": {
     "type": "w2c_artwork"
@@ -6192,7 +6174,7 @@
     "type": "system_boundary",
     "variant": "well_septic",
     "zone_a": "PROTECTED DRINKING\nNever starve daily body hydration",
-    "barrier": "48-HR REFILL FLOOR\nSanitized jugs -> POD hub",
+    "barrier": "HOUSEHOLD REFILL FLOOR\nSanitized jugs -> POD hub",
     "zone_b": "WASTE CUTS\nPaper plates, spigot wash, bucket toilet",
     "hazard": "Refill sanitized food-grade jugs at county hubs BEFORE home stocks run dry"
   },
@@ -6393,8 +6375,8 @@
         "detail": "Fridge -> freezer -> cellar -> shelf pantry"
       },
       {
-        "label": "48\u201372 h floor",
-        "detail": "Red-line trigger BEFORE stocks hit zero"
+        "label": "Household floor",
+        "detail": "Red-line trigger days before stocks run out"
       },
       {
         "label": "Calm resupply",
@@ -6458,7 +6440,7 @@
   "Z15-P62": {
     "type": "decision_tree",
     "gates": [
-      "Meds/H2O >48 h & safe temp?",
+      "Meds & water above floor; safe temp?",
       "Zero CO/gas/sewage & no order?",
       "Continue steady home pacing"
     ],

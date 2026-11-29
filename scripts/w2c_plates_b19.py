@@ -166,13 +166,13 @@ def z12_p44():
 # ---------------------------------------------------------------- Z12-P46 high-altitude boiling & CO
 def z12_p46():
     p = Plate('Z12-P46', 'Extend boiling time at altitude and keep all stoves outdoors',
-              'Left: altitude boiling comparison showing lower atmospheric boiling temperature at elevation '
-              'and noting that CDC and EPA use different elevation thresholds: '
+              'Left: altitude boiling comparison noting that CDC and EPA use different elevation thresholds: '
               'rolling boil 1 full minute at lower elevation, and 3 full minutes above 6,500 feet per CDC '
-              '(EPA uses 5,000 feet), plus extra stove fuel and longer cooking time; boiling does not '
+              '(EPA uses 5,000 feet); longer boils burn more stove fuel, so pack extra; boiling does not '
               'remove chemical contaminants. Right: high-altitude carbon monoxide hazard crossed out—'
-              'lower oxygen increases incomplete combustion and lethal CO, so never run fuel stoves or '
-              'heaters inside tents, vestibules, or snow caves even with vents cracked. Conceptual, not to scale.')
+              'CPSC warns that the risk of CO poisoning is increased at high altitudes, so never run fuel stoves, '
+              'heaters or lanterns inside tents, vestibules, or snow caves even with vents cracked. Conceptual, '
+              'not to scale.')
     p.panel(24, 46, 444, 290, 'ok', '✓ ALTITUDE BOILING & FUEL RESERVE')
     p.panel(482, 46, 394, 290, 'bad', '✕ HIGH-ALTITUDE CO HAZARD')
 
@@ -188,7 +188,7 @@ def z12_p46():
           f'<text x="194" y="181" class="tiny inv" text-anchor="middle" font-size="13">3 FULL MINUTES</text>')
     p.lines(44, 214, ['High-elevation threshold (sources differ):',
                       '• CDC: >6,500 ft = 3 min  |  EPA: >5,000 ft = 3 min',
-                      '• Lower boil temp slows food -> pack extra fuel',
+                      '• Longer boils burn more fuel -> pack extra',
                       '• Boiling does NOT remove metals, fuel or toxins'], 'tiny', pitch=23)
 
     # Right: Tent with stove inside crossed out + CO cloud
@@ -196,8 +196,8 @@ def z12_p46():
           + flame(566, 192, 0.8)
           + gas(534, 146, 64, 26, '#8b3825', 0.25)
           + cross(618, 114, 13))
-    p.lines(638, 116, ['lower O2 at altitude =',
-                       'higher CO from stoves',
+    p.lines(638, 116, ['CPSC: CO poisoning risk',
+                       'is higher at altitude',
                        'NEVER run inside tents,',
                        'vestibules or snow caves'], 'tiny warn', pitch=22)
 
@@ -325,6 +325,8 @@ def verify_plates():
     assert 'TREELINE' in p37 and '10–20°F' in p37 and 'per 1,000 ft' not in p37
     assert 'ESCAPE UPHILL' in p44 and 'OUT OF CHANNEL' in p44 and 'PERPENDICULAR' not in p44.upper()
     assert '6,500 ft' in p46 and '5,000 ft' in p46 and 'ZERO tent' in p46 and 'W2C-E' not in p46
+    assert 'CPSC: CO poisoning risk' in p46 and 'lower O2' not in p46 and 'incomplete combustion' not in p46
+    assert 'Lower boil temp' not in p46
     assert 'DESIGNATED HIGH GROUND' in z12_p58().svg() and 'siren' in z12_p58().svg()
     assert 'STORM SURGE' in z12_p59().svg() and 'CALM EYE' in z12_p59().svg()
     print(f'PASS: {len(PLATES)} W2C-B19 plates parse cleanly and satisfy semantic boundary checks')
