@@ -6203,45 +6203,13 @@
     "hazard": "Visual check != structural load rating"
   },
   "Z08-P34": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Dense hardwood",
-        "note": "Oak, maple, hickory: slow coals",
-        "limit": "Hard to split; slow to season"
-      },
-      {
-        "name": "Soft low-resin",
-        "note": "Basswood, aspen: light & even",
-        "limit": "Burns fast; decays rapidly wet"
-      },
-      {
-        "name": "Resinous conifer",
-        "note": "Pine, spruce: quick flame",
-        "limit": "Pops sparks; sticky pitch buildup"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z08-P35": {
-    "type": "failure_mode",
-    "cause": "Ground moisture, fungi & beetles weaken wood core",
-    "cue": "Shelf conks, spongy crumble, loose bark, overhead snags",
-    "correction": "Clear snag zone; reject punky decayed wood"
+    "type": "w2c_artwork"
   },
   "Z08-P36": {
-    "type": "correct_vs_wrong",
-    "variant": "bark",
-    "correct_title": "Lawful Fiber Study",
-    "correct_items": [
-      "Use fallen dead windfall where lawful",
-      "Keep bast cordage non-load-rated"
-    ],
-    "wrong_title": "Damaging & Illegal Harvest",
-    "wrong_items": [
-      "Peel bark from live standing trees",
-      "Assign weight ratings to plant cord"
-    ],
-    "reason": "Girdling kills trees and natural fiber strength is unrated"
+    "type": "w2c_artwork"
   },
   "Z08-P37": {
     "type": "system_boundary",
@@ -6275,25 +6243,10 @@
     "threshold": "STOP: Natural cordage is never rated for human/overhead loads"
   },
   "Z08-P39": {
-    "type": "failure_mode",
-    "cause": "Uneven drying shrinkage across growth rings",
-    "cue": "Radial end-grain splits, warped shaft, loose head",
-    "correction": "Use dry seasoned wood; retire cracked handles"
+    "type": "w2c_artwork"
   },
   "Z08-P40": {
-    "type": "correct_vs_wrong",
-    "variant": "wood_grain",
-    "correct_title": "Sound Grain Alignment",
-    "correct_items": [
-      "Continuous lengthwise fibers",
-      "No dead knots in bend zone"
-    ],
-    "wrong_title": "Snap-Prone Wood Defects",
-    "wrong_items": [
-      "Diagonal grain exiting shaft side",
-      "Beetle holes or radial splits"
-    ],
-    "reason": "Cross-grain and knots snap without warning under bend"
+    "type": "w2c_artwork"
   },
   "Z08-P41": {
     "type": "specimen_doc_plate",
@@ -6451,12 +6404,7 @@
     "report": "Deep laceration -> direct pressure & EMS"
   },
   "Z08-P52": {
-    "type": "system_boundary",
-    "variant": "struct_cert",
-    "zone_a": "Visual field material recognition",
-    "zone_b": "Engineered structural load rating",
-    "barrier": "No load rating from sight alone",
-    "hazard": "STOP: Use rated hardware for life-safety loads"
+    "type": "w2c_artwork"
   },
   "Z08-P53": {
     "type": "system_boundary",
