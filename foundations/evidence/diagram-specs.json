@@ -4823,47 +4823,10 @@
     "type": "v02_artwork"
   },
   "Z14-P07": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Cool Crops (40\u201350\u00b0F)",
-        "note": "Peas, spinach, carrots, onions, potatoes",
-        "limit": "Bolt/bitter in heat"
-      },
-      {
-        "name": "Warm Crops (60\u201370\u00b0F)",
-        "note": "Tomatoes, beans, squash, peppers, corn",
-        "limit": "Wait ALL frost past"
-      },
-      {
-        "name": "Soil Check",
-        "note": "Measure 2\u20134 in deep; avoid soggy mud",
-        "limit": "Cold wet rots seed"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z14-P08": {
-    "type": "seasonal_timeline",
-    "variant": "crop_frost",
-    "phases": [
-      {
-        "window": "Early Spring",
-        "focus": "Sow peas, spinach, radish & lettuce"
-      },
-      {
-        "window": "Mid-Summer",
-        "focus": "Clear early beds; sow bush beans/beets"
-      },
-      {
-        "window": "Late Summer",
-        "focus": "Count back from fall frost + 14 d"
-      },
-      {
-        "window": "Autumn Cold",
-        "focus": "Harvest frost-sweet kale & roots"
-      }
-    ],
-    "threshold": "Avoid replanting the same botanical family back-to-back in one bed"
+    "type": "w2c_artwork"
   },
   "Z14-P09": {
     "type": "sequence_plate",
@@ -4889,14 +4852,7 @@
     "cue": "Moving pale indoor starts straight into midday sun scorches leaves fast"
   },
   "Z14-P10": {
-    "type": "cross_section",
-    "layers": [
-      "Fine loose stone-free top furrow",
-      "Tiny seed \u00bc in deep (mist damp)",
-      "Deep loose root zone (straight carrots)",
-      "Scissor-thin extras to packet spacing"
-    ],
-    "callout": "Crowded root rows yield tiny threads"
+    "type": "w2c_artwork"
   },
   "Z14-P11": {
     "type": "correct_vs_wrong",
@@ -4914,14 +4870,7 @@
     "reason": "Floodwater-inundated vegetable beds prohibit raw harvest \u2014 follow Extension"
   },
   "Z14-P12": {
-    "type": "cross_section",
-    "layers": [
-      "Rain drops cushioned (zero blight splash)",
-      "2\u20134 in clean herbicide-free straw/leaves",
-      "1\u20132 in clear air collar around stem",
-      "Cool moist weed-suppressed soil below"
-    ],
-    "callout": "Wait until spring soil warms before mulching"
+    "type": "w2c_artwork"
   },
   "Z14-P13": {
     "type": "exploded",
@@ -4975,22 +4924,10 @@
     "trigger": "Over 90% of garden insects are harmless or beneficial \u2014 never spray open blooms"
   },
   "Z14-P16": {
-    "type": "cutaway",
-    "variant": "enclosure",
-    "layers": [
-      "Breathable frost cloth on support hoops",
-      "Warm soil heat radiating upward nightly",
-      "Anchored edges; lift promptly in AM sun"
-    ],
-    "callout": "Buffers ~2\u20136\u00b0F light frost",
-    "accent": "#d4e5ec",
-    "hazard": "Bare plastic burns wet leaves"
+    "type": "w2c_artwork"
   },
   "Z14-P17": {
-    "type": "failure_mode",
-    "cause": "Closed cold frame/tunnel in bright 40\u00b0F sun",
-    "cue": "Interior spikes past 105\u00b0F in <45 minutes",
-    "correction": "Prop open early; track max-min thermometer"
+    "type": "w2c_artwork"
   },
   "Z14-P18": {
     "type": "comparison",

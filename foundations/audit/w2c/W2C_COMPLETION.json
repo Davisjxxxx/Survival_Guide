@@ -1,9 +1,10 @@
 {
   "publication": "HOLD",
-  "register_sha256": "471ec2473c49ca817e08089b012feff7295fa43183f60fb44eb16a76ca60c84b",
+  "register_sha256": "970ef540ba12e733da947d98765e8519313dab4af65dcfc5b4b4cd1f8d570005",
   "counts": {
-    "completed_editorial_candidate": 114,
-    "queued": 267
+    "completed_editorial_candidate": 120,
+    "queued": 254,
+    "specialist_blocked": 7
   },
   "tasks": {
     "Z11-R05": {
@@ -215,12 +216,12 @@
       "revised_sha256": ""
     },
     "Z10-P22": {
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "Irrigate cleanly with potable water / Never suture or superglue dirty wounds / Cover sterile & evacuate for clinical care",
       "source_dependencies": "M06 §Minor Wound Cleaning, Protection, and Infection Red Flags | W29 §Use safe water for drinking, brushing teeth and food preparation | M12 §Animal Bites, Rabies Exposure, and Wound Infection",
-      "source_basis": "M06 §Minor Wound Cleaning, Protection, and Infection Red Flags | W29 §Use safe water for drinking, brushing teeth and food preparation | M12 §Animal Bites, Rabies Exposure, and Wound Infection",
+      "source_basis": "H11/H18 emergency medicine and wound care review of depicted wound depth, closure and dressing boundary required before drawing an anatomical cutaway.",
       "batch": "",
       "reviewer": "Emergency medicine and wound care",
       "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
@@ -228,12 +229,12 @@
       "revised_sha256": ""
     },
     "Z10-P23": {
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "Mark redness border & log time / Watch pus, heat, pain & red streaks / Fever or streaks -> urgent clinical exit",
       "source_dependencies": "M06 §Minor Wound Cleaning, Protection, and Infection Red Flags | M20 §Lay First-Aid Scope, Kit Readiness, and Documentation | T02 §First Aid Steps > Call 9-1-1",
-      "source_basis": "M06 §Minor Wound Cleaning, Protection, and Infection Red Flags | M20 §Lay First-Aid Scope, Kit Readiness, and Documentation | T02 §First Aid Steps > Call 9-1-1",
+      "source_basis": "H11 infectious disease and wilderness medicine review required for normal-versus-worsening appearance and systemic escalation; a visual comparison could imply diagnosis.",
       "batch": "",
       "reviewer": "Infectious disease and wilderness medicine",
       "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -241,12 +242,12 @@
       "revised_sha256": ""
     },
     "Z10-P35": {
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "High-force hip/pelvis/thigh pain / Zero standing or pelvic-rock tests / Keep flat, warm, NPO & urgent 911",
       "source_dependencies": "M09 §Suspected Fracture Stabilization and Neurovascular Checks | M05 §Recognizing Circulatory Shock and Positioning | T02 §First Aid Steps > Call 9-1-1",
-      "source_basis": "M09 §Suspected Fracture Stabilization and Neurovascular Checks | M05 §Recognizing Circulatory Shock and Positioning | T02 §First Aid Steps > Call 9-1-1",
+      "source_basis": "H11/H18 orthopedic trauma and EMS review required for depicted injury, exam and evacuation distinctions; retain predecessor until qualified review.",
       "batch": "",
       "reviewer": "Orthopedic trauma and EMS",
       "dependencies": "Generic escalation_ladder box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -254,12 +255,12 @@
       "revised_sha256": ""
     },
     "Z10-P36": {
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "Rest, protect & comfortable support / Field exam cannot rule out fracture / Cannot bear weight -> immobilize & exit",
       "source_dependencies": "M10 §Soft-Tissue Sprain/Strain Care and Mobility Decisions | M09 §Suspected Fracture Stabilization and Neurovascular Checks | T06 §If you get lost or hurt; call for help",
-      "source_basis": "M10 §Soft-Tissue Sprain/Strain Care and Mobility Decisions | M09 §Suspected Fracture Stabilization and Neurovascular Checks | T06 §If you get lost or hurt; call for help",
+      "source_basis": "H11/H18 orthopedic trauma and EMS review required for depicted injury, exam and evacuation distinctions; retain predecessor until qualified review.",
       "batch": "",
       "reviewer": "Sports and wilderness medicine",
       "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -267,12 +268,12 @@
       "revised_sha256": ""
     },
     "Z10-P49": {
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "Sweat, dizzy, weak, nauseated / Move to shade, wet-fan cool & sip water / Confusion or no relief -> 911 heat stroke",
       "source_dependencies": "E08 §Protect yourself from heat | T05 §Heat stroke > First aid | M17 §Dehydration Recognition, Oral Rehydration, and Red Flags",
-      "source_basis": "E08 §Protect yourself from heat | T05 §Heat stroke > First aid | M17 §Dehydration Recognition, Oral Rehydration, and Red Flags",
+      "source_basis": "H11 heat-illness specialist must reconcile card escalation timing and symptom distinctions before illustrating cooling and hydration decisions.",
       "batch": "",
       "reviewer": "Wilderness medicine and heat-illness specialist",
       "dependencies": "Generic escalation_ladder box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -280,12 +281,12 @@
       "revised_sha256": ""
     },
     "Z10-P51": {
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "Move to shade & cool damp cloth / Hydrate steadily; keep blisters intact / Fever, wide blisters or chills -> MD",
       "source_dependencies": "M07 §Thermal Burn Cooling, Covering, and Severity Escalation | E08 §Protect yourself from heat | M17 §Dehydration Recognition, Oral Rehydration, and Red Flags",
-      "source_basis": "M07 §Thermal Burn Cooling, Covering, and Severity Escalation | E08 §Protect yourself from heat | M17 §Dehydration Recognition, Oral Rehydration, and Red Flags",
+      "source_basis": "H11 dermatology and wilderness medicine review needed for appearance of blistering versus severe injury and heat illness escalation.",
       "batch": "",
       "reviewer": "Dermatology and wilderness medicine",
       "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
@@ -332,12 +333,12 @@
       "revised_sha256": ""
     },
     "Z10-P72": {
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "Zero deep probes into ear or nose / Never pour drops in draining/injured ear / Head-trauma drainage -> immediate 911",
       "source_dependencies": "M04 §10 Adult Foreign-Body Airway Obstruction, sections 10.1–10.3 | M06 §Minor Wound Cleaning, Protection, and Infection Red Flags | M11 §Danger signs in adults; Danger signs in children",
-      "source_basis": "M04 §10 Adult Foreign-Body Airway Obstruction, sections 10.1–10.3 | M06 §Minor Wound Cleaning, Protection, and Infection Red Flags | M11 §Danger signs in adults; Danger signs in children",
+      "source_basis": "H11 ENT and emergency medicine review needed for anatomical removal boundary and post-trauma drainage representation.",
       "batch": "",
       "reviewer": "ENT safety and emergency medicine",
       "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
@@ -1346,43 +1347,43 @@
       "revised_sha256": ""
     },
     "Z14-P07": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden bed and cover sections",
       "mechanism": "Cool crops (40–50°F): peas, roots, greens / Warm crops (60–70°F): beans, squash, tomato / Check real soil temp; avoid mud digging",
       "source_dependencies": "P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P02 §Soil Preparation, Testing, Compost, and Safe Fertility",
-      "source_basis": "P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P02 §Soil Preparation, Testing, Compost, and Safe Fertility",
-      "batch": "",
+      "source_basis": "P01: University of Minnesota Extension, https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden — Soil preparation; Planning your vegetable garden > Cool season crops and Warm season crops.",
+      "batch": "W2C-B23",
       "reviewer": "University Extension horticulture specialist",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "University Extension horticulture specialist review pending.",
       "predecessor_sha256": "03f5aca19d06cac0f2b0f3e34dc4dcf0a65eea1d8513c1b57c3c8c01a5f6c9f5",
-      "revised_sha256": ""
+      "revised_sha256": "231cd5383bc9de1be10e367d35231a8d9450a73618a5609ffdc0a748ee7dc768"
     },
     "Z14-P08": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden bed and cover sections",
       "mechanism": "Early spring peas/greens -> harvest / Replant summer beans/beets in clear soil / Count back from fall frost + 14 d daylight",
       "source_dependencies": "P19 §Season Extension, Cold Frames, Seed Saving Limits, and Succession Planting | P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P03 §Watering, Mulching, Crop Rotation, and Integrated Pest Management",
-      "source_basis": "P19 §Season Extension, Cold Frames, Seed Saving Limits, and Succession Planting | P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P03 §Watering, Mulching, Crop Rotation, and Integrated Pest Management",
-      "batch": "",
+      "source_basis": "P19: University of Minnesota Extension, https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-vegetables-in-midsummer-for-fall-harvest — Know the average first frost date in your area; Vegetables for midsummer planting table.",
+      "batch": "W2C-B23",
       "reviewer": "University Extension horticulture specialist",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "University Extension horticulture specialist review pending.",
       "predecessor_sha256": "86de543edbde4e3cb5775224de31449a07f84cff820d922b07644d5465ec8c79",
-      "revised_sha256": ""
+      "revised_sha256": "685023feb79de755b989d5c079cc41f7db4c3ba14a2890506cb6eba2b775052a"
     },
     "Z14-P10": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden bed and cover sections",
       "mechanism": "Loose stone-free bed at packet depth / Mist evenly moist until sprouts emerge / Snip-thin crowded seedlings on schedule",
       "source_dependencies": "P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P03 §Watering, Mulching, Crop Rotation, and Integrated Pest Management | P02 §Soil Preparation, Testing, Compost, and Safe Fertility",
-      "source_basis": "P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P03 §Watering, Mulching, Crop Rotation, and Integrated Pest Management | P02 §Soil Preparation, Testing, Compost, and Safe Fertility",
-      "batch": "",
+      "source_basis": "P01: University of Minnesota Extension, https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips — Planting > Seedlings and Thinning.",
+      "batch": "W2C-B23",
       "reviewer": "University Extension horticulture specialist",
-      "dependencies": "Generic cross_section box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "University Extension horticulture specialist review pending.",
       "predecessor_sha256": "f41a348e7e65d64c9efeae23b8760158bed2d60ded01bea02353edd794c9b286",
-      "revised_sha256": ""
+      "revised_sha256": "04ac9dc006a97c084b4e2d18a436db59ea3a951b720978567c58e5287d8af21e"
     },
     "Z14-P11": {
       "state": "queued",
@@ -1398,17 +1399,17 @@
       "revised_sha256": ""
     },
     "Z14-P12": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden bed and cover sections",
       "mechanism": "Wait for warm soil before summer mulch / 2–4 in clean herbicide-free straw/leaves / Keep 1–2 in clear collar around stems",
       "source_dependencies": "P03 §Watering, Mulching, Crop Rotation, and Integrated Pest Management | P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P16 §Clean, Separate, Cook, Chill > Produce Washing and Cross-Contamination",
-      "source_basis": "P03 §Watering, Mulching, Crop Rotation, and Integrated Pest Management | P01 §Site Selection, Sunlight, Frost Dates, and Short-Season Planning | P16 §Clean, Separate, Cook, Chill > Produce Washing and Cross-Contamination",
-      "batch": "",
+      "source_basis": "P03: University of Minnesota Extension, https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health — Reduces erosion and protects soil; How to apply mulch.",
+      "batch": "W2C-B23",
       "reviewer": "University Extension horticulture specialist",
-      "dependencies": "Generic cross_section box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "University Extension horticulture specialist review pending.",
       "predecessor_sha256": "72996fb90f427c284b64660c0f44a78640ad77f96002eb77d25f3cd8a6ec34e9",
-      "revised_sha256": ""
+      "revised_sha256": "851e01d8f9aefe819fa75d284230cf9c21f75dbf8bc9ac8bbbaece33fab5884d"
     },
     "Z14-P13": {
       "state": "queued",
@@ -1437,30 +1438,30 @@
       "revised_sha256": ""
     },
     "Z14-P16": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden bed and cover sections",
       "mechanism": "Cover on hoops BEFORE calm sunset / Breathable cloth off leaves; weight edges / Uncover promptly in morning sun",
       "source_dependencies": "P19 §Season Extension, Cold Frames, Seed Saving Limits, and Succession Planting | P04 §Harvesting Maturity, Curing, and Post-Harvest Handling",
-      "source_basis": "P19 §Season Extension, Cold Frames, Seed Saving Limits, and Succession Planting | P04 §Harvesting Maturity, Curing, and Post-Harvest Handling",
-      "batch": "",
+      "source_basis": "P19: University of Minnesota Extension, https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/extending-the-growing-season — Protective structures and covers > Floating row covers; Heavy row covers; Low tunnels.",
+      "batch": "W2C-B23",
       "reviewer": "University Extension horticulture specialist",
-      "dependencies": "Generic cutaway box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Replace generic layered shapes with an actual section and show the boundary that changes the decision.)",
+      "dependencies": "University Extension horticulture specialist review pending.",
       "predecessor_sha256": "2e1b2a60e2d9088626be3729a9f0a1acd28a7e74bdce4a2bdde06c861dc8050c",
-      "revised_sha256": ""
+      "revised_sha256": "04237e22dc833aae09254d9a294589108b69c08ce26dd5083fbd99725786c337"
     },
     "Z14-P17": {
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Garden bed and cover sections",
       "mechanism": "40°F sunny air -> >105°F closed frame / Prop open early; close mid-afternoon / Water underneath solid rain-blocking roofs",
       "source_dependencies": "P19 §Season Extension, Cold Frames, Seed Saving Limits, and Succession Planting | P03 §Watering, Mulching, Crop Rotation, and Integrated Pest Management",
-      "source_basis": "P19 §Season Extension, Cold Frames, Seed Saving Limits, and Succession Planting | P03 §Watering, Mulching, Crop Rotation, and Integrated Pest Management",
-      "batch": "",
+      "source_basis": "P19: University of Minnesota Extension, https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/extending-the-growing-season — Protective structures and covers > Cold frames.",
+      "batch": "W2C-B23",
       "reviewer": "University Extension horticulture specialist",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "University Extension horticulture specialist review pending.",
       "predecessor_sha256": "64a27f62d3eb2b2e12a79bc9f9e46d9fb2e2eb9515525941e2f3e9ed2b83feb2",
-      "revised_sha256": ""
+      "revised_sha256": "7a9b5d65a25f27474ffb6ad05b0e77fd47d999960643ea3a4536c58d42fbd2a3"
     },
     "Z14-P18": {
       "state": "queued",
@@ -4959,5 +4960,295 @@
       "predecessor_sha256": "93175b4dbeff033a2c2866a7e453627e10cec6ddf99b71120e775e53ad72a29d",
       "revised_sha256": "67903553c789778bdbfb477c155aeec04a85ce44e33f641f45e4ee4853196779"
     }
+  },
+  "remaining_by_priority": {
+    "P1": 70,
+    "P2": 191
+  },
+  "specialist_holds": [
+    {
+      "id": "H01",
+      "zones": "Z02",
+      "required_specialist": "Structural and cold-weather shelter",
+      "scope": "Review real load paths, anchors, deformation, buried exits and site-specific wind/snow constraints",
+      "required_receipt": "Controlled engineering assessment and representative diagrams",
+      "escalation": "ASTRA-001",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H02",
+      "zones": "Z04",
+      "required_specialist": "Drinking-water microbiology",
+      "scope": "Product cyst and virus claims, temperature/contact time and treatability",
+      "required_receipt": "Exact model/label, organism, concentration and valid water conditions",
+      "escalation": "ASTRA-002",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H03",
+      "zones": "Z04/Z12",
+      "required_specialist": "Water toxicology",
+      "scope": "Chemical, algal and brackish source rejection and alternative supply",
+      "required_receipt": "Review scope of field methods and model-specific contaminant exceptions",
+      "escalation": "ASTRA-002",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H04",
+      "zones": "Z03/Z02/Z13",
+      "required_specialist": "Combustion, appliance and electrical safety",
+      "scope": "CO, regulator limits, field refueling, ventilation and clearance",
+      "required_receipt": "Verified model manuals plus jurisdiction and scenario review",
+      "escalation": "ASTRA-003",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H05",
+      "zones": "Z03/Z09",
+      "required_specialist": "Mechanics and firecraft instructor",
+      "scope": "Individual ignition component relationships and measurement",
+      "required_receipt": "Cold demonstration and independently reviewed diagrams before any live exercise",
+      "escalation": "ASTRA-003/005",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H06",
+      "zones": "Z09",
+      "required_specialist": "Rigging and cordage",
+      "scope": "Knot topology, anchor vectors, drift and dynamic/human-rated limits",
+      "required_receipt": "Independent system drawings, ratings and use limitations",
+      "escalation": "ASTRA-005",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H07",
+      "zones": "Z09",
+      "required_specialist": "Sawyer and forestry",
+      "scope": "Loaded/downed wood examples, PPE and exclusion boundaries",
+      "required_receipt": "Qualified case review without requiring hazardous demonstration",
+      "escalation": "ASTRA-005",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H08",
+      "zones": "Z11",
+      "required_specialist": "Cartography and field navigation",
+      "scope": "Datum, declination, map legend, reciprocal bearings, resection and map vintage",
+      "required_receipt": "Worked examples with known coordinates and reference labels",
+      "escalation": "ASTRA-006",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H09",
+      "zones": "Z11",
+      "required_specialist": "SAR aviation and communications",
+      "scope": "Device and contact protocols, landing-area exclusion; no universal approach",
+      "required_receipt": "Dispatch and flight governing protocols with role-based review",
+      "escalation": "ASTRA-006",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H10",
+      "zones": "Z11/Z12",
+      "required_specialist": "Ice and open-water rescue",
+      "scope": "Self-exit, shore-only assistance, PFD posture, hypothermia and immersion",
+      "required_receipt": "Role-by-role specialist review with agency standard and appropriate exercises",
+      "escalation": "ASTRA-007",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H11",
+      "zones": "Z10/Z12",
+      "required_specialist": "Wilderness medicine and EMS",
+      "scope": "Heat stroke cooling, frostbite, hypothermia, trauma and altitude emergencies",
+      "required_receipt": "Qualified clinician decisions with escalation and contraindications",
+      "escalation": "ASTRA-007",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H12",
+      "zones": "Z12",
+      "required_specialist": "Avalanche and mountain safety",
+      "scope": "Connected terrain, forecast, unstable slopes, weather and runout",
+      "required_receipt": "Qualified instructor verifies test scenarios and no implied threshold guarantee",
+      "escalation": "ASTRA-007",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H13",
+      "zones": "Z12/Z15",
+      "required_specialist": "Coastal safety and local emergency management",
+      "scope": "Rip, surge, tsunami and flood route applicability",
+      "required_receipt": "Local jurisdictions and tested accessible evacuation maps",
+      "escalation": "ASTRA-007",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H14",
+      "zones": "All",
+      "required_specialist": "Accessibility and print QA",
+      "scope": "PDF/UA, actual assistive-device reads, grayscale and proof conditions",
+      "required_receipt": "Validator report plus physical and assistive reader checks",
+      "escalation": "ASTRA-004",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Independent PDF/UA, physical print, manual assistive-device and visual legibility verification."
+    },
+    {
+      "id": "H15",
+      "zones": "Z05/Z08/Z16",
+      "required_specialist": "Botanist, mycologist, geology and image-rights reviewers",
+      "scope": "Identity, lookalikes, provenance and lawful diagnostic display",
+      "required_receipt": "Multiview originals and matched evidence reviewed separately",
+      "escalation": "Continued production",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Regional taxonomic determination, item-level media provenance and identification versus consumption scope."
+    },
+    {
+      "id": "H16",
+      "zones": "Z06/Z07",
+      "required_specialist": "Wildlife, law and animal welfare",
+      "scope": "Scope of regulations and user-facing safety boundaries",
+      "required_receipt": "Named authority, season, geography, version and review date",
+      "escalation": "Continued production",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H17",
+      "zones": "Z14",
+      "required_specialist": "Food preservation and public health",
+      "scope": "Tested recipes and equipment / altitude constraints",
+      "required_receipt": "Qualified verification of official method and editorial applicability",
+      "escalation": "Continued production",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H18",
+      "zones": "Z10",
+      "required_specialist": "Trauma EMS, medical toxicology, infectious disease and pediatrics",
+      "scope": "Tourniquet/junctional hemorrhage, CPR/choking, bites/rabies/snakes, ingestions, pediatric/older-adult escalation and remote clinical limits",
+      "required_receipt": "Qualified clinical sign-off with current ACS/ARC/CDC/WMS/Poison Control alignment",
+      "escalation": "ASTRA-009",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H19",
+      "zones": "Z13",
+      "required_specialist": "Licensed master electrician, gas/HVAC, licensed well contractor and onsite wastewater engineer",
+      "scope": "Generator transfer isolation, panel faults, supplemental/wood heating, snow-vent CO, pipe draindown, private wells and septic systems",
+      "required_receipt": "Jurisdiction-verified trade review confirming zero DIY installation specifications",
+      "escalation": "ASTRA-010",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H20",
+      "zones": "Z14",
+      "required_specialist": "University Extension horticulture, soil science and food microbiology",
+      "scope": "Short-season northern gardening, urban soil lead barriers, root-cellar storage zones, dehydration/jerky heat-kill and lacto-fermentation",
+      "required_receipt": "Extension SME verification of tested protocols and non-fabricated shelf-life boundaries",
+      "escalation": "ASTRA-011",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H21",
+      "zones": "Z15",
+      "required_specialist": "Emergency management director, meteorology, indoor air quality, hazmat and accessibility",
+      "scope": "Local warning tiers, tornado/flood/wildfire/heat protocols, compound smoke+heat tradeoffs, hazmat sealing, ADA shelters and 30-day resilience",
+      "required_receipt": "Jurisdictional EM and hazard-specialist review with local-authority supremacy preserved",
+      "escalation": "ASTRA-012",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Inherited specialist requirement remains pending."
+    },
+    {
+      "id": "H22",
+      "zones": "Z08",
+      "required_specialist": "Regional geologist, mineralogist, industrial hygienist (silica/asbestos), soil scientist and public-lands legal reviewer",
+      "scope": "Minnesota regional geology, non-destructive mineral screening, crystalline silica and asbestiform rock hazards, wet-rock spalling, contaminated clay/soil limits, natural fibers and NPS/MN DNR collecting restrictions",
+      "required_receipt": "Qualified geological, occupational-hygiene and statutory collecting review confirming zero implied structural or food-contact safety certification",
+      "escalation": "ASTRA-013",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Exposure control, dust/asbestiform mineral behavior, geological specimen identity, use ratings, and regulated collection boundaries."
+    },
+    {
+      "id": "H23",
+      "zones": "Z06/Z07",
+      "required_specialist": "Minnesota DNR fisheries/wildlife enforcement, hunter-education instructor, MDH fish toxicologist, wildlife veterinarian and animal-welfare specialist",
+      "scope": "Hunting/fishing licensing/seasons/AIS law, MDH mercury/PFAS/PCB fish advisories, firearm/archery/cold-water boating safety, CWD/Trichinella/tularemia hygiene, AFWA BMP trapping law/welfare, bystander/pet exclusion and non-confrontational TIP reporting",
+      "required_receipt": "Named jurisdictional statutory review, MDH toxicology verification, veterinary hygiene sign-off and confirmation of zero actionable injurious trap construction",
+      "escalation": "ASTRA-014/015",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Legal and date-specific rules, animal welfare, disease and seafood advice, verified hazard-only scope."
+    },
+    {
+      "id": "H24",
+      "zones": "Z05",
+      "required_specialist": "Regional Upper Midwest botanist, qualified mycologist, clinical medical toxicologist and image-rights curator",
+      "scope": "Separate Plantae (89) and Fungi (24) taxonomic register (113 taxa), Bell Museum/USDA PLANTS/MyCoPortal voucher alignment, lethal lookalike differentiation, authentic multiview diagnostic photography acquisition and 1-800-222-1222 Poison Control escalation",
+      "required_receipt": "Independent botanical, mycological, toxicological and image-rights sign-offs; every Z05 taxon remains WITHHELD_HOLD pending authentic voucher-matched photography and clinical approval",
+      "escalation": "ASTRA-016",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Review 113 profiles, regional determinations, synonym conflicts, all relevant characters and qualified toxicity/referral boundaries."
+    },
+    {
+      "id": "H25",
+      "zones": "Z16",
+      "required_specialist": "Cross-zone technical fidelity editor, subject-matter reconciliation panel and accessibility/print QA reviewer",
+      "scope": "Cross-zone emergency summaries, seasonal/hazard/material/botanical/fungal indexes, glossary, topic lookup and preserved upstream stop thresholds across all 1,016 pages",
+      "required_receipt": "Audit verifying zero stripped safety qualifiers or contradictory thresholds across Z01–Z16 and completion of all upstream specialist holds H01–H24",
+      "escalation": "ASTRA-017",
+      "status": "PENDING",
+      "publication": "HOLD",
+      "a03_receipt_required": "Evaluate the 75 source-anchored atlas entries under the actual audience and scene conditions. Approve any future condensed emergency procedures separately."
+    }
+  ],
+  "photography_requirements": {
+    "OPEN": 118,
+    "OPEN_PARTIAL_ARCHIVAL_EVIDENCE": 39
+  },
+  "realistic_briefs": {
+    "REFINE_SHOT_BRIEF_BEFORE_GENERATION": 68,
+    "PILOT_RENDERED_EDITORIAL_CANDIDATE": 2,
+    "CLINICAL_OR_DIAGNOSTIC_HOLD": 12
   }
 }
