@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "79533e7358cafc9c2e9c1d49203e86af21df76cc8e27d69306f05fdce17ac8c8",
+  "register_sha256": "3d849800bb1e41daf905b1973fe67f7d3534d7b701b35645e4e4733c89a826e1",
   "counts": {
-    "completed_editorial_candidate": 230,
-    "queued": 110,
+    "completed_editorial_candidate": 236,
+    "queued": 104,
     "specialist_blocked": 41
   },
   "tasks": {
@@ -7080,51 +7080,70 @@
     },
     "Z09-P34": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Fit and repair of gear-specific fabric and hardware",
       "mechanism": "Tape matched to coating / Pole splint & spare buckle / Needle, cord & multi-tool",
       "source_dependencies": "K07 §Repair Kit and Tools | E20 §Camping: What to Bring > Shelter and Sleep System | E02 §Navigation; insulation; emergency shelter; emergency food and water",
       "reader_claim_ids": [
         "E02",
         "E20",
         "K07",
+        "K16",
+        "K17",
+        "K20",
         "T12"
       ],
-      "source_basis": "K07 §Repair Kit and Tools | E20 §Camping: What to Bring > Shelter and Sleep System | E02 §Navigation; insulation; emergency shelter; emergency food and water",
-      "batch": "",
+      "source_basis": "K07 NPS Ten Essentials, Repair Kit and Tools; K16 GEAR AID silnylon patch Specifications and application temperature; K17 Sea to Summit two-pin buckle FAQ; K20 MSR Before You Go and Pole Repair, detail 4.",
+      "batch": "W2C-B43",
       "reviewer": "Field equipment safety",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Field equipment safety review pending.",
       "predecessor_sha256": "95b62a6150b93f6b7364f019f3bd525a9be3e056883fefff2add0002de92ab8a",
-      "revised_sha256": ""
+      "revised_sha256": "3aba6616182685ebfd60e41d8705b0a8e2566e38412f8c709a33d97cb4803bbe",
+      "inspection_inputs": {
+        "reader/Z09-P34.html": "2a2cd7adbc8ca15e807cc085ac5722a4eefeec52c6651c2803fe1d2cf49b744c",
+        "reader/visuals/Z09-P34.svg": "3aba6616182685ebfd60e41d8705b0a8e2566e38412f8c709a33d97cb4803bbe",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B43-VISUAL-QA.json": "8cce38e97b57996f8591f7bd4ff97ac174d936a1770778ec1ecef2b8a611c833"
+      }
     },
     "Z09-P35": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Fit and repair of gear-specific fabric and hardware",
       "mechanism": "Dry & clean fabric surface / Round corners with wide overlap / Press flat; light load only",
       "source_dependencies": "K07 §Repair Kit and Tools | E20 §Camping: What to Bring > Shelter and Sleep System | E16 §Wind Safety > High Wind Hazards",
       "reader_claim_ids": [
         "E16",
-        "E20",
-        "K07"
+        "K07",
+        "K16"
       ],
-      "source_basis": "K07 §Repair Kit and Tools | E20 §Camping: What to Bring > Shelter and Sleep System | E16 §Wind Safety > High Wind Hazards",
-      "batch": "",
+      "source_basis": "K16 GEAR AID Tenacious Tape Silnylon Repair Tape, specifications and application steps 1–4. Ordinary fabric and adhesive combinations require their own directions.",
+      "batch": "W2C-B43",
       "reviewer": "Shelter equipment and field maintenance",
-      "dependencies": "Generic cross_section box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Shelter equipment and field maintenance review pending.",
       "predecessor_sha256": "c746e2f0c319f6d831ba679e8256b1c7740422deaa13d23386373bd954b57920",
-      "revised_sha256": ""
+      "revised_sha256": "4765779a404d80b2e5b42a82dbb73bbc6840594bd2597735892539dfecd9fa47",
+      "inspection_inputs": {
+        "reader/Z09-P35.html": "011faa52fbc9e8432d8840a333f8aafae9273c3e2d78bee87d942bea677b09e5",
+        "reader/visuals/Z09-P35.svg": "4765779a404d80b2e5b42a82dbb73bbc6840594bd2597735892539dfecd9fa47",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B43-VISUAL-QA.json": "8cce38e97b57996f8591f7bd4ff97ac174d936a1770778ec1ecef2b8a611c833"
+      }
     },
     "Z09-P36": {
       "source_findings": [
         "W2C-E004",
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Fit and repair of gear-specific fabric and hardware",
       "mechanism": "Replace or tie broken buckle / Pad & splint broken stay / Redistribute group load safely",
       "source_dependencies": "K07 §Repair Kit and Tools | K09 §Cordage, Anchors and Rigging Boundaries | K08 §Personal Protective Equipment and Work Area Control",
       "reader_claim_ids": [
@@ -7132,14 +7151,23 @@
         "E11",
         "K07",
         "K08",
-        "K09"
+        "K09",
+        "K17"
       ],
-      "source_basis": "K07 §Repair Kit and Tools | K09 §Cordage, Anchors and Rigging Boundaries | K08 §Personal Protective Equipment and Work Area Control",
-      "batch": "",
+      "source_basis": "K17 Sea to Summit two-pin side release, Product Features and FAQ (one versus two pin, webbing width). K07 NPS Ten Essentials and E11 trip planning for lost carrying capacity. Historical K09 locator remains escalated and supplies no pack-frame repair method.",
+      "batch": "W2C-B43",
       "reviewer": "Field equipment safety and outdoor leadership",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Field equipment safety and outdoor leadership review pending.",
       "predecessor_sha256": "73d5bb7254f216cd5856c9d307ecd5e8e2f29fff0301b08f5f3b8956bad4b1fd",
-      "revised_sha256": ""
+      "revised_sha256": "b13e50a049966b32005d77815b36ac88f6530bb7bb35e9acbbcf47c811e19699",
+      "inspection_inputs": {
+        "reader/Z09-P36.html": "36063e12bc55f23171c45e5cf5aa9561326589599f0ca91c1009a8bd41320aad",
+        "reader/visuals/Z09-P36.svg": "b13e50a049966b32005d77815b36ac88f6530bb7bb35e9acbbcf47c811e19699",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B43-VISUAL-QA.json": "8cce38e97b57996f8591f7bd4ff97ac174d936a1770778ec1ecef2b8a611c833"
+      }
     },
     "Z09-P37": {
       "source_findings": [
@@ -7168,23 +7196,32 @@
     },
     "Z09-P38": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Fit and repair of gear-specific fabric and hardware",
       "mechanism": "Check valve & find pinhole / Dry surface & apply patch / Back up with foam in cold",
       "source_dependencies": "K07 §Repair Kit and Tools | E20 §Camping: What to Bring > Shelter and Sleep System | E05 §Outside and find shelter",
       "reader_claim_ids": [
         "E05",
         "E06",
-        "E20",
-        "K07"
+        "K07",
+        "K18",
+        "K19"
       ],
-      "source_basis": "K07 §Repair Kit and Tools | E20 §Camping: What to Bring > Shelter and Sleep System | E05 §Outside and find shelter",
-      "batch": "",
+      "source_basis": "K18 Sea to Summit How to Repair Your Sleeping Mat, Steps 1 and 2 Air Sprung Cell Mats. K19 roll-top dry-bag instructions, Before each use. E05/E20 shelter backup.",
+      "batch": "W2C-B43",
       "reviewer": "Cold-weather shelter and field equipment",
-      "dependencies": "Generic cutaway box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Replace generic layered shapes with an actual section and show the boundary that changes the decision.)",
+      "dependencies": "Cold-weather shelter and field equipment review pending.",
       "predecessor_sha256": "538b051a87c7647e6c1e2288695a040e4a5f70727ee4634ce0a449db616f669a",
-      "revised_sha256": ""
+      "revised_sha256": "1e2c6f8047a73a0bd1dcd48594467393d3bf3d74a7077f9655113041c8c695e3",
+      "inspection_inputs": {
+        "reader/Z09-P38.html": "2054ca41bc0fdc98feecab01d0b82f9046d2f056123805254e2aa6b469a9190b",
+        "reader/visuals/Z09-P38.svg": "1e2c6f8047a73a0bd1dcd48594467393d3bf3d74a7077f9655113041c8c695e3",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B43-VISUAL-QA.json": "8cce38e97b57996f8591f7bd4ff97ac174d936a1770778ec1ecef2b8a611c833"
+      }
     },
     "Z09-P39": {
       "source_findings": [
@@ -7639,23 +7676,32 @@
     },
     "Z02-P34": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Shelter and environment",
+      "group": "Fit and repair of gear-specific fabric and hardware",
       "mechanism": "Poles & shock-cord joints / Fly coating & seam tape / Door zippers & repair kit",
       "source_dependencies": "E20 §Camping: What to Bring > Shelter and Sleep System | T12 §Build a Kit > Basic Disaster Supplies Kit and Maintenance | E02 §Navigation; insulation; emergency shelter; emergency food and water",
       "reader_claim_ids": [
         "E02",
         "E05",
         "E20",
+        "K20",
         "T12"
       ],
-      "source_basis": "E20 §Camping: What to Bring > Shelter and Sleep System | T12 §Build a Kit > Basic Disaster Supplies Kit and Maintenance | E02 §Navigation; insulation; emergency shelter; emergency food and water",
-      "batch": "",
+      "source_basis": "K20 MSR owner’s manual, Before You Go (p. 4), pole care and zipper care (pp. 8–9), 4 Tips (p. 2); T12 gear inventory. Lifting seam tape illustrated as visible damage, not a water-resistance test.",
+      "batch": "W2C-B43",
       "reviewer": "Shelter equipment and field maintenance",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Shelter equipment and field maintenance review pending.",
       "predecessor_sha256": "89efbd2937c7dc9d172e62feefb7d86e2b3d73e78cd8d02a561fdbb8029db2db",
-      "revised_sha256": ""
+      "revised_sha256": "bbe434e328fd01db7ca3e0e5f0f10dd104651de17a997ae803b969ebdb70576f",
+      "inspection_inputs": {
+        "reader/Z02-P34.html": "c3788ea9cd01eec658075502278ddfa589c1548d975d1c7d34d1bc227edb6acf",
+        "reader/visuals/Z02-P34.svg": "bbe434e328fd01db7ca3e0e5f0f10dd104651de17a997ae803b969ebdb70576f",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B43-VISUAL-QA.json": "8cce38e97b57996f8591f7bd4ff97ac174d936a1770778ec1ecef2b8a611c833"
+      }
     },
     "Z02-P36": {
       "source_findings": [],
@@ -7890,23 +7936,32 @@
     },
     "Z02-P47": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Shelter and environment",
+      "group": "Fit and repair of gear-specific fabric and hardware",
       "mechanism": "Split pole or jammed zipper / Relieve tension & splint safely / Temporary fix ≠ storm rating",
       "source_dependencies": "E20 §Camping: What to Bring > Shelter and Sleep System | E02 §Navigation; insulation; emergency shelter; emergency food and water | E16 §Wind Safety > High Wind Hazards",
       "reader_claim_ids": [
         "E02",
         "E05",
         "E16",
-        "E20"
+        "E20",
+        "K20"
       ],
-      "source_basis": "E20 §Camping: What to Bring > Shelter and Sleep System | E02 §Navigation; insulation; emergency shelter; emergency food and water | E16 §Wind Safety > High Wind Hazards",
-      "batch": "",
+      "source_basis": "K20 MSR owner’s manual p. 7 How to Make Field Repairs, Pole Repair and detail 4; zipper care pp. 8–9. E16 relocation and E05 cold limits.",
+      "batch": "W2C-B43",
       "reviewer": "Shelter equipment specialist",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Shelter equipment specialist review pending.",
       "predecessor_sha256": "9d34db29d9bb1451a33ef64a5e4506b8c86c38605e532064387e6dfc476d7eb9",
-      "revised_sha256": ""
+      "revised_sha256": "3a8e40d0ab50d9e1b9d6c22922743488af126f4341b403b707377fc6487227f8",
+      "inspection_inputs": {
+        "reader/Z02-P47.html": "7212e4fdadb7f0f728f5f0593051964ed6ecfb9b4eb9b00e1092cc352918c62b",
+        "reader/visuals/Z02-P47.svg": "3a8e40d0ab50d9e1b9d6c22922743488af126f4341b403b707377fc6487227f8",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B43-VISUAL-QA.json": "8cce38e97b57996f8591f7bd4ff97ac174d936a1770778ec1ecef2b8a611c833"
+      }
     },
     "Z02-P48": {
       "source_findings": [],
@@ -10545,6 +10600,46 @@
       "url": "https://archive.org/download/MManuals/Fm3-97UsArmyMilitaryMountaineering2002.pdf",
       "revision": "August 2002 edition; superseded by TC 3-97.61 (July 2012)"
     },
+    "K16": {
+      "source_id": "GA-SILPATCH",
+      "section": "Specifications and application steps 1–4",
+      "conditions": "Small tears in compatible silicone-treated fabrics, product application at room temperature",
+      "limitations": "No structural seam or anchor rating.",
+      "url": "https://www.gearaid.com/products/tenacious-tape-patch-silnylon",
+      "revision": "Silnylon patch instructions and specifications"
+    },
+    "K17": {
+      "source_id": "STS-BUCKLE2",
+      "section": "Features and FAQ: most common uses; sizing",
+      "conditions": "Compatible non-adjustable side-release buckle on intact sewn loops",
+      "limitations": "Does not cover torn webbing, pack stays or frame repair.",
+      "url": "https://seatosummit.com/products/side-release-field-repair-replacement-buckle-2-pin",
+      "revision": "Product features and FAQs"
+    },
+    "K18": {
+      "source_id": "STS-ASC",
+      "section": "Step 1 puncture localization and Step 2 Air Sprung Cell Mats",
+      "conditions": "Sea to Summit Air Sprung Cell mat, appropriate kit, accessible fabric puncture",
+      "limitations": "Other mats, valves and internal damage use other instructions.",
+      "url": "https://seatosummit.com/blogs/product-care/how-to-get-the-best-from-your-sea-to-summit-sleeping-mat",
+      "revision": "Air Sprung Cell instructions"
+    },
+    "K19": {
+      "source_id": "STS-DRYCLOSE",
+      "section": "Before each use; Important for electronics",
+      "conditions": "Sea to Summit roll-top dry bags",
+      "limitations": "Neither mat patches nor roll-top closure establish submersion protection.",
+      "url": "https://support.seatosummit.com/hc/en-us/articles/19361653630996-How-should-I-correctly-close-a-dry-bag-roll-top-closure",
+      "revision": "Pre-use inspection"
+    },
+    "K20": {
+      "source_id": "MSR-TENT-OM",
+      "section": "Before You Go, Pole Repair detail 4, Caring for Your Tent at Home",
+      "conditions": "MSR models covered by this owner manual and matching supplied sleeve",
+      "limitations": "No restored wind or snow rating and no sleeve repair for hubs.",
+      "url": "https://www.msrgear.com/on/demandware.static/-/Library-Sites-cdiSharedLibrary/default/dw576efedd/pdf/manuals/MSR_Tents10_OManual_EN.pdf",
+      "revision": "MSR_Tents10_OManual_EN, pp. 2, 4, 7–9"
+    },
     "L01": {
       "source_id": "MN-DNR-TRAP",
       "section": "Minnesota trapping licensing, seasons, and statutory limits",
@@ -12412,7 +12507,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 123
+    "P2": 117
   },
   "specialist_holds": [
     {

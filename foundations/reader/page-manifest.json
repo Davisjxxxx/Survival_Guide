@@ -3258,24 +3258,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Pitch or lay out the shelter in daylight to inspect pole ferrules for hairline splits, check internal shock-cord elasticity and confirm all rainfly buckles and tie-outs are intact.",
+        "text": "Practice pitching the actual shelter at home. Inspect pole ends, connecting ferrules and the elastic cord while handling the sections gently.",
         "claims": [
-          "E20",
+          "K20",
           "T12"
         ]
       },
       {
-        "text": "Check interior waterproof coatings and seam tape for stickiness, flaking, mildew odor or pinholes, and slide every door zipper gently to verify clean teeth alignment.",
+        "text": "Inspect the fly, seams and floor for visible damage or lifting tape. Check the zipper gently and attend to any snag before packing.",
         "claims": [
+          "K20",
           "E20",
           "T12",
           "ED"
         ]
       },
       {
-        "text": "Pack a compatible pole repair splint, fabric patch tape and spare guyline cord matched to the shelter before departure.",
+        "text": "Confirm the required parts and model-matched repair supplies against the shelter instructions. Resolve substantial defects before departure.",
         "claims": [
-          "E20",
+          "K20",
           "E02",
           "ED"
         ]
@@ -3295,9 +3296,9 @@
       ]
     },
     "verify": {
-      "text": "Confirm complete component count (body, fly, poles, stakes, guys, repair kit) and smooth zipper/pole operation prior to packing.",
+      "text": "Account for all parts and verify normal closure and assembly at home. A visual check alone cannot establish storm performance.",
       "claims": [
-        "E20",
+        "K20",
         "T12",
         "ED"
       ]
@@ -3309,8 +3310,8 @@
         "E05"
       ]
     },
-    "diagram": "Poles & shock-cord joints | Fly coating & seam tape | Door zippers & repair kit",
-    "visual": "Exploded component inspection view highlighting tent pole ferrules, seam-taped fly panels, corner tie-outs and door zipper tracks. Conceptual, not to scale.",
+    "diagram": "Inspect separated pole joint | Check zipper movement | Examine seam tape and coating",
+    "visual": "A tent pole joint is drawn separated so its narrower ferrule and shock cord are visible. A zipper slider and its open tracks appear alongside a separate fly panel with lifting seam tape. These are inspection locations before pitching the actual shelter at home. Conceptual, not to scale.",
     "reviewer": "Shelter equipment and field maintenance"
   },
   {
@@ -4109,26 +4110,26 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "If a tent pole cracks or splits, relieve fabric tension first, slide the manufacturer splint sleeve centered over the break and tape ends snugly—wear eye/hand caution around splintered carbon or fiberglass.",
+        "text": "For a damaged pole on a model covered by the MSR manual, bring the shelter out of tension before handling it. The supplied sleeve spans the damaged section and is held in place as the manual directs.",
         "claims": [
-          "E20",
-          "E02",
-          "ED"
-        ]
-      },
-      {
-        "text": "If a door zipper jams on draft-flap fabric, stop pulling aggressively; back the slider slowly while easing trapped fabric clear, and keep a secondary exit or toggle closure usable.",
-        "claims": [
+          "K20",
           "E20",
           "ED"
         ]
       },
       {
-        "text": "Recognize that field splints and tape patches are temporary stabilization aids—they do NOT restore full storm strength to a fractured frame.",
+        "text": "Use the door zipper gently. If it catches fabric, stop forcing it; maintain a usable exit and follow the model instructions.",
         "claims": [
+          "K20",
           "E20",
-          "E16",
           "ED"
+        ]
+      },
+      {
+        "text": "A pole sleeve is temporary. Refer the pole for permanent service and do not extrapolate this repair to a cracked hub or a storm rating.",
+        "claims": [
+          "K20",
+          "E16"
         ]
       }
     ],
@@ -4147,9 +4148,10 @@
       ]
     },
     "verify": {
-      "text": "Confirm splinted pole joints hold smoothly without puncturing fabric and that at least one exit opens reliably from inside in the dark.",
+      "text": "Check that no sharp section contacts the fabric and that an exit remains usable. If conditions or frame integrity are uncertain, relocate.",
       "claims": [
-        "E20",
+        "K20",
+        "E16",
         "ED"
       ]
     },
@@ -4161,8 +4163,8 @@
         "E05"
       ]
     },
-    "diagram": "Split pole or jammed zipper | Relieve tension & splint safely | Temporary fix ≠ storm rating",
-    "visual": "Failure-mode analysis showing pole-ferrule fracture and jammed-zipper cues alongside safe temporary stabilization and trip-abort thresholds. Conceptual, not to scale.",
+    "diagram": "Locate damaged segment | Use matching sleeve only | Keep an exit usable and reassess refuge",
+    "visual": "The upper drawing shows a fractured pole segment; both pieces remain aligned. The lower drawing shows a cutaway of a sleeve spanning the fracture, secured by two bands of tape. The damaged pole remains inside. A cracked hub or blocked exit needs a separate decision. Conceptual, not to scale.",
     "reviewer": "Shelter equipment specialist"
   },
   {
@@ -29801,26 +29803,27 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Audit every critical gear item you carry—shelter poles, fabric coating (silicone vs polyurethane), inflatable pad, pack hip-belt buckle, boots and stove—and pack the exact compatible patch or spare part.",
+        "text": "List the critical equipment for this trip, then match each spare to the actual model, fabric or fitting. Carry tools appropriate to the activity.",
         "claims": [
           "K07",
-          "E20",
-          "E02"
+          "K16",
+          "K17",
+          "K20"
         ]
       },
       {
-        "text": "Recognize adhesive limits: standard duct tape peels right off silicone-coated (silnylon) tarps and wet cold fabrics—pack coating-matched tenacious/silicone repair tape where needed.",
+        "text": "For example, identify whether the shelter uses silicone-treated fabric before choosing a patch. Read the application temperature and surface-preparation instructions.",
+        "claims": [
+          "K16",
+          "K07"
+        ]
+      },
+      {
+        "text": "Keep patches with their directions and inventory the dry pouch after the trip. Replace used or unsuitable spares.",
         "claims": [
           "K07",
-          "E20",
+          "T12",
           "ED"
-        ]
-      },
-      {
-        "text": "Keep the repair kit dry, compact and inventoried after every trip so used patches, blades or spare O-rings are replaced before the next outing.",
-        "claims": [
-          "K07",
-          "T12"
         ]
       }
     ],
@@ -29831,14 +29834,14 @@
     "applies": "Day hikes, overnight backcountry trips and household emergency preparedness packs.",
     "equipment": "Gear-matched repair pouch (fabric/silicone patch tape, pole splint, spare buckle, strong thread/needle, zip ties, cord, multi-tool).",
     "failure": {
-      "text": "Packing only a roll of household duct tape on a cold wet trip with a silnylon tarp and inflatable sleeping pad, where the tape slides straight off wet silicone fabric.",
+      "text": "A patch packed for one coating may be incompatible with another or require a dry work area and a different temperature.",
       "claims": [
-        "K07",
-        "E20"
+        "K16",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm every major life-safety gear class has at least one compatible field patch, spare fastener or backup method in the repair pouch.",
+      "text": "Identify the intended use of each spare and a fallback if essential gear cannot be repaired.",
       "claims": [
         "K07",
         "E02",
@@ -29853,8 +29856,8 @@
         "E02"
       ]
     },
-    "diagram": "Tape matched to coating | Pole splint & spare buckle | Needle, cord & multi-tool",
-    "visual": "Exploded field repair kit organizing fabric patches, pole splints, fastener spares and multi-tool components matched to core gear. Conceptual, not to scale.",
+    "diagram": "Check actual gear | Match product and model | Inventory the dry pouch",
+    "visual": "An open repair pouch contains a folded patch packet, a hollow pole sleeve and a loose spare lace. The facing inventory records the associated coating, pole model and footwear. The pouch does not make defective equipment serviceable. Conceptual, not to scale.",
     "reviewer": "Field equipment safety"
   },
   {
@@ -29865,48 +29868,42 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Dry and wipe dirt, grease or moisture completely off the torn fabric area—adhesive fails rapidly on damp, dusty or cold greasy fabric.",
+        "text": "For the illustrated GEAR AID silnylon patch, identify compatible silicone-treated fabric. Prepare the area as directed and let it dry completely. Apply at the product’s specified room temperature.",
         "claims": [
-          "K07",
-          "E20",
-          "ED"
+          "K16"
         ]
       },
       {
-        "text": "Cut patch corners into smooth rounded curves (square corners catch and peel immediately) leaving generous overlap beyond all tear ends, and press firmly from the center outward against a flat support; patch both sides on high-stress rips.",
+        "text": "Trim and round the patch, leaving the manufacturer’s required overlap on every side of the tear. Press the patch onto flat fabric and smooth it down.",
         "claims": [
-          "K07",
-          "ED"
+          "K16"
         ]
       },
       {
-        "text": "Keep high-stress seam rips or corner tie-out failures lightly loaded—adhesive tape stops drafts and small drips cleanly but cannot match sewn structural reinforcement in gales.",
+        "text": "For a different fly, tarp or shell, check its own repair directions. A failing structural seam or tie-out needs a different response.",
         "claims": [
-          "K07",
+          "K16",
           "E16",
-          "E20"
+          "ED"
         ]
       }
     ],
     "batch": "10-p09-z09-tools",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Stop fabric tears from propagating in wind and seal rain leaks cleanly with rounded adhesive patches.",
+    "objective": "Cover a small nonstructural tear with a patch specified for the actual fabric and conditions.",
     "applies": "Repairing punctures, ember holes or rips in nylon/polyester tents, rain shells and insulated jackets.",
-    "equipment": "Compatible fabric repair tape, clean dry cloth, small scissors and flat backing surface.",
+    "equipment": "Coating-compatible patch kit, its instructions, and a clean dry work surface.",
     "failure": {
-      "text": "Sticking a ragged square strip of damp tape onto a wet tent wall in driving rain without backing both sides or easing guyline tension.",
+      "text": "A patch ending at one tip of the tear leaves part of the damaged area unsupported. The illustrated patch also requires a suitable surface and temperature.",
       "claims": [
-        "K07",
-        "E20"
+        "K16"
       ]
     },
     "verify": {
-      "text": "Confirm clean dry bond, rounded patch edges, eased seam tension and dry interior below the patch during rain.",
+      "text": "Check that the patch covers both ends and sides, the edges adhere and the case matches the product instructions.",
       "claims": [
-        "K07",
-        "E20",
-        "ED"
+        "K16"
       ]
     },
     "stop": {
@@ -29916,38 +29913,37 @@
         "E16"
       ]
     },
-    "diagram": "Dry & clean fabric surface | Round corners with wide overlap | Press flat; light load only",
-    "visual": "Material cross-section showing double-sided rounded patch tape sealing a torn coated fabric layer while easing wind-seam load. Conceptual, not to scale.",
+    "diagram": "Identify coating | Keep tear within patch outline | Check bond and shelter limits",
+    "visual": "Two plan views show a small zigzag tear in clean, dry fabric and the same defect under a rounded translucent patch. The outline extends past both ends and sides of the tear. This product example applies at room temperature. Conceptual, not to scale.",
     "reviewer": "Shelter equipment and field maintenance"
   },
   {
     "id": "Z09-P36",
     "zone": "Z09",
-    "title": "Stabilize fractured pack frames, straps and buckles on the trail",
+    "title": "Distinguish replaceable pack buckles from strap and frame damage",
     "origin": "NPS Ten Essentials and repair kit; new manuscript",
     "category": "New manuscript",
     "action": [
       {
-        "text": "Replace snapped side-release hip-belt or sternum buckles using a slotted field-repair buckle, or tie the webbing tails securely through the remaining loop with a flat water-knot or doubled cord loop so weight stays balanced on hips.",
+        "text": "Stop with the pack off. Inspect the webbing attachments and frame before considering a replacement buckle. A tear or frame fracture is outside this repair. The earlier cordage reference supplies no verified pack-frame or buckle-substitution procedure.",
         "claims": [
+          "K17",
           "K07",
           "K09",
           "ED"
         ]
       },
       {
-        "text": "Lash a cracked external frame joint or popped stay cleanly with overlapping cord wraps or heavy zip ties, padding any sharp jagged metal or fiberglass end thoroughly so it cannot cut skin or pack fabric.",
+        "text": "For the illustrated two-pin model, confirm a non-adjustable fixed-loop application, the webbing width and the maker’s instructions. Adjustable fittings may need a different buckle.",
         "claims": [
-          "K07",
-          "K08",
-          "ED"
+          "K17"
         ]
       },
       {
-        "text": "Redistribute heavy items (water, food, shelter) among healthy companions if a pack fails badly so no one hikes unbalanced on slick terrain.",
+        "text": "If the pack cannot safely carry its contents, redistribute essentials within the group’s capacity and shorten the route or seek help.",
         "claims": [
           "E11",
-          "K07",
+          "E02",
           "ED"
         ]
       }
@@ -29955,9 +29951,9 @@
     "batch": "10-p09-z09-tools",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Keep essential gear carried safely and evenly when a hip-belt buckle snaps, shoulder strap tears or frame stay shifts.",
+    "objective": "Distinguish a replaceable pack buckle from failed webbing or a frame that can no longer carry essential gear safely.",
     "applies": "Backcountry travel or evacuation marches when load-bearing backpack hardware breaks.",
-    "equipment": "Spare field-replaceable buckle or webbing loop, heavy utility cord, zip ties, strong thread/needle and repair tape.",
+    "equipment": "Model-compatible replacement buckle and its specified tool, or an independent carrying plan.",
     "failure": {
       "text": "Continuing miles down steep terrain with one broken shoulder strap swinging loose and a sharp snapped stay poking through the back panel.",
       "claims": [
@@ -29967,9 +29963,10 @@
       ]
     },
     "verify": {
-      "text": "Confirm padded sharp ends, balanced shoulder/hip weight distribution and secure knot or spare buckle holding under a test lift.",
+      "text": "Check the replacement type against the actual pack; stop if hardware fit, webbing condition or safe carrying capacity is uncertain.",
       "claims": [
-        "K07",
+        "K17",
+        "E11",
         "ED"
       ]
     },
@@ -29981,8 +29978,8 @@
         "E02"
       ]
     },
-    "diagram": "Replace or tie broken buckle | Pad & splint broken stay | Redistribute group load safely",
-    "visual": "Exploded backpack repair schematic showing slotted spare buckle, padded frame-stay lashing and balanced load-redistribution checkpoints. Conceptual, not to scale.",
+    "diagram": "Check intact webbing | Match buckle type and width | Redistribute or exit if carrying capacity fails",
+    "visual": "One fixed webbing loop folds around the removable cross-pin of the socket half. The other buckle half is shown separated with its own cross-pin at the strap end and two flexible side prongs facing the socket. Webbing width is the dimension to match. The example does not apply to a torn strap or fractured frame. Conceptual, not to scale.",
     "reviewer": "Field equipment safety and outdoor leadership"
   },
   {
@@ -30054,67 +30051,59 @@
   {
     "id": "Z09-P38",
     "zone": "Z09",
-    "title": "Repair leaky sleeping pads and dry-bag pinholes cleanly",
+    "title": "Repair a compatible sleeping-mat puncture and inspect damaged dry bags",
     "origin": "NPS camping gear and cold-weather shelter; new manuscript",
     "category": "New manuscript",
     "action": [
       {
-        "text": "Inflate the pad firmly, check the valve seal first for grit or loose threads, then listen closely or wipe a thin film of clean water/soap suds across seams and fabric to spot tiny bubbles at pinholes—dry thoroughly before patching.",
+        "text": "For a Sea to Summit Air Sprung Cell mat, follow the maker’s leak check. Under water, a stream of bubbles identifies a possible puncture. Mark it and inspect the rest of the mat.",
         "claims": [
-          "K07",
-          "E20",
-          "ED"
+          "K18"
         ]
       },
       {
-        "text": "Mark the pinhole, clean and dry the surface completely, apply the manufacturer-compatible rounded patch with firm even pressure and allow full cure time before leaning body weight on it.",
+        "text": "Fully deflate the mat, rinse away any soap, and let the fabric dry. Apply the specified patch to a smooth, clean surface; observe the product’s wait and retest instructions.",
         "claims": [
-          "K07",
-          "E20",
-          "ED"
+          "K18"
         ]
       },
       {
-        "text": "Keep a thin closed-cell foam pad or dry spare clothing plan ready in cold weather so a slow overnight leak never leaves the sleeper lying directly on frozen ground.",
+        "text": "Check a roll-top dry bag separately. For the illustrated maker’s bags, inspect both the outer fabric and inner coating; use other dry storage if damaged.",
         "claims": [
-          "E05",
-          "E20",
-          "K07"
+          "K19"
         ]
       }
     ],
     "batch": "10-p09-z09-tools",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Locate slow leaks in inflatable ground pads and waterproof bags to preserve overnight insulation and dry gear.",
+    "objective": "Localize a sleeping-mat fabric puncture and protect essential dry gear when a storage bag is damaged.",
     "applies": "Field troubleshooting of punctured inflatable sleeping pads, dry sacks or waterproof liners.",
-    "equipment": "Manufacturer patch kit (peel-and-stick or seam-grip patches), clean cloth and dry warm prep area.",
+    "equipment": "Correct mat patch kit, clean water and dry work surface, spare dry storage and dependable backup insulation.",
     "failure": {
-      "text": "Trying to stick a cold patch onto a wet soapy sleeping pad at midnight without cleaning valve grit first.",
+      "text": "Applying a mat patch to wet or creased fabric, or relying on a damaged dry bag, leaves essential camp equipment vulnerable.",
       "claims": [
-        "K07",
-        "E20",
-        "E05"
+        "K18",
+        "K19"
       ]
     },
     "verify": {
-      "text": "Re-inflate after curing and press gently for several minutes to confirm the pad holds firm pressure without hissing.",
+      "text": "Repeat the mat leak check after the specified wait. Move gear to dependable storage if the dry bag fails inspection.",
       "claims": [
-        "K07",
-        "E20",
-        "ED"
+        "K18",
+        "K19"
       ]
     },
     "stop": {
-      "text": "If a baffle ruptures internally or a seam splits beyond patch width in freezing temperatures, rely on closed-cell foam/dry natural insulation below and shorten the trip.",
+      "text": "If the mat cannot hold air, use dependable backup ground insulation. Shorten the trip or seek safer shelter when warmth or dry essentials cannot be maintained.",
       "claims": [
         "E05",
         "E06",
         "K07"
       ]
     },
-    "diagram": "Check valve & find pinhole | Dry surface & apply patch | Back up with foam in cold",
-    "visual": "Cutaway inflatable-pad inspection diagram showing valve-gasket check, bubble leak detection, rounded patch cure and backup foam layer. Conceptual, not to scale.",
+    "diagram": "Locate mat leak | Deflate, dry and patch | Inspect damaged dry bag separately",
+    "visual": "A submerged section of an inflated sleeping mat releases a rising column of bubbles at one point. A separate view shows a deflated mat lying smooth beneath a small repair patch. A dry bag beside it is labeled for a separate inspection. Conceptual, not to scale.",
     "reviewer": "Cold-weather shelter and field equipment"
   },
   {
