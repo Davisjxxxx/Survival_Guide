@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "24668306afd14713fb91fbd69becaf98a56fbad35d405a13ba0585023095e860",
+  "register_sha256": "55a0d9fc5679f4bb3c84dcc864caed78413ebcd97d56b7e5acd5e967e215b244",
   "counts": {
-    "completed_editorial_candidate": 150,
-    "queued": 202,
+    "completed_editorial_candidate": 155,
+    "queued": 197,
     "specialist_blocked": 29
   },
   "tasks": {
@@ -464,17 +464,25 @@
       "source_findings": [
         "W2C-E105"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Disaster condition and response",
+      "group": "Seasonal household inspections and supply separation",
       "mechanism": "Spring: snowmelt flood & early storms / Summer: tornado, derecho, heat & smoke / Winter: blizzard, ice storm & wind chill",
       "source_dependencies": "D02 §State overview; temperature and precipitation extremes | D06 §Wildfires and Air Quality > AQI Categories and Exposure Reduction | D10 §Blizzards, Ice Storms, and Multi-Day Freezing Blackouts",
-      "source_basis": "D02 §State overview; temperature and precipitation extremes | D06 §Wildfires and Air Quality > AQI Categories and Exposure Reduction | D10 §Blizzards, Ice Storms, and Multi-Day Freezing Blackouts",
-      "batch": "",
+      "source_basis": "D02/D06: https://www.weather.gov/fsd/safety_preparedness — Sioux Falls NWS hazard topics and Minnesota severe weather and winter awareness; awareness dates are planning aids. No exclusive seasonal windows.",
+      "batch": "W2C-B31",
       "reviewer": "Regional emergency management and meteorology",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Regional emergency management and meteorology review pending.",
       "predecessor_sha256": "3f4d7957dea4d05a1f19f1444f009d982ba52faf9a602fc5beb317997c88013d",
-      "revised_sha256": ""
+      "revised_sha256": "c3faf6d6cd3de61515af49d9f4b0c8d1a99eda7197611b25852682da37b731ef",
+      "inspection_inputs": {
+        "reader/Z15-P04.html": "6cc21e66bab96d0fe271bccee0cf3a99bb65cb6b4852071ac47edea42900034e",
+        "reader/visuals/Z15-P04.svg": "c3faf6d6cd3de61515af49d9f4b0c8d1a99eda7197611b25852682da37b731ef",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B31-VISUAL-QA.json": "627ff07bbba36cd52d4c90ecc1d1bb28143979b7d526f565dd8af418663f9015"
+      }
     },
     "Z15-P06": {
       "source_findings": [],
@@ -784,17 +792,25 @@
       "source_findings": [
         "A04-U13"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Disaster condition and response",
+      "group": "Seasonal household inspections and supply separation",
       "mechanism": "Assign daily hygiene & sealed waste chores / Separate sick rooms, cups & towels early / Keep potable jugs isolated from wash tubs",
       "source_dependencies": "U13 §Sanitation, Hand Hygiene, and Emergency Waste Containment | F01 §Clean and Separate | D18 §Extended 30-Day Resilience, Supply Pacing, and Mutual Aid",
-      "source_basis": "U13 §Sanitation, Hand Hygiene, and Emergency Waste Containment | F01 §Clean and Separate | D18 §Extended 30-Day Resilience, Supply Pacing, and Mutual Aid",
-      "batch": "",
+      "source_basis": "U13/F01: https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html — Choose a container, Storing the water, Using the water (tight closure, drinking-water label and storage date, avoid hand contact). Separate the laundry tub and waste from this supply.",
+      "batch": "W2C-B31",
       "reviewer": "Environmental health and infectious-disease prevention",
-      "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
+      "dependencies": "Environmental health and infectious-disease prevention review pending.",
       "predecessor_sha256": "e5110de6322d7848b3c24b27b5d3d084e542f991e3acd251588a2f682fb538c1",
-      "revised_sha256": ""
+      "revised_sha256": "fa074646fcab013cbc25d0c6ffc296e296b53a8749cd5627cd2560149624d039",
+      "inspection_inputs": {
+        "reader/Z15-P59.html": "71992d89d8de987717e928064227a6308d01c22b5936f930334580bdf3c22d27",
+        "reader/visuals/Z15-P59.svg": "fa074646fcab013cbc25d0c6ffc296e296b53a8749cd5627cd2560149624d039",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B31-VISUAL-QA.json": "627ff07bbba36cd52d4c90ecc1d1bb28143979b7d526f565dd8af418663f9015"
+      }
     },
     "Z15-P61": {
       "source_findings": [],
@@ -2184,17 +2200,25 @@
     },
     "Z14-P74": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Food and garden systems",
+      "group": "Seasonal household inspections and supply separation",
       "mechanism": "Infants: ready-to-feed formula + safe H2O / Isolate allergen & medical diets clearly / Rotate 7–14+ d sealed pet & service food",
       "source_dependencies": "P26 §Ready-to-feed preference and special considerations | W29 §Use safe water for drinking, brushing teeth and food preparation | P15 §Emergency Food Inventory > Non-Perishable Rotation, Dietary Needs, and Tools",
-      "source_basis": "P26 §Ready-to-feed preference and special considerations | W29 §Use safe water for drinking, brushing teeth and food preparation | P15 §Emergency Food Inventory > Non-Perishable Rotation, Dietary Needs, and Tools",
-      "batch": "",
+      "source_basis": "P26/P15/D17: https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs.html — Infant feeding during emergencies, Why is powdered formula not recommended in an emergency. https://www.redcross.org/get-help/how-to-prepare-for-emergencies/pet-disaster-preparedness.html — Assemble an emergency kit for your pet. Food labels and individual care plans govern suitability.",
+      "batch": "W2C-B31",
       "reviewer": "Pediatric nutrition, accessibility, and preparedness specialist",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Pediatric nutrition, accessibility, and preparedness specialist review pending.",
       "predecessor_sha256": "fa1365cd7be1641bc16ed7bcad5f8ff8437090d1aa0f74bf4b00c44e91c9c63a",
-      "revised_sha256": ""
+      "revised_sha256": "b86587a15ae92b2f9f48b9053b3edc9de72c1bd5e8e917e5ff1b1f382edf8aa8",
+      "inspection_inputs": {
+        "reader/Z14-P74.html": "71297274803b56f0ebb832e7e163baaa71eb028d44d90fba0acca100a200f64b",
+        "reader/visuals/Z14-P74.svg": "b86587a15ae92b2f9f48b9053b3edc9de72c1bd5e8e917e5ff1b1f382edf8aa8",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B31-VISUAL-QA.json": "627ff07bbba36cd52d4c90ecc1d1bb28143979b7d526f565dd8af418663f9015"
+      }
     },
     "Z14-P75": {
       "source_findings": [
@@ -2623,31 +2647,47 @@
       "source_findings": [
         "A04-U12"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Utilities and equipment",
+      "group": "Seasonal household inspections and supply separation",
       "mechanism": "Service furnace/chimney & mark vents / Drain hoses, test alarms & outdoor gen run / Rotate water & batteries pre-freeze",
       "source_dependencies": "U03 §Heating Equipment Safety > Space Heaters, Fireplaces, and Clearances | U18 §Wood Stoves, Chimneys, Ash Disposal, and Fuel Storage Safety | U12 §Home Alarms > Smoke, Carbon Monoxide, and Battery Backup Readiness",
-      "source_basis": "U03 §Heating Equipment Safety > Space Heaters, Fireplaces, and Clearances | U18 §Wood Stoves, Chimneys, Ash Disposal, and Fuel Storage Safety | U12 §Home Alarms > Smoke, Carbon Monoxide, and Battery Backup Readiness",
-      "batch": "",
+      "source_basis": "U03/U18: https://www.usfa.fema.gov/downloads/pdf/publications/heating-fire-safety-handout.pdf — Wood Stove and Furnace; annual professional chimney inspection/cleaning and furnace inspection. Manufacturer-specific generator and alarm instructions on the reader remain in force.",
+      "batch": "W2C-B31",
       "reviewer": "Cold-weather emergency management and residential trades",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
-      "predecessor_sha256": "aeacfca4616a05ec84d526259b9e56314b1ff530082d799ab2628bd08d09a88f",
-      "revised_sha256": ""
+      "dependencies": "Cold-weather emergency management and residential trades review pending.",
+      "predecessor_sha256": "26d607c0257e09cfd336590d18a29f155538e208ff30073b22eff0d173d7e0a0",
+      "revised_sha256": "794e6533d821a386926e44338fff0f34197fb6efbec9d1f88bfe59518eac0c16",
+      "inspection_inputs": {
+        "reader/Z13-P61.html": "a4d39179fea94eb5d630b0e216c7482dfde43046619ea581d97b088aeceef83b",
+        "reader/visuals/Z13-P61.svg": "794e6533d821a386926e44338fff0f34197fb6efbec9d1f88bfe59518eac0c16",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B31-VISUAL-QA.json": "627ff07bbba36cd52d4c90ecc1d1bb28143979b7d526f565dd8af418663f9015"
+      }
     },
     "Z13-P62": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Utilities and equipment",
+      "group": "Seasonal household inspections and supply separation",
       "mechanism": "Test sump pump & discharge routing / Inspect wellhead & run annual lab test / Prep NOAA alerts, HEPA filter & cooling",
       "source_dependencies": "D05 §Floods: During; Turn Around, Don’t Drown | U06 §Wells and Borings > Minnesota Private Well Standards and Disinfection | U05 §Private Drinking Water Wells > Maintenance, Floods, and Testing",
-      "source_basis": "D05 §Floods: During; Turn Around, Don’t Drown | U06 §Wells and Borings > Minnesota Private Well Standards and Disinfection | U05 §Private Drinking Water Wells > Maintenance, Floods, and Testing",
-      "batch": "",
+      "source_basis": "U05/U06: https://www.health.state.mn.us/communities/environment/water/wells/waterquality/test.html — Inspect your well regularly and contact accredited laboratory; https://www.health.state.mn.us/communities/environment/water/wells/waterquality/tips.html — What to test your well water for; use current contaminant-specific guidance. https://www.health.state.mn.us/communities/environment/water/docs/wells/floodprecautions.pdf — Flood Precautions for Private Water Wells.",
+      "batch": "W2C-B31",
       "reviewer": "Residential emergency management and environmental health",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Residential emergency management and environmental health review pending.",
       "predecessor_sha256": "af98404f8956df50297501c6ac21c4b1de7020c03f4fcae7cf6426e15fcd343d",
-      "revised_sha256": ""
+      "revised_sha256": "0c337fd332bbe9fcbef0711e5a42b5fb001563ca0cc6c352fbba5867c1485623",
+      "inspection_inputs": {
+        "reader/Z13-P62.html": "c7be192d33b27be434f3b756ffce191257f58040b40d10efa56ccdd554c3d106",
+        "reader/visuals/Z13-P62.svg": "0c337fd332bbe9fcbef0711e5a42b5fb001563ca0cc6c352fbba5867c1485623",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B31-VISUAL-QA.json": "627ff07bbba36cd52d4c90ecc1d1bb28143979b7d526f565dd8af418663f9015"
+      }
     },
     "Z13-P63": {
       "source_findings": [
@@ -5788,7 +5828,7 @@
     }
   },
   "remaining_by_priority": {
-    "P1": 40,
+    "P1": 35,
     "P2": 191
   },
   "specialist_holds": [
