@@ -368,6 +368,35 @@ class GridDownAdversarialTests(unittest.TestCase):
         for text in (card_prose(self.cards['Z14-P75']), svg_drawn_labels('Z14-P75'), html_alt('Z14-P75')):
             self.assertNotRegex(text, r'3 to 4 days|pantry-moth/weevil eggs')
 
+    def test_section11_unsupported_clause_cleanup(self):
+        forbidden = [
+            ('Z14-P40', r'snowbank|\$500'),
+            ('Z14-P39', r'each week|weekly'),
+            ('Z15-P11', r'under 10 minutes|in minutes|just five minutes|instant contact frostbite'),
+            ('Z12-P33', r'seat\s*belt|belted'),
+            ('Z12-P17', r'rock'),
+            ('Z12-P18', r'thrown rock|\brock\b|\brocks\b'),
+            ('Z12-P24', r'pea-less|outer jacket'),
+            ('Z12-P28', r'cacti|plant juice|mouth closed'),
+            ('Z12-P62', r'pea-less|waterproof strobe'),
+            ('Z12-P64', r'wind-against-tide'),
+            ('Z14-P23', r'brush loose dry|dry gentle soil brushing'),
+            ('Z14-P26', r'damp sand|sawdust'),
+        ]
+        for pid, pat in forbidden:
+            with self.subTest(cleanup_page=pid):
+                combined = ' | '.join([
+                    card_prose(self.cards[pid]),
+                    self.cards[pid]['diagram'],
+                    self.cards[pid]['visual'],
+                    svg_drawn_labels(pid),
+                    html_alt(pid),
+                ])
+                self.assertNotRegex(combined.lower(), pat, f'{pid} still contains removed unsupported clause {pat}')
+        # Z15-P11 must retain NWS -19 F / 30 min benchmark across prose and stage label
+        self.assertRegex(card_prose(self.cards['Z15-P11']).lower(), r'-19°f.*30 minutes|30 minutes')
+        self.assertRegex(self.cards['Z15-P11']['diagram'].lower(), r'-19°f.*30 min')
+
     # --- 8. Negative mutation probes (prove checks reject unsafe text) ---
 
     def test_negative_mutation_probes_reject_unsafe_sequences(self):
