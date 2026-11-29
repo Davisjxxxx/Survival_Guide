@@ -47,6 +47,7 @@ PY=/tmp/sfe-production-env/bin/python
 AXE=/tmp/sfe-accessibility/node_modules/axe-core/axe.min.js
 $PY scripts/test_foundation_controls.py
 $PY scripts/test_grid_down_adversarial.py
+$PY scripts/test_m8_safety_controls.py
 $PY scripts/build_foundations.py
 $PY scripts/w2c_register.py --write
 (cd scripts && $PY verify_w2c_visual.py <batch> --axe $AXE)
