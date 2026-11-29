@@ -1,10 +1,10 @@
 {
   "publication": "HOLD",
-  "register_sha256": "e98de182ca0f9f4ed67f2b9418b1e1ff734a7c8e3e97f882c049c0a40cc7152b",
+  "register_sha256": "6c1ebfc4f9dbabfa1aeadb2d0267660d3095f087e2bee78bcad850ce62a94114",
   "counts": {
-    "completed_editorial_candidate": 133,
-    "queued": 241,
-    "specialist_blocked": 7
+    "completed_editorial_candidate": 139,
+    "queued": 229,
+    "specialist_blocked": 13
   },
   "tasks": {
     "Z11-R05": {
@@ -57,47 +57,47 @@
     },
     "Z07-P01": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Avoidance and site rules",
+      "group": "Trail stewardship and non-contact observation",
       "mechanism": "Focus on law, ecology & hazard cues / Exclude injurious construction specs / Refer legal/welfare questions to agencies",
       "source_dependencies": "L01 §Minnesota trapping licensing, seasons, and statutory limits | L02 §AFWA Best Management Practices for animal welfare and selectivity | L11 §Conceptual classification of historic vs regulated capture categories",
-      "source_basis": "L01 §Minnesota trapping licensing, seasons, and statutory limits | L02 §AFWA Best Management Practices for animal welfare and selectivity | L11 §Conceptual classification of historic vs regulated capture categories",
-      "batch": "",
+      "source_basis": "L01: https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf — 2026 Minnesota Hunting Regulations, Trapping > License requirements p.66. Use current agency and site rules; no equipment operation depicted.",
+      "batch": "W2C-B27",
       "reviewer": "Wildlife law, animal welfare, and public-safety reviewer",
-      "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
+      "dependencies": "Wildlife law, animal welfare, and public-safety reviewer review pending.",
       "predecessor_sha256": "53e669126d7bbe5fbc672909bce8fff6a2eade919caaa2236a8dd20c6b9be9d7",
-      "revised_sha256": ""
+      "revised_sha256": "b669baffbe0967e720985cf803b4a843541f49172cac9b426fb29a2d320c23d2"
     },
     "Z07-P03": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Avoidance and site rules",
+      "group": "Trail stewardship and non-contact observation",
       "mechanism": "Reject emergency trap-exemption myths / Prioritize warmth, water & rescue / Avoid wasting calories on snares",
       "source_dependencies": "L01 §Minnesota trapping licensing, seasons, and statutory limits | L03 §Endangered Species Act strict take prohibitions | T01 §First Aid Steps > Check the scene; check the person",
-      "source_basis": "L01 §Minnesota trapping licensing, seasons, and statutory limits | L03 §Endangered Species Act strict take prohibitions | T01 §First Aid Steps > Check the scene; check the person",
-      "batch": "",
+      "source_basis": "L01/T01: https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf — 2026 Minnesota Hunting Regulations, Trapping > License requirements p.66; T01 existing priorities. No claim that the statute adjudicates all emergencies.",
+      "batch": "W2C-B27",
       "reviewer": "Wildlife law and SAR reviewer",
-      "dependencies": "Generic correct_vs_wrong box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Wildlife law and SAR reviewer review pending.",
       "predecessor_sha256": "5ad1bc53c7274f3f941b51784156869b19087fecb2dd2cd12bcc42a8a2b75795",
-      "revised_sha256": ""
+      "revised_sha256": "9cdb6dc859927a3ee47358a77bf81f62d6ee4681979c84cf839ebb82d347391a"
     },
     "Z07-P05": {
       "source_findings": [
         "A04-L04"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Avoidance and site rules",
+      "group": "Trail stewardship and non-contact observation",
       "mechanism": "Protect state-listed rare species / Recognize nongame wildlife status / Avoid disturbing dens or burrows",
       "source_dependencies": "L04 §State endangered, threatened, and special-concern species | L05 §Nongame wildlife protection and ecological role | L02 §AFWA Best Management Practices for animal welfare and selectivity",
-      "source_basis": "L04 §State endangered, threatened, and special-concern species | L05 §Nongame wildlife protection and ecological role | L02 §AFWA Best Management Practices for animal welfare and selectivity",
-      "batch": "",
+      "source_basis": "L04/L05: https://www.revisor.mn.gov/statutes/cite/84.0895/pdf — 2026 section 84.0895 subd 1, threatened and endangered species, subject to statutory exceptions; NPS Watching Wildlife > Bring This for viewing from a distance.",
+      "batch": "W2C-B27",
       "reviewer": "Conservation biologist and nongame specialist",
-      "dependencies": "Generic hazard_exclusion_map box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Conservation biologist and nongame specialist review pending.",
       "predecessor_sha256": "f82e721eff16b73dd36484d691e01ff1e0483aa440215c05c164fa78c1b480bf",
-      "revised_sha256": ""
+      "revised_sha256": "d967e4a619966123289721f7b8cdca1ebd8ed39cd0019082fb39a1e4ce37580a"
     },
     "Z07-P09": {
       "source_findings": [],
@@ -159,17 +159,17 @@
     },
     "Z07-P19": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Avoidance and site rules",
+      "group": "Trail stewardship and non-contact observation",
       "mechanism": "Respect non-interference statutes / Keep hands and boots completely clear / Detour smoothly on main trail",
       "source_dependencies": "L01 §Minnesota trapping licensing, seasons, and statutory limits | L09 §Reporting illegal, unmarked, or abandoned traps and snares | L11 §Conceptual classification of historic vs regulated capture categories",
-      "source_basis": "L01 §Minnesota trapping licensing, seasons, and statutory limits | L09 §Reporting illegal, unmarked, or abandoned traps and snares | L11 §Conceptual classification of historic vs regulated capture categories",
-      "batch": "",
+      "source_basis": "L09: https://www.revisor.mn.gov/statutes/cite/97B/pdf — 2026 section 97B.941, unauthorized removal or tampering with legally set traps. Leave equipment alone when authority or status is unknown.",
+      "batch": "W2C-B27",
       "reviewer": "Conservation enforcement reviewer",
-      "dependencies": "Generic correct_vs_wrong box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Conservation enforcement reviewer review pending.",
       "predecessor_sha256": "50608fc13f46dda9a7436358704c83ddea253b4ee49fe5e82a7da578e20973aa",
-      "revised_sha256": ""
+      "revised_sha256": "4f0bcbd65c95d4cb17d5603259d14b2a565efad55ca73ceee66057720d1ffddf"
     },
     "Z07-P23": {
       "source_findings": [
@@ -192,33 +192,33 @@
       "source_findings": [
         "A04-L13"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Avoidance and site rules",
+      "group": "Trail stewardship and non-contact observation",
       "mechanism": "Pack out every scrap of wire/line / Never leave unattended camp loops / Recycle fishing line in bins",
       "source_dependencies": "L13 §Zero-disturbance scientific preserve ethics | H07 §Clean, Drain, Dry aquatic invasive species law | L09 §Reporting illegal, unmarked, or abandoned traps and snares",
-      "source_basis": "L13 §Zero-disturbance scientific preserve ethics | H07 §Clean, Drain, Dry aquatic invasive species law | L09 §Reporting illegal, unmarked, or abandoned traps and snares",
-      "batch": "",
+      "source_basis": "L13: https://www.fws.gov/project/wildlife-watching-tips — Be Part of the Solution > responsible disposal of hooks and monofilament; packing out trash. Local recycling program controls acceptance.",
+      "batch": "W2C-B27",
       "reviewer": "Conservation ecologist",
-      "dependencies": "Generic correct_vs_wrong box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Conservation ecologist review pending.",
       "predecessor_sha256": "2773ce4b9287467f184928f274affd3664ee398c55cd82a2e2cf500b2e4c4b80",
-      "revised_sha256": ""
+      "revised_sha256": "05ced2cc0a8b4eaa0ae50b6f6a22c5ef2159b027844645431d141fecdb2650fd"
     },
     "Z07-P29": {
       "source_findings": [
         "A04-L13"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Avoidance and site rules",
+      "group": "Trail stewardship and non-contact observation",
       "mechanism": "Observe wildlife without interference / Keep habitats intact and clean / Model ethical outdoor stewardship",
       "source_dependencies": "L02 §AFWA Best Management Practices for animal welfare and selectivity | L05 §Nongame wildlife protection and ecological role | L13 §Zero-disturbance scientific preserve ethics",
-      "source_basis": "L02 §AFWA Best Management Practices for animal welfare and selectivity | L05 §Nongame wildlife protection and ecological role | L13 §Zero-disturbance scientific preserve ethics",
-      "batch": "",
+      "source_basis": "L13: https://www.nps.gov/subjects/watchingwildlife/gear.htm — Bring This > Binoculars/Spotting Scope and Camera with zoom; leave animal calls at home.",
+      "batch": "W2C-B27",
       "reviewer": "Conservation ecologist and ethics reviewer",
-      "dependencies": "Generic correct_vs_wrong box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Conservation ecologist and ethics reviewer review pending.",
       "predecessor_sha256": "07634ce14ee01c11ae8ce194bd70dd4264df458897b4dfaa668d281078552364",
-      "revised_sha256": ""
+      "revised_sha256": "99fa9867bf97906bf1ee1313628d019e97c380b1196e5c2bbf3515bd0974bc93"
     },
     "Z10-P06": {
       "source_findings": [],
@@ -889,12 +889,12 @@
     },
     "Z12-P05": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Environmental risk",
       "mechanism": "Alert & shivering -> shelter/dry / Confused/slurred -> 911 & gentle / Unresponsive -> 911 & dispatch CPR",
       "source_dependencies": "E06 §Recognizing and treating hypothermia | T03 §Warning signs; What to do | T02 §First Aid Steps > Call 9-1-1",
-      "source_basis": "E06 §Recognizing and treating hypothermia | T03 §Warning signs; What to do | T02 §First Aid Steps > Call 9-1-1",
+      "source_basis": "H11 wilderness medicine/EMS must check the mental-status triage and handling depiction. Shivering or its absence alone cannot establish the decision illustrated.",
       "batch": "",
       "reviewer": "Wilderness medicine and EMS",
       "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -903,12 +903,12 @@
     },
     "Z12-P06": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Environmental risk",
       "mechanism": "Screen hypothermia first / Zero rub, flame or constriction / Never thaw if refreeze possible",
       "source_dependencies": "T04 §Field treatment scenarios and Table 1 | T03 §Warning signs; What to do | C02 §Build your campfire; choose a location",
-      "source_basis": "T04 §Field treatment scenarios and Table 1 | T03 §Warning signs; What to do | C02 §Build your campfire; choose a location",
+      "source_basis": "H11 frostbite specialist review required for injury appearance, refreezing risk and field rewarming decision before drawing a clinical comparison.",
       "batch": "",
       "reviewer": "Wilderness medicine and clinical frostbite specialist",
       "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -1167,12 +1167,12 @@
     },
     "Z12-P29": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Environmental risk",
       "mechanism": "Cramps/exhaustion: stop & cool / Altered alertness = HEAT STROKE / Call 911 & cool fast even if wet",
       "source_dependencies": "E08 §Protect yourself from heat | T05 §Heat stroke > First aid | T09 §Heat stroke > Symptoms and First aid",
-      "source_basis": "E08 §Protect yourself from heat | T05 §Heat stroke > First aid | T09 §Heat stroke > Symptoms and First aid",
+      "source_basis": "H11 wilderness medicine/EMS must qualify clinical distinctions among heat illnesses and the depicted escalation boundary.",
       "batch": "",
       "reviewer": "Wilderness medicine and EMS",
       "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
@@ -1181,12 +1181,12 @@
     },
     "Z12-P30": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Environmental risk",
       "mechanism": "Confusion/collapse -> call 911 / Douse cold water + fan fast / Clear airway; zero oral drink",
       "source_dependencies": "T05 §Heat stroke > First aid | T09 §Heat stroke > Symptoms and First aid | T02 §First Aid Steps > Call 9-1-1",
-      "source_basis": "T05 §Heat stroke > First aid | T09 §Heat stroke > Symptoms and First aid | T02 §First Aid Steps > Call 9-1-1",
+      "source_basis": "H11 emergency and wilderness medicine review required for simultaneous cooling, airway protection and emergency activation geometry.",
       "batch": "",
       "reviewer": "Emergency medicine and wilderness medicine",
       "dependencies": "Generic branch box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -1334,12 +1334,12 @@
     },
     "Z12-P51": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Environmental risk",
       "mechanism": "Vertical pull deepens suction / Spread weight & wiggle slowly / Anchored shore pull; call 911 if stuck",
       "source_dependencies": "X12 §What is a Wetland > Bogs, Fens, Swamps and Marshes | X13 §Wetlands > Footing, Immersion, Insects and Water Quality | T01 §First Aid Steps > Check the scene; check the person",
-      "source_basis": "X12 §What is a Wetland > Bogs, Fens, Swamps and Marshes | X13 §Wetlands > Footing, Immersion, Insects and Water Quality | T01 §First Aid Steps > Check the scene; check the person",
+      "source_basis": "Technical rescue and wetland safety instructor must qualify the depicted force directions and site-specific escape limits for foot entrapment. Retain predecessor.",
       "batch": "",
       "reviewer": "Technical rescue and wetland safety",
       "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
@@ -1452,12 +1452,12 @@
     },
     "Z12-P65": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Environmental risk",
       "mechanism": "Control breath; hold buoyant hull / Get torso up out of cold water / Swim ONLY if safe shore is very near",
       "source_dependencies": "X02 §Cold Water Safety > Cold Shock, Swim Failure and Hypothermia | X03 §Cold Water Hazards > 1-10-1 Principle and Survival Actions | X05 §Boating Safety > Float Plans, VHF-DSC, Weather and Abandon-Ship Limits",
-      "source_basis": "X02 §Cold Water Safety > Cold Shock, Swim Failure and Hypothermia | X03 §Cold Water Hazards > 1-10-1 Principle and Survival Actions | X05 §Boating Safety > Float Plans, VHF-DSC, Weather and Abandon-Ship Limits",
+      "source_basis": "H10 maritime/cold-water rescue instructor must qualify hull stability, posture and the proposed swimming decision. No universal safe swim distance or duration.",
       "batch": "",
       "reviewer": "Maritime safety and cold-water rescue",
       "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
@@ -5726,7 +5726,7 @@
     }
   },
   "remaining_by_priority": {
-    "P1": 57,
+    "P1": 51,
     "P2": 191
   },
   "specialist_holds": [

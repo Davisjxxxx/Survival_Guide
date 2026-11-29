@@ -1668,6 +1668,79 @@
           "remaining_dependencies": "Maritime safety and field equipment review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B27",
+      "theme": "Trail stewardship and non-contact observation",
+      "relationship": "Site boundary, visitor and pet positions, wildlife habitat, observation distance and litter custody",
+      "plates": [
+        {
+          "page_id": "Z07-P01",
+          "physical_relationship": "At a trail entrance, a visitor checks a posted area notice with a map, boundary and management contact. The sign is an example. Local land managers and the state wildlife agency supply the applicable rules. Conceptual, not to scale.",
+          "source_basis": "L01: https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf \u2014 2026 Minnesota Hunting Regulations, Trapping > License requirements p.66. Use current agency and site rules; no equipment operation depicted.",
+          "construction": "scripts/w2c_plates_b27.py",
+          "geometry_validation": "Conceptual scene; no universal distance or equipment operation implied.",
+          "inspection": "Inspected predecessor and revised color and grayscale sheets, mobile and desktop reader context, Letter and A4 proofs. Confirmed scene geometry and revised binocular pose in the final batch render.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wildlife law, animal welfare, and public-safety reviewer review pending."
+        },
+        {
+          "page_id": "Z07-P03",
+          "physical_relationship": "A shelter, capped drinking-water bottle and signal whistle illustrate three immediate resources. These support shelter, hydration and rescue signaling in a delay. Conceptual, not to scale.",
+          "source_basis": "L01/T01: https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf \u2014 2026 Minnesota Hunting Regulations, Trapping > License requirements p.66; T01 existing priorities. No claim that the statute adjudicates all emergencies.",
+          "construction": "scripts/w2c_plates_b27.py",
+          "geometry_validation": "Conceptual scene; no universal distance or equipment operation implied.",
+          "inspection": "Inspected predecessor and revised color and grayscale sheets, mobile and desktop reader context, Letter and A4 proofs. Confirmed scene geometry and revised binocular pose in the final batch render.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wildlife law and SAR reviewer review pending."
+        },
+        {
+          "page_id": "Z07-P05",
+          "physical_relationship": "A cross section shows a trail visitor above ground and a burrow extending beneath an earthen bank away from the path. An entrance alone cannot establish the animal or its legal status. Conceptual, not to scale.",
+          "source_basis": "L04/L05: https://www.revisor.mn.gov/statutes/cite/84.0895/pdf \u2014 2026 section 84.0895 subd 1, threatened and endangered species, subject to statutory exceptions; NPS Watching Wildlife > Bring This for viewing from a distance.",
+          "construction": "scripts/w2c_plates_b27.py",
+          "geometry_validation": "Conceptual scene; no universal distance or equipment operation implied.",
+          "inspection": "Inspected predecessor and revised color and grayscale sheets, mobile and desktop reader context, Letter and A4 proofs. Confirmed scene geometry and revised binocular pose in the final batch render.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Conservation biologist and nongame specialist review pending."
+        },
+        {
+          "page_id": "Z07-P19",
+          "physical_relationship": "Plan view shows a broad trail bending away from an off-trail object. A walker and a dog on a short leash remain together on the path. The object has no exposed operating detail. Conceptual, not to scale.",
+          "source_basis": "L09: https://www.revisor.mn.gov/statutes/cite/97B/pdf \u2014 2026 section 97B.941, unauthorized removal or tampering with legally set traps. Leave equipment alone when authority or status is unknown.",
+          "construction": "scripts/w2c_plates_b27.py",
+          "geometry_validation": "Conceptual scene; no universal distance or equipment operation implied.",
+          "inspection": "Inspected predecessor and revised color and grayscale sheets, mobile and desktop reader context, Letter and A4 proofs. Confirmed scene geometry and revised binocular pose in the final batch render.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Conservation enforcement reviewer review pending."
+        },
+        {
+          "page_id": "Z07-P26",
+          "physical_relationship": "A loose length of discarded line lies on the bank. A pouch contains it during transport. A labeled collection tube accepts the line specified by the local recycling program. Conceptual, not to scale.",
+          "source_basis": "L13: https://www.fws.gov/project/wildlife-watching-tips \u2014 Be Part of the Solution > responsible disposal of hooks and monofilament; packing out trash. Local recycling program controls acceptance.",
+          "construction": "scripts/w2c_plates_b27.py",
+          "geometry_validation": "Conceptual scene; no universal distance or equipment operation implied.",
+          "inspection": "Inspected predecessor and revised color and grayscale sheets, mobile and desktop reader context, Letter and A4 proofs. Confirmed scene geometry and revised binocular pose in the final batch render.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Conservation ecologist review pending."
+        },
+        {
+          "page_id": "Z07-P29",
+          "physical_relationship": "An observer remains on the trail as a shorebird stands in the wetland. The dashed sightline is a viewing direction. Binoculars allow a closer view without approaching the animal. Conceptual, not to scale.",
+          "source_basis": "L13: https://www.nps.gov/subjects/watchingwildlife/gear.htm \u2014 Bring This > Binoculars/Spotting Scope and Camera with zoom; leave animal calls at home.",
+          "construction": "scripts/w2c_plates_b27.py",
+          "geometry_validation": "Conceptual scene; no universal distance or equipment operation implied.",
+          "inspection": "Inspected predecessor and revised color and grayscale sheets, mobile and desktop reader context, Letter and A4 proofs. Confirmed scene geometry and revised binocular pose in the final batch render.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Conservation ecologist and ethics reviewer review pending."
+        }
+      ]
     }
   ]
 }
