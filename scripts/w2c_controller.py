@@ -20,6 +20,7 @@ import subprocess
 import sys
 from tempfile import NamedTemporaryFile
 
+from build_foundations import load_evidence
 from w2c_register import AUDIT, FOUND, ROOT, digest, queue_rows, rendered_inputs, rows
 
 JOURNAL = AUDIT / "W2C_WORK_EVENTS.json"
@@ -93,6 +94,11 @@ def run(args, recovery):
     if len(register) != len(queue) or {r["page_id"] for r in register} != queue.keys():
         raise SystemExit("Queue and production register disagree")
     packaged = json.loads(REPORT.read_text())["tasks"]
+    sources, claims = load_evidence()
+    reader_cards = {
+        c["id"]: c
+        for c in json.loads((FOUND / "reader/page-manifest.json").read_text())
+    }
     assessments = defaultdict(list)
     with (FOUND / "evidence/assessments.tsv").open(newline="") as stream:
         for item in csv.DictReader(stream, delimiter="\t"):
@@ -107,9 +113,19 @@ def run(args, recovery):
         cited = dict.fromkeys(
             claim
             for group in queue[pid]["sources"].split("|")
-            for claim in re.findall(r"\b[A-Z]{1,3}[0-9]{0,3}\b", group.partition("§")[0])
+            for claim in re.findall(
+                r"\b[A-Z]{1,3}[0-9]{0,3}\b", group.partition("§")[0]
+            )
             if claim in assessments
         )
+        card = reader_cards[pid]
+        statements = [*card["action"], card["verify"], card["stop"]]
+        if "failure" in card:
+            statements.append(card["failure"])
+        reader_refs = sorted(
+            {ref for item in statements for ref in item["claims"]} - {"ED"}
+        )
+        cited.update(dict.fromkeys(reader_refs))
         findings = [
             a["assessment_id"]
             for c in cited
@@ -131,6 +147,7 @@ def run(args, recovery):
             group=event.get("group") or r["review_family"],
             mechanism=queue[pid]["mechanism"],
             source_dependencies=queue[pid]["sources"],
+            reader_claim_ids=reader_refs,
             source_basis=event.get("basis") or r["source_basis"],
             batch=r["batch"],
             reviewer=r["specialist"],
@@ -334,6 +351,19 @@ def run(args, recovery):
         register_sha256=digest(AUDIT / "W2C_PRODUCTION_REGISTER.csv"),
         counts=counts,
         tasks=tasks,
+        reader_evidence={
+            ref: {
+                "source_id": claims[ref]["source"],
+                "section": claims[ref]["locator"],
+                "conditions": claims[ref]["conditions"],
+                "limitations": claims[ref]["limitations"],
+                "url": sources[claims[ref]["source"]]["url"],
+                "revision": sources[claims[ref]["source"]]["revision"],
+            }
+            for ref in sorted(
+                {ref for task in tasks.values() for ref in task["reader_claim_ids"]}
+            )
+        },
         remaining_by_priority=dict(
             Counter(
                 t["priority"]

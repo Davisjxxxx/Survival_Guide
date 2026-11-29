@@ -2323,6 +2323,90 @@
           "remaining_dependencies": "Structural engineer and materials specialist review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B37",
+      "theme": "Source contamination, raw water and separation of storage and food-contact equipment",
+      "relationship": "Downhill surface transport, contamination through a suspect site, prior container contents, official notices and independent safe supply",
+      "plates": [
+        {
+          "page_id": "Z04-P24",
+          "physical_relationship": "Rain meets a sloping leaf bearing visible specks. A runoff arrow follows the midrib downhill to the tip. A droplet falls toward a raw collection cup. A clear drop can carry contaminants that are invisible at this scale. Do not drink foliage runoff on the strength of its appearance. Conceptual, not to scale.",
+          "source_basis": "W03/W01/W30: https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html \u2014 Rainwater might not be safe for household use; rain can pick up germs and chemicals from surfaces. https://www.cdc.gov/water-emergency/about/index.html \u2014 Water with fuel or toxic chemicals in it. The leaf is an example of surface contact, not an approved collection method.",
+          "construction": "scripts/w2c_plates_b37.py",
+          "geometry_validation": "Qualitative surface flow, raw to potable separation and purpose-specific container geometry. No water-quality certification from color, odor, snow depth, filtration or visual inspection.",
+          "inspection": "Inspected the actual mobile and desktop reader and tagged color and grayscale print pages for all seven plates. Checked downslope runoff and drop placement, whole-snowbank rejection, separated cookware and chemical containers, the official no-drink notice, potable supply verification, similar bowls with different intended uses and isolated equipment storage.",
+          "card_changes": "Removed the suggestion that visually clean foliage supplies verified drinking water.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Drinking-water safety and botany safety review pending."
+        },
+        {
+          "page_id": "Z04-P26",
+          "physical_relationship": "A roadside snowbank is shown in cross section beside a road with tire tracks. Dirt lies on the surface and at the base, with a visually white band between. A bracket spans all layers at this suspect site. No middle layer is approved for drinking. Conceptual, not to scale.",
+          "source_basis": "W25/W01: https://www.usgs.gov/water-science-school/science/snowmelt-runoff-and-water-cycle \u2014 Snowmelt Runoff: melting, streamflow and runoff only. https://www.cdc.gov/water-emergency/about/index.html \u2014 Water with fuel or toxic chemicals in it. The snowbank is a constructed exclusion example and no source supports a potable middle layer.",
+          "construction": "scripts/w2c_plates_b37.py",
+          "geometry_validation": "Qualitative surface flow, raw to potable separation and purpose-specific container geometry. No water-quality certification from color, odor, snow depth, filtration or visual inspection.",
+          "inspection": "Inspected the actual mobile and desktop reader and tagged color and grayscale print pages for all seven plates. Checked downslope runoff and drop placement, whole-snowbank rejection, separated cookware and chemical containers, the official no-drink notice, potable supply verification, similar bowls with different intended uses and isolated equipment storage.",
+          "card_changes": "Removed unsupported middle-layer clearance and scraping instruction.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-weather operations and drinking-water safety review pending."
+        },
+        {
+          "page_id": "Z04-P46",
+          "physical_relationship": "Three purpose-specific objects are shown: a capped drinking-water container, a jug labeled pesticide with a rejection mark, and a handled cooking pot. A clean-looking former chemical jug stays excluded. A container intended for storage may have no rating for direct heat. Conceptual, not to scale.",
+          "source_basis": "W06/W13: https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html \u2014 Choosing a container and Don\u2019t use unsafe containers. https://www.cdc.gov/water-emergency/about/index.html \u2014 Steps for boiling water. A storage vessel has no implied heat rating; follow the cookware manufacturer.",
+          "construction": "scripts/w2c_plates_b37.py",
+          "geometry_validation": "Qualitative surface flow, raw to potable separation and purpose-specific container geometry. No water-quality certification from color, odor, snow depth, filtration or visual inspection.",
+          "inspection": "Inspected the actual mobile and desktop reader and tagged color and grayscale print pages for all seven plates. Checked downslope runoff and drop placement, whole-snowbank rejection, separated cookware and chemical containers, the official no-drink notice, potable supply verification, similar bowls with different intended uses and isolated equipment storage.",
+          "card_changes": "Separated storage suitability from cookware ratings.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Drinking-water safety and materials safety review pending."
+        },
+        {
+          "page_id": "Z04-P53",
+          "physical_relationship": "One water surface shows a visible slick near a leaking fuel can. A second surface appears clear beneath a posted do-not-drink notice. The warning applies even without visible discoloration. Neither water is sampled or tasted. Conceptual, not to scale.",
+          "source_basis": "W01/W07/W22: https://www.cdc.gov/water-emergency/about/index.html \u2014 Water with fuel or toxic chemicals in it. CDC drinking water advisories \u2014 Do not drink and Do not use. A slick is a possible spill cue, and an official restriction also applies to clear water.",
+          "construction": "scripts/w2c_plates_b37.py",
+          "geometry_validation": "Qualitative surface flow, raw to potable separation and purpose-specific container geometry. No water-quality certification from color, odor, snow depth, filtration or visual inspection.",
+          "inspection": "Inspected the actual mobile and desktop reader and tagged color and grayscale print pages for all seven plates. Checked downslope runoff and drop placement, whole-snowbank rejection, separated cookware and chemical containers, the official no-drink notice, potable supply verification, similar bowls with different intended uses and isolated equipment storage.",
+          "card_changes": "Removed the implication that absence of smells or surface clues could verify chemical safety.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Environmental toxicology and drinking-water safety review pending."
+        },
+        {
+          "page_id": "Z04-P54",
+          "physical_relationship": "A sealed bottle and dated inventory card represent the reserve on hand. A separate local distribution notice lists the site, hours and potable status to verify before travel. The notice is blank and does not designate a real open location. Conceptual, not to scale.",
+          "source_basis": "W06/W07/W14/W01: https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html \u2014 Bottled water and How much emergency water to store. https://www.cdc.gov/water-emergency/about/index.html \u2014 Water with fuel or toxic chemicals: switch supplies and contact the health department. Distribution notice is a blank planning example.",
+          "construction": "scripts/w2c_plates_b37.py",
+          "geometry_validation": "Qualitative surface flow, raw to potable separation and purpose-specific container geometry. No water-quality certification from color, odor, snow depth, filtration or visual inspection.",
+          "inspection": "Inspected the actual mobile and desktop reader and tagged color and grayscale print pages for all seven plates. Checked downslope runoff and drop placement, whole-snowbank rejection, separated cookware and chemical containers, the official no-drink notice, potable supply verification, similar bowls with different intended uses and isolated equipment storage.",
+          "card_changes": "Removed unnecessary utility manipulation from the drinking-water fallback and distinguished a mapped site from a verified drinking supply.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Emergency management and drinking-water safety review pending."
+        },
+        {
+          "page_id": "Z08-P53",
+          "physical_relationship": "A smooth decorative ceramic bowl is shown beside its ornamental-use label. A second, similar-looking bowl has manufacturer information verifying food use. Both surfaces look clean. The label and intended use distinguish the two examples; neither drawing is a chemical test. Conceptual, not to scale.",
+          "source_basis": "R21/FDA-CLAY: https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-lead-glazed-traditional-pottery \u2014 How can I find out if my ceramicware are safe? and ornamental-use warnings. W06: dedicated known-use drinking-water containers. The labels are constructed, not certification marks.",
+          "construction": "scripts/w2c_plates_b37.py",
+          "geometry_validation": "Qualitative surface flow, raw to potable separation and purpose-specific container geometry. No water-quality certification from color, odor, snow depth, filtration or visual inspection.",
+          "inspection": "Inspected the actual mobile and desktop reader and tagged color and grayscale print pages for all seven plates. Checked downslope runoff and drop placement, whole-snowbank rejection, separated cookware and chemical containers, the official no-drink notice, potable supply verification, similar bowls with different intended uses and isolated equipment storage.",
+          "card_changes": "Connected ceramic safety to the existing FDA evidence row and removed claims of universal fume release.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Environmental health specialist and toxicologist review pending."
+        },
+        {
+          "page_id": "Z09-P39",
+          "physical_relationship": "A cloth roll holds three tent stakes in separate pockets. The adjacent shelf holds a capped, labeled drinking-water container. Solid boundaries show physically separate storage. An unknown or former chemical container does not become suitable for food or water by being rinsed. Conceptual, not to scale.",
+          "source_basis": "W06/W13/W01: https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html \u2014 Choosing a container, Don\u2019t use unsafe containers, and Storing the water. A separate cloth tool roll is an editorial non-food example. No salvaged vessel acquires a food or heat rating.",
+          "construction": "scripts/w2c_plates_b37.py",
+          "geometry_validation": "Qualitative surface flow, raw to potable separation and purpose-specific container geometry. No water-quality certification from color, odor, snow depth, filtration or visual inspection.",
+          "inspection": "Inspected the actual mobile and desktop reader and tagged color and grayscale print pages for all seven plates. Checked downslope runoff and drop placement, whole-snowbank rejection, separated cookware and chemical containers, the official no-drink notice, potable supply verification, similar bowls with different intended uses and isolated equipment storage.",
+          "card_changes": "Replaced unbounded unknown-container reuse with a dry non-food example and a known-history water vessel.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Drinking-water safety and materials safety review pending."
+        }
+      ]
     }
   ]
 }

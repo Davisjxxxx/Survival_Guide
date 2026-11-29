@@ -155,27 +155,13 @@
     "accent": "#5f98ad"
   },
   "Z04-P24": {
-    "type": "cross_section",
-    "layers": [
-      "Bird droppings & dust",
-      "Leaf surface & plant tannins",
-      "Sprayed pesticide / sap risk",
-      "Raw drip water (untreated)"
-    ],
-    "callout": "Prefer clean food-contact sheet over foliage"
+    "type": "w2c_artwork"
   },
   "Z04-P25": {
     "type": "v02_artwork"
   },
   "Z04-P26": {
-    "type": "cross_section",
-    "layers": [
-      "Windblown dust, tracks & salt crust (discard)",
-      "Clean mid-pack consolidated snow (raw)",
-      "Pine needles, soil & wet slush (avoid)",
-      "Frozen ground substrate"
-    ],
-    "callout": "All melted snow still requires microbial treatment"
+    "type": "w2c_artwork"
   },
   "Z04-P27": {
     "type": "v02_artwork"
@@ -300,24 +286,7 @@
     "type": "w2c_artwork"
   },
   "Z04-P46": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Approved Storage",
-        "note": "Intact food-grade plastic or plain stainless",
-        "limit": "Tight lid, clean history"
-      },
-      {
-        "name": "Heat-Rated Boil Pot",
-        "note": "Single-wall unlined plain metal vessel",
-        "limit": "Never heat sealed flasks"
-      },
-      {
-        "name": "Rejected Vessels",
-        "note": "Prior chemical jugs, glass, lined/soldered cans",
-        "limit": "STOP: Do not use"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z04-P47": {
     "type": "exploded",
@@ -357,19 +326,10 @@
     "cue": "Bypass, dose or cycle failure"
   },
   "Z04-P53": {
-    "type": "failure_mode",
-    "cause": "Fuel sheen, industrial solvent, pesticide or invisible toxin",
-    "cue": "Odor, iridescent film, foam \u2014 or ZERO visual warning",
-    "correction": "Never taste to test; abandon source & protect equipment"
+    "type": "w2c_artwork"
   },
   "Z04-P54": {
-    "type": "decision_tree",
-    "gates": [
-      "Potable reserve left?",
-      "Safe alternate reachable?",
-      "Conserve & relocate"
-    ],
-    "abort": "NO SAFE SOURCE: Cut exertion, obey advisories & exit early"
+    "type": "w2c_artwork"
   },
   "Z04-P55": {
     "type": "decision_tree",
@@ -1465,24 +1425,7 @@
     "hazard": "Carry foam in cold"
   },
   "Z09-P39": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Verified Food-Grade",
-        "note": "Clean known history; potable & cooking use",
-        "limit": "Heat only plain metal"
-      },
-      {
-        "name": "Clean Salvaged Utility",
-        "note": "Marked non-potable: fire water & gear",
-        "limit": "Never mix with drinking"
-      },
-      {
-        "name": "Chemical / Lined Can",
-        "note": "Prior fuel/pesticide or plastic-lined metal",
-        "limit": "REJECT completely"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z09-P40": {
     "type": "cutaway",
@@ -6407,12 +6350,7 @@
     "type": "w2c_artwork"
   },
   "Z08-P53": {
-    "type": "system_boundary",
-    "variant": "food_contact",
-    "zone_a": "Unverified stone, wild clay & scrap",
-    "zone_b": "Food-grade tested cookware & vessels",
-    "barrier": "Visual cleanliness != chemical safety",
-    "hazard": "STOP: Never heat galvanized, painted, or ore rock"
+    "type": "w2c_artwork"
   },
   "Z08-P54": {
     "type": "escalation_ladder",

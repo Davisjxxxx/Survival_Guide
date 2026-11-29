@@ -8803,27 +8803,25 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Prefer a clean synthetic or food-contact sheet over tree bark or foliage, which accumulate bird droppings, insect frass, pollen, mold and natural plant tannins.",
+        "text": "Use a verified safe water supply for drinking when available. Rainwater can carry germs and chemicals picked up from the air and collection surfaces.",
         "claims": [
           "W03",
-          "W30",
-          "ED"
+          "W30"
         ]
       },
       {
-        "text": "Never collect runoff from unidentified plants, toxic shrubs, sprayed roadside trees or sap-oozing bark because dissolved plant compounds or pesticides can enter the water.",
+        "text": "Do not collect from unknown plants or surfaces exposed to sprays, fuel or other hazardous chemicals.",
         "claims": [
           "W01",
-          "W22",
-          "W30",
+          "W03",
           "ED"
         ]
       },
       {
-        "text": "If clean foliage dew or drip is ever gathered in an extreme emergency from known safe non-toxic surfaces, classify it strictly as raw water requiring clarification and microbial treatment.",
+        "text": "Treat collected rainwater as raw. Choose another source when chemical contamination is suspected. Microbial treatment alone cannot address that hazard.",
         "claims": [
+          "W01",
           "W03",
-          "W08",
           "W09"
         ]
       }
@@ -8843,12 +8841,11 @@
       ]
     },
     "verify": {
-      "text": "Confirm collection surfaces are known non-toxic and chemical-free, and apply full microbial treatment before consumption.",
+      "text": "Identify the collection surface, contamination hazards and intended use. Appearance cannot verify drinking-water quality.",
       "claims": [
         "W01",
         "W03",
-        "W09",
-        "ED"
+        "W09"
       ]
     },
     "stop": {
@@ -8859,8 +8856,8 @@
         "W30"
       ]
     },
-    "diagram": "Bark and leaf contaminants | Risk of toxins and droppings | Prefer clean sheet and treat",
-    "visual": "Material cross-section showing surface dust, tannins, bird droppings and pesticide residues carried off leaves into raw drip water. Conceptual, not to scale.",
+    "diagram": "Rain contacts the surface | Runoff carries material downhill | Keep collected water on the raw side",
+    "visual": "Rain meets a sloping leaf bearing visible specks. A runoff arrow follows the midrib downhill to the tip. A droplet falls toward a raw collection cup. A clear drop can carry contaminants that are invisible at this scale. Do not drink foliage runoff on the strength of its appearance. Conceptual, not to scale.",
     "reviewer": "Drinking-water safety and botany safety"
   },
   {
@@ -8936,33 +8933,34 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Avoid snow near roads, parking areas, snowmobile tracks, fuel canisters, camp latrines, animal droppings or discolored windblown dust crusts.",
+        "text": "Look at the surroundings. Reject snow from a site affected by fuel, chemicals or vehicle runoff.",
         "claims": [
           "W01",
-          "W25"
-        ]
-      },
-      {
-        "text": "Scrape away the surface crust and gather cleaner consolidated snow from beneath the top layer without digging into soil, pine needles or underlying slush.",
-        "claims": [
           "W25",
-          "W08",
           "ED"
         ]
       },
       {
-        "text": "Recognize that even clean white subsurface snow can contain airborne particles and microbes; always treat meltwater before drinking.",
+        "text": "Do not assume scraping away a dirty crust makes the snow underneath safe. If chemical contamination is suspected, use another supply.",
+        "claims": [
+          "W01",
+          "W25",
+          "ED"
+        ]
+      },
+      {
+        "text": "Melting snow makes liquid water. It does not establish drinking-water quality. Where microbial treatment is appropriate, follow the verified water-treatment guidance.",
         "claims": [
           "W25",
-          "W09",
-          "W02"
+          "W02",
+          "W09"
         ]
       }
     ],
     "batch": "07-f06-z04-water",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Select cleaner snow strata before melting while keeping raw snow separate from potable drinking water.",
+    "objective": "Identify snow sources to reject and keep meltwater separate from potable drinking water.",
     "applies": "Winter backcountry or storm isolation where melting snow is the fallback raw-water source.",
     "equipment": "Clean scoop or pot dedicated to raw snow, stove/pot setup and clean finished-water vessel.",
     "failure": {
@@ -8974,11 +8972,11 @@
       ]
     },
     "verify": {
-      "text": "Collected snow is free of visible grit, discoloration and fuel odor, and is staged strictly on the raw side for melting and treatment.",
+      "text": "All meltwater remains on the raw side until hazards have been addressed. White color and a lack of odor cannot clear a suspect source.",
       "claims": [
         "W25",
         "W01",
-        "ED"
+        "W09"
       ]
     },
     "stop": {
@@ -8989,8 +8987,8 @@
         "E06"
       ]
     },
-    "diagram": "Discard dirty surface crust | Gather clean middle stratum | Avoid soil and treat meltwater",
-    "visual": "Material cross-section of a winter snowpack showing surface deposition, cleaner mid-pack snow and bottom organic/soil contamination zone. Conceptual, not to scale.",
+    "diagram": "Identify the surrounding contamination risk | Reject all layers at a suspect site | Treat meltwater as raw",
+    "visual": "A roadside snowbank is shown in cross section beside a road with tire tracks. Dirt lies on the surface and at the base, with a visually white band between. A bracket spans all layers at this suspect site. No middle layer is approved for drinking. Conceptual, not to scale.",
     "reviewer": "Cold-weather operations and drinking-water safety"
   },
   {
@@ -10252,7 +10250,7 @@
       ]
     },
     "verify": {
-      "text": "Confirm every storage vessel is food-grade with known clean history and every boiling pot is plain, unlined, heat-rated metal.",
+      "text": "Check the clean container’s intended use and prior contents. For heating, verify that the cookware manufacturer permits the heat source.",
       "claims": [
         "W06",
         "W02",
@@ -10267,8 +10265,8 @@
         "W09"
       ]
     },
-    "diagram": "Food-grade clean history | Reject prior chemical jugs | Heat only rated plain metal",
-    "visual": "Comparative configuration contrasting approved food-grade storage and plain metal boil pots against rejected chemical, glass and lined vessels. Conceptual, not to scale.",
+    "diagram": "Check use and prior contents | Exclude former chemical containers | Verify direct-heat suitability separately",
+    "visual": "Three purpose-specific objects are shown: a capped drinking-water container, a jug labeled pesticide with a rejection mark, and a handled cooking pot. A clean-looking former chemical jug stays excluded. A container intended for storage may have no rating for direct heat. Conceptual, not to scale.",
     "reviewer": "Drinking-water safety and materials safety"
   },
   {
@@ -10712,12 +10710,11 @@
       ]
     },
     "verify": {
-      "text": "Confirm zero sensory or landscape indicators of chemical release and verify no local Do Not Drink or Do Not Use notice applies.",
+      "text": "Check official notices and source history. A clear surface, ordinary smell or absence of an advisory cannot establish chemical safety.",
       "claims": [
         "W01",
         "W07",
-        "W22",
-        "ED"
+        "W22"
       ]
     },
     "stop": {
@@ -10728,8 +10725,8 @@
         "W22"
       ]
     },
-    "diagram": "Sheen, odor or runoff cue | Never taste to test | Abandon source and protect gear",
-    "visual": "Failure-mode illustration separating visible/odor chemical cues from invisible dissolved toxins and showing mandatory gear/source rejection. Conceptual, not to scale.",
+    "diagram": "Look for spill cues | Follow the applicable notice | Keep suspect water out of drinking supplies",
+    "visual": "One water surface shows a visible slick near a leaking fuel can. A second surface appears clear beneath a posted do-not-drink notice. The warning applies even without visible discoloration. Neither water is sampled or tasted. Conceptual, not to scale.",
     "reviewer": "Environmental toxicology and drinking-water safety"
   },
   {
@@ -10740,24 +10737,23 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Inventory remaining sealed commercial water and verified potable household reserves (including safe drained water-heater tanks only if municipal supply was uncontaminated and power/fuel is shut off per official guidance).",
+        "text": "Inventory unopened commercially bottled water and other verified potable stores. Account for everyone’s needs and the time to obtain more.",
         "claims": [
           "W06",
-          "W07",
           "W14",
           "ED"
         ]
       },
       {
-        "text": "Locate official municipal bulk-water distribution sites, neighboring uncontaminated utilities or alternate mapped watersheds reachable without creating travel hazards.",
+        "text": "Use official local updates to verify a potable distribution site, operating hours and safe access before setting out. A point on a map cannot establish water quality.",
         "claims": [
-          "W07",
           "W01",
+          "W07",
           "E01"
         ]
       },
       {
-        "text": "Reduce physical exertion and heat exposure while conserving safe drinking water; prioritize hydration for infants, older adults and medically vulnerable members.",
+        "text": "Reduce avoidable exertion and heat exposure. Seek assistance early if the group cannot maintain access to safe drinking water.",
         "claims": [
           "E08",
           "W14",
@@ -10780,7 +10776,7 @@
       ]
     },
     "verify": {
-      "text": "Confirm remaining safe liters, hours of margin and the exact safe route to an official potable refill or exit.",
+      "text": "Confirm the potable reserve, the intended source of more safe water and the means of getting there safely.",
       "claims": [
         "W14",
         "W07",
@@ -10795,8 +10791,8 @@
         "ED"
       ]
     },
-    "diagram": "Audit remaining potable reserve | Cut heat and exertion loss | Relocate to verified supply",
-    "visual": "Decision tree directing transitions from local source rejection to reserve auditing, exertion reduction and verified alternate potable sources. Conceptual, not to scale.",
+    "diagram": "Count the potable reserve | Verify an official supply | Check access before travel",
+    "visual": "A sealed bottle and dated inventory card represent the reserve on hand. A separate local distribution notice lists the site, hours and potable status to verify before travel. The notice is blank and does not designate a real open location. Conceptual, not to scale.",
     "reviewer": "Emergency management and drinking-water safety"
   },
   {
@@ -27266,27 +27262,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Accept that visual cleanliness of wild stone, riverbed clay, driftwood, or salvaged metal cannot rule out lead, arsenic, copper, pesticides, or toxic wood sap.",
+        "text": "Visual cleanliness does not establish whether a material is suitable for contact with food or drinking water. Certain pottery can leach lead.",
         "claims": [
-          "R12",
+          "R21",
+          "R12"
+        ]
+      },
+      {
+        "text": "Keep unidentified minerals, wild clay, ornamental ceramicware and unknown coated scrap away from food and drinking water.",
+        "claims": [
+          "R21",
           "R14",
-          "R15"
+          "W06"
         ]
       },
       {
-        "text": "Never use unidentified stone slabs as cooking griddles, wild clay as boiling pots, or salvaged painted/galvanized metal for food or drinking water.",
+        "text": "Use dedicated equipment intended by the manufacturer for that food-contact use. Seek manufacturer or health-authority advice about uncertain ceramicware.",
         "claims": [
-          "R12",
-          "R13",
-          "R14"
-        ]
-      },
-      {
-        "text": "Use dedicated, clean, food-grade containers and utensils, and verify wood species before any incidental utensil contact.",
-        "claims": [
-          "R12",
-          "R15",
-          "W11"
+          "R21",
+          "W06"
         ]
       }
     ],
@@ -27296,20 +27290,19 @@
     "objective": "Prevent unverified stones, clays, metals, and woods from being used in cooking, water boiling, or food storage.",
     "applies": "Evaluating natural materials near drinking water, cooking fires, and food preparation.",
     "equipment": "Food-grade stainless steel, silicone, or tested NSF/FDA-compliant containers.",
-    "diagram": "Recognize invisible chemical hazards | Exclude wild clay and unknown metal | Use verified food-grade gear",
-    "visual": "Conceptual separation barrier keeping unverified rocks, soils, salvaged scrap, and wild wood out of food and water contact.",
+    "diagram": "Read the intended use | Exclude decorative or unverified ware | Keep known food-contact items separate",
+    "visual": "A smooth decorative ceramic bowl is shown beside its ornamental-use label. A second, similar-looking bowl has manufacturer information verifying food use. Both surfaces look clean. The label and intended use distinguish the two examples; neither drawing is a chemical test. Conceptual, not to scale.",
     "failure": {
-      "text": "Cooking on salvaged galvanized steel, painted scrap, or unverified sulfide stone releases toxic metal fumes and leaches contaminants into food.",
+      "text": "Food or drinks can pick up lead from unsuitable ceramicware even when the surface appears clean.",
       "claims": [
-        "R12",
-        "R14"
+        "R21"
       ]
     },
     "verify": {
-      "text": "All water heating and food preparation stays confined to verified food-grade equipment.",
+      "text": "Verify the item’s intended use and known history. Keep decorative, suspect and unknown materials out of contact with food or water.",
       "claims": [
-        "R12",
-        "W11"
+        "R21",
+        "W06"
       ]
     },
     "stop": {
@@ -30132,7 +30125,7 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Maintain the strict Z04 potable boundary: drinking and cooking water belong ONLY in intact, sanitized food-grade containers with known clean prior history—never in salvaged fuel, oil, pesticide or chemical jugs.",
+        "text": "Use dedicated, sanitized, food-grade vessels with known clean history for drinking and cooking water. Never use a former fuel, pesticide or chemical jug.",
         "claims": [
           "W06",
           "W13",
@@ -30140,15 +30133,14 @@
         ]
       },
       {
-        "text": "Limit salvaged unknown containers or natural bark/cloth pouches strictly to non-potable utility roles (carrying extinguishing water for campfires, gathering dry tinder, holding stakes or sorting dry tools).",
+        "text": "Keep dry non-food equipment in a separate clean pouch or tool roll. Do not repurpose a suspect chemical container.",
         "claims": [
           "W06",
-          "C02",
           "ED"
         ]
       },
       {
-        "text": "Never heat water or food in soldered, plastic-lined, galvanized or unknown-coating metal cans; heating unknown coatings releases toxic fumes or leaches residues.",
+        "text": "Heat food or water only in cookware intended for that use and heat source. Unknown coatings and prior contents cannot be verified by appearance.",
         "claims": [
           "W01",
           "W02",
@@ -30186,8 +30178,8 @@
         "W09"
       ]
     },
-    "diagram": "Food-grade: potable/cook only | Salvaged clean: fire-water/gear | Chemical/lined: REJECT",
-    "visual": "Comparative configuration enforcing the hard boundary between verified food-grade potable containers, non-potable utility vessels and rejected toxic/lined cans. Conceptual, not to scale.",
+    "diagram": "Separate dry equipment | Keep potable vessels dedicated | Exclude former chemical containers",
+    "visual": "A cloth roll holds three tent stakes in separate pockets. The adjacent shelf holds a capped, labeled drinking-water container. Solid boundaries show physically separate storage. An unknown or former chemical container does not become suitable for food or water by being rinsed. Conceptual, not to scale.",
     "reviewer": "Drinking-water safety and materials safety"
   },
   {
