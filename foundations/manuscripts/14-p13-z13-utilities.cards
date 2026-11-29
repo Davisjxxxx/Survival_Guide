@@ -2,14 +2,14 @@ Z13-P01 | Map residential utility shutoffs and household outage roles before sto
 objective: Ensure every adult in the home can locate main shutoffs, emergency contacts, and outage checklists in the dark without guesswork.
 applies: Single-family homes, duplexes, rentals, and cabins preparing for electrical, gas, or water interruptions.
 equipment: Printed household utility map, waterproof tag labels on valves/panels, flashlight, and offline utility phone list.
-action: Walk the home in daylight with all capable household members to locate and clearly tag the main electrical breaker, main water shutoff valve, exterior gas meter location (shut off ONLY per utility/emergency guidance), and sump/well breaker switches. @U14,U08,U11
-action: Write down electric, gas, water, propane, and local emergency numbers on paper kept near flashlights—remembering Wi-Fi routers and online billing portals fail during blackouts. @U14,U16
+action: Walk the home in daylight with all capable household members to locate and clearly tag the main water shutoff valve (dry safe access only) and the dry, undamaged main electrical panel; note the exterior gas meter location without operating gas valves yourself. @U14,U08,U11,U28
+action: Write down electric, gas, water, propane, and local emergency numbers on paper kept near LED flashlights—remembering Wi-Fi routers and online billing portals fail during blackouts. @U14,U16
 action: Assign explicit outage roles (checking CO/smoke alarms, monitoring fridge/freezer times, checking vulnerable neighbors, and tracking battery charge) before severe weather arrives. @U14,U12,T11
-failure: Searching a dark freezing basement for the main water shutoff while a burst pipe floods the floor. @U14,U08
-verify: Confirm shutoff locations are tagged, paper utility phone numbers sit with working flashlights, and every adult knows the plan. @U14,ED
-stop: Never attempt to disassemble electrical panels or turn gas service back on yourself; escalate damaged or leaking utilities directly to licensed utilities. @U11,U02
-diagram: Tag main water, power & gas zones | Keep paper utility phone list & lights | Escalate damaged utilities to pros
-visual: Exploded four-part residential utility map highlighting main water shutoff, electrical panel, exterior gas meter, and paper outage binder. Conceptual, not to scale.
+failure: Searching a dark freezing basement for the main water shutoff while a burst pipe floods the floor or wading near a wet electrical panel. @U14,U08,U28
+verify: Confirm shutoff locations are tagged, paper utility phone numbers sit with working LED flashlights, and every adult knows the plan. @U14,ED
+stop: Never touch flooded, wet, hot or buzzing electrical panels, disassemble panels, or operate/restore gas valves yourself—evacuate if gas or arcing is suspected, call 911/utility when reachable, and stay clear offline. @U11,U28
+diagram: Tag main water & dry panel in daylight | Keep paper contacts & LEDs ready | Never touch wet panels or gas valves
+visual: Four-zone pre-storm residential utility map showing tagged dry main water valve, clear dry electrical panel, exterior gas meter do-not-turn boundary, and paper outage contact binder. Conceptual, not to scale.
 reviewer: Residential emergency management and utility safety
 
 Z13-P02 | Plan redundant backup power for electrically dependent medical devices | FEMA Ready.gov Power Outages and People with Disabilities; new manuscript
@@ -100,14 +100,14 @@ Z13-P09 | Size portable battery power stations realistically for household loads
 objective: Match portable indoor-safe battery stations to realistic low-draw essentials rather than overloading inverters with heating loads.
 applies: Apartments, homes, and cabins using rechargeable lithium portable power stations or UPS battery backups indoors.
 equipment: UL/NRTL-listed portable battery station, appliance wattage labels, and written load budget.
-action: Check both continuous wattage AND startup surge wattage on every device label before plugging in—portable battery stations work cleanly indoors with zero exhaust for phones, LED lights, NOAA radios, CPAP machines, Wi-Fi routers, and intermittent modern refrigerators. @U09,U01
-action: Recognize that electric resistance heat loads (space heaters, hair dryers, toasters, electric kettles, hardwired furnace blowers) draw 1,000 to 1,800+ watts and drain even large battery stations in under an hour—do NOT count on small battery banks for home heating. @U09
-action: Estimate realistic runtime conservatively (accounting for inverter efficiency losses and cold-room temperature derating) and prioritize medical devices, lights, and communications first. @U09,T10
-failure: Plugging a 1,500-watt electric space heater into a 1,000-Wh battery station during a blizzard and exhausting all medical/phone power in 35 minutes. @U09,T10
+action: Check both continuous wattage AND startup surge wattage on every device label and follow the battery manual—UL/NRTL-listed portable battery stations work indoors with zero exhaust for phones, LED lights, NOAA radios, CPAP machines, and intermittent refrigerators within listed ratings. @U09,U01
+action: Keep high-draw electric resistance heating loads (space heaters, electric kettles, toasters, hair dryers, hardwired furnace blowers) off portable battery banks—they drain portable stations rapidly and are not a reliable indoor heat plan. @U09
+action: Estimate runtime conservatively using manufacturer specifications (allowing for inverter loss and cold-room derating) and budget medical devices, lights, and communications first. @U09,T10
+failure: Plugging an electric space heater into a portable battery station during a blizzard and exhausting all medical and communications reserve. @U09,T10
 verify: Confirm listed battery wattage exceeds appliance startup surge and priority medical/comms hours are budgeted separately from convenience loads. @U09,ED
-stop: Tripped overload protection, hot power cords, or battery depletion toward medical reserve limits requires unplugging non-essential loads immediately. @U09,T10
-diagram: Great for LEDs, comms, CPAP & fridge | Electric heat drains batteries in minutes | Budget medical & comms watts first
-visual: Comparative load configuration contrasting low-watt essential battery loads (comms/CPAP/LEDs) against high-draw electric heat loads and cold derating limits. Conceptual, not to scale.
+stop: Tripped overload protection requires unplugging non-essential loads immediately; heat, swelling, hissing, leaks or unusual odor require stopping use, leaving cells untouched, evacuating, calling 911 when reachable, and staying clear offline. @U09,T10
+diagram: Indoor safe for medical, comms & LEDs | Keep electric heat off battery banks | Stop & exit on heat, swelling or odor
+visual: Comparative load plate contrasting indoor UL/NRTL low-draw battery essentials (medical reserve, comms, LEDs, rated fridge) against crossed-out electric resistance heat loads and thermal-fault evacuation cues. Conceptual, not to scale.
 reviewer: Electrical safety and battery systems
 
 Z13-P10 | Store and charge lithium-ion battery packs safely to prevent thermal fires | FEMA Ready.gov Power Outages and Home Fires; new manuscript
@@ -184,14 +184,14 @@ Z13-P15 | Maintain home communications and cordless-phone backups during blackou
 objective: Keep 911 dialing, local warnings, and family coordination working when home Wi-Fi, VoIP, and cordless phone bases go dead.
 applies: Residential blackouts disrupting internet modems, cable phones, and regional cell towers.
 equipment: Battery/crank NOAA Weather Radio, AM/FM radio, charged cell phone + power bank, corded analog phone (if true copper line exists), and printed contact card.
-action: Remember that Wi-Fi routers, VoIP modems, and AC-powered cordless home telephone bases die IMMEDIATELY when house electricity fails—keep cell phones in low-power mode and use short SMS text messages rather than voice calls when towers congest. @U16,T11,D13
-action: Power a battery or hand-crank NOAA Weather Radio and local AM/FM radio to receive continuous NWS warnings, utility restoration briefings, and county shelter announcements independent of cellular and internet infrastructure. @U16,T15
-action: Keep a printed paper card with local sheriff/dispatch non-emergency numbers, utility hotlines, medical contacts, and an out-of-area family relay contact taped inside the outage kit. @U16,T11
+action: Remember that Wi-Fi routers, VoIP modems, and AC-powered cordless phone bases die IMMEDIATELY when power fails—keep cell phones in low-power mode and use short SMS texts when towers congest (keeping voice dialing primary for 911 where reachable). @U16,T11,D13
+action: Power a battery or hand-crank NOAA Weather Radio and local AM/FM radio to receive continuous NWS warnings, utility restoration briefings, and county shelter announcements independent of cellular and internet networks. @U16,T15
+action: Keep a printed paper card with local sheriff/dispatch non-emergency numbers, utility hotlines, medical contacts, fixed meeting points, and an out-of-area family relay contact taped inside the outage kit. @U16,T11,D13
 failure: Relying on a cordless landline handset and cloud-only phone numbers during an ice-storm blackout when both home power and cell data collapse. @U16,T11
 verify: Confirm NOAA/AM-FM radio receives local stations cleanly with fresh batteries, phones stay charged, and paper contact cards are current. @U16,T15
-stop: Inability to receive severe-weather alerts or reach 911 for a medically fragile occupant triggers early relocation to an area with verified service. @U16,U17
-diagram: Cordless/Wi-Fi dies instantly in outage | Use battery NOAA/AM-FM & SMS texts | Keep paper phone & out-of-area relay list
-visual: Exploded four-module home outage communications kit showing NOAA/AM-FM radio, SMS low-power phone + bank, paper contact card, and out-of-area relay. Conceptual, not to scale.
+stop: When grid and cellular service fail so severe-weather alerts or 911 cannot be reached for a medically fragile occupant, follow your pre-planned relocation route early in daylight to verified service or staffed support. @U16,U17
+diagram: Cordless & Wi-Fi fail at once | Use NOAA/AM-FM radio & SMS texts | Keep paper contacts & out-of-area relay
+visual: Two-panel home outage communications plate contrasting grid-dependent Wi-Fi, VoIP, and AC cordless bases against independent NOAA/AM-FM radio, low-power SMS cell + bank, and paper relay contacts. Conceptual, not to scale.
 reviewer: Emergency communications specialist
 
 Z13-P16 | Size outdoor extension cords safely and spot overheating failure cues | CPSC Generator Safety and Ready.gov Power Outages; new manuscript
@@ -423,13 +423,13 @@ objective: Retain residential thermal mass safely while preventing unhealthy ind
 applies: Multi-day cold-weather outages where mechanical HVAC fans and dehumidifiers are offline.
 equipment: Heavy drapes/blankets, rolled draft-stopper towels, indoor thermometer/hygrometer if owned, and dry cloths.
 action: Maximize passive solar gain by opening south-facing window shades during bright winter midday sun, then closing heavy blinds, curtains, or pinned blankets tightly before sunset to cut radiant glass heat loss. @U10
-action: Block cold infiltration around exterior door sweeps, pet doors, attic hatches, and unused fireplace dampers (ONLY once the fireplace is verified completely cold and unused). @U10,U18
-action: Monitor indoor condensation buildup when several occupants share one small closed room—wipe wet window sills dry daily and air briefly during warmest midday hours if moisture pools heavily, while maintaining zero indoor combustion. @U10,C16
-failure: Closing a fireplace damper while live embers remain in the firebox, filling the living room with lethal carbon monoxide. @U18,C07
-verify: Confirm passive south-sun/night-curtain cycle active, fireplace 100% cold before closing damper, and condensation managed cleanly. @U10,U18
-stop: Dropping interior temperatures approaching freezing or persistent damp chill affecting vulnerable occupants triggers relocation to heated shelter. @U10,U17
-diagram: Open south curtains in midday sun | Seal drafts & close drapes at dusk | Damper shut ONLY when firebox stone-cold
-visual: Cross-section of passive residential window/door heat retention contrasting midday solar gain, night curtain insulation, and strict cold-firebox damper rule. Conceptual, not to scale.
+action: Block cold infiltration around exterior door sweeps, pet doors, attic hatches, and unused fireplace dampers (ONLY once the fireplace is verified completely stone-cold and unused). @U10,U18
+action: Monitor indoor condensation buildup when several occupants share one small closed room—wipe wet window sills dry daily and air briefly during warmest midday hours if moisture pools heavily, with ZERO indoor charcoal, camp stoves, or unvented fuel heaters. @U10,C16
+failure: Closing a fireplace damper while live embers remain in the firebox, or running a camp stove indoors with a cracked window, filling the home with lethal carbon monoxide. @U18,C07,C16
+verify: Confirm passive south-sun/night-curtain cycle active, fireplace 100% stone-cold before closing damper, zero indoor combustion, and condensation wiped dry. @U10,U18,C16
+stop: Any CO alarm requires immediate evacuation to fresh air (call 911 if reachable; stay out offline); dropping indoor temperatures approaching freezing or persistent damp chill triggers early daylight relocation to heated shelter. @U10,U17,C07
+diagram: Midday south sun & dusk heavy drapes | Damper shut ONLY when firebox stone-cold | Zero indoor combustion; near-freeze -> leave
+visual: Cutaway heat-retention plate contrasting passive midday solar gain, dusk drapes, door sweep sealing, and daily sill wiping against ember-CO damper closure and forbidden indoor combustion. Conceptual, not to scale.
 reviewer: Building science and cold-weather emergency management
 
 Z13-P33 | Size household emergency drinking-water reserves beyond the 3-day floor | CDC Emergency Water Supply and FEMA Ready.gov Water; new manuscript
@@ -702,14 +702,14 @@ Z13-P52 | Contain household trash and spoiling food safely during prolonged serv
 objective: Prevent rodents, bears/wildlife, flies, and pathogen buildup when municipal garbage pickup stops for weeks after storms.
 applies: Multi-week winter storms, flood cleanups, or prolonged regional infrastructure disruptions.
 equipment: Heavy contractor trash bags, tightly lidded metal/rigid outdoor bins, wildlife-resistant locks where relevant, and separate dry-recyclable staging.
-action: Separate wet organic food scraps (especially spoiled outage meat/dairy) immediately from dry paper/plastic trash—double-bag wet putrescible waste tightly inside rigid animal-proof lidded bins stored outdoors away from living spaces and wellheads. @U13,E27
-action: Flatten and keep clean dry cardboard, rinsed cans, and plastics dry indoors or in sheds so scarce rigid outdoor bins stay reserved for odor-prone waste; NEVER burn household plastics, treated wood, or garbage in indoor fireplaces or backyard barrels (toxic dioxins and fire risk). @U18,U13
-action: Wash hands after every trash-handling task and follow county/municipal emergency debris drop-off schedules once roads open. @U13,F01
+action: Separate wet organic food scraps (especially spoiled outage meat/dairy) immediately from dry paper/plastic trash—double-bag wet putrescible waste tightly inside rigid animal-proof lidded bins stored outdoors away from doors and wellheads. @U13,E27
+action: Flatten clean dry cardboard, rinsed cans, and plastics indoors or in sheds so rigid outdoor bins stay reserved for odor-prone waste; NEVER burn household plastics, treated wood, or garbage indoors or in backyard barrels (toxic fumes and fire risk). @U18,U13
+action: Wash hands thoroughly with soap and safe water after every trash-handling task (alcohol rub only if soap and water are unavailable and hands are not visibly soiled) and follow county emergency debris drop-off schedules once roads open. @U13,F01
 failure: Piling bags of thawed outage meat on an open back porch, attracting raccoons, rodents, or bears directly to household entrances. @U13,E27
-verify: Confirm wet waste double-bagged in rigid latched outdoor bins, zero trash burned indoors, and handwashing performed after handling. @U13,U18
-stop: Rodent/wildlife intrusion, maggot/sewage contamination, or toxic chemical debris requires immediate containment and county waste-authority guidance. @U13,E27
-diagram: Separate wet food waste from dry trash | Double-bag in rigid latched outdoor bins | NEVER burn plastics or trash indoors
-visual: System boundary diagram separating clean dry-trash staging from double-bagged rigid outdoor wet-waste bins and forbidden indoor garbage burning. Conceptual, not to scale.
+verify: Confirm wet waste double-bagged in rigid latched outdoor bins, zero trash burned indoors, and soap-and-water handwashing completed. @U13,U18,F01
+stop: Rodent/wildlife intrusion, maggot/sewage contamination, or toxic chemical debris requires immediate containment, keeping clear of living areas, and county waste-authority guidance when communications resume. @U13,E27
+diagram: Stage dry recyclables indoors | Double-bag wet waste in rigid outdoor bin | Soap-water hands; NEVER burn trash
+visual: Three-zone waste containment plate separating clean dry indoor staging and double-bagged rigid latched outdoor wet-waste bins with soap-and-water handwashing from open porch bags and forbidden indoor/barrel trash burning. Conceptual, not to scale.
 reviewer: Environmental health and solid-waste safety
 
 Z13-P53 | Respect sanitary greywater boundaries during extended home water rationing | CDC Water and EPA Septic; new manuscript
@@ -870,14 +870,14 @@ Z13-P64 | Recognize indoor habitability loss and structural abandonment cues | F
 objective: Establish clear physical red lines when staying in a damaged or unpowered home becomes more dangerous than leaving.
 applies: Prolonged winter freezes, summer heat domes, flood-damaged homes, or storm-impacted structures.
 equipment: Indoor thermometer, CO/smoke alarms, flashlight, and pre-packed household go-bags.
-action: Recognize non-negotiable structural and air-quality abandonment cues: persistent or repeated CO alarm activations, unresolved gas/fuel odors, indoor smoke or severe unmitigated wildfire haze, raw sewage flooding living zones, or structural storm/snow-load damage (cracked load walls, sagging roofs, jammed doors). @U17,C07,U11,U10
-action: Track indoor temperature objectively with a thermometer during multi-day outages—relocating BEFORE indoor winter air plunges into hypothermia/pipe-freeze territory (especially with infants, older adults, or chronic illness) or before indoor summer heat traps dangerous heat-stroke temperatures without cooling. @U17,U10,D09
-action: Never remain inside a flood-damaged or storm-struck building solely to guard belongings when utilities, sanitation, and safe shelter temperatures have failed. @U17,D05
-failure: Toughing out a 38°F unheated house with an elderly parent and failing medical batteries until roads freeze solid and ambulances cannot reach the driveway. @U17,T10
-verify: Confirm objective indoor temperature, air-quality, sanitation, and medical-battery red lines are agreed by the whole household in advance. @U17,T10
-stop: Crossing ANY habitability red line triggers orderly departure to pre-planned shelter while daylight and roads still allow safe travel. @U17
-diagram: CO, gas, sewage, sag roof -> leave NOW | Track indoor temp vs pre-set cold/heat line | Leave BEFORE roads close or batteries die
-visual: Three-tier home habitability ladder separating manageable short outage from early daylight relocation trigger and immediate life-threat evacuation. Conceptual, not to scale.
+action: Recognize non-negotiable immediate evacuation cues: persistent or repeated CO alarm activations, unresolved gas/fuel odors, indoor smoke, raw sewage or floodwater in living zones, or visible structural distress (cracked load walls, sagging roofs, jammed doors)—exit immediately without inspecting or re-entering. @U17,C07,U11,U10,D05
+action: Track indoor temperature objectively with a thermometer during multi-day outages—relocating early in daylight BEFORE indoor winter air approaches freezing (especially with infants, older adults, or chronic illness) or before indoor summer heat reaches dangerous levels without cooling. @U17,U10,D09
+action: Never remain inside a flood-damaged or storm-struck building solely to guard belongings when utilities, sanitation, or safe shelter temperatures have failed; move early before roads close or medical batteries near reserve floors. @U17,D05,T10
+failure: Waiting in an unheated home with an elderly parent and failing medical batteries until roads freeze solid and ambulances cannot reach the driveway. @U17,T10
+verify: Confirm objective indoor temperature, air-quality, sanitation, and medical-battery red lines are agreed on paper in advance. @U17,T10
+stop: Immediate air, gas, sewage, flood or structural red lines require exiting now (call 911/utility when reachable; stay clear and never re-enter offline); cold, heat or battery lines trigger orderly daylight departure to pre-planned shelter. @U17,C07,U11
+diagram: CO, gas, sewage, flood or sag -> leave NOW | Track indoor temp & battery floor | Leave in daylight BEFORE roads close
+visual: Three-tier home habitability ladder separating manageable short outage from early daylight relocation (cold/heat/medical battery lines) and immediate life-threat evacuation (CO, gas, sewage, flood, sagging roof). Conceptual, not to scale.
 reviewer: Emergency management and building safety
 
 Z13-P65 | Execute planned household relocation to warming centers, cooling centers, or relatives | FEMA Ready.gov Evacuation and Make a Plan; new manuscript

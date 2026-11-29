@@ -306,6 +306,37 @@ class GridDownAdversarialTests(unittest.TestCase):
             self.assertRegex(low, r'environment|outdoor|wet', f'Z13-P16 {surface_name} missing environment basis')
             self.assertRegex(low, r'manual|manufacturer', f'Z13-P16 {surface_name} missing manufacturer instructions')
 
+    def test_b16_utility_resilience_figure_alone_and_prose(self):
+        b16_cases = [
+            ('Z13-P01',
+             [r'dry.*access|dry.*undamaged', r'never touch flooded', r'gas valves.*yourself|operate/restore gas', r'stay clear offline'],
+             [r'only if floor is dry', r'do not touch', r'do not turn', r'zero sparks']),
+            ('Z13-P09',
+             [r'continuous.*surge', r'manufacturer', r'heat, swelling', r'stay(?:ing)? clear offline'],
+             [r'medical / cpap reserve first', r'continuous \+ surge', r'swelling', r'stay clear offline']),
+            ('Z13-P15',
+             [r'die immediately', r'noaa', r'voice dialing primary for 911', r'out-of-area', r'relocation'],
+             [r'fail instantly', r'noaa', r'voice primary for 911', r'out-of-area', r'relocate early']),
+            ('Z13-P32',
+             [r'stone-cold', r'zero indoor charcoal', r'stay out offline', r'relocation'],
+             [r'stone-cold', r'zero indoor combustion', r'cracked windows do not stop co', r'relocate']),
+            ('Z13-P52',
+             [r'rigid.*lidded', r'never burn household plastics', r'soap and safe water', r'alcohol rub only'],
+             [r'double-bagged', r'soap \+.*safe water', r'never burn plastics']),
+            ('Z13-P64',
+             [r'without inspecting or re-entering', r'daylight', r'stay clear.*offline'],
+             [r'daylight', r'never inspect/re-enter', r'stay clear offline']),
+        ]
+        for pid, prose_req, svg_req in b16_cases:
+            with self.subTest(b16_page=pid):
+                prose = card_prose(self.cards[pid])
+                labels = svg_drawn_labels(pid)
+                self.assertTrue(has_all(prose, prose_req), f'{pid} prose missing required boundary')
+                self.assertTrue(has_all(labels, svg_req), f'{pid} SVG alone missing required boundary')
+        # W2C-E083: no unsourced 1,500 W / 35-minute universal battery arithmetic on Z13-P09
+        for text in (card_prose(self.cards['Z13-P09']), svg_drawn_labels('Z13-P09'), html_alt('Z13-P09')):
+            self.assertNotRegex(text, r'1,500|1,800|35 minutes')
+
     # --- 8. Negative mutation probes (prove checks reject unsafe text) ---
 
     def test_negative_mutation_probes_reject_unsafe_sequences(self):
