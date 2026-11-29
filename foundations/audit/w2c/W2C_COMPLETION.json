@@ -1,10 +1,10 @@
 {
   "publication": "HOLD",
-  "register_sha256": "55a0d9fc5679f4bb3c84dcc864caed78413ebcd97d56b7e5acd5e967e215b244",
+  "register_sha256": "27d56bbf09690d24a98e147e223ae5120cc08b3e0d6b316c3e091e12d1dc7a8e",
   "counts": {
-    "completed_editorial_candidate": 155,
-    "queued": 197,
-    "specialist_blocked": 29
+    "completed_editorial_candidate": 159,
+    "queued": 187,
+    "specialist_blocked": 35
   },
   "tasks": {
     "Z11-R05": {
@@ -222,17 +222,25 @@
     },
     "Z10-P06": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Clinical hold or anatomy",
+      "group": "Observation and limits of protective equipment",
       "mechanism": "Log baseline time & mechanism / Recheck trends on fixed intervals / Transfer written sheet to EMS",
       "source_dependencies": "M20 §Lay First-Aid Scope, Kit Readiness, and Documentation | T06 §If you get lost or hurt; call for help | M05 §Recognizing Circulatory Shock and Positioning",
-      "source_basis": "M20 §Lay First-Aid Scope, Kit Readiness, and Documentation | T06 §If you get lost or hurt; call for help | M05 §Recognizing Circulatory Shock and Positioning",
-      "batch": "",
+      "source_basis": "M20/M31: Aerie Backcountry Medicine, Wilderness Incident SOAP Notes (Vital Signs, Time and Plan of Action), reproduced in https://www.nols.edu/wp-content/uploads/2025/03/sharinginsafety2015.pdf . American Red Cross https://www.redcross.org/content/dam/redcross/training-services/course-fact-sheets/RTE-IM-Sample.pdf — monitor breathing and changes until EMS takes over. The note is an editorial lay-observation example with no clinical time interval.",
+      "batch": "W2C-B32",
       "reviewer": "Wilderness EMS and clinical documentation",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
-      "predecessor_sha256": "a53c3878874b0b715cd9150845adaf7e0af45b692780ec54e07123519c3d4f2e",
-      "revised_sha256": ""
+      "dependencies": "Wilderness EMS and clinical documentation review pending.",
+      "predecessor_sha256": "e5b2d515f75c6ceaf976019df9c8d5370a5e3b8a527948ca7fde36b3dd64711f",
+      "revised_sha256": "13ca046f5e0ef33b2c591f19d77cef8165da8a4d87f1751b82c41f55ff8e6cf9",
+      "inspection_inputs": {
+        "reader/Z10-P06.html": "dab266671dfba785b58d0ee4b3fef62a8df0bf9b10a9ca083bf9d48d0c9d6bc2",
+        "reader/visuals/Z10-P06.svg": "13ca046f5e0ef33b2c591f19d77cef8165da8a4d87f1751b82c41f55ff8e6cf9",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B32-VISUAL-QA.json": "227f4ca9cd7e5c36406ab5d47156cd66abae30f78079ab750daf03e92e0105d6"
+      }
     },
     "Z10-P15": {
       "source_findings": [],
@@ -334,17 +342,25 @@
     },
     "Z10-P66": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Clinical hold or anatomy",
+      "group": "Observation and limits of protective equipment",
       "mechanism": "Share personal action plan pre-trip / Keep own rescue gear on-body & protected / No fast relief -> abort & call 911",
       "source_dependencies": "T10 §People with Disabilities > Make a Plan and Build a Kit | T11 §Make a Plan > Family Emergency Communication Plan | M20 §Lay First-Aid Scope, Kit Readiness, and Documentation",
-      "source_basis": "T10 §People with Disabilities > Make a Plan and Build a Kit | T11 §Make a Plan > Family Emergency Communication Plan | M20 §Lay First-Aid Scope, Kit Readiness, and Documentation",
-      "batch": "",
+      "source_basis": "T10/T11: https://www.ready.gov/sites/default/files/2020-03/preparing-makes-sense-for-people-with-disabilities.pdf — Make a Plan; prescriptions, personal support network, wallet contacts and written plan. Use individual clinical instructions for actual medication or device use.",
+      "batch": "W2C-B32",
       "reviewer": "Wilderness medicine and accessible emergency management",
-      "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
+      "dependencies": "Wilderness medicine and accessible emergency management review pending.",
       "predecessor_sha256": "22a22b8c9d55fdc44b433dac88c8ce72ca2d8cdebab3dcba02fc2e4eeba14602",
-      "revised_sha256": ""
+      "revised_sha256": "8dec58959b04c12411f8bcc85242cd068ba3699eaa43276c02586db6e04c116a",
+      "inspection_inputs": {
+        "reader/Z10-P66.html": "286d14eb72d9d3181ddf34defac3fb564d26f8d09da93cb1763d19b025a478ec",
+        "reader/visuals/Z10-P66.svg": "8dec58959b04c12411f8bcc85242cd068ba3699eaa43276c02586db6e04c116a",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B32-VISUAL-QA.json": "227f4ca9cd7e5c36406ab5d47156cd66abae30f78079ab750daf03e92e0105d6"
+      }
     },
     "Z10-P69": {
       "source_findings": [],
@@ -390,17 +406,25 @@
     },
     "Z10-P74": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Clinical hold or anatomy",
+      "group": "Observation and limits of protective equipment",
       "mechanism": "Reduce exertion & move to clean air / Fitted N95 filters PM2.5 (NOT CO/O2) / Wheezing or chest pain -> urgent 911",
       "source_dependencies": "D06 §Wildfires and Air Quality > AQI Categories and Exposure Reduction | D07 §Create a Clean Room > Indoor Filtration and Recirculation Setup | C19 §Wildfires > Stay Safe and Smoke Protection",
-      "source_basis": "D06 §Wildfires and Air Quality > AQI Categories and Exposure Reduction | D07 §Create a Clean Room > Indoor Filtration and Recirculation Setup | C19 §Wildfires > Stay Safe and Smoke Protection",
-      "batch": "",
+      "source_basis": "D06/D08: https://www.cdc.gov/niosh/bulletin/2023/wildfire-smoke.html — Protecting the Public, steps 1–3 on approved respirators, fit, particle filtration and gas/oxygen limits. https://www.cdc.gov/niosh/docs/2018-176/pdfs/2018-176.pdf — Filtering Facepiece Respirators.",
+      "batch": "W2C-B32",
       "reviewer": "Pulmonology, air quality, and wilderness medicine",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Pulmonology, air quality, and wilderness medicine review pending.",
       "predecessor_sha256": "13d73b5d4ef2791a01bb311cdb5e9302b06ddc6b4e8a7186a790bd35f9b3842f",
-      "revised_sha256": ""
+      "revised_sha256": "b60f5872470543a03274367e6870ea9b18ce5da3f4bff61db0c783fab49288d1",
+      "inspection_inputs": {
+        "reader/Z10-P74.html": "a2122a286fa0c1152cee496306ab712bd5e233d36fb20a98a46f8c1ae593c91e",
+        "reader/visuals/Z10-P74.svg": "b60f5872470543a03274367e6870ea9b18ce5da3f4bff61db0c783fab49288d1",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B32-VISUAL-QA.json": "227f4ca9cd7e5c36406ab5d47156cd66abae30f78079ab750daf03e92e0105d6"
+      }
     },
     "Z10-P75": {
       "source_findings": [],
@@ -1082,17 +1106,25 @@
     },
     "Z12-P20": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Environmental risk",
+      "group": "Observation and limits of protective equipment",
       "mechanism": "Cold shock can be immediate / Movement can deteriorate quickly / Core cooling varies",
       "source_dependencies": "X02 §Cold Water Safety > Cold Shock, Swim Failure and Hypothermia | X03 §Cold Water Hazards > 1-10-1 Principle and Survival Actions | X04 §Wearing Your Life Jacket > Fit, Flotation and Cold Water",
-      "source_basis": "X02 §Cold Water Safety > Cold Shock, Swim Failure and Hypothermia | X03 §Cold Water Hazards > 1-10-1 Principle and Survival Actions | X04 §Wearing Your Life Jacket > Fit, Flotation and Cold Water",
-      "batch": "",
+      "source_basis": "X02/X03: https://www.weather.gov/safety/coldwater — Understanding the Danger of Cold Water: Cold Shock, Physical Incapacitation, Hypothermia. Illustrates possible effects of exposure with no numerical or guaranteed survival window. Retains M8 bounded mnemonic and stop text.",
+      "batch": "W2C-B32",
       "reviewer": "Cold-water rescue, maritime safety and wilderness medicine",
-      "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
+      "dependencies": "Cold-water rescue, maritime safety and wilderness medicine review pending.",
       "predecessor_sha256": "ee27a3f6b11a27813205a46b01d01d15f36bbb56272088747217036211a529f9",
-      "revised_sha256": ""
+      "revised_sha256": "a05438391a881404aed916a6eef8c5c35002eb4de598e6cce697895d73c520c6",
+      "inspection_inputs": {
+        "reader/Z12-P20.html": "2d4317706eecd5486c99d07b040218ec180c7a2448d70aab8db1c937edd9d9d2",
+        "reader/visuals/Z12-P20.svg": "a05438391a881404aed916a6eef8c5c35002eb4de598e6cce697895d73c520c6",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B32-VISUAL-QA.json": "227f4ca9cd7e5c36406ab5d47156cd66abae30f78079ab750daf03e92e0105d6"
+      }
     },
     "Z12-P22": {
       "source_findings": [
@@ -5497,12 +5529,12 @@
     },
     "Z06-P09": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Wildlife and equipment safety",
       "mechanism": "Check cheek scale pattern & pores / Inspect dark vs light body markings / Verify regional pike zone slots",
       "source_dependencies": "H06 §Positive fish species identification before keeping catch | H01 §Licensing, seasons, limits, and waterbody-specific rules | M06 §Minor Wound Cleaning, Protection, and Infection Red Flags",
-      "source_basis": "H06 §Positive fish species identification before keeping catch | H01 §Licensing, seasons, limits, and waterbody-specific rules | M06 §Minor Wound Cleaning, Protection, and Infection Red Flags",
+      "source_basis": "Fisheries biologist must verify the species comparison, viewing angles and anatomical variation before any field identification or harvest decision is illustrated.",
       "batch": "",
       "reviewer": "Fisheries biologist",
       "dependencies": "Generic lookalike_diagnostic box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Named comparison lacks matched same-stage source views and expert exclusion review.)",
@@ -5527,12 +5559,12 @@
       "source_findings": [
         "A04-L04"
       ],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Wildlife and equipment safety",
       "mechanism": "Recognize bony scutes and barbels / Know closed sturgeon/paddlefish rules / Watch sharp catfish fin spines",
       "source_dependencies": "H01 §Licensing, seasons, limits, and waterbody-specific rules | H06 §Positive fish species identification before keeping catch | L04 §State endangered, threatened, and special-concern species",
-      "source_basis": "H01 §Licensing, seasons, limits, and waterbody-specific rules | H06 §Positive fish species identification before keeping catch | L04 §State endangered, threatened, and special-concern species",
+      "source_basis": "River fisheries biologist must qualify the diagnostic comparison and jurisdiction-specific conservation limits before depiction; generalized silhouettes do not establish a legal identification.",
       "batch": "",
       "reviewer": "River fisheries biologist",
       "dependencies": "Generic lookalike_diagnostic box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Named comparison lacks matched same-stage source views and expert exclusion review.)",
@@ -5613,12 +5645,12 @@
     },
     "Z06-P32": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Wildlife and equipment safety",
       "mechanism": "Unload and case for transport / Unload before crossing fences/ditches / Check bore after any slip or snow",
       "source_dependencies": "H02 §Hunting licenses, zones, seasons, and legal methods | H03 §Four fundamental firearm safety rules and certification",
-      "source_basis": "H02 §Hunting licenses, zones, seasons, and legal methods | H03 §Four fundamental firearm safety rules and certification",
+      "source_basis": "The requested equipment handling illustration requires a certified firearms-safety instructor and model-specific safety review. Retain the predecessor.",
       "batch": "",
       "reviewer": "Certified firearms-safety instructor",
       "dependencies": "Generic correct_vs_wrong box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -5627,12 +5659,12 @@
     },
     "Z06-P33": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Wildlife and equipment safety",
       "mechanism": "Wear statutory blaze orange/pink / Assign fixed zones of fire / Never swing past a partner line",
       "source_dependencies": "H02 §Hunting licenses, zones, seasons, and legal methods | H03 §Four fundamental firearm safety rules and certification",
-      "source_basis": "H02 §Hunting licenses, zones, seasons, and legal methods | H03 §Four fundamental firearm safety rules and certification",
+      "source_basis": "The proposed fixed-angle field layout requires a qualified hunter-education reviewer. An angle alone cannot establish a safe direction. Retain the predecessor.",
       "batch": "",
       "reviewer": "Hunter-education and outdoor safety reviewer",
       "dependencies": "Generic hazard_exclusion_map box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -5641,12 +5673,12 @@
     },
     "Z06-P34": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Wildlife and equipment safety",
       "mechanism": "Flex-check carbon arrows every outing / Keep broadheads fully hooded / Confirm solid earth backstop",
       "source_dependencies": "H03 §Four fundamental firearm safety rules and certification | M01 §Ensure Your Own Safety; Find Life-Threatening Bleeding; Compress",
-      "source_basis": "H03 §Four fundamental firearm safety rules and certification | M01 §Ensure Your Own Safety; Find Life-Threatening Bleeding; Compress",
+      "source_basis": "A certified bowhunter-education instructor must qualify the equipment inspection and manufacturer-specific limitations. Retain the predecessor.",
       "batch": "",
       "reviewer": "Certified bowhunter-education instructor",
       "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
@@ -5669,12 +5701,12 @@
     },
     "Z06-P41": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Wildlife and equipment safety",
       "mechanism": "Reject sluggish or sick rabbits / Wear impervious gloves while cleaning / Cook thoroughly and guard skin cuts",
       "source_dependencies": "H11 §Tularemia precautions with wild rabbits, hares, and rodents | F02 §Cook > Minimum internal temperature",
-      "source_basis": "H11 §Tularemia precautions with wild rabbits, hares, and rodents | F02 §Cook > Minimum internal temperature",
+      "source_basis": "Wildlife veterinary and infectious-disease reviewers must qualify the exposure and handling illustration; appearance cannot establish that an animal is free from infection.",
       "batch": "",
       "reviewer": "Infectious-disease clinician and wildlife veterinarian",
       "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
@@ -5828,7 +5860,7 @@
     }
   },
   "remaining_by_priority": {
-    "P1": 35,
+    "P1": 31,
     "P2": 191
   },
   "specialist_holds": [

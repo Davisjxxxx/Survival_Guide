@@ -1946,6 +1946,58 @@
           "remaining_dependencies": "Pediatric nutrition, accessibility, and preparedness specialist review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B32",
+      "theme": "Observation, personal equipment and limits of protection",
+      "relationship": "Continuity of watching versus recording, personal plan and supply custody, particulate filtration, physiological exposure without time thresholds",
+      "plates": [
+        {
+          "page_id": "Z10-P06",
+          "physical_relationship": "A continuous observation line extends to EMS handoff. Marks on the line show opportunities to record on a paper log with time, observed change and action columns. The marks are examples without a fixed time interval. Documentation must never interrupt watching breathing and responsiveness. Conceptual, not to scale.",
+          "source_basis": "M20/M31: Aerie Backcountry Medicine, Wilderness Incident SOAP Notes (Vital Signs, Time and Plan of Action), reproduced in https://www.nols.edu/wp-content/uploads/2025/03/sharinginsafety2015.pdf . American Red Cross https://www.redcross.org/content/dam/redcross/training-services/course-fact-sheets/RTE-IM-Sample.pdf \u2014 monitor breathing and changes until EMS takes over. The note is an editorial lay-observation example with no clinical time interval.",
+          "construction": "scripts/w2c_plates_b32.py",
+          "geometry_validation": "Equipment, records and qualitative effects only. No clinical measurements, duration guarantees or procedural clearances.",
+          "inspection": "Visually checked original and revised color/grayscale sheets, both viewport contexts and tagged Letter/A4 pages. The final core leader identifies the torso independently of the hand. The EMS record shows observation continuing throughout; personal plan and filter limits remain visible.",
+          "card_changes": "Preserved RT01 continuous observation and handoff on the actual page. The form gives no fixed interval.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wilderness EMS and clinical documentation review pending.",
+          "intermediate_commit": "023189663bd88d3536fdc8cede4b15fa560dac9b"
+        },
+        {
+          "page_id": "Z10-P66",
+          "physical_relationship": "A small pouch contains a labeled personal medicine package. A separate card names whose plan it is, where supplies are carried and whom to contact. The card represents that person\u2019s own plan and gives no medication directions. Conceptual, not to scale.",
+          "source_basis": "T10/T11: https://www.ready.gov/sites/default/files/2020-03/preparing-makes-sense-for-people-with-disabilities.pdf \u2014 Make a Plan; prescriptions, personal support network, wallet contacts and written plan. Use individual clinical instructions for actual medication or device use.",
+          "construction": "scripts/w2c_plates_b32.py",
+          "geometry_validation": "Equipment, records and qualitative effects only. No clinical measurements, duration guarantees or procedural clearances.",
+          "inspection": "Visually checked original and revised color/grayscale sheets, both viewport contexts and tagged Letter/A4 pages. The final core leader identifies the torso independently of the hand. The EMS record shows observation continuing throughout; personal plan and filter limits remain visible.",
+          "card_changes": "Replaced generic system boxes with a personal plan card and labeled pouch. No dosing directions.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wilderness medicine and accessible emergency management review pending."
+        },
+        {
+          "page_id": "Z10-P74",
+          "physical_relationship": "A cup-shaped respirator with two head straps is paired with a conceptual cutaway of its filter. Particles meet the filter; a separate dashed arrow shows that a particulate filter does not protect against gases. It supplies no oxygen. Proper fit and cleaner air remain important. Conceptual, not to scale.",
+          "source_basis": "D06/D08: https://www.cdc.gov/niosh/bulletin/2023/wildfire-smoke.html \u2014 Protecting the Public, steps 1\u20133 on approved respirators, fit, particle filtration and gas/oxygen limits. https://www.cdc.gov/niosh/docs/2018-176/pdfs/2018-176.pdf \u2014 Filtering Facepiece Respirators.",
+          "construction": "scripts/w2c_plates_b32.py",
+          "geometry_validation": "Equipment, records and qualitative effects only. No clinical measurements, duration guarantees or procedural clearances.",
+          "inspection": "Visually checked original and revised color/grayscale sheets, both viewport contexts and tagged Letter/A4 pages. The final core leader identifies the torso independently of the hand. The EMS record shows observation continuing throughout; personal plan and filter limits remain visible.",
+          "card_changes": "Shows the filter medium and the limit on gas protection; preserves evacuation and escalation guidance.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Pulmonology, air quality, and wilderness medicine review pending."
+        },
+        {
+          "page_id": "Z12-P20",
+          "physical_relationship": "A person wearing a fastened life jacket is annotated at the chest, hand and torso. Sudden immersion can disrupt breathing; grip and movement can deteriorate quickly; cooling varies with the person and conditions. The labels show possible effects, not a sequence or a rescue technique. Conceptual, not to scale.",
+          "source_basis": "X02/X03: https://www.weather.gov/safety/coldwater \u2014 Understanding the Danger of Cold Water: Cold Shock, Physical Incapacitation, Hypothermia. Illustrates possible effects of exposure with no numerical or guaranteed survival window. Retains M8 bounded mnemonic and stop text.",
+          "construction": "scripts/w2c_plates_b32.py",
+          "geometry_validation": "Equipment, records and qualitative effects only. No clinical measurements, duration guarantees or procedural clearances.",
+          "inspection": "Visually checked original and revised color/grayscale sheets, both viewport contexts and tagged Letter/A4 pages. The final core leader identifies the torso independently of the hand. The EMS record shows observation continuing throughout; personal plan and filter limits remain visible.",
+          "card_changes": "Replaced the implied fixed timeline with a body-location illustration, retaining the established M8 source boundary.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-water rescue, maritime safety and wilderness medicine review pending."
+        }
+      ]
     }
   ]
 }

@@ -2395,13 +2395,7 @@
     "type": "w2c_artwork"
   },
   "Z12-P20": {
-    "type": "mechanism",
-    "nodes": [
-      "Cold shock can be immediate",
-      "Grip and swimming can fail",
-      "Core cooling time varies"
-    ],
-    "callout": "1\u201310\u20131 is a mnemonic, not a rescue deadline"
+    "type": "w2c_artwork"
   },
   "Z12-P21": {
     "type": "v02_artwork"
@@ -2851,27 +2845,7 @@
     "stop": "Declining alertness -> airway & EMS urgent"
   },
   "Z10-P06": {
-    "type": "seasonal_timeline",
-    "variant": "storm_lead",
-    "phases": [
-      {
-        "window": "Start",
-        "focus": "Log time, mechanism, meds & baseline"
-      },
-      {
-        "window": "Continuously",
-        "focus": "Watch breathing & responsiveness"
-      },
-      {
-        "window": "Each recheck",
-        "focus": "Write time & findings; note changes"
-      },
-      {
-        "window": "EMS arrival",
-        "focus": "Hand timed sheet to clinicians"
-      }
-    ],
-    "threshold": "Worse breathing or alertness: escalate now, log later"
+    "type": "w2c_artwork"
   },
   "Z10-P07": {
     "type": "sequence_plate",
@@ -3754,12 +3728,7 @@
     "cue": "Unable to keep fluids down or altered alertness requires clinical IV hydration"
   },
   "Z10-P66": {
-    "type": "system_boundary",
-    "variant": "shelter_seal",
-    "zone_a": "PRE-TRIP ACTION PLAN\nShared location of own rescue gear",
-    "barrier": "OWN-DEVICE SUPPORT\nLabeled Rx only; no dosing",
-    "zone_b": "CLINICAL ESCALATION\nNo fast relief -> 911/EMS",
-    "hazard": "Keep personal inhalers, epi & glucose on-body \u2014 never locked in a trailhead car"
+    "type": "w2c_artwork"
   },
   "Z10-P67": {
     "type": "correct_vs_wrong",
@@ -3859,24 +3828,7 @@
     "cue": "CO is colorless & odorless \u2014 never go back to sleep after shared indoor headaches"
   },
   "Z10-P74": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Bandana / cloth",
-        "note": "Blocks coarse ash only; leaks fine smoke",
-        "limit": "No PM2.5 protection"
-      },
-      {
-        "name": "Fitted NIOSH N95",
-        "note": "Filters fine PM2.5 particles if sealed",
-        "limit": "Zero CO or O2 protection"
-      },
-      {
-        "name": "Clean room / exit",
-        "note": "Indoor HEPA air or leave smoke plume",
-        "limit": "Relocate if heat spikes"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z10-P75": {
     "type": "w2c_artwork"
