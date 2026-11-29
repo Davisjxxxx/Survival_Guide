@@ -7270,42 +7270,13 @@
     "abort": "ABORT: Any NO -> discard safely & report unusual die-offs"
   },
   "Z06-P44": {
-    "type": "escalation_ladder",
-    "tiers": [
-      {
-        "role": "Prevent",
-        "scope": "Clean camp & shore",
-        "action": "Lock food, bait & fish waste"
-      },
-      {
-        "role": "Encounter",
-        "scope": "Bear sighted",
-        "action": "Stand tall, talk firmly, back slow"
-      },
-      {
-        "role": "Report / Deter",
-        "scope": "Bold or charging bear",
-        "action": "Use spray if carried; call DNR"
-      }
-    ],
-    "trigger": "STOP: Never run from a bear, feed wildlife, or approach cubs"
+    "type": "w2c_artwork"
   },
   "Z06-P45": {
-    "type": "hazard_exclusion_map",
-    "variant": "wolf_zone",
-    "zones": [
-      "Fresh kill / den site: retreat calmly",
-      "Active trail: keep dogs on short leash",
-      "Camp: zero food or carcass attractants"
-    ],
-    "buffer": "Gray wolves are legally protected",
-    "report": "Report bold wolves to MN DNR immediately"
+    "type": "w2c_artwork"
   },
   "Z06-P46": {
-    "type": "failure_mode",
-    "cause": "Crowding moose, rutting bucks, or off-leash dog provocation",
-    "cue": "Pinned ears, raised neck hackles, stomping, staring",
-    "correction": "Retreat fast behind solid trees; keep dogs leashed"
+    "type": "w2c_artwork"
   },
   "Z06-P47": {
     "type": "escalation_ladder",
@@ -7457,10 +7428,7 @@
     ]
   },
   "Z07-P10": {
-    "type": "failure_mode",
-    "cause": "Unselective improvised triggers lack calibration & locks",
-    "cue": "Non-target maiming, slow suffering, unpredictable collapse",
-    "correction": "Prohibit construction; rely on lawful non-capture plans"
+    "type": "w2c_artwork"
   },
   "Z07-P11": {
     "type": "system_boundary",
@@ -7535,15 +7503,7 @@
     "stop": "Report the location from safety. Do not touch or manipulate it."
   },
   "Z07-P16": {
-    "type": "regulation_boundary",
-    "variant": "raptor_law",
-    "authority": "MBTA \u00b7 Eagle Protection Act \u00b7 MN DNR",
-    "checks": [
-      "Exposed sight baits endanger soaring raptors",
-      "Strict state & federal exposed-bait rules apply",
-      "Talons cause deep injury: call rehab/DNR only"
-    ],
-    "prohibition": "STOP: Never touch or approach an entangled eagle, hawk, or owl"
+    "type": "w2c_artwork"
   },
   "Z07-P17": {
     "type": "escalation_ladder",
@@ -7646,15 +7606,7 @@
     "trigger": "STOP: Rabies is fatal once symptomatic; evaluate bites promptly"
   },
   "Z07-P23": {
-    "type": "hazard_exclusion_map",
-    "variant": "carrion",
-    "zones": [
-      "Carcass / bait pile: predator & gear zone",
-      "Wide upwind bypass corridor",
-      "Safe calm group regroup point"
-    ],
-    "buffer": "Never inspect smelly carcass piles",
-    "report": "Report suspicious unlawful baiting to DNR"
+    "type": "w2c_artwork"
   },
   "Z07-P24": {
     "type": "specimen_doc_plate",

@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "27d56bbf09690d24a98e147e223ae5120cc08b3e0d6b316c3e091e12d1dc7a8e",
+  "register_sha256": "3d7bf24c50b4db0a716d4f52e0c85c5f19fa0475a0cfe9939dda2da2ac7c7925",
   "counts": {
-    "completed_editorial_candidate": 159,
-    "queued": 187,
+    "completed_editorial_candidate": 165,
+    "queued": 181,
     "specialist_blocked": 35
   },
   "tasks": {
@@ -115,17 +115,25 @@
     },
     "Z07-P10": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Avoidance and site rules",
+      "group": "Wildlife separation, avoidance and reporting",
       "mechanism": "Identify unselective non-target harm / Recognize slow injury and suffering / Reject unvalidated build diagrams",
       "source_dependencies": "L02 §AFWA Best Management Practices for animal welfare and selectivity | L11 §Conceptual classification of historic vs regulated capture categories | L10 §Human and pet hazard recognition around lawful trapping areas",
-      "source_basis": "L02 §AFWA Best Management Practices for animal welfare and selectivity | L11 §Conceptual classification of historic vs regulated capture categories | L10 §Human and pet hazard recognition around lawful trapping areas",
-      "batch": "",
+      "source_basis": "L02: AFWA Best Management Practices for Trapping in the United States, Introduction — performance criteria: animal welfare, selectivity, practicality, safety and efficiency. https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/introduction%20to%20bmps.pdf . Evaluation criteria do not validate improvised gear.",
+      "batch": "W2C-B33",
       "reviewer": "Animal-welfare scientist and legal reviewer",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Animal-welfare scientist and legal reviewer review pending.",
       "predecessor_sha256": "c6083f3218dcf7078bb283003c73a8979baf4478cb8c169cdb7ce8d1a9e050d9",
-      "revised_sha256": ""
+      "revised_sha256": "061e0857794bd4e372d18af1894daf0f6c17e7c6ba6e34680b811751a9e9389c",
+      "inspection_inputs": {
+        "reader/Z07-P10.html": "f163f4dc68178dae7d377b4267417d9041ddd2c2b2d36e1a46e1996b6f39e209",
+        "reader/visuals/Z07-P10.svg": "061e0857794bd4e372d18af1894daf0f6c17e7c6ba6e34680b811751a9e9389c",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B33-VISUAL-QA.json": "c8111c9c2edc853565f4b3c0ce1a6be481e1aa582e7f3204bef17383474a8873"
+      }
     },
     "Z07-P11": {
       "source_findings": [],
@@ -145,17 +153,25 @@
       "source_findings": [
         "A04-L14"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Avoidance and site rules",
+      "group": "Wildlife separation, avoidance and reporting",
       "mechanism": "Understand avian sight-bait danger / Know federal eagle and MBTA law / Report exposed-bait bird injuries",
       "source_dependencies": "L14 §Raptor and migratory bird vulnerability to exposed bait sets | H14 §Migratory Bird Treaty Act federal protections | L01 §Minnesota trapping licensing, seasons, and statutory limits",
-      "source_basis": "L14 §Raptor and migratory bird vulnerability to exposed bait sets | H14 §Migratory Bird Treaty Act federal protections | L01 §Minnesota trapping licensing, seasons, and statutory limits",
-      "batch": "",
+      "source_basis": "L06/L14/H14: Minnesota DNR https://www.dnr.state.mn.us/eco/nongame/rehabilitation/injured-orphaned-wildlife.html — What to do if you find a sick or injured wild animal; take note of location and contact a permitted rehabilitator. USFWS https://www.fws.gov/law/migratory-bird-treaty-act-1918 — protected migratory birds and authorization.",
+      "batch": "W2C-B33",
       "reviewer": "Ornithologist and wildlife-law reviewer",
-      "dependencies": "Generic regulation_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Ornithologist and wildlife-law reviewer review pending.",
       "predecessor_sha256": "1d8c135a92fad5d91b3cb773e20e3420294ba16a2c2470ffa92f02d0d6f50a21",
-      "revised_sha256": ""
+      "revised_sha256": "a0841e3323ec483495348e5669c0c896f4c13a4fd46bc5a756b97014cf1bfca9",
+      "inspection_inputs": {
+        "reader/Z07-P16.html": "e06ed4629f8ed03f40ab6fb6fb39c21e83991c8c0255756c003d81b47625ca1e",
+        "reader/visuals/Z07-P16.svg": "a0841e3323ec483495348e5669c0c896f4c13a4fd46bc5a756b97014cf1bfca9",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B33-VISUAL-QA.json": "c8111c9c2edc853565f4b3c0ce1a6be481e1aa582e7f3204bef17383474a8873"
+      }
     },
     "Z07-P19": {
       "source_findings": [],
@@ -176,17 +192,25 @@
         "A04-L12",
         "A04-H12"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Avoidance and site rules",
+      "group": "Wildlife separation, avoidance and reporting",
       "mechanism": "Spot scavenger birds and carrion odor / Expect bears or wolves nearby / Reroute wide and keep group close",
       "source_dependencies": "L12 §Attractant, bait-site, and carrion encounter avoidance | H12 §Black bear encounter avoidance and attractant control | H13 §Gray wolf legal status and encounter guidance",
-      "source_basis": "L12 §Attractant, bait-site, and carrion encounter avoidance | H12 §Black bear encounter avoidance and attractant control | H13 §Gray wolf legal status and encounter guidance",
-      "batch": "",
+      "source_basis": "L12/H12: Yellowstone National Park Resources & Issues, Wildlife — Safety in Bear Country, stay clear of animal carcasses and leave by the same route. https://www.nps.gov/yell/learn/upload/8_RI_2026_Wildlife.pdf . NPS Denali Bear Safety — Recreating in Bear Country, if a carcass is seen or smelled leave the area.",
+      "batch": "W2C-B33",
       "reviewer": "Wildlife conflict specialist",
-      "dependencies": "Generic hazard_exclusion_map box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Wildlife conflict specialist review pending.",
       "predecessor_sha256": "1d3ee1a56b498aa0df9967547284f20adb2e17a002afc1f6f5d6e988f5bfbd3f",
-      "revised_sha256": ""
+      "revised_sha256": "a15f3ead1cfe138a0391c34e1066c712abb6a189f4d90fe939f6d7b1c7a5c6b0",
+      "inspection_inputs": {
+        "reader/Z07-P23.html": "f459266e8fe3456ec6d997aca5d27e54675f4e43d8f6736935dd5cbf305b5b10",
+        "reader/visuals/Z07-P23.svg": "a15f3ead1cfe138a0391c34e1066c712abb6a189f4d90fe939f6d7b1c7a5c6b0",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B33-VISUAL-QA.json": "c8111c9c2edc853565f4b3c0ce1a6be481e1aa582e7f3204bef17383474a8873"
+      }
     },
     "Z07-P26": {
       "source_findings": [
@@ -5717,47 +5741,71 @@
       "source_findings": [
         "A04-H12"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Wildlife separation, avoidance and reporting",
       "mechanism": "Secure all food and fish waste / Make calm noise in dense brush / Back away slowly; never run",
       "source_dependencies": "H12 §Black bear encounter avoidance and attractant control | H15 §Turn In Poachers (TIP) and wildlife incident reporting",
-      "source_basis": "H12 §Black bear encounter avoidance and attractant control | H15 §Turn In Poachers (TIP) and wildlife incident reporting",
-      "batch": "",
+      "source_basis": "H12: Minnesota DNR https://www.dnr.state.mn.us/livingwith_wildlife/bears/camping.html — Camp safely; Leave no trash or food scraps; Know what to do if you see a black bear. Use locally approved storage, keep food/trash out of tents.",
+      "batch": "W2C-B33",
       "reviewer": "Wildlife conflict specialist",
-      "dependencies": "Generic escalation_ladder box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Wildlife conflict specialist review pending.",
       "predecessor_sha256": "7edfcca6fa5539901df66dfd1093abcf401cdd836c21ffe3673c4e9bcdbc0dc9",
-      "revised_sha256": ""
+      "revised_sha256": "ad8fd914e68a0f54559b4eb92b731201f2a41f6d102d673d76dad2610a5c4650",
+      "inspection_inputs": {
+        "reader/Z06-P44.html": "8369565113a0e6f8423c39a3f5b35cda8ea2f61c136b50de4793e7e55fea554c",
+        "reader/visuals/Z06-P44.svg": "ad8fd914e68a0f54559b4eb92b731201f2a41f6d102d673d76dad2610a5c4650",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B33-VISUAL-QA.json": "c8111c9c2edc853565f4b3c0ce1a6be481e1aa582e7f3204bef17383474a8873"
+      }
     },
     "Z06-P45": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Wildlife separation, avoidance and reporting",
       "mechanism": "Keep dogs leashed near wolf sign / Stand tall and assert presence / Respect strict legal protection",
       "source_dependencies": "H13 §Gray wolf legal status and encounter guidance | H15 §Turn In Poachers (TIP) and wildlife incident reporting | L03 §Endangered Species Act strict take prohibitions",
-      "source_basis": "H13 §Gray wolf legal status and encounter guidance | H15 §Turn In Poachers (TIP) and wildlife incident reporting | L03 §Endangered Species Act strict take prohibitions",
-      "batch": "",
+      "source_basis": "H13: Minnesota DNR https://www.dnr.state.mn.us/wolves/index.html — How do I practice wolf safety? and What can people do to protect pets? Secure food and garbage; walk dogs on leash or under close control. Consult current jurisdiction-specific protections.",
+      "batch": "W2C-B33",
       "reviewer": "Large-carnivore biologist and legal reviewer",
-      "dependencies": "Generic hazard_exclusion_map box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Large-carnivore biologist and legal reviewer review pending.",
       "predecessor_sha256": "a51ef3f37d6931c67cd1db0b88c2bd59ed649fda2d83a45bc24570c7ae8298ec",
-      "revised_sha256": ""
+      "revised_sha256": "47fe76273908c85d217cad0fb45f128d46543d66def51ee8407aa6d6fe7b02ee",
+      "inspection_inputs": {
+        "reader/Z06-P45.html": "57161239b406485a15dec264dcddf183317ec589c6af9f65d8f9ecef6370c5be",
+        "reader/visuals/Z06-P45.svg": "47fe76273908c85d217cad0fb45f128d46543d66def51ee8407aa6d6fe7b02ee",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B33-VISUAL-QA.json": "c8111c9c2edc853565f4b3c0ce1a6be481e1aa582e7f3204bef17383474a8873"
+      }
     },
     "Z06-P46": {
       "source_findings": [
         "A04-L04"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Wildlife separation, avoidance and reporting",
       "mechanism": "Give moose wide buffer always / Watch ears-back charge warning / Put solid trees between you and moose",
       "source_dependencies": "H16 §Mammal ecology, seasonal movement, and sign interpretation | L04 §State endangered, threatened, and special-concern species",
-      "source_basis": "H16 §Mammal ecology, seasonal movement, and sign interpretation | L04 §State endangered, threatened, and special-concern species",
-      "batch": "",
+      "source_basis": "H16: Alaska Department of Fish and Game, https://www.awc.adfg.alaska.gov/static/species/speciesinfo/moose/pdfs/staying-safe-in-moose-country-rack-card.pdf — Moose show signs of stress and How to respond to a moose encounter. Give space, do not walk between cow and calf; seek solid cover when needed. Guidance on this plate applies to moose.",
+      "batch": "W2C-B33",
       "reviewer": "Large-mammal wildlife safety specialist",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Large-mammal wildlife safety specialist review pending.",
       "predecessor_sha256": "6e81b8e0c2baafd03a51c612b137ee051e4e13da0bc458cb0ae49c6146f1d77e",
-      "revised_sha256": ""
+      "revised_sha256": "7797645a2c1179d0a6ca6b23057776a34df44242791863dbba155dec9862f1df",
+      "inspection_inputs": {
+        "reader/Z06-P46.html": "dc87afd35fedb595a99d9e7d7bee2754cccf4449850923aa0bf0b0558c46f8b2",
+        "reader/visuals/Z06-P46.svg": "7797645a2c1179d0a6ca6b23057776a34df44242791863dbba155dec9862f1df",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B33-VISUAL-QA.json": "c8111c9c2edc853565f4b3c0ce1a6be481e1aa582e7f3204bef17383474a8873"
+      }
     },
     "Z10-P26": {
       "source_findings": [],
@@ -5860,8 +5908,8 @@
     }
   },
   "remaining_by_priority": {
-    "P1": 31,
-    "P2": 191
+    "P1": 28,
+    "P2": 188
   },
   "specialist_holds": [
     {
