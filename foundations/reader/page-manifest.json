@@ -11483,21 +11483,21 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Exclude all road shoulders, highway ditches, railroad rights-of-way, utility corridors, manicured lawns, golf courses, and agricultural field edges where herbicides, road salts, and brake/exhaust heavy metals accumulate.",
+        "text": "Exclude roadside ditches, railway rights-of-way and locations that may have been sprayed from plant gathering. A photograph cannot identify invisible residues.",
         "claims": [
           "B19",
           "R12"
         ]
       },
       {
-        "text": "Exclude urban lots near pre-1978 structures, former industrial sites, mine tailings, and floodplains carrying sewage or industrial sediment—fungi and wetland roots concentrate heavy metals like lead, cadmium, and arsenic.",
+        "text": "Keep suspect soil, flood deposits and industrial sites out of the collecting plan. Prior use can matter even when vegetation appears healthy.",
         "claims": [
           "B19",
           "R12"
         ]
       },
       {
-        "text": "Exclude low trailside vegetation heavily soiled by domestic pet waste or wild-animal feces carrying parasite eggs.",
+        "text": "Leave material visibly soiled by animal waste in place. Do not treat a change of location as proof that another specimen is safe.",
         "claims": [
           "B19",
           "H16"
@@ -11510,8 +11510,8 @@
     "objective": "Exclude chemically contaminated sites even when a species is familiar, preventing herbicide, lead, and pathogen ingestion.",
     "applies": "Evaluating site cleanliness across urban, suburban, agricultural, and trailside locations.",
     "equipment": "Site history review, local water/spray notices.",
-    "diagram": "Reject roadsides & utility corridors | Exclude sprayed turf & industrial lots | Watch floodwater & pet-waste edges",
-    "visual": "Conceptual spatial exclusion map isolating roadway runoff, railway rights-of-way, sprayed agriculture, and industrial lots.",
+    "diagram": "Check traffic and land-use history | Exclude suspect collection sites | Keep any untested site unresolved",
+    "visual": "A plan view shows rail tracks, a roadside ditch and plants bordering a cultivated field. A marked observation point lies at the edge of the ditch. It is excluded from gathering; no neighboring ground is marked safe. The drawing gives no safe setback or edible identification. Conceptual, not to scale.",
     "failure": {
       "text": "Collecting familiar greens or mushrooms from a sprayed ditch or urban lot causes chemical or heavy-metal poisoning despite correct taxonomy.",
       "claims": [
@@ -11520,7 +11520,7 @@
       ]
     },
     "verify": {
-      "text": "Site-history screening rules out sprays, traffic runoff, industrial soil, and floodwater before any specimen assessment.",
+      "text": "Record the site history and known exclusions; an unknown exposure remains unresolved. Site screening does not identify or clear food.",
       "claims": [
         "B19",
         "R12"
@@ -20323,19 +20323,20 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Check the Minnesota Department of Health (MDH) waterbody-specific fish consumption lookup for the exact lake or river stretch, species, and fish length before eating caught fish.",
+        "text": "Use the current Minnesota Department of Health guidance. Find the exact lake or river reach and the appropriate population group, species and size when the table lists size.",
+        "claims": [
+          "H04",
+          "H05"
+        ]
+      },
+      {
+        "text": "Fish appearance and water clarity do not establish contaminant levels or override a current advisory.",
         "claims": [
           "H04"
         ]
       },
       {
-        "text": "Understand that visually healthy fish from clear pristine-looking northern lakes can still carry elevated mercury, while urban or industrial waters may add PFAS or PCB restrictions.",
-        "claims": [
-          "H04"
-        ]
-      },
-      {
-        "text": "Apply statewide safe-eating guidelines when a waterbody is untested rather than assuming an unlisted lake is contaminant-free.",
+        "text": "If the waterbody has no specific entry, follow MDH’s directions for the applicable Northeast or statewide guidelines. Check special listings such as Lake Superior separately.",
         "claims": [
           "H04",
           "H05"
@@ -20348,8 +20349,8 @@
     "objective": "Verify current MDH species-, size-, and waterbody-specific consumption guidelines before eating any wild-caught freshwater fish.",
     "applies": "All Minnesota lakes, rivers, and Lake Superior angling.",
     "equipment": "Current MDH waterbody fish-consumption lookup record and check date.",
-    "diagram": "Look up exact lake or river reach | Match fish species and length | Follow strictest meal-frequency cap",
-    "visual": "Conceptual decision boundary pairing exact waterbody lookup, fish size/species, and sensitive-population limits.",
+    "diagram": "Find the exact waterbody or reach | Match the applicable population guide | Record the current advice and date",
+    "visual": "A schematic lake and river inlet sit beside a blank advisory lookup sheet. Its fields are waterbody or river segment, species and size if listed, population group and current guidance. No actual lake, species identification, serving rate or consumption approval is given. Conceptual, not to scale.",
     "failure": {
       "text": "Judging fish safety by water clarity or healthy appearance ignores invisible mercury, PFAS, and PCB contamination.",
       "claims": [
@@ -20357,13 +20358,13 @@
       ]
     },
     "verify": {
-      "text": "Exact waterbody name, species, size bracket, check date, and MDH meal-frequency limit are verified prior to consumption.",
+      "text": "Record the exact waterbody, applicable population guide, table entry and check date. Leave any uncertain species, location or advice unresolved.",
       "claims": [
         "H04"
       ]
     },
     "stop": {
-      "text": "Stop and do not eat any fish from a waterbody carrying a Do Not Eat advisory or unknown chemical spill warning.",
+      "text": "Follow any do-not-eat advisory or incident-specific public-health instruction. Withhold consumption when the applicable guidance cannot be verified.",
       "claims": [
         "H04"
       ]
@@ -24349,7 +24350,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Confirm exact land jurisdiction before picking up specimens because National Parks under 36 CFR 2.1, Minnesota State Parks, and SNAs prohibit removing rocks, soil, or fossils.",
+        "text": "Determine the actual parcel and land manager. Check the rule for that location and material before disturbing any specimen.",
         "claims": [
           "R08",
           "R09",
@@ -24357,13 +24358,13 @@
         ]
       },
       {
-        "text": "Obtain explicit landowner permission before collecting on private property and stay clear of active quarries, steep roadcuts, and highway traffic zones.",
+        "text": "On private land, obtain the owner’s permission and respect access restrictions. Stay clear of hazardous excavations and road shoulders.",
         "claims": [
           "R11"
         ]
       },
       {
-        "text": "Record the governing agency, rule source, and check date whenever limited public-land rock collecting is permitted under local guidelines.",
+        "text": "Record the source, date and scope of any specific authorization. Permission for one activity or site does not transfer to another.",
         "claims": [
           "R08",
           "R11"
@@ -24376,8 +24377,8 @@
     "objective": "Verify land ownership and collecting statutes before removing any rock, mineral, soil, or fossil specimen from a site.",
     "applies": "Federal parks, Minnesota State Parks, Scientific and Natural Areas, public forests, and private land.",
     "equipment": "Land-ownership map, posted boundary notices, current agency rules.",
-    "diagram": "Confirm governing land authority | Check statutory collecting exclusions | Leave protected features untouched",
-    "visual": "Conceptual regulatory verification gate contrasting prohibited federal/state preserves with permission-gated public or private sites.",
+    "diagram": "Verify the parcel and authority | Check rule and permission | Leave material when uncertain",
+    "visual": "A fictional parcel map places an observation point beside a boundary between a park unit and a private parcel. A separate note lists the exact location, land manager and applicable rule or permission to verify. The boundary is not an actual cadastral map and gives no access permission. Conceptual, not to scale.",
     "failure": {
       "text": "Assuming shoreline cobbles or roadside gravel are free to take results in unlawful resource removal, trespass, or severe traffic and quarry hazards.",
       "claims": [
@@ -27383,19 +27384,19 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Confirm before fieldwork whether land lies inside a National Park, Monument, Scenic Riverway, or Lakeshore where 36 CFR 2.1 prohibits possessing or removing rocks, minerals, fossils, or plants.",
+        "text": "For ordinary visitor use on applicable National Park System lands, leave fossils and mineral resources undisturbed. Verify the unit and any specific legal authorization with park staff.",
         "claims": [
           "R08"
         ]
       },
       {
-        "text": "Check the park-specific Superintendent Compendium because even downed firewood gathering is tightly restricted or prohibited in many NPS units.",
+        "text": "Check applicable park rules and the superintendent’s compendium for the actual activity. An allowance for a different resource is not authority to remove rock.",
         "claims": [
           "R08"
         ]
       },
       {
-        "text": "Practice observation-only geology inside federal parks using photographs and field sketches without hammering outcrops or moving cairns.",
+        "text": "Observe and document from an authorized location. Leave specimens in place and avoid damaging outcrops.",
         "claims": [
           "R08",
           "R19"
@@ -27408,8 +27409,8 @@
     "objective": "Comply with strict federal regulations prohibiting removal or disturbance of rocks, minerals, fossils, soil, and wood in National Park System units.",
     "applies": "Voyageurs National Park, Grand Portage, Pipestone, Mississippi National River, and all NPS units.",
     "equipment": "Park boundary map, NPS superintendent compendium.",
-    "diagram": "Verify NPS unit boundary lines | Leave all rocks and wood intact | Photograph without disturbing site",
-    "visual": "Conceptual federal regulation gate anchoring 36 CFR 2.1 zero-collection boundaries on National Park System lands.",
+    "diagram": "Observe the feature in place | Record location and visible features | Check the park-specific rule",
+    "visual": "An outcrop remains in the ground while a field notebook records its visible outline and location. The book is labeled observation only. The notebook is not a collection permit. Specific authorizations and park rules must be checked separately. Conceptual, not to scale.",
     "failure": {
       "text": "Pocketing beach agates, fossils, or pipestone fragments inside federal park units violates federal law and damages irreplaceable heritage sites.",
       "claims": [
@@ -27417,7 +27418,7 @@
       ]
     },
     "verify": {
-      "text": "Zero natural or cultural specimens are disturbed or removed within NPS boundaries.",
+      "text": "The record documents the feature in place and the source of the applicable rule. It makes no claim to a permit.",
       "claims": [
         "R08"
       ]
@@ -27438,19 +27439,19 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Verify DNR land designations before fieldwork because Minnesota State Parks prohibit removing rocks, minerals, fossils, soil, or live vegetation.",
+        "text": "Verify that the location is a Minnesota state park or forest recreation area. Minnesota Rule 6100.0900 protects natural resources including minerals unless otherwise provided by law.",
         "claims": [
           "R09"
         ]
       },
       {
-        "text": "Observe even stricter rules in Minnesota Scientific and Natural Areas (SNAs), which forbid all collecting, fires, camping, and habitat disturbance.",
+        "text": "In an SNA, leave rocks and fossils in place. Check the DNR rules for that particular site. Any permit or exception must cover the actual activity.",
         "claims": [
           "R10"
         ]
       },
       {
-        "text": "Keep rockhounding and geological collection strictly outside State Park and SNA boundaries even along popular Lake Superior or river shorelines.",
+        "text": "Apply the rule at the actual shoreline or trail location. Do not assume water access changes the land designation or gives collection permission.",
         "claims": [
           "R09",
           "R10",
@@ -27464,8 +27465,8 @@
     "objective": "Follow Minnesota DNR rules prohibiting rock, mineral, soil, fossil, and plant collection inside State Parks and SNAs.",
     "applies": "All Minnesota State Parks, State Recreation Areas, and Scientific and Natural Areas.",
     "equipment": "Minnesota DNR park/SNA map and boundary signage.",
-    "diagram": "Check State Park vs SNA status | Keep rocks, soil and wood in place | Stay on designated trails in SNAs",
-    "visual": "Conceptual state-land regulatory gate contrasting strict SNA zero-disturbance boundaries with State Park rules.",
+    "diagram": "Identify park or SNA designation | Check the exact site rules | Leave rock in place",
+    "visual": "Two separately signed locations show a rock remaining on the ground in each. The signs identify different land designations. Minnesota state park rules and Scientific and Natural Area rules must be consulted for the exact site and activity. The drawings give no permit or harvesting approval. Conceptual, not to scale.",
     "failure": {
       "text": "Assuming Lake Superior beaches inside state parks allow agate picking violates state resource rules and degrades protected shorelines.",
       "claims": [
@@ -27497,20 +27498,20 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Obtain explicit prior permission from private landowners before entering fields, creek beds, or gravel pits, and honor all access conditions.",
+        "text": "Respect private property and access controls. Obtain explicit prior permission for any lawful private-land visit.",
         "claims": [
           "R11"
         ]
       },
       {
-        "text": "Never enter active or abandoned commercial quarries, mine pits, or steep highway roadcuts where blasting, heavy haul traffic, flooded drop-offs, and rockfall kill trespassers.",
+        "text": "Keep out of restricted pits and quarries. Rock and entire highwall sections can fall without a visitor being able to judge stability.",
         "claims": [
           "R11",
           "R16"
         ]
       },
       {
-        "text": "Keep clear of high-speed highway shoulders when inspecting roadcut geology; park only in lawful pullouts completely off the traveled lane.",
+        "text": "Do not use active haul roads or unsafe highway shoulders as observation sites. Remain in lawful areas clear of vehicles and unstable ground.",
         "claims": [
           "R11"
         ]
@@ -27522,8 +27523,8 @@
     "objective": "Manage lawful rock-collecting permission and lethal mechanical/collapse hazards around gravel pits, roadcuts, and private property.",
     "applies": "Lawful non-park rockhounding in public gravel areas or permission-granted private land.",
     "equipment": "Written landowner permission, high-visibility vest near lawful roadsides, hard hat/eye protection where authorized.",
-    "diagram": "Secure explicit landowner permission | Exclude active quarries and traffic | Stay clear of vertical pit walls",
-    "visual": "Conceptual spatial exclusion map isolating active quarry highwalls, haul roads, and highway shoulders from lawful safe observation.",
+    "diagram": "Verify ownership and access | Stay outside the working pit | Avoid highwalls and traffic",
+    "visual": "An overview shows a public road, a gated private entry, a haul road and an excavation with a highwall. The observer remains outside the gate and clear of traffic. Property permission and safe access are separate questions. No route into the quarry is provided. Conceptual, not to scale.",
     "failure": {
       "text": "Trespassing into active gravel pits or stopping on narrow highway shoulders exposes rockhounds to wall slumps, machinery blind spots, and traffic strikes.",
       "claims": [

@@ -2776,6 +2776,79 @@
           "remaining_dependencies": "Engineering geologist review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B42",
+      "theme": "Site-specific authority, contamination exclusions and observation records",
+      "relationship": "Location and parcel boundaries, soil exposure corridors, public-health lookup, habitat protection and physical quarry exclusions",
+      "plates": [
+        {
+          "page_id": "Z05-P11",
+          "physical_relationship": "A plan view shows rail tracks, a roadside ditch and plants bordering a cultivated field. A marked observation point lies at the edge of the ditch. It is excluded from gathering; no neighboring ground is marked safe. The drawing gives no safe setback or edible identification. Conceptual, not to scale.",
+          "source_basis": "B19/R12: https://www.epa.gov/lead/lead-soil \u2014 Sources of lead in soil, including legacy roadway and paint sources; reducing exposure and testing. B19 provides the existing disturbed-site caution. Example corridors exclude gathering without assigning uptake to a particular species.",
+          "construction": "scripts/w2c_plates_b42.py",
+          "geometry_validation": "Maps and records are constructed teaching examples. No map defines a real property line, safe setback, clean soil, verified catch, food approval, legal permit or field identification.",
+          "inspection": "Inspected all six reader cards on mobile and desktop and compared the color and grayscale artwork and Letter/A4 proofs. The ditch exclusion, named-water advisory record, observation beside the parcel boundary, notebook outline, distinct land-designation signs and observer outside the quarry gate remain distinguishable in grayscale. Each page retains its stop condition and the examples convey no collection or consumption clearance.",
+          "card_changes": "Removed inference that a site-history check could certify clean soil or all fungi have the same uptake.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Environmental toxicologist and botanist review pending."
+        },
+        {
+          "page_id": "Z06-P15",
+          "physical_relationship": "A schematic lake and river inlet sit beside a blank advisory lookup sheet. Its fields are waterbody or river segment, species and size if listed, population group and current guidance. No actual lake, species identification, serving rate or consumption approval is given. Conceptual, not to scale.",
+          "source_basis": "H04/H05: https://www.health.state.mn.us/communities/environment/fish/guidelines.html \u2014 Waterbody-specific, Northeast and Statewide Fish Consumption Guidelines, waterbody and population grouping and fallback where no waterbody-specific listing exists. A dated blank lookup, never a meal limit, fish identification or consumption approval.",
+          "construction": "scripts/w2c_plates_b42.py",
+          "geometry_validation": "Maps and records are constructed teaching examples. No map defines a real property line, safe setback, clean soil, verified catch, food approval, legal permit or field identification.",
+          "inspection": "Inspected all six reader cards on mobile and desktop and compared the color and grayscale artwork and Letter/A4 proofs. The ditch exclusion, named-water advisory record, observation beside the parcel boundary, notebook outline, distinct land-designation signs and observer outside the quarry gate remain distinguishable in grayscale. Each page retains its stop condition and the examples convey no collection or consumption clearance.",
+          "card_changes": "Corrected the outdated blanket statewide fallback and included the Northeast regional guidance.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Public-health toxicologist and MDH reviewer review pending."
+        },
+        {
+          "page_id": "Z08-P05",
+          "physical_relationship": "A fictional parcel map places an observation point beside a boundary between a park unit and a private parcel. A separate note lists the exact location, land manager and applicable rule or permission to verify. The boundary is not an actual cadastral map and gives no access permission. Conceptual, not to scale.",
+          "source_basis": "R08/R09/R10/R11: https://www.nps.gov/subjects/geology/permits.htm \u2014 NPS geology collecting permits and specific legal exceptions. https://www.revisor.mn.gov/rules/6100.0900/ \u2014 Environmental protection, state park natural resources. https://www.dnr.state.mn.us/snas/rules.html \u2014 No collecting plants, animals, rocks or fossils; scientific permits and posted site rules. Fictional map only.",
+          "construction": "scripts/w2c_plates_b42.py",
+          "geometry_validation": "Maps and records are constructed teaching examples. No map defines a real property line, safe setback, clean soil, verified catch, food approval, legal permit or field identification.",
+          "inspection": "Inspected all six reader cards on mobile and desktop and compared the color and grayscale artwork and Letter/A4 proofs. The ditch exclusion, named-water advisory record, observation beside the parcel boundary, notebook outline, distinct land-designation signs and observer outside the quarry gate remain distinguishable in grayscale. Each page retains its stop condition and the examples convey no collection or consumption clearance.",
+          "card_changes": "Qualified broad legal categories and made the boundary schematic explicitly fictional.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Public-lands resource manager and legal reviewer review pending."
+        },
+        {
+          "page_id": "Z08-P55",
+          "physical_relationship": "An outcrop remains in the ground while a field notebook records its visible outline and location. The book is labeled observation only. The notebook is not a collection permit. Specific authorizations and park rules must be checked separately. Conceptual, not to scale.",
+          "source_basis": "R08: 36 CFR 2.1(a)(1)(iii)\u2013(iv), https://www.ecfr.gov/current/title-36/chapter-I/part-2/section-2.1 ; https://www.nps.gov/subjects/geology/permits.htm \u2014 restrictions and exceptions, including specific statutory authority and Alaska provisions. Observation example gives no collection authority.",
+          "construction": "scripts/w2c_plates_b42.py",
+          "geometry_validation": "Maps and records are constructed teaching examples. No map defines a real property line, safe setback, clean soil, verified catch, food approval, legal permit or field identification.",
+          "inspection": "Inspected all six reader cards on mobile and desktop and compared the color and grayscale artwork and Letter/A4 proofs. The ditch exclusion, named-water advisory record, observation beside the parcel boundary, notebook outline, distinct land-designation signs and observer outside the quarry gate remain distinguishable in grayscale. Each page retains its stop condition and the examples convey no collection or consumption clearance.",
+          "card_changes": "Bounded the ordinary-visitor prohibition to the actual jurisdiction, preserving specific legal authorizations.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Federal public-lands resource manager review pending."
+        },
+        {
+          "page_id": "Z08-P56",
+          "physical_relationship": "Two separately signed locations show a rock remaining on the ground in each. The signs identify different land designations. Minnesota state park rules and Scientific and Natural Area rules must be consulted for the exact site and activity. The drawings give no permit or harvesting approval. Conceptual, not to scale.",
+          "source_basis": "R09/R10: https://www.revisor.mn.gov/rules/6100.0900/ \u2014 subpart 1 environmental protection, including minerals. https://www.dnr.state.mn.us/snas/rules.html \u2014 No collecting plants, animals, rocks or fossils; scientists may be allowed collections by permit, with site-specific exceptions for some activities. No exception for one activity is transferred to rocks.",
+          "construction": "scripts/w2c_plates_b42.py",
+          "geometry_validation": "Maps and records are constructed teaching examples. No map defines a real property line, safe setback, clean soil, verified catch, food approval, legal permit or field identification.",
+          "inspection": "Inspected all six reader cards on mobile and desktop and compared the color and grayscale artwork and Letter/A4 proofs. The ditch exclusion, named-water advisory record, observation beside the parcel boundary, notebook outline, distinct land-designation signs and observer outside the quarry gate remain distinguishable in grayscale. Each page retains its stop condition and the examples convey no collection or consumption clearance.",
+          "card_changes": "Replaced a blanket all-activity prohibition with the actual DNR ordinary-visitor rock boundary.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Minnesota DNR resource manager review pending."
+        },
+        {
+          "page_id": "Z08-P57",
+          "physical_relationship": "An overview shows a public road, a gated private entry, a haul road and an excavation with a highwall. The observer remains outside the gate and clear of traffic. Property permission and safe access are separate questions. No route into the quarry is provided. Conceptual, not to scale.",
+          "source_basis": "R11/R16: https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/Safety_Alert-Highwalls_FINAL.pdf \u2014 Danger: Highwall Failures, falling rock and wall sections. The constructed site is a visitor exclusion example; no quarry access, setback or travel lane is approved.",
+          "construction": "scripts/w2c_plates_b42.py",
+          "geometry_validation": "Maps and records are constructed teaching examples. No map defines a real property line, safe setback, clean soil, verified catch, food approval, legal permit or field identification.",
+          "inspection": "Inspected all six reader cards on mobile and desktop and compared the color and grayscale artwork and Letter/A4 proofs. The ditch exclusion, named-water advisory record, observation beside the parcel boundary, notebook outline, distinct land-designation signs and observer outside the quarry gate remain distinguishable in grayscale. Each page retains its stop condition and the examples convey no collection or consumption clearance.",
+          "card_changes": "Separated private permission from physical safety and marked the gate, haul road and excavation.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Public-lands legal and quarry safety reviewer review pending."
+        }
+      ]
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "fd89c09891b226d7c9fc06433758149c5c82c0cb60b28a5244b0679c331f8b38",
+  "register_sha256": "79533e7358cafc9c2e9c1d49203e86af21df76cc8e27d69306f05fdce17ac8c8",
   "counts": {
-    "completed_editorial_candidate": 224,
-    "queued": 116,
+    "completed_editorial_candidate": 230,
+    "queued": 110,
     "specialist_blocked": 41
   },
   "tasks": {
@@ -4617,9 +4617,9 @@
       "source_findings": [
         "A04-B19"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Diagnostic evidence boundary",
+      "group": "Site boundaries and exclusion evidence",
       "mechanism": "Reject roadsides & utility corridors / Exclude sprayed turf & industrial lots / Watch floodwater & pet-waste edges",
       "source_dependencies": "B19 §Terrestrial invasive species and roadside contamination hazards | R12 §Soil contamination and urban/industrial lead hazards | H16 §Mammal ecology, seasonal movement, and sign interpretation",
       "reader_claim_ids": [
@@ -4627,12 +4627,20 @@
         "H16",
         "R12"
       ],
-      "source_basis": "B19 §Terrestrial invasive species and roadside contamination hazards | R12 §Soil contamination and urban/industrial lead hazards | H16 §Mammal ecology, seasonal movement, and sign interpretation",
-      "batch": "",
+      "source_basis": "B19/R12: https://www.epa.gov/lead/lead-soil — Sources of lead in soil, including legacy roadway and paint sources; reducing exposure and testing. B19 provides the existing disturbed-site caution. Example corridors exclude gathering without assigning uptake to a particular species.",
+      "batch": "W2C-B42",
       "reviewer": "Environmental toxicologist and botanist",
-      "dependencies": "Generic hazard_exclusion_map box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Environmental toxicologist and botanist review pending.",
       "predecessor_sha256": "4b02ca0b575c64cc6a29ac9d179ece6b17fb0283c27db402c38b08383a14e203",
-      "revised_sha256": ""
+      "revised_sha256": "e7fdf0826b48c8e87a35b780e25b2000c395486382bf6cb748724926292bb656",
+      "inspection_inputs": {
+        "reader/Z05-P11.html": "c83559839856f6ac3ba37a88de5c91d41a6a65e7697747667162d2b501e92af1",
+        "reader/visuals/Z05-P11.svg": "e7fdf0826b48c8e87a35b780e25b2000c395486382bf6cb748724926292bb656",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B42-VISUAL-QA.json": "4cf9ec8bd5c4819ace209373559bbee2ef50fd3b613f44a915aa3276c59bc412"
+      }
     },
     "Z05-P12": {
       "source_findings": [
@@ -4946,9 +4954,9 @@
     },
     "Z08-P05": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Geological specimen and material",
+      "group": "Site boundaries and exclusion evidence",
       "mechanism": "Confirm governing land authority / Check statutory collecting exclusions / Leave protected features untouched",
       "source_dependencies": "R08 §36 CFR 2.1 natural resource collecting prohibitions | R09 §State park natural-feature protection | R10 §No collecting plants, animals, rocks or fossils; Foraging",
       "reader_claim_ids": [
@@ -4957,12 +4965,20 @@
         "R10",
         "R11"
       ],
-      "source_basis": "R08 §36 CFR 2.1 natural resource collecting prohibitions | R09 §State park natural-feature protection | R10 §No collecting plants, animals, rocks or fossils; Foraging",
-      "batch": "",
+      "source_basis": "R08/R09/R10/R11: https://www.nps.gov/subjects/geology/permits.htm — NPS geology collecting permits and specific legal exceptions. https://www.revisor.mn.gov/rules/6100.0900/ — Environmental protection, state park natural resources. https://www.dnr.state.mn.us/snas/rules.html — No collecting plants, animals, rocks or fossils; scientific permits and posted site rules. Fictional map only.",
+      "batch": "W2C-B42",
       "reviewer": "Public-lands resource manager and legal reviewer",
-      "dependencies": "Generic regulation_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Public-lands resource manager and legal reviewer review pending.",
       "predecessor_sha256": "7bd311550e1fe045f3b3a3891be07b6693f4ae6949da8941a1ace9c9d1ad397d",
-      "revised_sha256": ""
+      "revised_sha256": "122469c68dc56e828dd3885a9ea9a4101d755d133de4a1fbefe6a41ae8848977",
+      "inspection_inputs": {
+        "reader/Z08-P05.html": "a909dbc2fdd72ce1df6aca5dd1d2e4cf8d224acbee9f9fce4d5056921e082284",
+        "reader/visuals/Z08-P05.svg": "122469c68dc56e828dd3885a9ea9a4101d755d133de4a1fbefe6a41ae8848977",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B42-VISUAL-QA.json": "4cf9ec8bd5c4819ace209373559bbee2ef50fd3b613f44a915aa3276c59bc412"
+      }
     },
     "Z08-P10": {
       "source_findings": [],
@@ -5638,27 +5654,35 @@
     },
     "Z08-P55": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Geological specimen and material",
+      "group": "Site boundaries and exclusion evidence",
       "mechanism": "Verify NPS unit boundary lines / Leave all rocks and wood intact / Photograph without disturbing site",
       "source_dependencies": "R08 §36 CFR 2.1 natural resource collecting prohibitions | R19 §Specimen documentation, scale, and locality recording",
       "reader_claim_ids": [
         "R08",
         "R19"
       ],
-      "source_basis": "R08 §36 CFR 2.1 natural resource collecting prohibitions | R19 §Specimen documentation, scale, and locality recording",
-      "batch": "",
+      "source_basis": "R08: 36 CFR 2.1(a)(1)(iii)–(iv), https://www.ecfr.gov/current/title-36/chapter-I/part-2/section-2.1 ; https://www.nps.gov/subjects/geology/permits.htm — restrictions and exceptions, including specific statutory authority and Alaska provisions. Observation example gives no collection authority.",
+      "batch": "W2C-B42",
       "reviewer": "Federal public-lands resource manager",
-      "dependencies": "Generic regulation_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Federal public-lands resource manager review pending.",
       "predecessor_sha256": "e1c5b1369b1e87f2b37d98e7bf15ced2379d0ac3cafce08025a3cbc033141bd1",
-      "revised_sha256": ""
+      "revised_sha256": "54227632c57c0e699a1aa5a11c99e15e939bc99527c55ae46128d12c34060d80",
+      "inspection_inputs": {
+        "reader/Z08-P55.html": "325161f9ac823919958a49a52f691c31562cf7ec1dfad59d97b7fc890e258088",
+        "reader/visuals/Z08-P55.svg": "54227632c57c0e699a1aa5a11c99e15e939bc99527c55ae46128d12c34060d80",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B42-VISUAL-QA.json": "4cf9ec8bd5c4819ace209373559bbee2ef50fd3b613f44a915aa3276c59bc412"
+      }
     },
     "Z08-P56": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Geological specimen and material",
+      "group": "Site boundaries and exclusion evidence",
       "mechanism": "Check State Park vs SNA status / Keep rocks, soil and wood in place / Stay on designated trails in SNAs",
       "source_dependencies": "R09 §State park natural-feature protection | R10 §No collecting plants, animals, rocks or fossils; Foraging | R11 §Lawful public-land gravel-pit and road-cut rock collecting limits",
       "reader_claim_ids": [
@@ -5666,30 +5690,46 @@
         "R10",
         "R11"
       ],
-      "source_basis": "R09 §State park natural-feature protection | R10 §No collecting plants, animals, rocks or fossils; Foraging | R11 §Lawful public-land gravel-pit and road-cut rock collecting limits",
-      "batch": "",
+      "source_basis": "R09/R10: https://www.revisor.mn.gov/rules/6100.0900/ — subpart 1 environmental protection, including minerals. https://www.dnr.state.mn.us/snas/rules.html — No collecting plants, animals, rocks or fossils; scientists may be allowed collections by permit, with site-specific exceptions for some activities. No exception for one activity is transferred to rocks.",
+      "batch": "W2C-B42",
       "reviewer": "Minnesota DNR resource manager",
-      "dependencies": "Generic regulation_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Minnesota DNR resource manager review pending.",
       "predecessor_sha256": "dc42464e5b6f3e729eab078767ba2c54e8e4eb928a1ba3251fc793186e4e7c9a",
-      "revised_sha256": ""
+      "revised_sha256": "727002ce59b54736579ed67cf45a7a85eab0bc7b1bed20d8ec6e422fb5930d0c",
+      "inspection_inputs": {
+        "reader/Z08-P56.html": "ad84b9f2f7a1cd028ea583231cf5df5c27eda685a0b299efaed21cdb8ea0757d",
+        "reader/visuals/Z08-P56.svg": "727002ce59b54736579ed67cf45a7a85eab0bc7b1bed20d8ec6e422fb5930d0c",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B42-VISUAL-QA.json": "4cf9ec8bd5c4819ace209373559bbee2ef50fd3b613f44a915aa3276c59bc412"
+      }
     },
     "Z08-P57": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Geological specimen and material",
+      "group": "Site boundaries and exclusion evidence",
       "mechanism": "Secure explicit landowner permission / Exclude active quarries and traffic / Stay clear of vertical pit walls",
       "source_dependencies": "R11 §Lawful public-land gravel-pit and road-cut rock collecting limits | R16 §Sedimentary limestone, sandstone, and shale permeability",
       "reader_claim_ids": [
         "R11",
         "R16"
       ],
-      "source_basis": "R11 §Lawful public-land gravel-pit and road-cut rock collecting limits | R16 §Sedimentary limestone, sandstone, and shale permeability",
-      "batch": "",
+      "source_basis": "R11/R16: https://www.msha.gov/sites/default/files/Alerts%20and%20Hazards/Safety_Alert-Highwalls_FINAL.pdf — Danger: Highwall Failures, falling rock and wall sections. The constructed site is a visitor exclusion example; no quarry access, setback or travel lane is approved.",
+      "batch": "W2C-B42",
       "reviewer": "Public-lands legal and quarry safety reviewer",
-      "dependencies": "Generic hazard_exclusion_map box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Public-lands legal and quarry safety reviewer review pending.",
       "predecessor_sha256": "03cbb45b43cde7d936203407ae3d75ccabcdac672655792f97629c69ee0ea600",
-      "revised_sha256": ""
+      "revised_sha256": "999e3e7a836a1b94c8030656f9e9dad03521dd5944d6df32182146283f29a35d",
+      "inspection_inputs": {
+        "reader/Z08-P57.html": "287609f91869cc67dc650bc0ff132d12cf69ab0b16af51166b24f3f29e404267",
+        "reader/visuals/Z08-P57.svg": "999e3e7a836a1b94c8030656f9e9dad03521dd5944d6df32182146283f29a35d",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B42-VISUAL-QA.json": "4cf9ec8bd5c4819ace209373559bbee2ef50fd3b613f44a915aa3276c59bc412"
+      }
     },
     "Z11-P11": {
       "source_findings": [],
@@ -8766,21 +8806,29 @@
     },
     "Z06-P15": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Site boundaries and exclusion evidence",
       "mechanism": "Look up exact lake or river reach / Match fish species and length / Follow strictest meal-frequency cap",
       "source_dependencies": "H04 §Waterbody-specific fish consumption advisories (mercury, PFAS, PCBs) | H05 §Trimming fat and skin limits for organic contaminants vs mercury",
       "reader_claim_ids": [
         "H04",
         "H05"
       ],
-      "source_basis": "H04 §Waterbody-specific fish consumption advisories (mercury, PFAS, PCBs) | H05 §Trimming fat and skin limits for organic contaminants vs mercury",
-      "batch": "",
+      "source_basis": "H04/H05: https://www.health.state.mn.us/communities/environment/fish/guidelines.html — Waterbody-specific, Northeast and Statewide Fish Consumption Guidelines, waterbody and population grouping and fallback where no waterbody-specific listing exists. A dated blank lookup, never a meal limit, fish identification or consumption approval.",
+      "batch": "W2C-B42",
       "reviewer": "Public-health toxicologist and MDH reviewer",
-      "dependencies": "Generic regulation_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Public-health toxicologist and MDH reviewer review pending.",
       "predecessor_sha256": "14d5c9deb5909d985d9036cf33757b093bb79915491affffd0c709966ccb7edc",
-      "revised_sha256": ""
+      "revised_sha256": "18a2be1aea54d4fa0995ddc3e671728adb551c7e06ff7d3d4d1b976b07dd082e",
+      "inspection_inputs": {
+        "reader/Z06-P15.html": "e9a2ec31ce7e56d07ef051abf9ea47839ab3e59722e9025ae31b6cc527fb7d85",
+        "reader/visuals/Z06-P15.svg": "18a2be1aea54d4fa0995ddc3e671728adb551c7e06ff7d3d4d1b976b07dd082e",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B42-VISUAL-QA.json": "4cf9ec8bd5c4819ace209373559bbee2ef50fd3b613f44a915aa3276c59bc412"
+      }
     },
     "Z06-P20": {
       "source_findings": [],
@@ -12364,7 +12412,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 129
+    "P2": 123
   },
   "specialist_holds": [
     {

@@ -5605,15 +5605,7 @@
     "hold": "HOLD: Photos do not prove composition"
   },
   "Z08-P05": {
-    "type": "regulation_boundary",
-    "variant": "collecting",
-    "authority": "NPS 36 CFR 2.1 \u00b7 MN DNR \u00b7 Landowner",
-    "checks": [
-      "Verify exact park, SNA, forest, or private boundary",
-      "Confirm collecting statute & current date before touching",
-      "Stay out of active quarries & highway right-of-way"
-    ],
-    "prohibition": "STOP: Zero collecting in National Parks, MN State Parks & SNAs"
+    "type": "w2c_artwork"
   },
   "Z08-P06": {
     "type": "branch",
@@ -6084,37 +6076,13 @@
     "trigger": "HOLD: Uncertain specimens are never cleared for field use"
   },
   "Z08-P55": {
-    "type": "regulation_boundary",
-    "variant": "nps_cfr",
-    "authority": "36 CFR 2.1 \u00b7 National Park Service",
-    "checks": [
-      "Confirm exact NPS unit & riverway boundaries",
-      "Check park Superintendent Compendium rules",
-      "Limit fieldwork strictly to non-contact photos"
-    ],
-    "prohibition": "STOP: Collecting rocks, fossils, soil, or wood is prohibited"
+    "type": "w2c_artwork"
   },
   "Z08-P56": {
-    "type": "regulation_boundary",
-    "variant": "mn_parks",
-    "authority": "Minnesota DNR \u00b7 State Parks & SNAs",
-    "checks": [
-      "Check DNR land-type map before entering site",
-      "Zero collecting of rocks, soil, or plants in parks",
-      "Obey strict SNA zero-disturbance & no-fire rules"
-    ],
-    "prohibition": "STOP: Leave all rocks, minerals & wood undisturbed"
+    "type": "w2c_artwork"
   },
   "Z08-P57": {
-    "type": "hazard_exclusion_map",
-    "variant": "quarry",
-    "zones": [
-      "Active quarry highwall & pit: zero entry",
-      "Highway shoulder: traffic strike zone",
-      "Permitted low-slope site: lawful study"
-    ],
-    "buffer": "Explicit landowner permission required",
-    "report": "Verify site status before every visit"
+    "type": "w2c_artwork"
   },
   "Z08-P58": {
     "type": "branch",
@@ -6346,15 +6314,7 @@
     "cue": "Mandatory under Minnesota AIS statute at every water access"
   },
   "Z06-P15": {
-    "type": "regulation_boundary",
-    "variant": "mdh_fish",
-    "authority": "MN Dept. of Health Fish Guidelines",
-    "checks": [
-      "Look up exact lake/river reach & current date",
-      "Match fish species, length & contaminant type",
-      "Apply stricter limit for pregnancy & kids < 15"
-    ],
-    "prohibition": "STOP: Water clarity never proves fish are free of mercury/PFAS"
+    "type": "w2c_artwork"
   },
   "Z06-P16": {
     "type": "escalation_ladder",
@@ -7362,15 +7322,7 @@
     "prohibition": "Uncertain land status or species protection: leave it in place"
   },
   "Z05-P11": {
-    "type": "hazard_exclusion_map",
-    "variant": "site_contam",
-    "zones": [
-      "Roads, rails & sprayed lawns: reject all",
-      "Industrial/flooded soil: heavy metals",
-      "Verified clean site: still HOLD for ID"
-    ],
-    "buffer": "Clean taxonomy never overrides dirty soil",
-    "report": "Check municipal spray & soil history"
+    "type": "w2c_artwork"
   },
   "Z05-P12": {
     "type": "correct_vs_wrong",

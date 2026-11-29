@@ -58,11 +58,11 @@ Z08-P05 | Public-Land Rock and Mineral Collecting Restrictions | New manuscript 
 objective: Verify land ownership and collecting statutes before removing any rock, mineral, soil, or fossil specimen from a site.
 applies: Federal parks, Minnesota State Parks, Scientific and Natural Areas, public forests, and private land.
 equipment: Land-ownership map, posted boundary notices, current agency rules.
-diagram: Confirm governing land authority | Check statutory collecting exclusions | Leave protected features untouched
-visual: Conceptual regulatory verification gate contrasting prohibited federal/state preserves with permission-gated public or private sites.
-action: Confirm exact land jurisdiction before picking up specimens because National Parks under 36 CFR 2.1, Minnesota State Parks, and SNAs prohibit removing rocks, soil, or fossils. @R08,R09,R10
-action: Obtain explicit landowner permission before collecting on private property and stay clear of active quarries, steep roadcuts, and highway traffic zones. @R11
-action: Record the governing agency, rule source, and check date whenever limited public-land rock collecting is permitted under local guidelines. @R08,R11
+diagram: Verify the parcel and authority | Check rule and permission | Leave material when uncertain
+visual: A fictional parcel map places an observation point beside a boundary between a park unit and a private parcel. A separate note lists the exact location, land manager and applicable rule or permission to verify. The boundary is not an actual cadastral map and gives no access permission. Conceptual, not to scale.
+action: Determine the actual parcel and land manager. Check the rule for that location and material before disturbing any specimen. @R08,R09,R10
+action: On private land, obtain the owner’s permission and respect access restrictions. Stay clear of hazardous excavations and road shoulders. @R11
+action: Record the source, date and scope of any specific authorization. Permission for one activity or site does not transfer to another. @R08,R11
 failure: Assuming shoreline cobbles or roadside gravel are free to take results in unlawful resource removal, trespass, or severe traffic and quarry hazards. @R08,R09,R11
 verify: Jurisdiction, collecting permission, and physical site safety are documented before any specimen leaves the ground. @R08,R11
 stop: Stop immediately and leave every stone in place when land boundaries are uncertain or signs indicate a park, monument, SNA, or tribal preserve. @R08,R09,R10
@@ -758,13 +758,13 @@ Z08-P55 | Federal 36 CFR 2.1 National Park Resource Protection | New manuscript 
 objective: Comply with strict federal regulations prohibiting removal or disturbance of rocks, minerals, fossils, soil, and wood in National Park System units.
 applies: Voyageurs National Park, Grand Portage, Pipestone, Mississippi National River, and all NPS units.
 equipment: Park boundary map, NPS superintendent compendium.
-diagram: Verify NPS unit boundary lines | Leave all rocks and wood intact | Photograph without disturbing site
-visual: Conceptual federal regulation gate anchoring 36 CFR 2.1 zero-collection boundaries on National Park System lands.
-action: Confirm before fieldwork whether land lies inside a National Park, Monument, Scenic Riverway, or Lakeshore where 36 CFR 2.1 prohibits possessing or removing rocks, minerals, fossils, or plants. @R08
-action: Check the park-specific Superintendent Compendium because even downed firewood gathering is tightly restricted or prohibited in many NPS units. @R08
-action: Practice observation-only geology inside federal parks using photographs and field sketches without hammering outcrops or moving cairns. @R08,R19
+diagram: Observe the feature in place | Record location and visible features | Check the park-specific rule
+visual: An outcrop remains in the ground while a field notebook records its visible outline and location. The book is labeled observation only. The notebook is not a collection permit. Specific authorizations and park rules must be checked separately. Conceptual, not to scale.
+action: For ordinary visitor use on applicable National Park System lands, leave fossils and mineral resources undisturbed. Verify the unit and any specific legal authorization with park staff. @R08
+action: Check applicable park rules and the superintendent’s compendium for the actual activity. An allowance for a different resource is not authority to remove rock. @R08
+action: Observe and document from an authorized location. Leave specimens in place and avoid damaging outcrops. @R08,R19
 failure: Pocketing beach agates, fossils, or pipestone fragments inside federal park units violates federal law and damages irreplaceable heritage sites. @R08
-verify: Zero natural or cultural specimens are disturbed or removed within NPS boundaries. @R08
+verify: The record documents the feature in place and the source of the applicable rule. It makes no claim to a permit. @R08
 stop: Stop collecting immediately if NPS signage, park maps, or federal riverway boundaries appear. @R08
 reviewer: Federal public-lands resource manager
 
@@ -772,11 +772,11 @@ Z08-P56 | Minnesota State Parks and Scientific and Natural Areas Rules | New man
 objective: Follow Minnesota DNR rules prohibiting rock, mineral, soil, fossil, and plant collection inside State Parks and SNAs.
 applies: All Minnesota State Parks, State Recreation Areas, and Scientific and Natural Areas.
 equipment: Minnesota DNR park/SNA map and boundary signage.
-diagram: Check State Park vs SNA status | Keep rocks, soil and wood in place | Stay on designated trails in SNAs
-visual: Conceptual state-land regulatory gate contrasting strict SNA zero-disturbance boundaries with State Park rules.
-action: Verify DNR land designations before fieldwork because Minnesota State Parks prohibit removing rocks, minerals, fossils, soil, or live vegetation. @R09
-action: Observe even stricter rules in Minnesota Scientific and Natural Areas (SNAs), which forbid all collecting, fires, camping, and habitat disturbance. @R10
-action: Keep rockhounding and geological collection strictly outside State Park and SNA boundaries even along popular Lake Superior or river shorelines. @R09,R10,R11
+diagram: Identify park or SNA designation | Check the exact site rules | Leave rock in place
+visual: Two separately signed locations show a rock remaining on the ground in each. The signs identify different land designations. Minnesota state park rules and Scientific and Natural Area rules must be consulted for the exact site and activity. The drawings give no permit or harvesting approval. Conceptual, not to scale.
+action: Verify that the location is a Minnesota state park or forest recreation area. Minnesota Rule 6100.0900 protects natural resources including minerals unless otherwise provided by law. @R09
+action: In an SNA, leave rocks and fossils in place. Check the DNR rules for that particular site. Any permit or exception must cover the actual activity. @R10
+action: Apply the rule at the actual shoreline or trail location. Do not assume water access changes the land designation or gives collection permission. @R09,R10,R11
 failure: Assuming Lake Superior beaches inside state parks allow agate picking violates state resource rules and degrades protected shorelines. @R09,R10
 verify: Park and SNA boundaries are confirmed before entry and all geological features remain untouched. @R09,R10
 stop: Stop picking up any stone, driftwood, or soil the moment State Park or SNA boundary signs appear. @R09,R10
@@ -786,11 +786,11 @@ Z08-P57 | Private Land Permission, Gravel Pits and Quarry Hazards | New manuscri
 objective: Manage lawful rock-collecting permission and lethal mechanical/collapse hazards around gravel pits, roadcuts, and private property.
 applies: Lawful non-park rockhounding in public gravel areas or permission-granted private land.
 equipment: Written landowner permission, high-visibility vest near lawful roadsides, hard hat/eye protection where authorized.
-diagram: Secure explicit landowner permission | Exclude active quarries and traffic | Stay clear of vertical pit walls
-visual: Conceptual spatial exclusion map isolating active quarry highwalls, haul roads, and highway shoulders from lawful safe observation.
-action: Obtain explicit prior permission from private landowners before entering fields, creek beds, or gravel pits, and honor all access conditions. @R11
-action: Never enter active or abandoned commercial quarries, mine pits, or steep highway roadcuts where blasting, heavy haul traffic, flooded drop-offs, and rockfall kill trespassers. @R11,R16
-action: Keep clear of high-speed highway shoulders when inspecting roadcut geology; park only in lawful pullouts completely off the traveled lane. @R11
+diagram: Verify ownership and access | Stay outside the working pit | Avoid highwalls and traffic
+visual: An overview shows a public road, a gated private entry, a haul road and an excavation with a highwall. The observer remains outside the gate and clear of traffic. Property permission and safe access are separate questions. No route into the quarry is provided. Conceptual, not to scale.
+action: Respect private property and access controls. Obtain explicit prior permission for any lawful private-land visit. @R11
+action: Keep out of restricted pits and quarries. Rock and entire highwall sections can fall without a visitor being able to judge stability. @R11,R16
+action: Do not use active haul roads or unsafe highway shoulders as observation sites. Remain in lawful areas clear of vehicles and unstable ground. @R11
 failure: Trespassing into active gravel pits or stopping on narrow highway shoulders exposes rockhounds to wall slumps, machinery blind spots, and traffic strikes. @R11,R16
 verify: Written or verified landowner permission, safe parking, and exclusion of active pits and vertical walls are confirmed. @R11
 stop: Stop and leave immediately if no-trespassing signs, active machinery, vertical overhangs, or unsafe traffic shoulders are present. @R11,R16

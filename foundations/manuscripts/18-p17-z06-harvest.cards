@@ -198,14 +198,14 @@ Z06-P15 | Checking Minnesota Department of Health Waterbody Fish Advisories | Ne
 objective: Verify current MDH species-, size-, and waterbody-specific consumption guidelines before eating any wild-caught freshwater fish.
 applies: All Minnesota lakes, rivers, and Lake Superior angling.
 equipment: Current MDH waterbody fish-consumption lookup record and check date.
-diagram: Look up exact lake or river reach | Match fish species and length | Follow strictest meal-frequency cap
-visual: Conceptual decision boundary pairing exact waterbody lookup, fish size/species, and sensitive-population limits.
-action: Check the Minnesota Department of Health (MDH) waterbody-specific fish consumption lookup for the exact lake or river stretch, species, and fish length before eating caught fish. @H04
-action: Understand that visually healthy fish from clear pristine-looking northern lakes can still carry elevated mercury, while urban or industrial waters may add PFAS or PCB restrictions. @H04
-action: Apply statewide safe-eating guidelines when a waterbody is untested rather than assuming an unlisted lake is contaminant-free. @H04,H05
+diagram: Find the exact waterbody or reach | Match the applicable population guide | Record the current advice and date
+visual: A schematic lake and river inlet sit beside a blank advisory lookup sheet. Its fields are waterbody or river segment, species and size if listed, population group and current guidance. No actual lake, species identification, serving rate or consumption approval is given. Conceptual, not to scale.
+action: Use the current Minnesota Department of Health guidance. Find the exact lake or river reach and the appropriate population group, species and size when the table lists size. @H04,H05
+action: Fish appearance and water clarity do not establish contaminant levels or override a current advisory. @H04
+action: If the waterbody has no specific entry, follow MDH’s directions for the applicable Northeast or statewide guidelines. Check special listings such as Lake Superior separately. @H04,H05
 failure: Judging fish safety by water clarity or healthy appearance ignores invisible mercury, PFAS, and PCB contamination. @H04
-verify: Exact waterbody name, species, size bracket, check date, and MDH meal-frequency limit are verified prior to consumption. @H04
-stop: Stop and do not eat any fish from a waterbody carrying a Do Not Eat advisory or unknown chemical spill warning. @H04
+verify: Record the exact waterbody, applicable population guide, table entry and check date. Leave any uncertain species, location or advice unresolved. @H04
+stop: Follow any do-not-eat advisory or incident-specific public-health instruction. Withhold consumption when the applicable guidance cannot be verified. @H04
 reviewer: Public-health toxicologist and MDH reviewer
 
 Z06-P16 | Mercury Bioaccumulation in Predatory vs Panfish Species | New manuscript (Z06 P17 fish advisories)
