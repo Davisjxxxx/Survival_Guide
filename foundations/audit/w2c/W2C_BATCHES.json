@@ -2166,6 +2166,90 @@
           "remaining_dependencies": "Emergency dispatch, cartography and search and rescue review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B35",
+      "theme": "Independent preparedness equipment, warning and group accountability",
+      "relationship": "Component readiness, single-direction warning reception, independent backups, route accountability, alert coverage and task-specific accessible transport",
+      "plates": [
+        {
+          "page_id": "Z01-P14",
+          "physical_relationship": "A lit flashlight shows the result of a power test. An open first-aid pouch holds a wrapped item with an expiry field. A water bottle is shown with its cap removed for inspection. These checks illustrate separate items in a pre-trip inspection. Conceptual, not to scale.",
+          "source_basis": "E02/E20/T12: https://www.nps.gov/articles/10essentials.htm \u2014 Illumination and First-Aid Supplies, spare batteries and expiration dates. E20 NPS Camping: What to Bring, Shelter and Sleep System. Bottle closure is a pre-trip inspection example.",
+          "construction": "scripts/w2c_plates_b35.py",
+          "geometry_validation": "Constructed illustrations only. Travel direction is explicit, receivers have no outgoing rescue signal, map shading is qualitative, the insulating pad lies below the bag and the shelter exit is clear. No procedural loading, engineering or clinical certification.",
+          "inspection": "Checked 390 and 1280 px reader pages, full Letter color and A4 grayscale pages and each editable revision against its predecessor. Verified the group stops before the fork, broadcast arrow points to the receiver, warning is hazard-specific, transport depiction gives no loading procedure and the pad supports the sleeping bag. After correction the shelter side opening is clear and supplies sit inside the sloping roof.",
+          "card_changes": "Shows observable pre-trip checks. Removed advice to insulate fuel canisters without reference to their instructions.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Field equipment safety and search and rescue review pending."
+        },
+        {
+          "page_id": "Z01-P15",
+          "physical_relationship": "A side view shows a sweep behind the group and a lead stopped before a trail junction sign. Everyone has yet to pass the junction. A direction arrow shows the intended direction of travel. Use a pace everyone can sustain and account for everyone before proceeding. Conceptual, not to scale.",
+          "source_basis": "E11/E02: https://www.nps.gov/articles/gtgemergencyplan.htm \u2014 If traveling in a group: Stay together; During the Trip: Stay aware, trail junctions. https://www.nps.gov/grsm/planyourvisit/hiking.htm \u2014 group pace. Lead and sweep are an editorial illustration of accountability.",
+          "construction": "scripts/w2c_plates_b35.py",
+          "geometry_validation": "Constructed illustrations only. Travel direction is explicit, receivers have no outgoing rescue signal, map shading is qualitative, the insulating pad lies below the bag and the shelter exit is clear. No procedural loading, engineering or clinical certification.",
+          "inspection": "Checked 390 and 1280 px reader pages, full Letter color and A4 grayscale pages and each editable revision against its predecessor. Verified the group stops before the fork, broadcast arrow points to the receiver, warning is hazard-specific, transport depiction gives no loading procedure and the pad supports the sleeping bag. After correction the shelter side opening is clear and supplies sit inside the sloping roof.",
+          "card_changes": "Placed the whole group on the approach side of the junction.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Outdoor group leadership and search and rescue review pending."
+        },
+        {
+          "page_id": "Z01-P16",
+          "physical_relationship": "A radio mast transmits a one-way broadcast toward a weather radio. A separate phone and contact card show the equipment for a family check-in. The weather radio receives warnings and cannot send a request for help. A sent text alone does not confirm receipt. Conceptual, not to scale.",
+          "source_basis": "T14/T15/T11: https://www.weather.gov/nwr/allhazards \u2014 NWR All Hazards, broadcast direction. READY-PLAN \u2014 Family Emergency Communication Plan: out-of-area contact and meeting place. Phone messaging is a separate two-way service.",
+          "construction": "scripts/w2c_plates_b35.py",
+          "geometry_validation": "Constructed illustrations only. Travel direction is explicit, receivers have no outgoing rescue signal, map shading is qualitative, the insulating pad lies below the bag and the shelter exit is clear. No procedural loading, engineering or clinical certification.",
+          "inspection": "Checked 390 and 1280 px reader pages, full Letter color and A4 grayscale pages and each editable revision against its predecessor. Verified the group stops before the fork, broadcast arrow points to the receiver, warning is hazard-specific, transport depiction gives no loading procedure and the pad supports the sleeping bag. After correction the shelter side opening is clear and supplies sit inside the sloping roof.",
+          "card_changes": "Removed airplane mode from active alert monitoring. The radio has a one-way signal path.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Emergency communications and search and rescue review pending."
+        },
+        {
+          "page_id": "Z01-P17",
+          "physical_relationship": "Two schematic alert maps show an example severe thunderstorm watch covering several counties and a smaller warning polygon intersecting the marked town. The maps illustrate alert types independently. A warning can arrive without a prior watch. For a severe thunderstorm warning, take shelter in a substantial building. Conceptual, not to scale.",
+          "source_basis": "T16/E18/E07: https://www.weather.gov/safety/thunderstorm-ww \u2014 Severe Thunderstorm Watch and Warning: relative area, preparedness versus immediate shelter in a substantial building. T16 NWS Flood Watches and Warnings applies separately to flood events. The polygons and town are constructed examples.",
+          "construction": "scripts/w2c_plates_b35.py",
+          "geometry_validation": "Constructed illustrations only. Travel direction is explicit, receivers have no outgoing rescue signal, map shading is qualitative, the insulating pad lies below the bag and the shelter exit is clear. No procedural loading, engineering or clinical certification.",
+          "inspection": "Checked 390 and 1280 px reader pages, full Letter color and A4 grayscale pages and each editable revision against its predecessor. Verified the group stops before the fork, broadcast arrow points to the receiver, warning is hazard-specific, transport depiction gives no loading procedure and the pad supports the sleeping bag. After correction the shelter side opening is clear and supplies sit inside the sloping roof.",
+          "card_changes": "Distinguished thunderstorm warnings from flood protective actions and removed any implied watch prerequisite.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Emergency management and meteorology review pending."
+        },
+        {
+          "page_id": "Z01-P18",
+          "physical_relationship": "A folded personal plan is paired with an accessible vehicle whose lift platform is shown at its side doorway. The plan records a trusted contact, device needs and a confirmed transport provider. The drawing illustrates coordination only and supplies no dimensions or loading procedure. Conceptual, not to scale.",
+          "source_basis": "T10/T11/T13: https://www.ready.gov/sites/default/files/2023-05/ready.gov_disabilities_bookmark_front-back.pdf \u2014 Create a support network, identify transportation needs and have backup power options for assistive devices. Transport lift depiction is identification only.",
+          "construction": "scripts/w2c_plates_b35.py",
+          "geometry_validation": "Constructed illustrations only. Travel direction is explicit, receivers have no outgoing rescue signal, map shading is qualitative, the insulating pad lies below the bag and the shelter exit is clear. No procedural loading, engineering or clinical certification.",
+          "inspection": "Checked 390 and 1280 px reader pages, full Letter color and A4 grayscale pages and each editable revision against its predecessor. Verified the group stops before the fork, broadcast arrow points to the receiver, warning is hazard-specific, transport depiction gives no loading procedure and the pad supports the sleeping bag. After correction the shelter side opening is clear and supplies sit inside the sloping roof.",
+          "card_changes": "Removed unsupported minimum contact count and fixed exit count. Transport drawing gives no loading instruction.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Accessible emergency management and public health review pending."
+        },
+        {
+          "page_id": "Z01-P19",
+          "physical_relationship": "A cutaway shows a sleeping bag on an insulating pad under a tent roof. The opening and ground immediately outside are clear. Water and a light sit on the storage side, away from the exit. This is a placement diagram, not shelter construction or a guarantee of protection. Conceptual, not to scale.",
+          "source_basis": "E05/E09/E20: NWS-W \u2014 Outside and find shelter: stay dry, off cold ground and out of wind. https://www.nps.gov/articles/10essentials.htm \u2014 Extra Clothing and Emergency Shelter. E20 \u2014 Camping: What to Bring, Shelter and Sleep System. Supply placement is illustrative.",
+          "construction": "scripts/w2c_plates_b35.py",
+          "geometry_validation": "Constructed illustrations only. Travel direction is explicit, receivers have no outgoing rescue signal, map shading is qualitative, the insulating pad lies below the bag and the shelter exit is clear. No procedural loading, engineering or clinical certification.",
+          "inspection": "Checked 390 and 1280 px reader pages, full Letter color and A4 grayscale pages and each editable revision against its predecessor. Verified the group stops before the fork, broadcast arrow points to the receiver, warning is hazard-specific, transport depiction gives no loading procedure and the pad supports the sleeping bag. After correction the shelter side opening is clear and supplies sit inside the sloping roof.",
+          "card_changes": "Clarified safe water planning and linked the dry ground pad to the sleep system.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Search and rescue and wilderness medicine review pending."
+        },
+        {
+          "page_id": "Z01-P22",
+          "physical_relationship": "A dark phone and an unlit lamp represent two possible failures. A physical map with compass and a separately powered working flashlight illustrate independent backups. Reassess the trip after a critical system fails. Conceptual, not to scale.",
+          "source_basis": "E02/T06: https://www.nps.gov/articles/10essentials.htm \u2014 Navigation: physical map backup; Illumination: flashlight and spare batteries. https://www.nps.gov/articles/gtgemergencyplan.htm \u2014 Before the Trip: Get a park map and Pack the 10 Essentials. Separate backup light is an editorial example.",
+          "construction": "scripts/w2c_plates_b35.py",
+          "geometry_validation": "Constructed illustrations only. Travel direction is explicit, receivers have no outgoing rescue signal, map shading is qualitative, the insulating pad lies below the bag and the shelter exit is clear. No procedural loading, engineering or clinical certification.",
+          "inspection": "Checked 390 and 1280 px reader pages, full Letter color and A4 grayscale pages and each editable revision against its predecessor. Verified the group stops before the fork, broadcast arrow points to the receiver, warning is hazard-specific, transport depiction gives no loading procedure and the pad supports the sleeping bag. After correction the shelter side opening is clear and supplies sit inside the sloping roof.",
+          "card_changes": "Depicted a paper-map backup independent of phone power and a second light with a working beam.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Field equipment safety and search and rescue review pending."
+        }
+      ]
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "1b3deab476e1dce8ffc59dc90ff97c6edde3d896e33fbb88ddea9c2f0d63627b",
+  "register_sha256": "4383c9f9868de4126644cfba0e05b3a0f066150cadc78e804939bbacf357bbca",
   "counts": {
-    "completed_editorial_candidate": 173,
-    "queued": 173,
+    "completed_editorial_candidate": 180,
+    "queued": 166,
     "specialist_blocked": 35
   },
   "tasks": {
@@ -3205,101 +3205,157 @@
     },
     "Z01-P14": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Equipment-layout",
+      "group": "Preparedness equipment and group accountability",
       "mechanism": "Test power and offline tools / Inspect seals, poles and fabric / Verify cold-weather protection",
       "source_dependencies": "E02 §Navigation; insulation; emergency shelter; emergency food and water | T12 §Build a Kit > Basic Disaster Supplies Kit and Maintenance | E20 §Camping: What to Bring > Shelter and Sleep System",
-      "source_basis": "E02 §Navigation; insulation; emergency shelter; emergency food and water | T12 §Build a Kit > Basic Disaster Supplies Kit and Maintenance | E20 §Camping: What to Bring > Shelter and Sleep System",
-      "batch": "",
+      "source_basis": "E02/E20/T12: https://www.nps.gov/articles/10essentials.htm — Illumination and First-Aid Supplies, spare batteries and expiration dates. E20 NPS Camping: What to Bring, Shelter and Sleep System. Bottle closure is a pre-trip inspection example.",
+      "batch": "W2C-B35",
       "reviewer": "Field equipment safety and search and rescue",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Field equipment safety and search and rescue review pending.",
       "predecessor_sha256": "4d7c3112f2c10bf4026bf37bd20d310409f7d788dd2626423e20606d807a5d34",
-      "revised_sha256": ""
+      "revised_sha256": "2ea6726afdba02e0dc11c4184cdc2b0e957e3b48f2f6ce3e8d0369a74bad9b1b",
+      "inspection_inputs": {
+        "reader/Z01-P14.html": "15790287c21f479dacfcc8b74aefe1976e20fea08576c56a789d44532abcec74",
+        "reader/visuals/Z01-P14.svg": "2ea6726afdba02e0dc11c4184cdc2b0e957e3b48f2f6ce3e8d0369a74bad9b1b",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B35-VISUAL-QA.json": "bc2908141713438be672a9ca031d207213729bb07516c183d217535032edd1e7"
+      }
     },
     "Z01-P15": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Equipment-layout",
+      "group": "Preparedness equipment and group accountability",
       "mechanism": "Assign lead, sweep and backup / Regroup at every junction / Check fatigue and morale openly",
       "source_dependencies": "E11 §Plan your hike; Stay together | E02 §Navigation; insulation; emergency shelter; emergency food and water | E06 §Recognizing and treating hypothermia",
-      "source_basis": "E11 §Plan your hike; Stay together | E02 §Navigation; insulation; emergency shelter; emergency food and water | E06 §Recognizing and treating hypothermia",
-      "batch": "",
+      "source_basis": "E11/E02: https://www.nps.gov/articles/gtgemergencyplan.htm — If traveling in a group: Stay together; During the Trip: Stay aware, trail junctions. https://www.nps.gov/grsm/planyourvisit/hiking.htm — group pace. Lead and sweep are an editorial illustration of accountability.",
+      "batch": "W2C-B35",
       "reviewer": "Outdoor group leadership and search and rescue",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Outdoor group leadership and search and rescue review pending.",
       "predecessor_sha256": "d7312ca58294bb2340366a3a9cf1e6fddebf064cf2e79b950342043ddb3d973f",
-      "revised_sha256": ""
+      "revised_sha256": "df19dcea2b79fe2373c728941437da632ccf3becf9aa1bf5a82e14925b7d1ccc",
+      "inspection_inputs": {
+        "reader/Z01-P15.html": "d7e31c9a0e5a267a63e514afa4e23a0abe2e93ddf4222456f28d16ac9b68e80f",
+        "reader/visuals/Z01-P15.svg": "df19dcea2b79fe2373c728941437da632ccf3becf9aa1bf5a82e14925b7d1ccc",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B35-VISUAL-QA.json": "bc2908141713438be672a9ca031d207213729bb07516c183d217535032edd1e7"
+      }
     },
     "Z01-P16": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Equipment-layout",
+      "group": "Preparedness equipment and group accountability",
       "mechanism": "Official alerts and NWR / Written plan and out-of-area contact / Battery-smart messaging",
       "source_dependencies": "T14 §Emergency Alerts > WEA, EAS, and NOAA Weather Radio | T15 §NOAA Weather Radio All Hazards > Coverage and Receivers | T11 §Make a Plan > Family Emergency Communication Plan",
-      "source_basis": "T14 §Emergency Alerts > WEA, EAS, and NOAA Weather Radio | T15 §NOAA Weather Radio All Hazards > Coverage and Receivers | T11 §Make a Plan > Family Emergency Communication Plan",
-      "batch": "",
+      "source_basis": "T14/T15/T11: https://www.weather.gov/nwr/allhazards — NWR All Hazards, broadcast direction. READY-PLAN — Family Emergency Communication Plan: out-of-area contact and meeting place. Phone messaging is a separate two-way service.",
+      "batch": "W2C-B35",
       "reviewer": "Emergency communications and search and rescue",
-      "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
+      "dependencies": "Emergency communications and search and rescue review pending.",
       "predecessor_sha256": "02fb299c349e5caf60b34de404a96dc5deffacf30045d57bd4f671860806fc10",
-      "revised_sha256": ""
+      "revised_sha256": "fafb1c1f6cc9ff5e031d473c5af6a1ae101e28c69acba0b30a90d7d6e7d69800",
+      "inspection_inputs": {
+        "reader/Z01-P16.html": "ae633984be68b4ec3ffbf0013e2f0b3a98db6ae0b6e5d43a93a9a0f995db6a07",
+        "reader/visuals/Z01-P16.svg": "fafb1c1f6cc9ff5e031d473c5af6a1ae101e28c69acba0b30a90d7d6e7d69800",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B35-VISUAL-QA.json": "bc2908141713438be672a9ca031d207213729bb07516c183d217535032edd1e7"
+      }
     },
     "Z01-P17": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Equipment-layout",
+      "group": "Preparedness equipment and group accountability",
       "mechanism": "Watch: adjust and stage / Warning: shelter or evacuate / Local cues override schedule",
       "source_dependencies": "T16 §Flood Watches and Warnings; Turn Around Don’t Drown | E18 §Thunderstorm Safety > Hail, Downbursts, and Flooding | E07 §If you hear thunder; when it is safe to return",
-      "source_basis": "T16 §Flood Watches and Warnings; Turn Around Don’t Drown | E18 §Thunderstorm Safety > Hail, Downbursts, and Flooding | E07 §If you hear thunder; when it is safe to return",
-      "batch": "",
+      "source_basis": "T16/E18/E07: https://www.weather.gov/safety/thunderstorm-ww — Severe Thunderstorm Watch and Warning: relative area, preparedness versus immediate shelter in a substantial building. T16 NWS Flood Watches and Warnings applies separately to flood events. The polygons and town are constructed examples.",
+      "batch": "W2C-B35",
       "reviewer": "Emergency management and meteorology",
-      "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Emergency management and meteorology review pending.",
       "predecessor_sha256": "ce4e63447903952dff7a60c56066499e04332a23f0ba6ae327ef3c8665227e5b",
-      "revised_sha256": ""
+      "revised_sha256": "f4e89b29393e793ee249c8f09d2148253d8d38c09f7be830d6498495f9685a9e",
+      "inspection_inputs": {
+        "reader/Z01-P17.html": "1a3270aa5682a2401a392d8fe03f0946b08fdb701ba4d4e4abfbc121b857bf25",
+        "reader/visuals/Z01-P17.svg": "f4e89b29393e793ee249c8f09d2148253d8d38c09f7be830d6498495f9685a9e",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B35-VISUAL-QA.json": "bc2908141713438be672a9ca031d207213729bb07516c183d217535032edd1e7"
+      }
     },
     "Z01-P18": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Equipment-layout",
+      "group": "Preparedness equipment and group accountability",
       "mechanism": "Support network and registry / Medical power and device kit / Accessible exits and transport",
       "source_dependencies": "T10 §People with Disabilities > Make a Plan and Build a Kit | T11 §Make a Plan > Family Emergency Communication Plan | T13 §Evacuation > Before, During, and After Evacuation",
-      "source_basis": "T10 §People with Disabilities > Make a Plan and Build a Kit | T11 §Make a Plan > Family Emergency Communication Plan | T13 §Evacuation > Before, During, and After Evacuation",
-      "batch": "",
+      "source_basis": "T10/T11/T13: https://www.ready.gov/sites/default/files/2023-05/ready.gov_disabilities_bookmark_front-back.pdf — Create a support network, identify transportation needs and have backup power options for assistive devices. Transport lift depiction is identification only.",
+      "batch": "W2C-B35",
       "reviewer": "Accessible emergency management and public health",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Accessible emergency management and public health review pending.",
       "predecessor_sha256": "503183056563dbd3b31824cc340fadd1661632e0eb434ec0e6f5ac7ca8e8884c",
-      "revised_sha256": ""
+      "revised_sha256": "68059ed13a4700d59c220c4ad0ad0d3236163d695fe520f1df81b8286011ff99",
+      "inspection_inputs": {
+        "reader/Z01-P18.html": "1007ef2cf8e96463983dee699a7c6418adc68bbc26a888b2b8e93454d4623f1b",
+        "reader/visuals/Z01-P18.svg": "68059ed13a4700d59c220c4ad0ad0d3236163d695fe520f1df81b8286011ff99",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B35-VISUAL-QA.json": "bc2908141713438be672a9ca031d207213729bb07516c183d217535032edd1e7"
+      }
     },
     "Z01-P19": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Equipment-layout",
+      "group": "Preparedness equipment and group accountability",
       "mechanism": "Stop early before dark / Lock in shelter and insulation / Manage water, power and checks",
       "source_dependencies": "E03 §Finding a campsite | E04 §Before and during camping; know your surroundings | E13 §What You Can Do to Reduce Risk",
-      "source_basis": "E03 §Finding a campsite | E04 §Before and during camping; know your surroundings | E13 §What You Can Do to Reduce Risk",
-      "batch": "",
+      "source_basis": "E05/E09/E20: NWS-W — Outside and find shelter: stay dry, off cold ground and out of wind. https://www.nps.gov/articles/10essentials.htm — Extra Clothing and Emergency Shelter. E20 — Camping: What to Bring, Shelter and Sleep System. Supply placement is illustrative.",
+      "batch": "W2C-B35",
       "reviewer": "Search and rescue and wilderness medicine",
-      "dependencies": "Generic cutaway box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Replace generic layered shapes with an actual section and show the boundary that changes the decision.)",
+      "dependencies": "Search and rescue and wilderness medicine review pending.",
       "predecessor_sha256": "a8252737f9c024671a6b8e004b4eeef82763c5d005b0f05f2d1e015910c6e592",
-      "revised_sha256": ""
+      "revised_sha256": "a682bb289f5f9602d1f9b36ec88411589fbc6b3b48e87a8b500c7e45dcf2a358",
+      "inspection_inputs": {
+        "reader/Z01-P19.html": "d55a1f767c126ce2aa6b9903a5a91a85a814bd99a0528b0ec72abb7b72e29292",
+        "reader/visuals/Z01-P19.svg": "a682bb289f5f9602d1f9b36ec88411589fbc6b3b48e87a8b500c7e45dcf2a358",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B35-VISUAL-QA.json": "bc2908141713438be672a9ca031d207213729bb07516c183d217535032edd1e7"
+      }
     },
     "Z01-P22": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Equipment-layout",
+      "group": "Preparedness equipment and group accountability",
       "mechanism": "Spot early failure cue / Switch to independent backup / Shorten route or stabilize",
       "source_dependencies": "E02 §Navigation; insulation; emergency shelter; emergency food and water | W28 §Water filtration FAQ > filter freezing | C15 §Wildland Fire Safety > Campfires and Stoves",
-      "source_basis": "E02 §Navigation; insulation; emergency shelter; emergency food and water | W28 §Water filtration FAQ > filter freezing | C15 §Wildland Fire Safety > Campfires and Stoves",
-      "batch": "",
+      "source_basis": "E02/T06: https://www.nps.gov/articles/10essentials.htm — Navigation: physical map backup; Illumination: flashlight and spare batteries. https://www.nps.gov/articles/gtgemergencyplan.htm — Before the Trip: Get a park map and Pack the 10 Essentials. Separate backup light is an editorial example.",
+      "batch": "W2C-B35",
       "reviewer": "Field equipment safety and search and rescue",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Field equipment safety and search and rescue review pending.",
       "predecessor_sha256": "ff75ef685384928f24c331f885fe51ad9d0b14b183fa98c1b70a2deeec0635dd",
-      "revised_sha256": ""
+      "revised_sha256": "1b71bd50256c2702c6566e4626c7b174d13c5a191ef4580deee58669c4c78069",
+      "inspection_inputs": {
+        "reader/Z01-P22.html": "e2ae94cc38e79b543bd49a0b8a82323cee7abc155b43ce74b056221f7698e79d",
+        "reader/visuals/Z01-P22.svg": "1b71bd50256c2702c6566e4626c7b174d13c5a191ef4580deee58669c4c78069",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B35-VISUAL-QA.json": "bc2908141713438be672a9ca031d207213729bb07516c183d217535032edd1e7"
+      }
     },
     "Z08-P05": {
       "source_findings": [],
@@ -5973,7 +6029,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 180
+    "P2": 173
   },
   "specialist_holds": [
     {

@@ -697,7 +697,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Test lighting, communication devices and weather radio under battery power alone, and confirm offline maps open with airplane mode enabled.",
+        "text": "Test the light and radio on battery power. Confirm the saved map opens with the network disconnected, then restore normal reception.",
         "claims": [
           "E02",
           "T12",
@@ -705,7 +705,7 @@
         ]
       },
       {
-        "text": "Inspect shelter seams, poles, zippers, water containers, filter seals and first-aid expiration dates for wear, brittleness or missing parts.",
+        "text": "Check shelter components, water-container seals and first-aid expiry dates. Replace damaged or expired items.",
         "claims": [
           "E20",
           "W06",
@@ -713,10 +713,10 @@
         ]
       },
       {
-        "text": "Confirm cold-sensitive items such as batteries, fuel canisters and wet filters have thermal protection suited to forecast lows.",
+        "text": "Follow the manufacturer’s storage and temperature instructions for each product. If a wetted Sawyer hollow-fiber filter may have frozen, replace it.",
         "claims": [
-          "E02",
           "W28",
+          "E02",
           "ED"
         ]
       }
@@ -750,8 +750,8 @@
         "T12"
       ]
     },
-    "diagram": "Test power and offline tools | Inspect seals, poles and fabric | Verify cold-weather protection",
-    "visual": "Exploded pre-trip readiness inspection showing four independent life-safety kit subsystems. Conceptual, not to scale.",
+    "diagram": "Test the light under battery power | Read expiry dates | Inspect water-container closures",
+    "visual": "A lit flashlight shows the result of a power test. An open first-aid pouch holds a wrapped item with an expiry field. A water bottle is shown with its cap removed for inspection. These checks illustrate separate items in a pre-trip inspection. Conceptual, not to scale.",
     "reviewer": "Field equipment safety and search and rescue"
   },
   {
@@ -814,8 +814,8 @@
         "ED"
       ]
     },
-    "diagram": "Assign lead, sweep and backup | Regroup at every junction | Check fatigue and morale openly",
-    "visual": "Comparative configuration contrasting coordinated lead-and-sweep accountability against uncoordinated group separation. Conceptual, not to scale.",
+    "diagram": "Hold the lead before the junction | Keep the group between lead and sweep | Account for everyone",
+    "visual": "A side view shows a sweep behind the group and a lead stopped before a trail junction sign. Everyone has yet to pass the junction. A direction arrow shows the intended direction of travel. Use a pace everyone can sustain and account for everyone before proceeding. Conceptual, not to scale.",
     "reviewer": "Outdoor group leadership and search and rescue"
   },
   {
@@ -826,23 +826,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Enable Wireless Emergency Alerts and local agency notifications, and carry a battery or hand-crank NOAA Weather Radio tested for local VHF reception.",
+        "text": "Enable available emergency alerts and local notifications. Test your weather radio for reception of the local broadcast.",
         "claims": [
           "T14",
           "T15"
         ]
       },
       {
-        "text": "Record an out-of-area contact, local meeting points and critical medical notes on waterproof paper so communication survives a dead phone.",
+        "text": "Record an out-of-area contact, meeting places and essential information on paper so the plan is accessible if the phone fails.",
         "claims": [
           "T11",
           "T12"
         ]
       },
       {
-        "text": "Prefer short text messages over voice calls during network congestion, and conserve device battery by using low-power or airplane mode between checks.",
+        "text": "Use short texts for routine family check-ins during congestion. Conserve power while keeping the channels you depend on for warnings enabled.",
         "claims": [
           "T11",
+          "T14",
           "ED"
         ]
       }
@@ -877,8 +878,8 @@
         "ED"
       ]
     },
-    "diagram": "Official alerts and NWR | Written plan and out-of-area contact | Battery-smart messaging",
-    "visual": "Mechanism diagram illustrating parallel inbound alert channels and outbound confirmation paths with terrain-shadow limits. Conceptual, not to scale.",
+    "diagram": "Weather radio receives broadcasts | Carry the written plan | Verify contact separately",
+    "visual": "A radio mast transmits a one-way broadcast toward a weather radio. A separate phone and contact card show the equipment for a family check-in. The weather radio receives warnings and cannot send a request for help. A sent text alone does not confirm receipt. Conceptual, not to scale.",
     "reviewer": "Emergency communications and search and rescue"
   },
   {
@@ -889,7 +890,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Treat a Weather Watch as a trigger to review exits, shorten exposed routes and verify shelter options while conditions are still favorable.",
+        "text": "When a watch covers your area, check the named hazard, review your options and stay ready to act.",
         "claims": [
           "T16",
           "E18",
@@ -897,7 +898,7 @@
         ]
       },
       {
-        "text": "Treat a Weather Warning, approaching thunder, rising runoff or rapid visibility loss as an immediate action threshold to seek proper shelter or evacuate.",
+        "text": "Follow the specific protective action in the warning. For a severe thunderstorm warning, shelter in a substantial building. For flooding, keep out of flooded routes and follow directions to higher ground.",
         "claims": [
           "T16",
           "E07",
@@ -905,11 +906,11 @@
         ]
       },
       {
-        "text": "Combine official alerts with on-site red flags—sudden wind shifts, darkening outflow clouds, dropping temperatures or declining group judgment—to abort early.",
+        "text": "Act on dangerous local conditions even if no watch or warning has reached you. Do not wait for the next alert when thunder or rising water already threatens your route.",
         "claims": [
-          "E18",
-          "E06",
-          "ED"
+          "E07",
+          "T16",
+          "E18"
         ]
       }
     ],
@@ -943,8 +944,8 @@
         "T13"
       ]
     },
-    "diagram": "Watch: adjust and stage | Warning: shelter or evacuate | Local cues override schedule",
-    "visual": "Decision tree mapping Watch, Warning and local field red flags to concrete route abort and sheltering actions. Conceptual, not to scale.",
+    "diagram": "Read the hazard type | Check the affected area | Follow the specified protective action",
+    "visual": "Two schematic alert maps show an example severe thunderstorm watch covering several counties and a smaller warning polygon intersecting the marked town. The maps illustrate alert types independently. A warning can arrive without a prior watch. For a severe thunderstorm warning, take shelter in a substantial building. Conceptual, not to scale.",
     "reviewer": "Emergency management and meteorology"
   },
   {
@@ -955,21 +956,21 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Build a personal support network of at least three trusted contacts who know your plan, supply locations, mobility aids and communication preferences.",
+        "text": "Build a support network of people who know your plan, supply locations, mobility aids and communication preferences.",
         "claims": [
           "T10",
           "T11"
         ]
       },
       {
-        "text": "Arrange accessible evacuation transportation ahead of time and check whether local emergency management offers voluntary registries or utility priority-restoration lists.",
+        "text": "Arrange accessible transportation in advance. Ask local emergency management about services available to you and confirm what they provide.",
         "claims": [
           "T10",
           "T13"
         ]
       },
       {
-        "text": "Pack a go-bag and shelter-in-place kit with written prescriptions, device specs, backup power, spare eyewear or hearing batteries and service-animal food and water.",
+        "text": "Pack written prescriptions, device information, backup power and other supplies matched to your needs, including service-animal supplies where applicable.",
         "claims": [
           "T10",
           "T12"
@@ -990,11 +991,10 @@
       ]
     },
     "verify": {
-      "text": "Review and rehearse the plan with your support network, confirming backup power duration and two accessible exit routes from home or camp.",
+      "text": "Rehearse the plan with your support network. Check device backup power and confirm accessible exits, transport and alternatives for your location.",
       "claims": [
         "T10",
-        "T11",
-        "ED"
+        "T11"
       ]
     },
     "stop": {
@@ -1005,8 +1005,8 @@
         "T13"
       ]
     },
-    "diagram": "Support network and registry | Medical power and device kit | Accessible exits and transport",
-    "visual": "Exploded component diagram detailing the four interdependent subsystems of an accessible emergency plan. Conceptual, not to scale.",
+    "diagram": "Record individual needs | Confirm accessible transport | Include a backup contact",
+    "visual": "A folded personal plan is paired with an accessible vehicle whose lift platform is shown at its side doorway. The plan records a trusted contact, device needs and a confirmed transport provider. The drawing illustrates coordination only and supplies no dimensions or loading procedure. Conceptual, not to scale.",
     "reviewer": "Accessible emergency management and public health"
   },
   {
@@ -1057,10 +1057,11 @@
       ]
     },
     "verify": {
-      "text": "Every occupant has wind/ground protection, reachable exit lighting, a rationed water plan and a scheduled communication or signaling window.",
+      "text": "Confirm ground and wind protection, reachable lighting and safe drinking water for everyone. Agree when to check communications or signal.",
       "claims": [
         "E05",
         "T12",
+        "W09",
         "ED"
       ]
     },
@@ -1072,8 +1073,8 @@
         "T02"
       ]
     },
-    "diagram": "Stop early before dark | Lock in shelter and insulation | Manage water, power and checks",
-    "visual": "Cutaway view of an overnight stabilization setup showing wind protection, ground insulation, exit clearance and conserved supply staging. Conceptual, not to scale.",
+    "diagram": "Protect from wind | Put insulation below the sleeping bag | Keep the exit clear",
+    "visual": "A cutaway shows a sleeping bag on an insulating pad under a tent roof. The opening and ground immediately outside are clear. Water and a light sit on the storage side, away from the exit. This is a placement diagram, not shelter construction or a guarantee of protection. Conceptual, not to scale.",
     "reviewer": "Search and rescue and wilderness medicine"
   },
   {
@@ -1269,8 +1270,8 @@
         "W09"
       ]
     },
-    "diagram": "Spot early failure cue | Switch to independent backup | Shorten route or stabilize",
-    "visual": "Failure-mode illustration linking silent or sudden gear breakdown to observable warning cues and immediate backup/abort recovery. Conceptual, not to scale.",
+    "diagram": "Identify which system failed | Test the independent backup | Reassess continued travel",
+    "visual": "A dark phone and an unlit lamp represent two possible failures. A physical map with compass and a separately powered working flashlight illustrate independent backups. Reassess the trip after a critical system fails. Conceptual, not to scale.",
     "reviewer": "Field equipment safety and search and rescue"
   },
   {
