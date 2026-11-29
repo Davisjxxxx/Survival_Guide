@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Separate a verified location from an estimate</title>
+<desc id="desc">A simple map shows a bridge marked as the last confirmed position. A dotted continuation ends in a question mark, not a new position fix. A report card keeps the time, landmark, coordinate format and datum together; uncertainty is communicated separately. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z11-P64 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z11-p64-artwork">
+<rect x="25" y="48" width="423" height="277" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="41" y="74" class="head">Last confirmed landmark</text>
+<rect x="460" y="48" width="415" height="277" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="476" y="74" class="head">Location report</text>
+<path d="M54.0 111v155" stroke="#adbba7" fill="none"/>
+<path d="M113.5 111v155" stroke="#adbba7" fill="none"/>
+<path d="M173.0 111v155" stroke="#adbba7" fill="none"/>
+<path d="M232.5 111v155" stroke="#adbba7" fill="none"/>
+<path d="M292.0 111v155" stroke="#adbba7" fill="none"/>
+<path d="M351.5 111v155" stroke="#adbba7" fill="none"/>
+<path d="M411.0 111v155" stroke="#adbba7" fill="none"/>
+<path d="M54 111.0h357" stroke="#adbba7" fill="none"/>
+<path d="M54 162.66666666666666h357" stroke="#adbba7" fill="none"/>
+<path d="M54 214.33333333333331h357" stroke="#adbba7" fill="none"/>
+<path d="M54 266.0h357" stroke="#adbba7" fill="none"/>
+<path d="M61 224q69 -51 141 -34t187 -37" fill="none" stroke="#94b9c7" stroke-width="12"/><path d="M157 229l37 -77m-29 79l37 -77" stroke="#7b6b50" stroke-width="3"/><circle cx="180" cy="191" r="7" fill="#446c5f"/><path d="M185 185q35 -44 108 -43" fill="none" stroke="#7d775d" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="302" y="147" class="small">?</text>
+<text x="68" y="288" class="tiny">Known bridge • later position uncertain</text>
+<text x="485" y="124" class="small">Time confirmed</text>
+<text x="485" y="166" class="small">Landmark or coordinates</text>
+<text x="485" y="208" class="small">Coordinate format and datum</text>
+<text x="485" y="250" class="small">What remains uncertain</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Read back the location and correct errors. Give landmarks if a coordinate is unclear.</text>
+</g>
+</svg>

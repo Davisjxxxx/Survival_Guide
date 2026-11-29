@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "3d7bf24c50b4db0a716d4f52e0c85c5f19fa0475a0cfe9939dda2da2ac7c7925",
+  "register_sha256": "1b3deab476e1dce8ffc59dc90ff97c6edde3d896e33fbb88ddea9c2f0d63627b",
   "counts": {
-    "completed_editorial_candidate": 165,
-    "queued": 181,
+    "completed_editorial_candidate": 173,
+    "queued": 173,
     "specialist_blocked": 35
   },
   "tasks": {
@@ -3823,33 +3823,49 @@
     },
     "Z11-P21": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map reading, geometry and position uncertainty",
       "mechanism": "1:24,000: fine route detail / 1:50,000+: wide regional exits / Always use graphic scale bar",
       "source_dependencies": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N02 §Topographic Map Symbols > Contours, Water, Vegetation and Boundaries | T13 §Evacuation > Before, During, and After Evacuation",
-      "source_basis": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N02 §Topographic Map Symbols > Contours, Water, Vegetation and Boundaries | T13 §Evacuation > Before, During, and After Evacuation",
-      "batch": "",
+      "source_basis": "N01/N02: https://www.usgs.gov/ngp-standards-and-specifications/us-topo-cartographic-specifications-map-symbol-guide — Symbols on US Topo maps, representative fraction and 1:24,000 scale; https://pubs.usgs.gov/gip/70039472/topomap.pdf — Scale 1:24,000 and graphic scale bars. 1:50,000 comparison is a calculated example.",
+      "batch": "W2C-B34",
       "reviewer": "Cartography and navigation",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Cartography and navigation review pending.",
       "predecessor_sha256": "2b77ba01b62f0543f28008f2196e93ebf82c38dd578f68f2dbe1dabfb5cb6b3f",
-      "revised_sha256": ""
+      "revised_sha256": "4a32467ea224a2ba3380381d364508e5e514c345bb69fc5fa4b3f1afe944383b",
+      "inspection_inputs": {
+        "reader/Z11-P21.html": "14230f6dee232568d59a7292c4dcca31776a9c355a70309f98b4753a8dd156a1",
+        "reader/visuals/Z11-P21.svg": "4a32467ea224a2ba3380381d364508e5e514c345bb69fc5fa4b3f1afe944383b",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B34-VISUAL-QA.json": "9a2c6e36344327e1a7b27aaf82b878f0684d5cfc8e829283d819c022b49849a5"
+      }
     },
     "Z11-P22": {
       "source_findings": [
         "A04-N03"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map reading, geometry and position uncertainty",
       "mechanism": "Check printed contour interval / Tighter lines = steeper slope / Hachured ring = depression",
       "source_dependencies": "N02 §Topographic Map Symbols > Contours, Water, Vegetation and Boundaries | N03 §What is a Topographic Map > Contours and Relief",
-      "source_basis": "N02 §Topographic Map Symbols > Contours, Water, Vegetation and Boundaries | N03 §What is a Topographic Map > Contours and Relief",
-      "batch": "",
+      "source_basis": "N02/N03: https://www.usgs.gov/ngp-standards-and-specifications/us-topo-cartographic-specifications-map-symbol-guide — Symbols on US Topo maps: equal elevation, index lines, contour spacing and interval. https://pubs.usgs.gov/gip/70039472/topomap.pdf — Index, intermediate and depression contours. The ten-metre interval is a labeled arithmetic example.",
+      "batch": "W2C-B34",
       "reviewer": "Cartography and navigation",
-      "dependencies": "Generic cross_section box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Cartography and navigation review pending.",
       "predecessor_sha256": "c10a5c142e194babc3dfdbeaa5265165ace69d7a5207a005b96d6910d4a6ab1a",
-      "revised_sha256": ""
+      "revised_sha256": "9e245856ab99edca61d52c8d398110a1d58cd72e15c0278b2c0e5469e8d696a1",
+      "inspection_inputs": {
+        "reader/Z11-P22.html": "cbdc037c5b6aba17edb5c6dcf8a2c4de0daddb9e9eb4f17e1e09d97e37cdc275",
+        "reader/visuals/Z11-P22.svg": "9e245856ab99edca61d52c8d398110a1d58cd72e15c0278b2c0e5469e8d696a1",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B34-VISUAL-QA.json": "9a2c6e36344327e1a7b27aaf82b878f0684d5cfc8e829283d819c022b49849a5"
+      }
     },
     "Z11-P25": {
       "source_findings": [
@@ -3869,31 +3885,47 @@
     },
     "Z11-P26": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map reading, geometry and position uncertainty",
       "mechanism": "Lat/Lon: state exact format / UTM: Zone + Easting + Northing / Read raw screen + landmarks",
       "source_dependencies": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | T06 §If you get lost or hurt; call for help | N02 §Topographic Map Symbols > Contours, Water, Vegetation and Boundaries",
-      "source_basis": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | T06 §If you get lost or hurt; call for help | N02 §Topographic Map Symbols > Contours, Water, Vegetation and Boundaries",
-      "batch": "",
+      "source_basis": "N01/N02: https://www.usgs.gov/faqs/how-are-utm-coordinates-measured-usgs-topographic-maps — zones and metric eastings/northings; USGS Topo map collar. The two angular notations are the same synthetic point by base-60 arithmetic; UTM fields are separate.",
+      "batch": "W2C-B34",
       "reviewer": "Cartography, navigation and emergency dispatch",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Cartography, navigation and emergency dispatch review pending.",
       "predecessor_sha256": "766d2a0f685baa6b0c96706de3bd399d0906b620eb886964d078d827a0f1ddbd",
-      "revised_sha256": ""
+      "revised_sha256": "8b0065c19a87fb742f056aca410cf0bd530b40851189266c93942fd984a0ef03",
+      "inspection_inputs": {
+        "reader/Z11-P26.html": "8f55468f227e646ae77f0d2e6c86f7f9f2644d862d2f6806160d8d53dc7e6295",
+        "reader/visuals/Z11-P26.svg": "8b0065c19a87fb742f056aca410cf0bd530b40851189266c93942fd984a0ef03",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B34-VISUAL-QA.json": "9a2c6e36344327e1a7b27aaf82b878f0684d5cfc8e829283d819c022b49849a5"
+      }
     },
     "Z11-P27": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map reading, geometry and position uncertainty",
       "mechanism": "WGS84/NAD83 GPS point / Older NAD27 map grid / Shift offset -> match datums!",
       "source_dependencies": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N11 §US Topo map metadata; map collar | N04 §Public Domain Status of USGS Topographic Maps",
-      "source_basis": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N11 §US Topo map metadata; map collar | N04 §Public Domain Status of USGS Topographic Maps",
-      "batch": "",
+      "source_basis": "N01/N11: https://www.usgs.gov/faqs/why-are-nad-83-position-values-so-far-nad-27-values-were-old-coordinates-wrong — Different reference datums produce different coordinates for a point. Illustrated offset is schematic, not a numerical transformation.",
+      "batch": "W2C-B34",
       "reviewer": "Cartography and navigation",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Cartography and navigation review pending.",
       "predecessor_sha256": "3230a9674935378b3042586e87c5b7e0b0f7d0e71495ef851d6164264cc236ab",
-      "revised_sha256": ""
+      "revised_sha256": "212e9a258fa0bb3cb3dad463f19d20b481cd6f389c4bdfb7392f46e607283233",
+      "inspection_inputs": {
+        "reader/Z11-P27.html": "d97354648e5e81891e0c5a5709cb7fd8c4fff4186c3f5ba5df0f1578e4e9780f",
+        "reader/visuals/Z11-P27.svg": "212e9a258fa0bb3cb3dad463f19d20b481cd6f389c4bdfb7392f46e607283233",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B34-VISUAL-QA.json": "9a2c6e36344327e1a7b27aaf82b878f0684d5cfc8e829283d819c022b49849a5"
+      }
     },
     "Z11-P28": {
       "source_findings": [],
@@ -3943,17 +3975,25 @@
       "source_findings": [
         "A04-N03"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map reading, geometry and position uncertainty",
       "mechanism": "Old sheet vs new logging/flood / Trust permanent hills & valleys / Verify before taking unsigned fork",
       "source_dependencies": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | E01 §Before your trip and while visiting | N03 §What is a Topographic Map > Contours and Relief",
-      "source_basis": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | E01 §Before your trip and while visiting | N03 §What is a Topographic Map > Contours and Relief",
-      "batch": "",
+      "source_basis": "N01/E01: https://www.usgs.gov/news/featured-story/a-new-way-find-old-maps — Maps Through Time (dated USGS map editions). https://www.nps.gov/articles/gtgemergencyplan.htm — Find your location using verified map and visible landmarks; bridge condition is a constructed comparison, not a report of an actual closure.",
+      "batch": "W2C-B34",
       "reviewer": "Cartography and land management",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Cartography and land management review pending.",
       "predecessor_sha256": "b7e93c268d26cd9b7529299d7ca612aaecb5991793e49d8cf3f075a14f2af235",
-      "revised_sha256": ""
+      "revised_sha256": "2b3ff53d68639ba8b5c1270818b64839dc48b1b612fe3e4b49d6aa3311946281",
+      "inspection_inputs": {
+        "reader/Z11-P36.html": "2bcf604a2bd4737acd71da9a1d946c8b3affabecf6d79f5ca2e3062b2916e427",
+        "reader/visuals/Z11-P36.svg": "2b3ff53d68639ba8b5c1270818b64839dc48b1b612fe3e4b49d6aa3311946281",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B34-VISUAL-QA.json": "9a2c6e36344327e1a7b27aaf82b878f0684d5cfc8e829283d819c022b49849a5"
+      }
     },
     "Z11-P39": {
       "source_findings": [
@@ -3990,17 +4030,25 @@
     },
     "Z11-P43": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map reading, geometry and position uncertainty",
       "mechanism": "Cliffs/canopy bounce GPS signal / Cold & rain kill phone screen / Cross-check with paper & contours",
       "source_dependencies": "E02 §Navigation; insulation; emergency shelter; emergency food and water | N08 §NOAA Magnetic Declination > definition and true-bearing conversion | E10 §Outside > Protect yourself from frostbite and hypothermia",
-      "source_basis": "E02 §Navigation; insulation; emergency shelter; emergency food and water | N08 §NOAA Magnetic Declination > definition and true-bearing conversion | E10 §Outside > Protect yourself from frostbite and hypothermia",
-      "batch": "",
+      "source_basis": "N08/E02: https://archive.gps.gov/systems/gps/performance/accuracy/ — How accurate is GPS? and causes of GPS error: signal blockage and multipath. Reflected ray is calculated by mirroring the source across the vertical wall.",
+      "batch": "W2C-B34",
       "reviewer": "Navigation and field equipment",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Navigation and field equipment review pending.",
       "predecessor_sha256": "399352ea1f2432f58e6337f803df2fd32bcd00d3ef0da83d3ee80070f3deb3fc",
-      "revised_sha256": ""
+      "revised_sha256": "364b329fa5d5e1aedf3b3919b59879c2b9fe3bf76081213cbcc541ee6d6c7d10",
+      "inspection_inputs": {
+        "reader/Z11-P43.html": "a82eafa97066bb787d52b616e0b8992bdc3e172a0f0ddc19ccc278626cc1f9ec",
+        "reader/visuals/Z11-P43.svg": "364b329fa5d5e1aedf3b3919b59879c2b9fe3bf76081213cbcc541ee6d6c7d10",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B34-VISUAL-QA.json": "9a2c6e36344327e1a7b27aaf82b878f0684d5cfc8e829283d819c022b49849a5"
+      }
     },
     "Z11-P44": {
       "source_findings": [
@@ -4022,17 +4070,25 @@
       "source_findings": [
         "A04-N03"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map reading, geometry and position uncertainty",
       "mechanism": "Convex slope hides true peak / Clear air shrinks apparent miles / Measure scale & contours on map",
       "source_dependencies": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N03 §What is a Topographic Map > Contours and Relief | X07 §Death Valley Safety > Desert Heat, Dehydration, Flash Floods and Vehicle Breakdown",
-      "source_basis": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N03 §What is a Topographic Map > Contours and Relief | X07 §Death Valley Safety > Desert Heat, Dehydration, Flash Floods and Vehicle Breakdown",
-      "batch": "",
+      "source_basis": "N01/N02/N03: https://www.usgs.gov/ngp-standards-and-specifications/us-topo-cartographic-specifications-map-symbol-guide — contours show elevation and landform; https://www.usgs.gov/news/featured-story/a-new-way-find-old-maps — Map Scales. The occluded view is a constructed geometric example: the nearby shoulder rises above the projected eye-to-summit line.",
+      "batch": "W2C-B34",
       "reviewer": "Navigation and mountain safety",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Navigation and mountain safety review pending.",
       "predecessor_sha256": "acd9a1028b1975a6910a6da0f7364de0cab143a35f772a0845fb9791cd7f5246",
-      "revised_sha256": ""
+      "revised_sha256": "54947ff5de7b82a3e70831ab5f9e5e2685acd0a3064c4ba416a22b5f670df549",
+      "inspection_inputs": {
+        "reader/Z11-P46.html": "a8eec9b2039de0773bfa39b3e991e7edd9078c576bdd6557ce31c9eeff951bd5",
+        "reader/visuals/Z11-P46.svg": "54947ff5de7b82a3e70831ab5f9e5e2685acd0a3064c4ba416a22b5f670df549",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B34-VISUAL-QA.json": "9a2c6e36344327e1a7b27aaf82b878f0684d5cfc8e829283d819c022b49849a5"
+      }
     },
     "Z11-P47": {
       "source_findings": [
@@ -4136,17 +4192,25 @@
     },
     "Z11-P64": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map reading, geometry and position uncertainty",
       "mechanism": "Full digits + format + datum / Verified LKP ≠ rough guess / Require verbatim read-back",
       "source_dependencies": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | T06 §If you get lost or hurt; call for help | N09 §If You Get Lost; Seek help",
-      "source_basis": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | T06 §If you get lost or hurt; call for help | N09 §If You Get Lost; Seek help",
-      "batch": "",
+      "source_basis": "T06/N09: https://www.nps.gov/articles/gtgemergencyplan.htm — If You Get Lost, Seek Help: GPS coordinates if available, starting trail or area, last known location and visible landmarks. https://www.usgs.gov/faqs/how-are-utm-coordinates-measured-usgs-topographic-maps — name the UTM zone and metric axes. The report card is an editorial aid.",
+      "batch": "W2C-B34",
       "reviewer": "Emergency dispatch, cartography and search and rescue",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Emergency dispatch, cartography and search and rescue review pending.",
       "predecessor_sha256": "3aad0bbb772adaec1bf69d508d0a728ed6a47928f4d5c68ce0e3fb1a8ae68d6e",
-      "revised_sha256": ""
+      "revised_sha256": "444f42b5975bd49ca5f0e688fe452d90d77730bd13431e7ea2c353530ae49887",
+      "inspection_inputs": {
+        "reader/Z11-P64.html": "6f4e8ea71229013824294d6ef644c3ba5e9eb5525056b4187a819d84e732f456",
+        "reader/visuals/Z11-P64.svg": "444f42b5975bd49ca5f0e688fe452d90d77730bd13431e7ea2c353530ae49887",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B34-VISUAL-QA.json": "9a2c6e36344327e1a7b27aaf82b878f0684d5cfc8e829283d819c022b49849a5"
+      }
     },
     "Z11-P66": {
       "source_findings": [],
@@ -5909,7 +5973,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 188
+    "P2": 180
   },
   "specialist_holds": [
     {

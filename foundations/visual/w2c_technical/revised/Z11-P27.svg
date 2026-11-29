@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">The landmark stays fixed when the reference grid changes</title>
+<desc id="desc">Two panels show the same bridge and stream with the bridge in the same place in each. Offset schematic grids represent different reference datums. The offset is exaggerated and has no universal direction or magnitude. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z11-P27 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z11-p27-artwork">
+<rect x="25" y="48" width="410" height="277" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="41" y="74" class="head">Reference A</text>
+<path d="M66 101v144" stroke="#9db09b"/>
+<path d="M114 101v144" stroke="#9db09b"/>
+<path d="M162 101v144" stroke="#9db09b"/>
+<path d="M210 101v144" stroke="#9db09b"/>
+<path d="M258 101v144" stroke="#9db09b"/>
+<path d="M50 114.0h342" stroke="#9db09b"/>
+<path d="M50 159.0h342" stroke="#9db09b"/>
+<path d="M50 204.0h342" stroke="#9db09b"/>
+<path d="M65 216q80 -60 134 -47t174 -40" fill="none" stroke="#89afbe" stroke-width="12"/><path d="M182 148l15 42m-7 -45l15 42" fill="none" stroke="#75654d" stroke-width="4"/>
+<text x="61" y="276" class="small">Same bridge • different grid</text>
+<rect x="448" y="48" width="427" height="277" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="464" y="74" class="head">Reference B</text>
+<path d="M509 101v144" stroke="#9db09b"/>
+<path d="M557 101v144" stroke="#9db09b"/>
+<path d="M605 101v144" stroke="#9db09b"/>
+<path d="M653 101v144" stroke="#9db09b"/>
+<path d="M701 101v144" stroke="#9db09b"/>
+<path d="M473 124.0h342" stroke="#9db09b"/>
+<path d="M473 169.0h342" stroke="#9db09b"/>
+<path d="M473 214.0h342" stroke="#9db09b"/>
+<path d="M488 216q80 -60 134 -47t174 -40" fill="none" stroke="#89afbe" stroke-width="12"/><path d="M605 148l15 42m-7 -45l15 42" fill="none" stroke="#75654d" stroke-width="4"/>
+<text x="484" y="276" class="small">Same bridge • different grid</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Match the map and receiver datum. Use a verified transformation when a conversion is needed.</text>
+</g>
+</svg>

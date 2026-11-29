@@ -1,13 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Distinguish USGS 1:24,000, 1:50,000 and regional trail map scales</title>
-  <desc id="desc">COMPARATIVE CONFIGURATION: 1:24,000: fine route detail | 1:50,000+: wide regional exits | Always use graphic scale bar — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z11-P21 · COMPARATIVE CONFIGURATION (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="comparison-artwork"><rect x="30" y="44" width="208" height="104" rx="8" fill="#dce8df" stroke="#315245" stroke-width="2.5"/><rect x="30" y="44" width="208" height="24" rx="6" fill="#285345"/><text x="134.0" y="60" font-size="11.5" font-weight="650" fill="#fffdf7" text-anchor="middle">1:24,000 Quad</text><text x="40" y="84" font-size="11.5" font-weight="600" fill="#183c31" text-anchor="start">High contour detail (1</text><text x="40" y="98" font-size="11.5" font-weight="600" fill="#183c31" text-anchor="start">in ≈ 2,000 ft) for</text><text x="40" y="112" font-size="11.5" font-weight="600" fill="#183c31" text-anchor="start">routes</text><rect x="38" y="122" width="192" height="20" rx="4" fill="#faeee5" stroke="#a05332"/><text x="134.0" y="136" font-size="10" font-weight="650" fill="#7a2f15" text-anchor="middle">Covers narrow area</text><rect x="256" y="44" width="208" height="104" rx="8" fill="#e5e9d5" stroke="#315245" stroke-width="2.5"/><rect x="256" y="44" width="208" height="24" rx="6" fill="#285345"/><text x="360.0" y="60" font-size="11.5" font-weight="650" fill="#fffdf7" text-anchor="middle">1:50,000 – 1:100,000</text><text x="266" y="84" font-size="11.5" font-weight="600" fill="#183c31" text-anchor="start">Broader trail &amp; valley</text><text x="266" y="98" font-size="11.5" font-weight="600" fill="#183c31" text-anchor="start">overview; coarser</text><text x="266" y="112" font-size="11.5" font-weight="600" fill="#183c31" text-anchor="start">relief</text><rect x="264" y="122" width="192" height="20" rx="4" fill="#faeee5" stroke="#a05332"/><text x="360.0" y="136" font-size="10" font-weight="650" fill="#7a2f15" text-anchor="middle">Hides small ledges/bogs</text><rect x="482" y="44" width="208" height="104" rx="8" fill="#e4e8ee" stroke="#315245" stroke-width="2.5"/><rect x="482" y="44" width="208" height="24" rx="6" fill="#285345"/><text x="586.0" y="60" font-size="11.5" font-weight="650" fill="#fffdf7" text-anchor="middle">Regional Road Map</text><text x="492" y="84" font-size="11.5" font-weight="600" fill="#183c31" text-anchor="start">Shows bailout highways</text><text x="492" y="98" font-size="11.5" font-weight="600" fill="#183c31" text-anchor="start">&amp; evacuation exits</text><rect x="490" y="122" width="192" height="20" rx="4" fill="#faeee5" stroke="#a05332"/><text x="586.0" y="136" font-size="10" font-weight="650" fill="#7a2f15" text-anchor="middle">Always pair with topo</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">1:24,000: fine route</text><text x="32" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">detail</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">1:50,000+: wide regional</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">exits</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Always use graphic scale</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">bar</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Read distance from the scale bar on the same map</title>
+<desc id="desc">Two illustrations of the same one-kilometre road segment compare nominal 1:24,000 and 1:50,000 map scales. The road and the one-kilometre graphic bar shrink together by the exact map-scale ratio. Read the graphic bar even when the page is resized. Illustrative graphic scale comparison; conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z11-P21 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z11-p21-artwork">
+<rect x="25" y="48" width="410" height="277" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="41" y="74" class="head">Nominal map scale 1:24,000</text>
+<path d="M49.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M120.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M191.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M262.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M333.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M404.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M49 104.0h355" stroke="#adbba7" fill="none"/>
+<path d="M49 135.66666666666666h355" stroke="#adbba7" fill="none"/>
+<path d="M49 167.33333333333334h355" stroke="#adbba7" fill="none"/>
+<path d="M49 199.0h355" stroke="#adbba7" fill="none"/>
+<path id="road-24000" d="M80 155h250.0" stroke="#857050" stroke-width="5"/>
+<circle cx="80" cy="155" r="5" fill="#435e55"/>
+<circle cx="330.0" cy="155" r="5" fill="#435e55"/>
+<path id="scale-24000" d="M80 246h250.0" stroke="#52645c" stroke-width="4"/><path d="M80 239v15m250.0 -15v15" fill="none" stroke="#52645c" stroke-width="2"/>
+<text x="80" y="278" class="small">0</text>
+<text x="330" y="278" class="small" text-anchor="middle">1 km</text>
+<rect x="448" y="48" width="427" height="277" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="464" y="74" class="head">Nominal map scale 1:50,000</text>
+<path d="M472.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M543.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M614.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M685.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M756.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M827.0 104v95" stroke="#adbba7" fill="none"/>
+<path d="M472 104.0h355" stroke="#adbba7" fill="none"/>
+<path d="M472 135.66666666666666h355" stroke="#adbba7" fill="none"/>
+<path d="M472 167.33333333333334h355" stroke="#adbba7" fill="none"/>
+<path d="M472 199.0h355" stroke="#adbba7" fill="none"/>
+<path id="road-50000" d="M503 155h120.0" stroke="#857050" stroke-width="5"/>
+<circle cx="503" cy="155" r="5" fill="#435e55"/>
+<circle cx="623.0" cy="155" r="5" fill="#435e55"/>
+<path id="scale-50000" d="M503 246h120.0" stroke="#52645c" stroke-width="4"/><path d="M503 239v15m120.0 -15v15" fill="none" stroke="#52645c" stroke-width="2"/>
+<text x="503" y="278" class="small">0</text>
+<text x="623" y="278" class="small" text-anchor="middle">1 km</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Both bars represent the same ground distance. The printed page size can change.</text>
+</g>
 </svg>

@@ -260,22 +260,22 @@ action: Pair one detailed route map with a broader regional road/park overview s
 failure: Printing a zoomed screenshot with no scale bar, or hiking into complex ridge terrain with only a 1:250,000 highway overview map. @N01,N02
 verify: Confirm your primary sheet includes a printed graphic scale bar, sufficient contour detail for terrain and coverage of surrounding bailout roads. @N01,N02,ED
 stop: Do not rely on unscaled sketch maps or tiny park brochure cartoons for remote backcountry navigation. @N01,E01
-diagram: 1:24,000: fine route detail | 1:50,000+: wide regional exits | Always use graphic scale bar
-visual: Comparative configuration contrasting terrain detail, area coverage and scale-bar accuracy across 1:24,000, 1:50,000 and regional overview maps. Conceptual, not to scale.
+diagram: Read the representative fraction | Compare equal ground distances | Use the graphic bar on the same copy
+visual: Two illustrations of the same one-kilometre road segment compare nominal 1:24,000 and 1:50,000 map scales. The road and the one-kilometre graphic bar shrink together by the exact map-scale ratio. Read the graphic bar even when the page is resized. Illustrative graphic scale comparison; conceptual, not to scale.
 reviewer: Cartography and navigation
 
 Z11-P22 | Read contour intervals, index contours and slope steepness | USGS topographic map symbols; new manuscript
 objective: Determine elevation gain, cliff hazards and gentle travel grades accurately from brown contour lines.
 applies: Route planning and terrain verification using standard USGS topographic maps.
 equipment: Topographic map showing contour interval on the bottom margin.
-action: Read the map's printed contour interval first (commonly 10, 20 or 40 feet)—every fifth thicker brown line (index contour) displays an elevation number to speed counting. @N02,N03
-action: Judge terrain steepness from line density: evenly spaced contours mark a uniform slope, widening spacing downhill marks a gentler concave slope and tightening lines downhill warn of a convex drop-off hiding cliffs below. @N03,N02
-action: Look for tiny inward tick marks (hachures) on closed contour rings indicating a sinkhole or depression rather than a hilltop peak. @N03
+action: Read the contour interval and units printed on the map. Heavier index contours carry elevation labels. @N02,N03
+action: Compare horizontal spacing for the same elevation change on the same map. Closer contours represent a steeper slope; the drawing aligns each map crossing with its profile. @N03,N02
+action: On maps using the USGS convention, hachures on a closed contour point toward lower ground in a depression. Consult the particular map legend. @N03
 failure: Misreading a 40-foot contour interval as 10 feet and underestimating an exhausting climb by fourfold, or missing a convex cliff lip. @N02,N03
 verify: Calculate total elevation change across one planned climb using the printed contour interval and identify the steepest slope segment. @N02,N03,ED
-stop: Treat merged or touching contour lines as sheer cliffs or vertical bluffs—plan a route cleanly around them rather than testing them in person. @N02,N03
-diagram: Check printed contour interval | Tighter lines = steeper slope | Hachured ring = depression
-visual: Material/terrain cross-section projecting concave, convex, uniform and cliff slope profiles directly onto 2D topographic contour spacing. Conceptual, not to scale.
+stop: Treat very close contours as a warning of steep terrain. Do not infer a passable route or a vertical cliff from line spacing alone. @N02,N03
+diagram: Check the map interval | Compare equal elevation steps | Close contours mean steeper terrain
+visual: A transect crosses five contours at equal ten-metre elevation intervals in a constructed example. The cross section uses the same horizontal positions. Where the contours are closer, the profile rises the same height across less ground. Vertical scale is exaggerated. Conceptual, not to scale.
 reviewer: Cartography and navigation
 
 Z11-P23 | Identify ridges, valleys, saddles, spurs and re-entrants on topo maps | USGS topographic map FAQ; new manuscript
@@ -324,14 +324,14 @@ Z11-P26 | Read latitude/longitude and UTM grid coordinates without format errors
 objective: Read and transmit exact map or GPS coordinates unambiguously so responders plot your true location.
 applies: Reading USGS map grids, configuring GPS apps and calling 911 or SAR dispatch.
 equipment: Topographic map with coordinate ticks, GPS/phone display and written format reference.
-action: Recognize the three common latitude/longitude formats—Decimal Degrees (DD.DDDD°), Degrees Decimal Minutes (DD° MM.MMM′) and Degrees Minutes Seconds (DD° MM′ SS″)—and NEVER mix formats or drop minus/hemisphere signs (North/West in the U.S.). @N01,T06
-action: Recognize UTM (Universal Transverse Mercator) metric grid coordinates used on USGS maps and SAR operations: always include the Grid Zone (e.g., 15T in northern Minnesota), Easting (read right) and Northing (read up). @N01,N02
+action: Read the latitude and longitude format exactly as displayed: decimal degrees, degrees and decimal minutes, or degrees/minutes/seconds. Preserve the hemisphere or sign and the order of the coordinates. @N01,T06
+action: For UTM, give the zone, hemisphere, easting and northing in metres and the horizontal datum. Include any grid identifier exactly as displayed and explain its format. @N01,N02
 action: Read every coordinate aloud exactly as displayed on your device or map margin, explicitly stating the format and hemisphere/zone to the dispatcher. @T06,N01,ED
 failure: Reading Degrees-Minutes-Seconds digits as Decimal Degrees to a 911 dispatcher, placing your rescue pin miles away from your actual camp. @T06,N01
 verify: Confirm your GPS app, paper map grid and written location note display the exact same coordinate format and hemisphere/zone. @N01,T06,ED
 stop: When uncertain of coordinate format, give verified plain-language landmarks (park, trailhead, nearest junction, lake name) alongside the raw unedited screen text. @T06,N09
-diagram: Lat/Lon: state exact format | UTM: Zone + Easting + Northing | Read raw screen + landmarks
-visual: Comparative configuration contrasting Decimal Degrees, Degrees-Minutes-Seconds and UTM Zone/Easting/Northing coordinate notation. Conceptual, not to scale.
+diagram: Preserve angular format | Name zone and hemisphere for UTM | Give easting, northing and datum
+visual: Two different latitude and longitude notations describe the same example point. A separate UTM record has fields for zone, hemisphere, easting, northing and datum. The blank UTM record is not a conversion of the example. Conceptual, not to scale.
 reviewer: Cartography, navigation and emergency dispatch
 
 Z11-P27 | Understand map datums (WGS84 vs NAD27) and coordinate mismatch risk | USGS US Topo and cartography; new manuscript
@@ -344,8 +344,8 @@ action: Record datum, format and grid zone as applicable. Cross-check the transf
 failure: Copying WGS84 smartphone coordinates onto a vintage 1965 NAD27 paper quadrangle in fog and mistaking the shifted dot for a safe trail crossing. @N01,N04,N07
 verify: Confirm the datum printed on your paper map matches your GPS display setting before plotting or reporting grid coordinates. @N01,ED
 stop: Never trust a plotted grid point that contradicts visible surrounding terrain; verify datum settings and landmarks before moving. @N01,N03
-diagram: WGS84/NAD83 GPS point | Older NAD27 map grid | Shift offset -> match datums!
-visual: Failure-mode diagram illustrating position shift error when plotting WGS84 GPS coordinates onto an unmatched historical NAD27 map grid. Conceptual, not to scale.
+diagram: Hold the landmark fixed | Identify the reference grid | Match datum or transform properly
+visual: Two panels show the same bridge and stream with the bridge in the same place in each. Offset schematic grids represent different reference datums. The offset is exaggerated and has no universal direction or magnitude. Conceptual, not to scale.
 reviewer: Cartography and navigation
 
 Z11-P28 | Inspect baseplate compass bubbles, needle balance and bezel markings | NOAA declination and NPS Ten Essentials; new manuscript
@@ -470,8 +470,8 @@ action: Mark observed washouts or reroutes cleanly on your trip notes and verify
 failure: Turning onto a fresh unmarked logging skid road that looks wider than the old footpath and assuming it is the mapped main trail. @N01,E01
 verify: Confirm both trail signage AND underlying contour/valley shapes match the map after passing any recent logging or storm-damaged area. @N01,N03,ED
 stop: When an unexpected fork, missing bridge or dense blowdown severs map agreement, stop at the last verified point and backtrack cleanly or consult current official routes. @N01,T06,N09
-diagram: Old sheet vs new logging/flood | Trust permanent hills & valleys | Verify before taking unsigned fork
-visual: Failure-mode diagram contrasting ephemeral man-made skid roads and washed-out trails against permanent topographic valley and ridge anchors. Conceptual, not to scale.
+diagram: Read the map date | Check current trail conditions | Stop at an unverified crossing
+visual: Two plan views show the same stream bend. On an earlier sheet a path crosses on a bridge. The second view shows a missing span and the route ending at the bank. A line on an old map does not establish present access. All features are illustrative. Conceptual, not to scale.
 reviewer: Cartography and land management
 
 Z11-P37 | Read cloud sequences signaling an approaching warm or cold front | NOAA JetStream weather school; new manuscript
@@ -562,14 +562,14 @@ Z11-P43 | Understand GPS multipath error, canopy shadow and cold battery failure
 objective: Prevent over-reliance on smartphone or handheld GPS tracks by recognizing technical signal and hardware failure modes.
 applies: Backcountry travel using smartphone mapping apps, GPS watches or dedicated handheld receivers.
 equipment: Offline downloaded maps, cold-protected battery reserve, paper map and baseplate compass.
-action: Recognize **multipath and canopy error**: steep canyon walls, dense wet forest canopy and tall cliffs bounce or block weak satellite signals, causing GPS dots to jump tens of meters or freeze on an old position. @E02,N08,ED
-action: Recognize **power and map-cache failure**: cold air drains batteries rapidly, software updates can wipe cached map tiles if unchecked offline, and touchscreens become unusable in rain or heavy gloves. @E02,E10,ED
+action: GPS accuracy depends on available signals and the receiver. Obstruction and reflection near cliffs, buildings or trees can degrade the fix. The size and direction of the error vary. @E02,N08,ED
+action: Check battery condition and confirm the needed maps open offline before travel. Cold, wet conditions or a depleted device can limit access. @E02,E10,ED
 action: Cross-check GPS dots continuously against real terrain contours and carry a paper map plus baseplate compass as an independent zero-battery system. @E02,N01,N03
 failure: Blindly following a bouncing smartphone dot across a steep snowy canyon wall in thick clouds without noticing the track drifted off the actual ridge. @E02,N07
 verify: Test offline tiles in airplane mode before departure, keep devices warm and confirm GPS location agrees with visible contours at checkpoints. @E02,N03,ED
 stop: If GPS jumps erratically, freezes or dies in challenging terrain, switch cleanly to paper map, compass and verified handrails or hold safely in place. @E02,T06
-diagram: Cliffs/canopy bounce GPS signal | Cold & rain kill phone screen | Cross-check with paper & contours
-visual: Failure-mode diagram showing canyon multipath reflections, canopy signal loss and cold battery drop alongside paper-map cross-checking. Conceptual, not to scale.
+diagram: Direct signal | Longer reflected path | Cross-check an uncertain fix
+visual: A direct ray travels from a satellite to a receiver. A second ray reaches the same receiver after reflecting from a vertical wall. The dashed path is longer. Additional reflected or obstructed signals can degrade a position fix. Conceptual, not to scale.
 reviewer: Navigation and field equipment
 
 Z11-P44 | Navigate cautiously in flat featureless forests, swamps and snowfields | B014-P11/P12 and USGS topo limits; new manuscript
@@ -606,12 +606,12 @@ applies: Mountain climbs, desert basins, broad lake shorelines and canyon crossi
 equipment: Topographic map with graphic scale bar and contour interval, watch.
 action: Recognize **foreshortening**: looking across a clear desert basin, wide lake or steep ridge hides intervening gullies, rolling sub-ridges and sheer mileage, making distant peaks or shores look far closer than map scale proves. @N01,N03,X07
 action: Recognize **false summits**: looking up a convex slope hides the true higher crest behind a nearer shoulder—check the actual summit elevation and contour count on your map rather than judging by skyline appearance. @N03,N02
-action: Verify true distance and vertical climb directly from the map scale bar and contour lines before committing tired group members to "one last quick ridge." @N01,N03,E11
+action: Use the map’s graphic bar to estimate horizontal route distance and contours to estimate elevation change. Actual travel length and effort depend on the route and terrain. @N01,N03,E11
 failure: Pressing an exhausted group upward at 4 p.m. believing the visible crest is the summit, only to find two more ridges and 900 vertical feet beyond it. @N03,E11
 verify: Measure horizontal map distance AND vertical contour count before declaring any visible destination "nearby." @N01,N03,ED
 stop: Trust map scale and honest turnaround time over optimistic visual distance guesses every time. @N01,E01
-diagram: Convex slope hides true peak | Clear air shrinks apparent miles | Measure scale & contours on map
-visual: Failure-mode sightline diagram illustrating false-summit line-of-sight blockage and valley foreshortening compared with true topographic profile. Conceptual, not to scale.
+diagram: Near crest blocks sightline | Trace the terrain profile | Measure route and elevation change
+visual: An observer looks up a ridge. A dashed line from eye height toward the higher summit intersects the nearer shoulder, blocking the view. The terrain profile is a constructed example with exaggerated relief. Use map contours and route distance to check a skyline impression. Conceptual, not to scale.
 reviewer: Navigation and mountain safety
 
 Z11-P47 | Diagnose common navigation errors: bending the map, confirmation bias and drift | B014-P19 and SAR human factors; new manuscript
@@ -862,8 +862,8 @@ action: Ask the receiver to read every coordinate digit and landmark back verbat
 failure: Rounding off trailing GPS decimals casually or giving a guessed lake name as a confirmed fact, misdirecting rescue teams to the wrong valley. @N01,T06,N09
 verify: Confirm the dispatcher or contact read back your exact coordinate digits, format label and last confirmed trail landmark cleanly. @T06,N01,ED
 stop: If you cannot read coordinates reliably due to stress, cold or screen cracks, report plain verified landmarks and stay stationary rather than inventing numbers. @T06,N09
-diagram: Full digits + format + datum | Verified LKP ≠ rough guess | Require verbatim read-back
-visual: Exploded coordinate-verification strip showing exact digit/datum fields, verified-vs-estimated separation and mandatory dispatcher read-back. Conceptual, not to scale.
+diagram: Identify last confirmed location and time | Preserve format and datum | Label uncertainty separately
+visual: A simple map shows a bridge marked as the last confirmed position. A dotted continuation ends in a question mark, not a new position fix. A report card keeps the time, landmark, coordinate format and datum together; uncertainty is communicated separately. Conceptual, not to scale.
 reviewer: Emergency dispatch, cartography and search and rescue
 
 Z11-P65 | Prepare a safe clear waiting site for arriving ground or helicopter rescue | NPS emergency plan and aviation safety; new manuscript

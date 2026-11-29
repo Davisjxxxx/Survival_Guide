@@ -37244,8 +37244,8 @@
         "E01"
       ]
     },
-    "diagram": "1:24,000: fine route detail | 1:50,000+: wide regional exits | Always use graphic scale bar",
-    "visual": "Comparative configuration contrasting terrain detail, area coverage and scale-bar accuracy across 1:24,000, 1:50,000 and regional overview maps. Conceptual, not to scale.",
+    "diagram": "Read the representative fraction | Compare equal ground distances | Use the graphic bar on the same copy",
+    "visual": "Two illustrations of the same one-kilometre road segment compare nominal 1:24,000 and 1:50,000 map scales. The road and the one-kilometre graphic bar shrink together by the exact map-scale ratio. Read the graphic bar even when the page is resized. Illustrative graphic scale comparison; conceptual, not to scale.",
     "reviewer": "Cartography and navigation"
   },
   {
@@ -37256,21 +37256,21 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Read the map's printed contour interval first (commonly 10, 20 or 40 feet)—every fifth thicker brown line (index contour) displays an elevation number to speed counting.",
+        "text": "Read the contour interval and units printed on the map. Heavier index contours carry elevation labels.",
         "claims": [
           "N02",
           "N03"
         ]
       },
       {
-        "text": "Judge terrain steepness from line density: evenly spaced contours mark a uniform slope, widening spacing downhill marks a gentler concave slope and tightening lines downhill warn of a convex drop-off hiding cliffs below.",
+        "text": "Compare horizontal spacing for the same elevation change on the same map. Closer contours represent a steeper slope; the drawing aligns each map crossing with its profile.",
         "claims": [
           "N03",
           "N02"
         ]
       },
       {
-        "text": "Look for tiny inward tick marks (hachures) on closed contour rings indicating a sinkhole or depression rather than a hilltop peak.",
+        "text": "On maps using the USGS convention, hachures on a closed contour point toward lower ground in a depression. Consult the particular map legend.",
         "claims": [
           "N03"
         ]
@@ -37298,14 +37298,14 @@
       ]
     },
     "stop": {
-      "text": "Treat merged or touching contour lines as sheer cliffs or vertical bluffs—plan a route cleanly around them rather than testing them in person.",
+      "text": "Treat very close contours as a warning of steep terrain. Do not infer a passable route or a vertical cliff from line spacing alone.",
       "claims": [
         "N02",
         "N03"
       ]
     },
-    "diagram": "Check printed contour interval | Tighter lines = steeper slope | Hachured ring = depression",
-    "visual": "Material/terrain cross-section projecting concave, convex, uniform and cliff slope profiles directly onto 2D topographic contour spacing. Conceptual, not to scale.",
+    "diagram": "Check the map interval | Compare equal elevation steps | Close contours mean steeper terrain",
+    "visual": "A transect crosses five contours at equal ten-metre elevation intervals in a constructed example. The cross section uses the same horizontal positions. Where the contours are closer, the profile rises the same height across less ground. Vertical scale is exaggerated. Conceptual, not to scale.",
     "reviewer": "Cartography and navigation"
   },
   {
@@ -37502,14 +37502,14 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize the three common latitude/longitude formats—Decimal Degrees (DD.DDDD°), Degrees Decimal Minutes (DD° MM.MMM′) and Degrees Minutes Seconds (DD° MM′ SS″)—and NEVER mix formats or drop minus/hemisphere signs (North/West in the U.S.).",
+        "text": "Read the latitude and longitude format exactly as displayed: decimal degrees, degrees and decimal minutes, or degrees/minutes/seconds. Preserve the hemisphere or sign and the order of the coordinates.",
         "claims": [
           "N01",
           "T06"
         ]
       },
       {
-        "text": "Recognize UTM (Universal Transverse Mercator) metric grid coordinates used on USGS maps and SAR operations: always include the Grid Zone (e.g., 15T in northern Minnesota), Easting (read right) and Northing (read up).",
+        "text": "For UTM, give the zone, hemisphere, easting and northing in metres and the horizontal datum. Include any grid identifier exactly as displayed and explain its format.",
         "claims": [
           "N01",
           "N02"
@@ -37552,8 +37552,8 @@
         "N09"
       ]
     },
-    "diagram": "Lat/Lon: state exact format | UTM: Zone + Easting + Northing | Read raw screen + landmarks",
-    "visual": "Comparative configuration contrasting Decimal Degrees, Degrees-Minutes-Seconds and UTM Zone/Easting/Northing coordinate notation. Conceptual, not to scale.",
+    "diagram": "Preserve angular format | Name zone and hemisphere for UTM | Give easting, northing and datum",
+    "visual": "Two different latitude and longitude notations describe the same example point. A separate UTM record has fields for zone, hemisphere, easting, northing and datum. The blank UTM record is not a conversion of the example. Conceptual, not to scale.",
     "reviewer": "Cartography, navigation and emergency dispatch"
   },
   {
@@ -37613,8 +37613,8 @@
         "N03"
       ]
     },
-    "diagram": "WGS84/NAD83 GPS point | Older NAD27 map grid | Shift offset -> match datums!",
-    "visual": "Failure-mode diagram illustrating position shift error when plotting WGS84 GPS coordinates onto an unmatched historical NAD27 map grid. Conceptual, not to scale.",
+    "diagram": "Hold the landmark fixed | Identify the reference grid | Match datum or transform properly",
+    "visual": "Two panels show the same bridge and stream with the bridge in the same place in each. Offset schematic grids represent different reference datums. The offset is exaggerated and has no universal direction or magnitude. Conceptual, not to scale.",
     "reviewer": "Cartography and navigation"
   },
   {
@@ -38166,8 +38166,8 @@
         "N09"
       ]
     },
-    "diagram": "Old sheet vs new logging/flood | Trust permanent hills & valleys | Verify before taking unsigned fork",
-    "visual": "Failure-mode diagram contrasting ephemeral man-made skid roads and washed-out trails against permanent topographic valley and ridge anchors. Conceptual, not to scale.",
+    "diagram": "Read the map date | Check current trail conditions | Stop at an unverified crossing",
+    "visual": "Two plan views show the same stream bend. On an earlier sheet a path crosses on a bridge. The second view shows a missing span and the route ending at the bank. A line on an old map does not establish present access. All features are illustrative. Conceptual, not to scale.",
     "reviewer": "Cartography and land management"
   },
   {
@@ -38552,7 +38552,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize **multipath and canopy error**: steep canyon walls, dense wet forest canopy and tall cliffs bounce or block weak satellite signals, causing GPS dots to jump tens of meters or freeze on an old position.",
+        "text": "GPS accuracy depends on available signals and the receiver. Obstruction and reflection near cliffs, buildings or trees can degrade the fix. The size and direction of the error vary.",
         "claims": [
           "E02",
           "N08",
@@ -38560,7 +38560,7 @@
         ]
       },
       {
-        "text": "Recognize **power and map-cache failure**: cold air drains batteries rapidly, software updates can wipe cached map tiles if unchecked offline, and touchscreens become unusable in rain or heavy gloves.",
+        "text": "Check battery condition and confirm the needed maps open offline before travel. Cold, wet conditions or a depleted device can limit access.",
         "claims": [
           "E02",
           "E10",
@@ -38604,8 +38604,8 @@
         "T06"
       ]
     },
-    "diagram": "Cliffs/canopy bounce GPS signal | Cold & rain kill phone screen | Cross-check with paper & contours",
-    "visual": "Failure-mode diagram showing canyon multipath reflections, canopy signal loss and cold battery drop alongside paper-map cross-checking. Conceptual, not to scale.",
+    "diagram": "Direct signal | Longer reflected path | Cross-check an uncertain fix",
+    "visual": "A direct ray travels from a satellite to a receiver. A second ray reaches the same receiver after reflecting from a vertical wall. The dashed path is longer. Additional reflected or obstructed signals can degrade a position fix. Conceptual, not to scale.",
     "reviewer": "Navigation and field equipment"
   },
   {
@@ -38759,7 +38759,7 @@
         ]
       },
       {
-        "text": "Verify true distance and vertical climb directly from the map scale bar and contour lines before committing tired group members to \"one last quick ridge.\"",
+        "text": "Use the map’s graphic bar to estimate horizontal route distance and contours to estimate elevation change. Actual travel length and effort depend on the route and terrain.",
         "claims": [
           "N01",
           "N03",
@@ -38795,8 +38795,8 @@
         "E01"
       ]
     },
-    "diagram": "Convex slope hides true peak | Clear air shrinks apparent miles | Measure scale & contours on map",
-    "visual": "Failure-mode sightline diagram illustrating false-summit line-of-sight blockage and valley foreshortening compared with true topographic profile. Conceptual, not to scale.",
+    "diagram": "Near crest blocks sightline | Trace the terrain profile | Measure route and elevation change",
+    "visual": "An observer looks up a ridge. A dashed line from eye height toward the higher summit intersects the nearer shoulder, blocking the view. The terrain profile is a constructed example with exaggerated relief. Use map contours and route distance to check a skyline impression. Conceptual, not to scale.",
     "reviewer": "Navigation and mountain safety"
   },
   {
@@ -39947,8 +39947,8 @@
         "N09"
       ]
     },
-    "diagram": "Full digits + format + datum | Verified LKP ≠ rough guess | Require verbatim read-back",
-    "visual": "Exploded coordinate-verification strip showing exact digit/datum fields, verified-vs-estimated separation and mandatory dispatcher read-back. Conceptual, not to scale.",
+    "diagram": "Identify last confirmed location and time | Preserve format and datum | Label uncertainty separately",
+    "visual": "A simple map shows a bridge marked as the last confirmed position. A dotted continuation ends in a question mark, not a new position fix. A report card keeps the time, landmark, coordinate format and datum together; uncertainty is communicated separately. Conceptual, not to scale.",
     "reviewer": "Emergency dispatch, cartography and search and rescue"
   },
   {

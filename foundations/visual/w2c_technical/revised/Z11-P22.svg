@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Connect contour spacing to a slope profile</title>
+<desc id="desc">A transect crosses five contours at equal ten-metre elevation intervals in a constructed example. The cross section uses the same horizontal positions. Where the contours are closer, the profile rises the same height across less ground. Vertical scale is exaggerated. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z11-P22 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z11-p22-artwork">
+<rect x="25" y="48" width="850" height="277" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="41" y="74" class="head">Constructed example • contour interval 10 m • same horizontal positions</text>
+<text x="42" y="153" class="small">Map</text>
+<text x="42" y="272" class="small">Profile</text>
+<path d="M151 155H632" stroke="#6c8279" stroke-dasharray="5 3" stroke-width="2"/>
+<path d="M159 117l11 38 10 32" fill="none" stroke="#967b52" stroke-width="3"/><path d="M170 187v100" stroke="#b2b49a" stroke-dasharray="3 3"/>
+<text x="170" y="109" class="tiny" text-anchor="middle">100</text>
+<path d="M307 117l11 38 10 32" fill="none" stroke="#967b52" stroke-width="2"/><path d="M318 187v83" stroke="#b2b49a" stroke-dasharray="3 3"/>
+<text x="318" y="109" class="tiny" text-anchor="middle">110</text>
+<path d="M427 117l11 38 10 32" fill="none" stroke="#967b52" stroke-width="2"/><path d="M438 187v66" stroke="#b2b49a" stroke-dasharray="3 3"/>
+<text x="438" y="109" class="tiny" text-anchor="middle">120</text>
+<path d="M507 117l11 38 10 32" fill="none" stroke="#967b52" stroke-width="2"/><path d="M518 187v49" stroke="#b2b49a" stroke-dasharray="3 3"/>
+<text x="518" y="109" class="tiny" text-anchor="middle">130</text>
+<path d="M557 117l11 38 10 32" fill="none" stroke="#967b52" stroke-width="2"/><path d="M568 187v32" stroke="#b2b49a" stroke-dasharray="3 3"/>
+<text x="568" y="109" class="tiny" text-anchor="middle">140</text>
+<polyline points="170,287 318,270 438,253 518,236 568,219" fill="none" stroke="#796641" stroke-width="4"/>
+<text x="639" y="151" class="small">Close lines:</text>
+<text x="639" y="174" class="small">steeper slope.</text>
+<text x="631" y="266" class="tiny">Equal elevation steps</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Read the interval on the actual map. Line spacing alone cannot clear a route or a cliff edge.</text>
+</g>
+</svg>

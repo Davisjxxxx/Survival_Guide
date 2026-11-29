@@ -1818,34 +1818,10 @@
     "abort": "LOST / COLD / UNCERTAIN: Stay put, shelter, call 911 & signal"
   },
   "Z11-P21": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "1:24,000 Quad",
-        "note": "High contour detail (1 in \u2248 2,000 ft) for routes",
-        "limit": "Covers narrow area"
-      },
-      {
-        "name": "1:50,000 \u2013 1:100,000",
-        "note": "Broader trail & valley overview; coarser relief",
-        "limit": "Hides small ledges/bogs"
-      },
-      {
-        "name": "Regional Road Map",
-        "note": "Shows bailout highways & evacuation exits",
-        "limit": "Always pair with topo"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P22": {
-    "type": "cross_section",
-    "layers": [
-      "Evenly spaced contours = uniform steady climb",
-      "Widening spacing downhill = gentler concave slope",
-      "Tightening downhill = convex bluff hiding cliff",
-      "Hachured closed ring = sinkhole/depression"
-    ],
-    "callout": "Always check the printed contour interval (10, 20 or 40 ft)"
+    "type": "w2c_artwork"
   },
   "Z11-P23": {
     "type": "environment",
@@ -1878,44 +1854,10 @@
     "accent": "#3f7566"
   },
   "Z11-P26": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Decimal Degrees",
-        "note": "47.9032\u00b0 N, 91.8671\u00b0 W (single decimal)",
-        "limit": "State hemisphere/minus"
-      },
-      {
-        "name": "Deg Min Sec (DMS)",
-        "note": "47\u00b0 54' 11\" N (base-60 minutes/seconds)",
-        "limit": "Never mix with decimals"
-      },
-      {
-        "name": "UTM Metric Grid",
-        "note": "Zone 15T \u00b7 Easting (right) \u00b7 Northing (up)",
-        "limit": "Always include Grid Zone"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P27": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Map reference",
-        "note": "Read datum and grid",
-        "limit": "UTM is not a datum"
-      },
-      {
-        "name": "Receiver reference",
-        "note": "Record both identifiers",
-        "limit": "No universal shift"
-      },
-      {
-        "name": "Compare",
-        "note": "Use authoritative transformation",
-        "limit": "Check nearby terrain"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P28": {
     "type": "exploded",
@@ -1976,10 +1918,7 @@
     "type": "v02_artwork"
   },
   "Z11-P36": {
-    "type": "failure_mode",
-    "cause": "Outdated topo sheet misses logging spurs, blowdowns or washouts",
-    "cue": "Wide unsigned skid road or missing bridge conflicts with map",
-    "correction": "Trust permanent hills & valleys; verify before taking new forks"
+    "type": "w2c_artwork"
   },
   "Z11-P37": {
     "type": "v02_artwork"
@@ -2045,10 +1984,7 @@
     ]
   },
   "Z11-P43": {
-    "type": "failure_mode",
-    "cause": "Canyon multipath bounce, wet canopy shadow or cold battery drop",
-    "cue": "Jumping blue dot, frozen track or wiped map cache offline",
-    "correction": "Test offline tiles pre-trip; cross-check paper map & contours"
+    "type": "w2c_artwork"
   },
   "Z11-P44": {
     "type": "failure_mode",
@@ -2067,10 +2003,7 @@
     "callout": "Never follow unknown winter tracks blindly onto snow-covered ice"
   },
   "Z11-P46": {
-    "type": "failure_mode",
-    "cause": "Convex false summits & clear-air valley foreshortening",
-    "cue": "Visible ridge hides higher crest or extra miles of gullies",
-    "correction": "Measure true distance & vertical contour gain on the map"
+    "type": "w2c_artwork"
   },
   "Z11-P47": {
     "type": "failure_mode",
@@ -2250,14 +2183,7 @@
     "type": "w2c_artwork"
   },
   "Z11-P64": {
-    "type": "exploded",
-    "components": [
-      "Full Unrounded Digits",
-      "Format + Zone + Datum",
-      "Verified LKP vs Guess",
-      "Dispatcher Read-Back"
-    ],
-    "callout": "Never mix DMS and decimal degrees or invent uncertain landmarks"
+    "type": "w2c_artwork"
   },
   "Z11-P65": {
     "type": "branch",
