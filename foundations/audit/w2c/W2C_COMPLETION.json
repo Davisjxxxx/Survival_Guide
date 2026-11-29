@@ -1,10 +1,10 @@
 {
   "publication": "HOLD",
-  "register_sha256": "7d16e9749c2b7a1c0d57af922baf5a22934f0f743d173017f9d51d54cec729ff",
+  "register_sha256": "24668306afd14713fb91fbd69becaf98a56fbad35d405a13ba0585023095e860",
   "counts": {
-    "completed_editorial_candidate": 146,
-    "queued": 212,
-    "specialist_blocked": 23
+    "completed_editorial_candidate": 150,
+    "queued": 202,
+    "specialist_blocked": 29
   },
   "tasks": {
     "Z11-R05": {
@@ -101,12 +101,12 @@
     },
     "Z07-P09": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Avoidance and site rules",
       "mechanism": "Distinguish restraining vs killing classes / Recognize stored spring-energy risk / Never touch unfamiliar devices",
       "source_dependencies": "L11 §Conceptual classification of historic vs regulated capture categories | L10 §Human and pet hazard recognition around lawful trapping areas | L09 §Reporting illegal, unmarked, or abandoned traps and snares",
-      "source_basis": "L11 §Conceptual classification of historic vs regulated capture categories | L10 §Human and pet hazard recognition around lawful trapping areas | L09 §Reporting illegal, unmarked, or abandoned traps and snares",
+      "source_basis": "The requested identification plate differentiates similar restricting and lethal device classes. Wildlife-safety and injury-prevention review is required before any illustration that could suggest it is safe to identify or handle field equipment.",
       "batch": "",
       "reviewer": "Wildlife-safety and injury-prevention reviewer",
       "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
@@ -129,12 +129,12 @@
     },
     "Z07-P11": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Avoidance and site rules",
       "mechanism": "Assume coiled springs are loaded / Keep fingers and faces completely clear / Call authorities for unsafe gear",
       "source_dependencies": "L09 §Reporting illegal, unmarked, or abandoned traps and snares | L11 §Conceptual classification of historic vs regulated capture categories | L07 §Hunting and trapping",
-      "source_basis": "L09 §Reporting illegal, unmarked, or abandoned traps and snares | L11 §Conceptual classification of historic vs regulated capture categories | L07 §Hunting and trapping",
+      "source_basis": "The requested stored-energy and crush-exposure boundary requires qualified injury-prevention and emergency-response review; appearance cannot indicate a spring is unloaded. Preserve the hands-off predecessor.",
       "batch": "",
       "reviewer": "Injury-prevention and emergency-response reviewer",
       "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
@@ -418,12 +418,12 @@
     },
     "Z10-P78": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Clinical hold or anatomy",
       "mechanism": "Track functional trends, not guesses / Zero lay dosing or invasive surgery / Uncertainty + worsening -> evacuate",
       "source_dependencies": "M20 §Lay First-Aid Scope, Kit Readiness, and Documentation | M10 §Soft-Tissue Sprain/Strain Care and Mobility Decisions | M11 §Danger signs in adults; Danger signs in children",
-      "source_basis": "M20 §Lay First-Aid Scope, Kit Readiness, and Documentation | M10 §Soft-Tissue Sprain/Strain Care and Mobility Decisions | M11 §Danger signs in adults; Danger signs in children",
+      "source_basis": "Wilderness EMS and medical ethics reviewers must qualify clinical trend-based evacuation and consent decisions before depicting the proposed triage branches.",
       "batch": "",
       "reviewer": "Wilderness medicine, EMS, and medical ethics",
       "dependencies": "Generic escalation_ladder box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -633,12 +633,12 @@
       "source_findings": [
         "W2C-E110"
       ],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Disaster condition and response",
       "mechanism": "Official clear + daylight + structure look / Power/gas/water pro-cleared before use / Photo claims; strip wet porous; outdoor pumps",
       "source_dependencies": "D05 §Floods: During; Turn Around, Don’t Drown | U11 §What to DO; What Not to Do | D14 §Before, during and after evacuation",
-      "source_basis": "D05 §Floods: During; Turn Around, Don’t Drown | U11 §What to DO; What Not to Do | D14 §Before, during and after evacuation",
+      "source_basis": "Structural, electrical and environmental health reviewers must qualify post-flood re-entry and utility clearance. A household visual inspection cannot clear a damaged building.",
       "batch": "",
       "reviewer": "Disaster restoration, building safety, and environmental health",
       "dependencies": "Generic escalation_ladder box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -815,12 +815,12 @@
         "W2C-E107",
         "W2C-E110"
       ],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Disaster condition and response",
       "mechanism": "5 hard red lines: Meds/Temp/CO/H2O/Order / Relocation is plan SUCCESS, not failure / Exit with daylight, fuel & energy intact",
       "source_dependencies": "D14 §Before, during and after evacuation | U17 §Household Evacuation Thresholds When Utilities Fail | U11 §What to DO; What Not to Do",
-      "source_basis": "D14 §Before, during and after evacuation | U17 §Household Evacuation Thresholds When Utilities Fail | U11 §What to DO; What Not to Do",
+      "source_basis": "An emergency management and disaster medical reviewer must distinguish immediate evacuation orders and CO alarms from medicine, water and indoor-temperature planning triggers before illustrating a combined decision tree.",
       "batch": "",
       "reviewer": "Emergency management and wilderness/disaster medicine",
       "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -995,17 +995,25 @@
     },
     "Z12-P12": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Environmental risk",
+      "group": "Environmental exposure and equipment placement",
       "mechanism": "Regular bite-sized calories / Hydrate despite low thirst / Zero alcohol; fuel overnight warmth",
       "source_dependencies": "E05 §Outside and find shelter | E10 §Outside > Protect yourself from frostbite and hypothermia | W09 §Overview and water treatment methods",
-      "source_basis": "E05 §Outside and find shelter | E10 §Outside > Protect yourself from frostbite and hypothermia | W09 §Overview and water treatment methods",
-      "batch": "",
+      "source_basis": "E05/E10: https://www.nps.gov/articles/000/winterhikingtips.htm — Before heading to the park and Winter Hiking Essentials (food, water, weather protection); CDC https://www.cdc.gov/winter-weather/prevention/index.html — What to do if someone has hypothermia.",
+      "batch": "W2C-B30",
       "reviewer": "Wilderness medicine and cold-weather operations",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Wilderness medicine and cold-weather operations review pending.",
       "predecessor_sha256": "7f23a1ec78fffa145860ee412ad5066ef8acb30851b832d48fc823f2cf8813d0",
-      "revised_sha256": ""
+      "revised_sha256": "41ad4acd9d4c2d038570d63ce0354642708e0aaa5be4a5cc1eb4bf1e84ebb8ba",
+      "inspection_inputs": {
+        "reader/Z12-P12.html": "76543c2324a62d0f81a059e99a389c2af079c77306402635119942fc845dce0c",
+        "reader/visuals/Z12-P12.svg": "41ad4acd9d4c2d038570d63ce0354642708e0aaa5be4a5cc1eb4bf1e84ebb8ba",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B30-VISUAL-QA.json": "a9ea4e8b47e6122d12a908ccf4aaf457f1f848e43a9b039353101c232cb10296"
+      }
     },
     "Z12-P17": {
       "source_findings": [
@@ -1106,17 +1114,25 @@
       "source_findings": [
         "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Environmental risk",
+      "group": "Environmental exposure and equipment placement",
       "mechanism": "Recreation stays secondary / Zero improvised chopping / Abandon sunken gear immediately",
       "source_dependencies": "X01 §General Ice Thickness Guidelines > New Clear Ice Only | E12 §Ice Safety > basic precautions | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches",
-      "source_basis": "X01 §General Ice Thickness Guidelines > New Clear Ice Only | E12 §Ice Safety > basic precautions | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches",
-      "batch": "",
+      "source_basis": "X01/E12: https://www.dnr.state.mn.us/safety/ice/index.html — When is ice safe? Shore ice may be weaker; appearance cannot establish strength. https://www.nps.gov/articles/000/winterhikingtips.htm — Hiking Tips, keep off ice during winter hikes.",
+      "batch": "W2C-B30",
       "reviewer": "Ice safety and land management",
-      "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Ice safety and land management review pending.",
       "predecessor_sha256": "8017b03952153c799bf106cf0b87549b903c82a19bc15ca90c5c70782b8c9b2e",
-      "revised_sha256": ""
+      "revised_sha256": "13171d04734af4c8ebfd7b3ecc996f1832c4b5f156effbe9ebbe91c6ca8c9709",
+      "inspection_inputs": {
+        "reader/Z12-P25.html": "33ac4de70549eb4456423a0413a6b9b419a15f9700555f67b0f793c60cf05204",
+        "reader/visuals/Z12-P25.svg": "13171d04734af4c8ebfd7b3ecc996f1832c4b5f156effbe9ebbe91c6ca8c9709",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B30-VISUAL-QA.json": "a9ea4e8b47e6122d12a908ccf4aaf457f1f848e43a9b039353101c232cb10296"
+      }
     },
     "Z12-P26": {
       "source_findings": [],
@@ -1320,12 +1336,12 @@
     },
     "Z12-P49": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P1",
       "group": "Environmental risk",
       "mechanism": "Wet cold boots (>32°F) / Skin softens, numbs & swells / Air-dry daily & sleep in dry wool",
       "source_dependencies": "X13 §Wetlands > Footing, Immersion, Insects and Water Quality | E10 §Outside > Protect yourself from frostbite and hypothermia | E06 §Recognizing and treating hypothermia",
-      "source_basis": "X13 §Wetlands > Footing, Immersion, Insects and Water Quality | E10 §Outside > Protect yourself from frostbite and hypothermia | E06 §Recognizing and treating hypothermia",
+      "source_basis": "The proposed immersion-foot injury progression and care drawing requires a qualified wilderness medical reviewer to differentiate findings and bound care. Preserve the predecessor.",
       "batch": "",
       "reviewer": "Wilderness medicine and wetland operations",
       "dependencies": "Generic cross_section box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -1348,17 +1364,25 @@
     },
     "Z12-P52": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Environmental risk",
+      "group": "Environmental exposure and equipment placement",
       "mechanism": "Long clothes + net + repellent / Daily full-body tick check / Carry potable; clean cuts well",
       "source_dependencies": "X13 §Wetlands > Footing, Immersion, Insects and Water Quality | W15 §Cyanotoxins and water treatment | W16 §Can I boil my water to make it safe to drink?",
-      "source_basis": "X13 §Wetlands > Footing, Immersion, Insects and Water Quality | W15 §Cyanotoxins and water treatment | W16 §Can I boil my water to make it safe to drink?",
-      "batch": "",
+      "source_basis": "X13: https://www.cdc.gov/ticks/prevention/ — Before you go outdoors; After you come indoors, whole-body tick check, gear and clothing. NPS https://www.nps.gov/locations/alaska/gear.htm — Insect repellent and/or head net; clothing.",
+      "batch": "W2C-B30",
       "reviewer": "Public health, wilderness medicine and wetland safety",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Public health, wilderness medicine and wetland safety review pending.",
       "predecessor_sha256": "070056887e04a59db7f178a1b75cb8cc10610ffb39365aea87d5e7beb16123e0",
-      "revised_sha256": ""
+      "revised_sha256": "2c8fcad0bda608397b33e6dbfa77fdbbfa1b455ab5ec01f3b5aec84069cbc0db",
+      "inspection_inputs": {
+        "reader/Z12-P52.html": "01edff2010a88a02a04cb2795acabc7db1024b60a65857ce441bd90cfe9f9f23",
+        "reader/visuals/Z12-P52.svg": "2c8fcad0bda608397b33e6dbfa77fdbbfa1b455ab5ec01f3b5aec84069cbc0db",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B30-VISUAL-QA.json": "a9ea4e8b47e6122d12a908ccf4aaf457f1f848e43a9b039353101c232cb10296"
+      }
     },
     "Z12-P55": {
       "source_findings": [],
@@ -1514,17 +1538,25 @@
       "source_findings": [
         "W2C-E047"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Environmental risk",
+      "group": "Environmental exposure and equipment placement",
       "mechanism": "Cold: batteries/butane/filters / Heat: thermal lock/tires/water / Salt/wet: rust, sand & soaked loft",
       "source_dependencies": "W28 §Water filtration FAQ > filter freezing | W02 §Boil > Steps for boiling water | C05 §Carbon monoxide poisoning from portable camping equipment",
-      "source_basis": "W28 §Water filtration FAQ > filter freezing | W02 §Boil > Steps for boiling water | C05 §Carbon monoxide poisoning from portable camping equipment",
-      "batch": "",
+      "source_basis": "X07/E02: https://support.apple.com/en-us/118431 — If your device gets too warm, If your device gets too cold. Model-specific behavior. NPS Winter Hiking Tips, Before heading to the park — independent map and compass and the skill to use them.",
+      "batch": "W2C-B30",
       "reviewer": "Field equipment safety and multi-environment operations",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Field equipment safety and multi-environment operations review pending.",
       "predecessor_sha256": "1e17a365bfcf92dfcf70c319f00b19aefee9fddb1d9df2eccd0ee33539c74c4d",
-      "revised_sha256": ""
+      "revised_sha256": "359e24c93e2b3875c2815e02f65f9684f31a2004e8e17e4625c04ed3ab2498ba",
+      "inspection_inputs": {
+        "reader/Z12-P70.html": "24456a0e809471e084167553955066325362b8428145f25441044d6578d4e910",
+        "reader/visuals/Z12-P70.svg": "359e24c93e2b3875c2815e02f65f9684f31a2004e8e17e4625c04ed3ab2498ba",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B30-VISUAL-QA.json": "a9ea4e8b47e6122d12a908ccf4aaf457f1f848e43a9b039353101c232cb10296"
+      }
     },
     "Z14-P02": {
       "source_findings": [],
@@ -5756,7 +5788,7 @@
     }
   },
   "remaining_by_priority": {
-    "P1": 44,
+    "P1": 40,
     "P2": 191
   },
   "specialist_holds": [
