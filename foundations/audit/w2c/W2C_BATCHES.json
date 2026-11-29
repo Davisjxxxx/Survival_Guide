@@ -1792,6 +1792,46 @@
           "remaining_dependencies": "Emergency management and family preparedness review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B29",
+      "theme": "Garden inputs, moisture and airflow",
+      "relationship": "Material placement and transport in a plant-compost bin, an irrigated bed and drying trays",
+      "plates": [
+        {
+          "page_id": "Z14-P05",
+          "physical_relationship": "A slatted bin holds fallen leaves and plant trimmings. Beside it, a cutaway garden bed shows finished plant compost mixed into the upper soil. Fresh manure and pet waste are excluded from the illustrated compost stream. Conceptual, not to scale.",
+          "source_basis": "P02/P16: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/composting-in-home-gardens \u2014 Preparing and maintaining your compost pile; materials to exclude. https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205/subpart-C/section-205.203 \u2014 7 CFR 205.203(c)(1)(ii) and (iii), raw manure in organic production.",
+          "construction": "scripts/w2c_plates_b29.py",
+          "geometry_validation": "Conceptual section; airflow and water movement are illustrative. No performance or consumption claim.",
+          "inspection": "Inspected soil section, hose discharge direction and herb tray airflow in comparison, grayscale, mobile, desktop, Letter and A4 context; corrected the dew depiction and repeated inspection.",
+          "card_changes": "Aligned the card, diagram description, captions and source-specific limits.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Soil science and food-safety Extension review pending."
+        },
+        {
+          "page_id": "Z14-P11",
+          "physical_relationship": "A section through a leafy crop shows a soaker hose resting at its base. Water leaves the hose at the soil surface; a shaded region beneath shows where moisture spreads. Edible leaves remain above the discharge point. Conceptual, not to scale.",
+          "source_basis": "P03/P16: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/rain-barrels \u2014 Quick facts and How to use rain barrel water; drip irrigation, soaker hoses and low emitters. https://extension.umn.edu/agriculture/farm-operations-and-systems/on-farm-food-safety/food-safety-for-flooded-fields \u2014 Food safety risks associated with flooding, direct edible-portion contact.",
+          "construction": "scripts/w2c_plates_b29.py",
+          "geometry_validation": "Conceptual section; airflow and water movement are illustrative. No performance or consumption claim.",
+          "inspection": "Inspected soil section, hose discharge direction and herb tray airflow in comparison, grayscale, mobile, desktop, Letter and A4 context; corrected the dew depiction and repeated inspection.",
+          "card_changes": "Aligned the card, diagram description, captions and source-specific limits.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Extension horticulture and food safety review pending."
+        },
+        {
+          "page_id": "Z14-P69",
+          "physical_relationship": "On the left a wet outdoor tray has moisture on and around the leaves. On the right a cutaway of one horizontal-flow dehydrator shows a fan moving air between spaced trays of herbs arranged in single layers. Air paths vary by appliance. Conceptual, not to scale.",
+          "source_basis": "P11: https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/ \u2014 Dehydrator drying, temperature and air circulation, single layer. https://nchfp.uga.edu/how/dry/drying-general/sun-drying/ \u2014 outdoor fruit drying depends on heat, humidity and breeze; dew can add moisture.",
+          "construction": "scripts/w2c_plates_b29.py",
+          "geometry_validation": "Conceptual section; airflow and water movement are illustrative. No performance or consumption claim.",
+          "inspection": "Inspected soil section, hose discharge direction and herb tray airflow in comparison, grayscale, mobile, desktop, Letter and A4 context; corrected the dew depiction and repeated inspection.",
+          "card_changes": "Aligned the card, diagram description, captions and source-specific limits.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "University Extension food preservation specialist review pending."
+        }
+      ]
     }
   ]
 }

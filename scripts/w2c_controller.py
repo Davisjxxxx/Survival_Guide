@@ -20,7 +20,7 @@ import subprocess
 import sys
 from tempfile import NamedTemporaryFile
 
-from w2c_register import AUDIT, FOUND, ROOT, digest, queue_rows, rows
+from w2c_register import AUDIT, FOUND, ROOT, digest, queue_rows, rendered_inputs, rows
 
 JOURNAL = AUDIT / "W2C_WORK_EVENTS.json"
 REPORT = AUDIT / "W2C_COMPLETION.json"
@@ -47,6 +47,14 @@ def save(path, value):
         stream.flush()
         os.fsync(stream.fileno())
     os.replace(stream.name, path)
+
+
+def inspection_inputs(page, batch):
+    receipt = FOUND / "visual/w2c_technical/qa" / (batch + "-VISUAL-QA.json")
+    return {
+        **rendered_inputs(page),
+        receipt.relative_to(FOUND).as_posix(): digest(receipt),
+    }
 
 
 def main():
@@ -96,7 +104,12 @@ def run(args, recovery):
         pid = r["page_id"]
         event = latest.get(pid, {})
         state = event.get("state", STATES[r["w2c_status"]])
-        cited = re.findall(r"(?:^|\|)\s*([A-Z]+[0-9]+)\s*§", queue[pid]["sources"])
+        cited = dict.fromkeys(
+            claim
+            for group in queue[pid]["sources"].split("|")
+            for claim in re.findall(r"\b[A-Z]{1,3}[0-9]{0,3}\b", group.partition("§")[0])
+            if claim in assessments
+        )
         findings = [
             a["assessment_id"]
             for c in cited
@@ -126,6 +139,14 @@ def run(args, recovery):
             or digest(FOUND / f"reader/visuals/{pid}.svg"),
             revised_sha256=r["revised_sha256"],
         )
+        previous = packaged.get(pid, {}).get("inspection_inputs")
+        if previous:
+            tasks[pid]["inspection_inputs"] = previous
+            if (
+                state == "completed_editorial_candidate"
+                and previous != inspection_inputs(pid, r["batch"])
+            ):
+                tasks[pid]["state"] = "review_required"
     if args.action == "resume":
         for pid, task in tasks.items():
             if task["state"] in {
@@ -211,6 +232,18 @@ def run(args, recovery):
                 or states[pid] != "PROVISIONAL_EDITORIAL_CANDIDATE"
             ):
                 raise SystemExit(f"{pid} has no integrated candidate")
+            if args.state == "reviewed":
+                qa = (
+                    FOUND
+                    / "visual/w2c_technical/qa"
+                    / (tasks[pid]["batch"] + "-VISUAL-QA.json")
+                )
+                if json.loads(qa.read_text()).get("rendered_inputs", {}).get(
+                    pid
+                ) != rendered_inputs(pid):
+                    raise SystemExit(
+                        f"{pid}: render and inspect the current page before recording review"
+                    )
             events.append(
                 dict(
                     page=pid,
@@ -220,6 +253,20 @@ def run(args, recovery):
                     reviewed_sha256=tasks[pid]["revised_sha256"]
                     if args.state == "reviewed"
                     else None,
+                    **(
+                        {
+                            "inspection_inputs": inspection_inputs(
+                                pid, tasks[pid]["batch"]
+                            )
+                        }
+                        if args.state == "reviewed"
+                        else {}
+                    ),
+                    **(
+                        {"failed_revision_sha256": tasks[pid]["revised_sha256"]}
+                        if args.state == "validation_failed"
+                        else {}
+                    ),
                 )
             )
         save(JOURNAL, events)
@@ -243,12 +290,15 @@ def run(args, recovery):
             if (
                 latest[pid]["state"] != "reviewed"
                 or latest[pid].get("reviewed_sha256") != row["revised_sha256"]
+                or latest[pid].get("inspection_inputs")
+                != inspection_inputs(pid, row["batch"])
                 or "pending" in row["inspection"].lower()
             ):
                 raise SystemExit(
                     f"{pid}: record rendered inspection of this revision before checkpoint"
                 )
             revised.append(str(FOUND / "visual/w2c_technical/revised" / (pid + ".svg")))
+            tasks[pid]["inspection_inputs"] = latest[pid]["inspection_inputs"]
         if revised:
             subprocess.run(
                 [sys.executable, str(ROOT / "scripts/w2c_label_audit.py"), *revised],

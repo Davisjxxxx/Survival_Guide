@@ -55,7 +55,8 @@ BUILDERS = {'build_w2c_knots.py': ('Z09-P14', 'Z09-P15'), 'build_w2c_navigation.
             'w2c_plates_b25.py': ('Z12-P04', 'Z12-P07', 'Z12-P08'),
             'w2c_plates_b26.py': ('Z12-P35', 'Z12-P55', 'Z12-P68', 'Z12-P69'),
             'w2c_plates_b27.py': ('Z07-P01', 'Z07-P03', 'Z07-P05', 'Z07-P19', 'Z07-P26', 'Z07-P29'),
-            'w2c_plates_b28.py': ('Z10-P75', 'Z15-P53', 'Z15-P61', 'Z15-P63')}
+            'w2c_plates_b28.py': ('Z10-P75', 'Z15-P53', 'Z15-P61', 'Z15-P63'),
+            'w2c_plates_b29.py': ('Z14-P05', 'Z14-P11', 'Z14-P69')}
 REGISTER_FIELDS = ['page_id', 'asset_id', 'priority', 'origin', 'review_family', 'w2c_status', 'batch',
                    'predecessor_sha256', 'revised_sha256', 'physical_relationship', 'source_basis',
                    'geometry_validation', 'inspection', 'card_changes', 'remaining_dependencies',
@@ -82,6 +83,12 @@ def ledger_plates():
                 raise ValueError(f"Unknown disposition for {plate['page_id']}: {plate['disposition']}")
             plates[plate['page_id']] = dict(plate, batch=batch['batch'])
     return data, plates
+
+
+def rendered_inputs(page):
+    paths = (f'reader/{page}.html', f'reader/visuals/{page}.svg',
+             'reader/edition.css', 'reader/library.css', 'reader/search.js')
+    return {path: digest(FOUND / path) for path in paths}
 
 
 def queue_rows():

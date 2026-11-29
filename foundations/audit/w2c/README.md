@@ -82,3 +82,5 @@ Draw the plates, preserve predecessors, update the ledger and register, and run 
 The offline core contains the [25 specialist packets](specialist-review/index.html). The M9 consolidated edition includes B23 and M10 includes B25. Consult [proof currency](../../proofs/PROOF-CURRENCY.json) for subsequent batches before circulating any PDF.
 
 The original offline context archive contains the historical proofs through W2C-B27 and the repair batches. Starting with B28, additional context archives hold eight numbered batches apiece and retain the same batch-relative paths. Each archive has its own member checksum list and remains subject to the existing size ceiling. The core and complete archives carry the proof-currency register.
+
+Starting with B29, each new visual receipt fingerprints the page, active SVG, styles and reader script at capture. A rendered review can be recorded only for those inputs. The packaged checkpoint binds that review to its receipt and reopens the task if the inspected inputs change. Older accepted receipts retain their original format.

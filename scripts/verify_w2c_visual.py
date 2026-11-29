@@ -30,6 +30,7 @@ from playwright.sync_api import sync_playwright
 from build_foundations import FOUND, require
 from print_foundations_tagged import content, inspect
 from verify_foundations import run_axe
+from w2c_register import rendered_inputs
 
 W2C = FOUND / 'visual/w2c_technical'
 CONTEXT = FOUND / 'visual/w2c_context'
@@ -96,6 +97,7 @@ def main():
                   axe_violations={}, axe_incomplete={}, figure_alt={}, outputs={})
     custody = {r['page_id']: r for r in json.loads((W2C / 'MANIFEST.json').read_text())}
     report['comparison_inputs'] = {}
+    report['rendered_inputs'] = {page: rendered_inputs(page) for page in pages}
     compare, compare_gray, phone, desktop = [], [], [], []
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=which('google-chrome') or which('chromium'))
@@ -180,6 +182,8 @@ def main():
         report['outputs'][target.relative_to(FOUND).as_posix()] = dict(sha256=sha256(target.read_bytes()).hexdigest(),
                                                                        size=list(im.size))
     receipt = W2C / 'qa' / f'{args.batch}-VISUAL-QA.json'
+    require(report['rendered_inputs'] == {page: rendered_inputs(page) for page in pages},
+            'Reader inputs changed during visual inspection')
     receipt.write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
     print(f'PASS: {args.batch} · {len(pages)} pages at 390/1280 px, {len(pages)} axe scans, tagged Letter/A4 proofs; '
           f'captures in {out.relative_to(FOUND)}')
