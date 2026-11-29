@@ -4363,7 +4363,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Rely primarily on dry layered clothing, blankets and blocked wind inside the vehicle—shelter protection does NOT require continuous engine idling.",
+        "text": "Use dry layers and blankets while sheltering in a vehicle. Engine heat is not a substitute for a winter emergency kit.",
         "claims": [
           "E14",
           "E05",
@@ -4371,15 +4371,14 @@
         ]
       },
       {
-        "text": "Before ever briefly running the engine for heat, physically verify the tailpipe and underside around the exhaust are completely clear of snowdrifts and ice—drifting snow can re-block an exhaust pipe quickly.",
+        "text": "Snow can obstruct the tailpipe and allow carbon monoxide to enter the cabin. Leave the engine off when the outlet is blocked or you cannot verify it is clear.",
         "claims": [
           "E14",
-          "E25",
           "C16"
         ]
       },
       {
-        "text": "Never run a vehicle engine inside a garage, carport or drifted snowbank enclosure, and crack a downwind window slightly if running briefly while staying awake to monitor for exhaust odor or symptoms.",
+        "text": "Never run a vehicle in a garage or other enclosed area. Follow NWS stranded-vehicle guidance for the conditions. A window opening or lack of odor cannot establish safe air.",
         "claims": [
           "C16",
           "C07",
@@ -4411,15 +4410,15 @@
       ]
     },
     "stop": {
-      "text": "Shut off the engine immediately and get to fresh air if exhaust smells enter the cabin, snow drifts pack under the vehicle or anyone feels dizzy, nauseated or confused; call 911.",
+      "text": "If CO exposure is suspected, get everyone to fresh air immediately and call 911. Do not delay escape to investigate or clear the exhaust.",
       "claims": [
         "C07",
         "C16",
         "T02"
       ]
     },
-    "diagram": "Drifted snow blocks tailpipe | CO seeps into cabin silently | Shut off engine & clear exhaust",
-    "visual": "Failure-mode illustration showing snow-blocked vehicle tailpipe causing cabin CO intrusion and immediate engine-shutdown recovery. Conceptual, not to scale.",
+    "diagram": "Identify the outlet | Recognize drifting snow | Leave engine off when exhaust is obstructed",
+    "visual": "A parked car is shown from the side. An enlarged rear detail shows a tailpipe outlet buried in snow. The detail is a reason to leave the engine off. Carbon monoxide has no warning smell, and this drawing cannot verify the condition of an actual exhaust system. Conceptual, not to scale.",
     "reviewer": "Winter response, carbon monoxide safety and emergency medicine"
   },
   {
@@ -4482,8 +4481,8 @@
         "T02"
       ]
     },
-    "diagram": "Clear vents & CO alarms | Spot headache/dizziness/nausea | Exit immediately to fresh air",
-    "visual": "Decision tree connecting indoor air/alarm checks and symptom recognition directly to immediate outdoor evacuation and 911 activation. Conceptual, not to scale.",
+    "diagram": "Recognize alarm or exposure | Leave through the exit | Call 911 from outdoors",
+    "visual": "A floor plan shows a person and a CO alarm indoors. An exit arrow passes through a gap in the exterior wall to an outdoor meeting point. A call for help is shown on the outdoor side. The drawing does not prescribe a detector mounting location. Conceptual, not to scale.",
     "reviewer": "Carbon monoxide safety and emergency medicine"
   },
   {
@@ -6472,21 +6471,21 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Check current restrictions for the exact county, state forest, park or national forest unit immediately before travel—rules change daily with humidity and drought.",
+        "text": "Check the responsible land manager’s current order for the exact location, dates and activity. Review changes immediately before the trip.",
         "claims": [
           "C01",
           "C13"
         ]
       },
       {
-        "text": "Recognize the typical restriction progression: Stage 1 generally limits campfires to developed metal rings and bans dispersed wood fires; Stage 2 generally bans all wood and charcoal fires while sometimes allowing liquid/gas stoves with an on/off valve in cleared areas.",
+        "text": "Stage names and stove exceptions vary. Read the written restrictions and any exemptions in the applicable order before choosing equipment.",
         "claims": [
           "C13",
           "C01"
         ]
       },
       {
-        "text": "Treat a Red Flag Warning (low humidity plus high wind) as an automatic stop to open flames—even where campfires are technically legal, sparks escape containment rapidly.",
+        "text": "A Red Flag Warning concerns critical fire weather. Follow applicable restrictions and choose a no-fire plan in dangerous or uncertain conditions.",
         "claims": [
           "C18",
           "C02"
@@ -6523,8 +6522,8 @@
         "C08"
       ]
     },
-    "diagram": "Check local unit order | Stage 1/2 limits open wood | Red Flag = automatic no-fire",
-    "visual": "Decision tree routing local burn status, Stage 1/2 orders and Red Flag Warnings to lawful fire, shutoff-stove-only or strict no-fire compliance. Conceptual, not to scale.",
+    "diagram": "Read the local order | Read the fire-weather warning | Use the no-fire plan if uncertain",
+    "visual": "Two paper notices are shown. The land manager’s restriction order has fields for the site, dates, prohibited equipment and exceptions. The weather warning describes critical fire-weather conditions. Neither illustration grants permission to light a fire. Conceptual, not to scale.",
     "reviewer": "Wildland fire prevention and land management"
   },
   {
@@ -6535,13 +6534,13 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Buy or obtain only local or state-certified firewood approved by the park unit; transporting untreated firewood across counties spreads emerald ash borer and other destructive forest pests.",
+        "text": "Use only firewood the destination permits. At Minnesota state facilities check the current DNR categories and retain the appropriate purchase receipt or bundle label.",
         "claims": [
           "C20"
         ]
       },
       {
-        "text": "Build fires strictly inside designated metal or stone fire rings where required—do not stack new rock rings on untouched soil or burn trash, plastics or foil inside rings.",
+        "text": "Use an open, designated fire ring where required. Do not create new rings or burn trash.",
         "claims": [
           "C20",
           "C02",
@@ -6549,7 +6548,7 @@
         ]
       },
       {
-        "text": "Burn firewood completely down to cold ash and pack out unburned food wrappers or foil after verifying full extinguishment.",
+        "text": "Attend any lawful fire and extinguish it completely before leaving. Pack out wrappers and other refuse.",
         "claims": [
           "C04",
           "C17",
@@ -6587,8 +6586,8 @@
         "C08"
       ]
     },
-    "diagram": "Certified local firewood | Designated ring only | Burn clean; pack out trash",
-    "visual": "Decision tree verifying park firewood certification, designated-ring legality and Leave No Trace clean-burn requirements. Conceptual, not to scale.",
+    "diagram": "Verify eligible firewood | Keep the receipt or label | Check whether the ring is open",
+    "visual": "A bundle of split firewood has a purchase label identifying source and receipt. A separate metal campground ring is closed by a posted sign. An approved bundle cannot override a fire restriction or a closed ring. The sign is a constructed example. Conceptual, not to scale.",
     "reviewer": "Forestry, land management and fire prevention"
   },
   {
@@ -6983,15 +6982,15 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "If a tiny stray ember ignites dry grass right beside the ring and is immediately safe to douse with staged water, drown and scrape it out at once—never delay calling help if flames grow or move into brush.",
+        "text": "If fire spreads beyond the intended fire area or threatens people, warn the group and move away from the hazard.",
         "claims": [
-          "C04",
           "C02",
+          "C19",
           "T01"
         ]
       },
       {
-        "text": "If a fire escapes instant control or an official wildfire evacuation warning arrives, abandon camp equipment immediately and evacuate upwind or crosswind along an open verified road or exit—do not stay to fight advancing wildland fire.",
+        "text": "Follow evacuation instructions and use a route confirmed safe. Leave gear behind if retrieving it could delay escape. Wind direction alone cannot establish a safe route.",
         "claims": [
           "C19",
           "T13",
@@ -6999,7 +6998,7 @@
         ]
       },
       {
-        "text": "Call 911 as soon as safely clear to report exact location, wind direction, fuel type and any trapped people, and protect airways from heavy smoke indoors or per official guidance.",
+        "text": "Call 911 as soon as safely possible. Report the location, observed conditions and anyone who may need help.",
         "claims": [
           "T02",
           "T06",
@@ -7010,7 +7009,7 @@
     "batch": "09-f08-z03-fire",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Separate instant suppression of a tiny spark from immediate life-safety evacuation when fire escapes or wildfire approaches.",
+    "objective": "Leave promptly when a fire escapes or wildfire threatens, and report it without delaying escape.",
     "applies": "Campgrounds, backcountry trails and rural areas during dry seasons or active wildfire incidents.",
     "equipment": "Ready water and tool for tiny immediate sparks, alert receiver, mapped open exits and emergency contact access.",
     "failure": {
@@ -7038,8 +7037,8 @@
         "T01"
       ]
     },
-    "diagram": "Tiny ring spark -> douse now | Escaped flame -> leave gear & exit | Call 911 from safe clear ground",
-    "visual": "Decision tree separating immediate single-spark suppression from mandatory camp abandonment, upwind/crosswind evacuation and 911 activation. Conceptual, not to scale.",
+    "diagram": "Escaped fire threatens the site | Use a verified safe exit | Report from safety",
+    "visual": "An illustrative site map shows a tent, a spreading fire area and a closed road. A different road leads away to an open exit. The arrow follows that road and avoids the closed segment. Actual evacuation routes and instructions come from local authorities. Conceptual, not to scale.",
     "reviewer": "Wildland fire safety and emergency management"
   },
   {
@@ -7114,7 +7113,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that carbon monoxide is completely colorless, odorless and tasteless—you cannot detect dangerous buildup by smell, smoke visibility or clean blue flame color.",
+        "text": "Carbon monoxide is colorless and odorless. Neither smell nor flame appearance can establish that the air is safe.",
         "claims": [
           "C07",
           "C16"
@@ -7128,17 +7127,18 @@
         ]
       },
       {
-        "text": "Treat semi-enclosed carports, screened porches, snow-walled wind pits and open-door garages as trapped-exhaust enclosures where wind eddies recirculate lethal CO back toward people.",
+        "text": "Keep the stove out of tents, vestibules, vehicles and garages. An open flap or vehicle window does not make enclosed stove use safe.",
         "claims": [
+          "C05",
           "C16",
-          "C06"
+          "C21"
         ]
       }
     ],
     "batch": "09-f08-z03-fire",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Understand why cold air, high elevation and semi-enclosed spaces accelerate silent CO accumulation.",
+    "objective": "Recognize enclosure-related CO hazards and keep camping stoves outdoors within their specified operating conditions.",
     "applies": "High-elevation camps, wind-sheltered porches, carports, snow trenches and cold-weather stove use.",
     "equipment": "Open-air outdoor cooking location, battery lighting and symptom awareness across all group members.",
     "failure": {
@@ -7164,8 +7164,8 @@
         "T02"
       ]
     },
-    "diagram": "Cold/altitude -> higher CO | Semi-enclosure traps exhaust | Odorless hazard -> open air only",
-    "visual": "Mechanism diagram showing incomplete combustion at altitude/cold pots combined with wind-eddy CO recirculation inside partial enclosures. Conceptual, not to scale.",
+    "diagram": "Recognize the vestibule boundary | Keep the stove outside | Exit to fresh air for suspected exposure",
+    "visual": "A side cutaway marks the sleeping enclosure and its attached vestibule. A crossed-out stove is in the vestibule. The open doorway does not make enclosed stove use safe. No wind arrow or device reading is presented as a way to clear the space of carbon monoxide. Conceptual, not to scale.",
     "reviewer": "Carbon monoxide safety and combustion engineering"
   },
   {
@@ -7176,7 +7176,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Reduce heat loss first by getting out of wind, insulating underneath from cold ground and changing into dry wool or synthetic layers with a hat and mittens.",
+        "text": "Get out of the wind, use insulation between your body and cold ground and change to dry layers when safely possible.",
         "claims": [
           "C08",
           "E05",
@@ -7184,16 +7184,15 @@
         ]
       },
       {
-        "text": "Support internal metabolic heat with easy-to-eat high-calorie foods and safe hydration while pacing light gentle movement without working up a chill-inducing sweat.",
+        "text": "For routine cold-weather travel, carry accessible no-cook food and safe drinking water. Do not rely on food as treatment for a cold emergency.",
         "claims": [
+          "E02",
           "E10",
-          "E05",
-          "W09",
-          "ED"
+          "W09"
         ]
       },
       {
-        "text": "If using commercial air-activated chemical warmers, follow package directions and keep a cloth layer between warmers and bare or numb skin to prevent contact burns.",
+        "text": "Use any commercial warmer only as directed for that model. Observe its placement and contact-burn warnings.",
         "claims": [
           "E05",
           "T04",
@@ -7231,8 +7230,8 @@
         "T02"
       ]
     },
-    "diagram": "Dry layers + ground pad | High-calorie no-cook fuel | Barriered warmers; zero flame",
-    "visual": "Comparative configuration showing three non-combustion warmth pillars (insulation/wind block, caloric fueling, protected chemical warmers). Conceptual, not to scale.",
+    "diagram": "Reduce wind exposure | Insulate from the ground | Keep dry layers and no-cook food ready",
+    "visual": "A side section shows a bundled person behind a windbreak with ground insulation beneath the feet. A detail view shows a dry spare layer and sealed ready-to-eat food. Wind arrows stop at the barrier; the drawing gives no temperature or duration rating. Conceptual, not to scale.",
     "reviewer": "Cold-weather shelter and wilderness medicine"
   },
   {
@@ -7243,14 +7242,14 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Use an LED headlamp or flashlight with spare power for night work and periodic visual signaling—keeping light independent of fuel or fire permission.",
+        "text": "Use a working light with spare power for night tasks and visual signaling.",
         "claims": [
           "C11",
           "E02"
         ]
       },
       {
-        "text": "Use a loud pea-less whistle (three sharp blasts as a widely recognized distress call) and bright contrasting fabric or mirror flashes in open clearings where searchers or aircraft can spot them.",
+        "text": "Use a whistle and pause to listen. Display contrasting gear where it is safe to do so, without moving into hazardous terrain.",
         "claims": [
           "T06",
           "E02",
@@ -7258,7 +7257,7 @@
         ]
       },
       {
-        "text": "Rely on phone/satellite location reports and non-combustion signals whenever burn bans, wind or dry fuels make an open signal fire illegal or dangerous to the stranded party.",
+        "text": "Use available communications to report your location. Do not start a wildland fire to signal.",
         "claims": [
           "C01",
           "C18",
@@ -7296,8 +7295,8 @@
         "T06"
       ]
     },
-    "diagram": "LED light + spare batteries | Whistle & high-vis fabric | Safe electronic/visual signaling",
-    "visual": "Comparative configuration contrasting reliable non-combustion audio, visual-contrast and LED/electronic signaling options against hazardous signal fires. Conceptual, not to scale.",
+    "diagram": "Use a working light | Sound a whistle and listen | Display contrast from a safe spot",
+    "visual": "Three concrete signaling items are shown: a battery light with its beam, a whistle with sound marks, and a contrast panel laid out on clear ground. Select a safe site and use available communications. No arrow implies a signal has reached a responder. Conceptual, not to scale.",
     "reviewer": "Search and rescue and fire prevention"
   },
   {

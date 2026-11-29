@@ -1,13 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Interpret Stage 1, Stage 2 and Red Flag fire restrictions accurately</title>
-  <desc id="desc">DECISION TREE: Check local unit order | Stage 1/2 limits open wood | Red Flag = automatic no-fire — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z03-P31 · DECISION TREE (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="decision-tree-artwork"><polygon points="125,44 215,82 125,120 35,82" fill="#e6eee6" stroke="#184438" stroke-width="2.8"/><text x="125" y="79" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">Local burn ban</text><text x="125" y="93" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">clear?</text><path d="M215 82h60" stroke="#285345" stroke-width="3" marker-end="url(#arrow)"/><text x="244" y="75" font-size="10" font-weight="650" fill="#184438" text-anchor="middle">YES</text><polygon points="365,44 455,82 365,120 275,82" fill="#e6eee6" stroke="#184438" stroke-width="2.8"/><text x="365" y="79" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">No Red Flag /</text><text x="365" y="93" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">gusts?</text><path d="M455 82h55" stroke="#285345" stroke-width="3" marker-end="url(#arrow)"/><text x="482" y="75" font-size="10" font-weight="650" fill="#184438" text-anchor="middle">YES</text><rect x="516" y="54" width="166" height="56" rx="8" fill="#d3e6d6" stroke="#184438" stroke-width="3"/><text x="599" y="79" font-size="11.5" font-weight="700" fill="#183c31" text-anchor="middle">Lawful ring fire</text><text x="599" y="93" font-size="11.5" font-weight="700" fill="#183c31" text-anchor="middle">OK</text><path d="M125 120v14h240v-14" fill="none" stroke="#a05332" stroke-width="2.5"/><text x="142" y="131" font-size="9.5" font-weight="650" fill="#8b3e1f" text-anchor="middle">NO</text><text x="382" y="131" font-size="9.5" font-weight="650" fill="#8b3e1f" text-anchor="middle">NO</text><rect x="115" y="132" width="490" height="22" rx="5" fill="#faeee5" stroke="#a05332" stroke-width="2"/><text x="360" y="147" font-size="11" font-weight="650" fill="#7a2f15" text-anchor="middle">RESTRICTED / RED FLAG: Shutoff stove only if allowed, or NO FIRE</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Check local unit order</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Stage 1/2 limits open</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">wood</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Red Flag = automatic no-</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">fire</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Read the local order separately from the fire-weather warning</title>
+<desc id="desc">Two paper notices are shown. The land manager’s restriction order has fields for the site, dates, prohibited equipment and exceptions. The weather warning describes critical fire-weather conditions. Neither illustration grants permission to light a fire. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z03-P31 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z03-p31-artwork">
+<rect x="24" y="50" width="425" height="275" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="76" class="head">Land manager • restriction order</text>
+<path d="M59 104h310l33 26v160H59Z" fill="#faf7e9" stroke="#84917e" stroke-width="2"/><path d="M369 104v26h33" fill="#d7decb" stroke="#84917e"/>
+<text x="80" y="140" class="small">Unit or site</text>
+<path d="M81 147h269" stroke="#b6b7a4"/>
+<text x="80" y="175" class="small">Effective dates</text>
+<path d="M81 182h269" stroke="#b6b7a4"/>
+<text x="80" y="210" class="small">Prohibited uses</text>
+<path d="M81 217h269" stroke="#b6b7a4"/>
+<text x="80" y="245" class="small">Listed exceptions</text>
+<path d="M81 252h269" stroke="#b6b7a4"/>
+<rect x="451" y="50" width="425" height="275" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="467" y="76" class="head">Weather service • warning</text>
+<path d="M486 104h310l33 26v160H486Z" fill="#faf7e9" stroke="#84917e" stroke-width="2"/><path d="M796 104v26h33" fill="#d7decb" stroke="#84917e"/>
+<text x="507" y="140" class="small">Affected area</text>
+<path d="M508 147h269" stroke="#b6b7a4"/>
+<text x="507" y="175" class="small">Valid period</text>
+<path d="M508 182h269" stroke="#b6b7a4"/>
+<text x="507" y="210" class="small">Critical fire weather</text>
+<path d="M508 217h269" stroke="#b6b7a4"/>
+<text x="507" y="245" class="small">Monitor updates</text>
+<path d="M508 252h269" stroke="#b6b7a4"/>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">If site rules or conditions are uncertain, use a no-fire meal, light and warmth plan.</text>
+</g>
 </svg>

@@ -1,13 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Follow certified local firewood rules and designated fire-ring limits</title>
-  <desc id="desc">DECISION TREE: Certified local firewood | Designated ring only | Burn clean; pack out trash — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z03-P32 · DECISION TREE (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="decision-tree-artwork"><polygon points="125,44 215,82 125,120 35,82" fill="#e6eee6" stroke="#184438" stroke-width="2.8"/><text x="125" y="79" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">Certified</text><text x="125" y="93" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">local</text><text x="125" y="107" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">firewood?</text><path d="M215 82h60" stroke="#285345" stroke-width="3" marker-end="url(#arrow)"/><text x="244" y="75" font-size="10" font-weight="650" fill="#184438" text-anchor="middle">YES</text><polygon points="365,44 455,82 365,120 275,82" fill="#e6eee6" stroke="#184438" stroke-width="2.8"/><text x="365" y="79" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">Designated</text><text x="365" y="93" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">ring open?</text><path d="M455 82h55" stroke="#285345" stroke-width="3" marker-end="url(#arrow)"/><text x="482" y="75" font-size="10" font-weight="650" fill="#184438" text-anchor="middle">YES</text><rect x="516" y="54" width="166" height="56" rx="8" fill="#d3e6d6" stroke="#184438" stroke-width="3"/><text x="599" y="79" font-size="11.5" font-weight="700" fill="#183c31" text-anchor="middle">Burn clean to cold</text><text x="599" y="93" font-size="11.5" font-weight="700" fill="#183c31" text-anchor="middle">ash</text><path d="M125 120v14h240v-14" fill="none" stroke="#a05332" stroke-width="2.5"/><text x="142" y="131" font-size="9.5" font-weight="650" fill="#8b3e1f" text-anchor="middle">NO</text><text x="382" y="131" font-size="9.5" font-weight="650" fill="#8b3e1f" text-anchor="middle">NO</text><rect x="115" y="132" width="490" height="22" rx="5" fill="#faeee5" stroke="#a05332" stroke-width="2"/><text x="360" y="147" font-size="11" font-weight="650" fill="#7a2f15" text-anchor="middle">UNAPPROVED WOOD / CLOSED RING: Skip campfire; use stove/no-fire</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Certified local firewood</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Designated ring only</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Burn clean; pack out</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">trash</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Check the firewood source and the actual campsite rule</title>
+<desc id="desc">A bundle of split firewood has a purchase label identifying source and receipt. A separate metal campground ring is closed by a posted sign. An approved bundle cannot override a fire restriction or a closed ring. The sign is a constructed example. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z03-P32 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z03-p32-artwork">
+<rect x="24" y="50" width="414" height="275" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="76" class="head">Verify the bundle and its origin</text>
+<rect x="451" y="50" width="425" height="275" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="467" y="76" class="head">Verify the site separately</text>
+<path d="M69 193l29 -28 49 3 17 21 -42 34 -37 -4Z" fill="#ba9970" stroke="#796448" stroke-width="2"/><path d="M69 193l25 -6 26 36m-26 -36 42 -28" fill="none" stroke="#8e7656" stroke-width="2"/>
+<path d="M129 194l29 -28 49 3 17 21 -42 34 -37 -4Z" fill="#ba9970" stroke="#796448" stroke-width="2"/><path d="M129 194l25 -6 26 36m-26 -36 42 -28" fill="none" stroke="#8e7656" stroke-width="2"/>
+<path d="M189 195l29 -28 49 3 17 21 -42 34 -37 -4Z" fill="#ba9970" stroke="#796448" stroke-width="2"/><path d="M189 195l25 -6 26 36m-26 -36 42 -28" fill="none" stroke="#8e7656" stroke-width="2"/>
+<path d="M100 153l29 -28 49 3 17 21 -42 34 -37 -4Z" fill="#ba9970" stroke="#796448" stroke-width="2"/><path d="M100 153l25 -6 26 36m-26 -36 42 -28" fill="none" stroke="#8e7656" stroke-width="2"/>
+<path d="M159 154l29 -28 49 3 17 21 -42 34 -37 -4Z" fill="#ba9970" stroke="#796448" stroke-width="2"/><path d="M159 154l25 -6 26 36m-26 -36 42 -28" fill="none" stroke="#8e7656" stroke-width="2"/>
+<rect x="247" y="160" width="163" height="75" rx="4" fill="#f9f4dd" stroke="#8d927e"/>
+<text x="257" y="189" class="tiny">Source label</text>
+<text x="257" y="215" class="tiny">Keep receipt</text>
+<path d="M488 204q104 -35 193 0v32q-98 36 -193 0Z" fill="#969c90" stroke="#60695d" stroke-width="3"/><ellipse cx="584" cy="203" rx="96" ry="23" fill="#a99c86" stroke="#60695d" stroke-width="3"/><path d="M743 244V137" stroke="#817254" stroke-width="6"/><rect x="687" y="119" width="130" height="51" fill="#efe0c6" stroke="#9a8060"/>
+<text x="752" y="151" class="small" text-anchor="middle">CLOSED</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">A closed ring or active fire restriction takes precedence. Keep unapproved wood out.</text>
+</g>
 </svg>

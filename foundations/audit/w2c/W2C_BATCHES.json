@@ -2608,6 +2608,101 @@
           "remaining_dependencies": "Emergency management and search and rescue review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B40",
+      "theme": "Combustion exclusion, fire restrictions, evacuation and no-fire alternatives",
+      "relationship": "Blocked exhaust and indoor-to-outdoor exit, distinct legal and weather documents, origin labels, closed routes, enclosure boundaries and no-fire light, warmth and signaling",
+      "plates": [
+        {
+          "page_id": "Z02-P51",
+          "physical_relationship": "A parked car is shown from the side. An enlarged rear detail shows a tailpipe outlet buried in snow. The detail is a reason to leave the engine off. Carbon monoxide has no warning smell, and this drawing cannot verify the condition of an actual exhaust system. Conceptual, not to scale.",
+          "source_basis": "E14/C16/C07: https://www.weather.gov/safety/winter-during \u2014 In Vehicles: a snow-blocked exhaust is a CO hazard. https://www.cdc.gov/carbon-monoxide/about/index.html \u2014 Sources and prevention, CO has no odor. Snowdrift detail is a reason to leave an engine off, not a clearance or runtime rule.",
+          "construction": "scripts/w2c_plates_b40.py",
+          "geometry_validation": "Constructed vehicle outlet, vestibule, room exit, route and equipment details. No fueling, ignition, suppression, installation, certification, universal clearance or permission from a stage label.",
+          "inspection": "Inspected the 390 px and desktop reader and Letter color and A4 grayscale proofs. Verified the tailpipe outlet ends inside the drift; alarm egress crosses the opening to the outdoor call point; firewood provenance is separate from closure; the example escape route avoids the closed road; the crossed-out stove sits in the vestibule; no-fire light, whistle, panel and thermal alternatives match the captions.",
+          "card_changes": "Removed reliance on exhaust odor as a monitor and on a window opening as proof of safety.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Winter response, carbon monoxide safety and emergency medicine review pending."
+        },
+        {
+          "page_id": "Z02-P52",
+          "physical_relationship": "A floor plan shows a person and a CO alarm indoors. An exit arrow passes through a gap in the exterior wall to an outdoor meeting point. A call for help is shown on the outdoor side. The drawing does not prescribe a detector mounting location. Conceptual, not to scale.",
+          "source_basis": "C09/C07/C16/T02: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms \u2014 alarm response and moving to fresh air. https://www.cdc.gov/carbon-monoxide/about/index.html \u2014 symptoms and people asleep. Diagram shows response, not installation spacing.",
+          "construction": "scripts/w2c_plates_b40.py",
+          "geometry_validation": "Constructed vehicle outlet, vestibule, room exit, route and equipment details. No fueling, ignition, suppression, installation, certification, universal clearance or permission from a stage label.",
+          "inspection": "Inspected the 390 px and desktop reader and Letter color and A4 grayscale proofs. Verified the tailpipe outlet ends inside the drift; alarm egress crosses the opening to the outdoor call point; firewood provenance is separate from closure; the example escape route avoids the closed road; the crossed-out stove sits in the vestibule; no-fire light, whistle, panel and thermal alternatives match the captions.",
+          "card_changes": "Showed the actual route to fresh air and separate outside call, without suggesting diagnosis or detector mounting instructions.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Carbon monoxide safety and emergency medicine review pending."
+        },
+        {
+          "page_id": "Z03-P31",
+          "physical_relationship": "Two paper notices are shown. The land manager\u2019s restriction order has fields for the site, dates, prohibited equipment and exceptions. The weather warning describes critical fire-weather conditions. Neither illustration grants permission to light a fire. Conceptual, not to scale.",
+          "source_basis": "C01/C13/C18: https://www.fs.usda.gov/visit/know-before-you-go/fire \u2014 check current restrictions before a campfire. https://www.weather.gov/tae/redflag_criteria \u2014 fire-weather watches and red flag warnings. The constructed land order is separate from the weather product; no site-specific permission is given.",
+          "construction": "scripts/w2c_plates_b40.py",
+          "geometry_validation": "Constructed vehicle outlet, vestibule, room exit, route and equipment details. No fueling, ignition, suppression, installation, certification, universal clearance or permission from a stage label.",
+          "inspection": "Inspected the 390 px and desktop reader and Letter color and A4 grayscale proofs. Verified the tailpipe outlet ends inside the drift; alarm egress crosses the opening to the outdoor call point; firewood provenance is separate from closure; the example escape route avoids the closed road; the crossed-out stove sits in the vestibule; no-fire light, whistle, panel and thermal alternatives match the captions.",
+          "card_changes": "Removed generic Stage 1/2 equipment permissions and distinguished a weather warning from a legal order.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wildland fire prevention and land management review pending."
+        },
+        {
+          "page_id": "Z03-P32",
+          "physical_relationship": "A bundle of split firewood has a purchase label identifying source and receipt. A separate metal campground ring is closed by a posted sign. An approved bundle cannot override a fire restriction or a closed ring. The sign is a constructed example. Conceptual, not to scale.",
+          "source_basis": "C20/C01/C02: https://www.dnr.state.mn.us/firewood/index.html \u2014 allowed and unapproved firewood, receipt or bundle label, state park wood for use in the same park. https://www.dnr.state.mn.us/state-parks/rules.html \u2014 Fires and firewood. Illustrated label and closure are examples.",
+          "construction": "scripts/w2c_plates_b40.py",
+          "geometry_validation": "Constructed vehicle outlet, vestibule, room exit, route and equipment details. No fueling, ignition, suppression, installation, certification, universal clearance or permission from a stage label.",
+          "inspection": "Inspected the 390 px and desktop reader and Letter color and A4 grayscale proofs. Verified the tailpipe outlet ends inside the drift; alarm egress crosses the opening to the outdoor call point; firewood provenance is separate from closure; the example escape route avoids the closed road; the crossed-out stove sits in the vestibule; no-fire light, whistle, panel and thermal alternatives match the captions.",
+          "card_changes": "Replaced broad geographic transport claim with site-specific proof of origin.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Forestry, land management and fire prevention review pending."
+        },
+        {
+          "page_id": "Z03-P39",
+          "physical_relationship": "An illustrative site map shows a tent, a spreading fire area and a closed road. A different road leads away to an open exit. The arrow follows that road and avoids the closed segment. Actual evacuation routes and instructions come from local authorities. Conceptual, not to scale.",
+          "source_basis": "C19/T13/T02/T06: https://www.ready.gov/sites/default/files/2024-08/ready-gov_wildfire_info-sheet.pdf \u2014 When Wildfire Threatens: leave when authorities direct, know evacuation routes. NPS Outdoor Emergency Plan \u2014 Seek help, report location. The route is an invented open segment, never a wind-rule prescription.",
+          "construction": "scripts/w2c_plates_b40.py",
+          "geometry_validation": "Constructed vehicle outlet, vestibule, room exit, route and equipment details. No fueling, ignition, suppression, installation, certification, universal clearance or permission from a stage label.",
+          "inspection": "Inspected the 390 px and desktop reader and Letter color and A4 grayscale proofs. Verified the tailpipe outlet ends inside the drift; alarm egress crosses the opening to the outdoor call point; firewood provenance is separate from closure; the example escape route avoids the closed road; the crossed-out stove sits in the vestibule; no-fire light, whistle, panel and thermal alternatives match the captions.",
+          "card_changes": "Removed universal upwind/crosswind escape direction and omitted suppression technique.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wildland fire safety and emergency management review pending."
+        },
+        {
+          "page_id": "Z03-P41",
+          "physical_relationship": "A side cutaway marks the sleeping enclosure and its attached vestibule. A crossed-out stove is in the vestibule. The open doorway does not make enclosed stove use safe. No wind arrow or device reading is presented as a way to clear the space of carbon monoxide. Conceptual, not to scale.",
+          "source_basis": "C05/C16/C21: https://www.cpsc.gov/s3fs-public/pdfs/5008.pdf \u2014 camping equipment CO hazard in tents, campers and vehicles. MSR PocketRocket 2 \u2014 Danger and Stove Setup: outdoors only. https://www.cdc.gov/carbon-monoxide/about/index.html \u2014 invisible, odorless CO. The drawing gives no enclosure-flow or elevation threshold.",
+          "construction": "scripts/w2c_plates_b40.py",
+          "geometry_validation": "Constructed vehicle outlet, vestibule, room exit, route and equipment details. No fueling, ignition, suppression, installation, certification, universal clearance or permission from a stage label.",
+          "inspection": "Inspected the 390 px and desktop reader and Letter color and A4 grayscale proofs. Verified the tailpipe outlet ends inside the drift; alarm egress crosses the opening to the outdoor call point; firewood provenance is separate from closure; the example escape route avoids the closed road; the crossed-out stove sits in the vestibule; no-fire light, whistle, panel and thermal alternatives match the captions.",
+          "card_changes": "Preserved the model-specific outdoor-use rule and removed unsupported claims of a universal altitude or wind-eddy effect.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Carbon monoxide safety and combustion engineering review pending."
+        },
+        {
+          "page_id": "Z03-P42",
+          "physical_relationship": "A side section shows a bundled person behind a windbreak with ground insulation beneath the feet. A detail view shows a dry spare layer and sealed ready-to-eat food. Wind arrows stop at the barrier; the drawing gives no temperature or duration rating. Conceptual, not to scale.",
+          "source_basis": "C08/E05/E10/E02: https://www.weather.gov/safety/winter-during \u2014 Outside: protect from wind and stay dry. https://www.nps.gov/articles/10essentials.htm \u2014 extra clothing and no-cook nutrition. The windbreak and pad are placement examples without a thermal rating. Handwarmers are conditional on the product instructions.",
+          "construction": "scripts/w2c_plates_b40.py",
+          "geometry_validation": "Constructed vehicle outlet, vestibule, room exit, route and equipment details. No fueling, ignition, suppression, installation, certification, universal clearance or permission from a stage label.",
+          "inspection": "Inspected the 390 px and desktop reader and Letter color and A4 grayscale proofs. Verified the tailpipe outlet ends inside the drift; alarm egress crosses the opening to the outdoor call point; firewood provenance is separate from closure; the example escape route avoids the closed road; the crossed-out stove sits in the vestibule; no-fire light, whistle, panel and thermal alternatives match the captions.",
+          "card_changes": "Separated routine warmth supplies from emergency treatment, and deferred warmer use to the exact instructions.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-weather shelter and wilderness medicine review pending."
+        },
+        {
+          "page_id": "Z03-P43",
+          "physical_relationship": "Three concrete signaling items are shown: a battery light with its beam, a whistle with sound marks, and a contrast panel laid out on clear ground. Select a safe site and use available communications. No arrow implies a signal has reached a responder. Conceptual, not to scale.",
+          "source_basis": "E02/C11/T06/C18: https://www.nps.gov/articles/10essentials.htm \u2014 Illumination and extra batteries. https://www.nps.gov/articles/gtgemergencyplan.htm \u2014 Pack a whistle and Wear bright clothing. These signals are alternatives to a fire and cannot establish confirmed receipt.",
+          "construction": "scripts/w2c_plates_b40.py",
+          "geometry_validation": "Constructed vehicle outlet, vestibule, room exit, route and equipment details. No fueling, ignition, suppression, installation, certification, universal clearance or permission from a stage label.",
+          "inspection": "Inspected the 390 px and desktop reader and Letter color and A4 grayscale proofs. Verified the tailpipe outlet ends inside the drift; alarm egress crosses the opening to the outdoor call point; firewood provenance is separate from closure; the example escape route avoids the closed road; the crossed-out stove sits in the vestibule; no-fire light, whistle, panel and thermal alternatives match the captions.",
+          "card_changes": "Removed a universal signal cadence and kept contact separate from confirmed rescue.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Search and rescue and fire prevention review pending."
+        }
+      ]
     }
   ]
 }

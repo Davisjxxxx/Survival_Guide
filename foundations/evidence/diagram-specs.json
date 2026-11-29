@@ -627,19 +627,10 @@
     "type": "v02_artwork"
   },
   "Z02-P51": {
-    "type": "failure_mode",
-    "cause": "Blowing snow plugs stranded vehicle tailpipe while idling",
-    "cue": "Exhaust odor, snow bank at bumper, dizziness or nausea",
-    "correction": "Shut off engine, exit to fresh air, clear pipe or stay unidled"
+    "type": "w2c_artwork"
   },
   "Z02-P52": {
-    "type": "decision_tree",
-    "gates": [
-      "Vents open & zero indoor fuel?",
-      "Zero headache/nausea/alarm?",
-      "Continue safe ventilation"
-    ],
-    "abort": "CO ALARM OR SYMPTOMS: Exit to fresh air immediately & call 911"
+    "type": "w2c_artwork"
   },
   "Z02-P53": {
     "type": "w2c_artwork"
@@ -806,22 +797,10 @@
     "type": "v02_artwork"
   },
   "Z03-P31": {
-    "type": "decision_tree",
-    "gates": [
-      "Local burn ban clear?",
-      "No Red Flag / gusts?",
-      "Lawful ring fire OK"
-    ],
-    "abort": "RESTRICTED / RED FLAG: Shutoff stove only if allowed, or NO FIRE"
+    "type": "w2c_artwork"
   },
   "Z03-P32": {
-    "type": "decision_tree",
-    "gates": [
-      "Certified local firewood?",
-      "Designated ring open?",
-      "Burn clean to cold ash"
-    ],
-    "abort": "UNAPPROVED WOOD / CLOSED RING: Skip campfire; use stove/no-fire"
+    "type": "w2c_artwork"
   },
   "Z03-P33": {
     "type": "environment",
@@ -870,62 +849,19 @@
     "correction": "Shut off if safe or step back; NEVER pour water on liquid fuel"
   },
   "Z03-P39": {
-    "type": "decision_tree",
-    "gates": [
-      "Tiny spark & water ready?",
-      "Instant safe douse works?",
-      "Drown & verify cold"
-    ],
-    "abort": "ESCAPED / WILDFIRE: Leave gear, evacuate open route & call 911"
+    "type": "w2c_artwork"
   },
   "Z03-P40": {
     "type": "v02_artwork"
   },
   "Z03-P41": {
-    "type": "failure_mode",
-    "cause": "Fuel combustion",
-    "correction": "Fresh air and help",
-    "cue": "CO may collect invisibly"
+    "type": "w2c_artwork"
   },
   "Z03-P42": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Dry Layers & Pad",
-        "note": "Wind block + ground pad + dry wool/synthetic",
-        "limit": "Avoid sweat & cotton"
-      },
-      {
-        "name": "No-Cook Calories",
-        "note": "High-calorie dry food & safe hydration",
-        "limit": "Pace without chilling"
-      },
-      {
-        "name": "Chemical Warmers",
-        "note": "Air-activated packs over cloth barrier",
-        "limit": "Never on bare numb skin"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z03-P43": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "LED Light & Backup",
-        "note": "Task lighting & night flash without flame",
-        "limit": "Keep spare cold batteries"
-      },
-      {
-        "name": "Whistle & High-Vis",
-        "note": "3-blast audio + bright panel / mirror",
-        "limit": "Use in clearings safely"
-      },
-      {
-        "name": "Phone / Beacon",
-        "note": "Direct location & status to responders",
-        "limit": "Confirm message receipt"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z03-P44": {
     "type": "exploded",

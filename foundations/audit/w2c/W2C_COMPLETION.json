@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "deb7e631c677f62e8359b875c0ba1ad36f8dc063370be316c4c4b5d8f68f207e",
+  "register_sha256": "a63a36609157e419042f464adb029eeedeb060830795109ca084ae9a149f60e5",
   "counts": {
-    "completed_editorial_candidate": 210,
-    "queued": 130,
+    "completed_editorial_candidate": 218,
+    "queued": 122,
     "specialist_blocked": 41
   },
   "tasks": {
@@ -4255,9 +4255,9 @@
     },
     "Z03-P31": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Combustion equipment",
+      "group": "Combustion exclusion, fire orders, evacuation and no-fire alternatives",
       "mechanism": "Check local unit order / Stage 1/2 limits open wood / Red Flag = automatic no-fire",
       "source_dependencies": "C01 §Fire danger and burning restrictions map and links | C13 §Know Before You Go > Campfire Safety and Restrictions | C18 §Red Flag Warning and Fire Weather Watch Definitions",
       "reader_claim_ids": [
@@ -4267,18 +4267,26 @@
         "C13",
         "C18"
       ],
-      "source_basis": "C01 §Fire danger and burning restrictions map and links | C13 §Know Before You Go > Campfire Safety and Restrictions | C18 §Red Flag Warning and Fire Weather Watch Definitions",
-      "batch": "",
+      "source_basis": "C01/C13/C18: https://www.fs.usda.gov/visit/know-before-you-go/fire — check current restrictions before a campfire. https://www.weather.gov/tae/redflag_criteria — fire-weather watches and red flag warnings. The constructed land order is separate from the weather product; no site-specific permission is given.",
+      "batch": "W2C-B40",
       "reviewer": "Wildland fire prevention and land management",
-      "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Wildland fire prevention and land management review pending.",
       "predecessor_sha256": "c99502108a59ee221544e12e5aaf3edbfddc133264072e525724aa7b758472cf",
-      "revised_sha256": ""
+      "revised_sha256": "b7612b292fd6941fa2f1b0ce7d97707bc15d7ea3142b651ecd9efb945c11e6b0",
+      "inspection_inputs": {
+        "reader/Z03-P31.html": "725b6d7543073e68122a45e11ba30171cc8cac2845a6cf14988f5e23c7607ad9",
+        "reader/visuals/Z03-P31.svg": "b7612b292fd6941fa2f1b0ce7d97707bc15d7ea3142b651ecd9efb945c11e6b0",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B40-VISUAL-QA.json": "54c9ebe982d90190c93bebaedb2dd890c5c248edc54a839117c6ccf25cce3264"
+      }
     },
     "Z03-P32": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Combustion equipment",
+      "group": "Combustion exclusion, fire orders, evacuation and no-fire alternatives",
       "mechanism": "Certified local firewood / Designated ring only / Burn clean; pack out trash",
       "source_dependencies": "C20 §Minnesota State Park Rules > Firewood and Fires | C02 §Build your campfire; choose a location | C17 §Principle 5 > Minimize Campfire Impacts",
       "reader_claim_ids": [
@@ -4289,12 +4297,20 @@
         "C17",
         "C20"
       ],
-      "source_basis": "C20 §Minnesota State Park Rules > Firewood and Fires | C02 §Build your campfire; choose a location | C17 §Principle 5 > Minimize Campfire Impacts",
-      "batch": "",
+      "source_basis": "C20/C01/C02: https://www.dnr.state.mn.us/firewood/index.html — allowed and unapproved firewood, receipt or bundle label, state park wood for use in the same park. https://www.dnr.state.mn.us/state-parks/rules.html — Fires and firewood. Illustrated label and closure are examples.",
+      "batch": "W2C-B40",
       "reviewer": "Forestry, land management and fire prevention",
-      "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Forestry, land management and fire prevention review pending.",
       "predecessor_sha256": "3f1c01b5813cbaa0f8905adf022fe705adbeb56cd11f34c242139a041ceae00f",
-      "revised_sha256": ""
+      "revised_sha256": "7cee7ed4d56d3cec8567e93d381b6ee269de781bf1ced70124ce3c5c05e654fe",
+      "inspection_inputs": {
+        "reader/Z03-P32.html": "287cecd50d8e9062b48ea773a558f93e074a0cd501ed42e595b04800a0a42eb4",
+        "reader/visuals/Z03-P32.svg": "7cee7ed4d56d3cec8567e93d381b6ee269de781bf1ced70124ce3c5c05e654fe",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B40-VISUAL-QA.json": "54c9ebe982d90190c93bebaedb2dd890c5c248edc54a839117c6ccf25cce3264"
+      }
     },
     "Z03-P35": {
       "source_findings": [],
@@ -4383,32 +4399,39 @@
     },
     "Z03-P39": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Combustion equipment",
+      "group": "Combustion exclusion, fire orders, evacuation and no-fire alternatives",
       "mechanism": "Tiny ring spark -> douse now / Escaped flame -> leave gear & exit / Call 911 from safe clear ground",
       "source_dependencies": "C04 §Maintain and extinguish a campfire | C02 §Build your campfire; choose a location | T01 §First Aid Steps > Check the scene; check the person",
       "reader_claim_ids": [
         "C02",
-        "C04",
         "C19",
         "T01",
         "T02",
         "T06",
         "T13"
       ],
-      "source_basis": "C04 §Maintain and extinguish a campfire | C02 §Build your campfire; choose a location | T01 §First Aid Steps > Check the scene; check the person",
-      "batch": "",
+      "source_basis": "C19/T13/T02/T06: https://www.ready.gov/sites/default/files/2024-08/ready-gov_wildfire_info-sheet.pdf — When Wildfire Threatens: leave when authorities direct, know evacuation routes. NPS Outdoor Emergency Plan — Seek help, report location. The route is an invented open segment, never a wind-rule prescription.",
+      "batch": "W2C-B40",
       "reviewer": "Wildland fire safety and emergency management",
-      "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Wildland fire safety and emergency management review pending.",
       "predecessor_sha256": "190420307e1b3d44392cd543bcebe52bfd203bbaa8b150ce950114a9008e7c1a",
-      "revised_sha256": ""
+      "revised_sha256": "f49407858d811e0649c84006ee6008dce21e3289b8d3f8168b45173db846b408",
+      "inspection_inputs": {
+        "reader/Z03-P39.html": "628bc31cdbf231807db5b02a9700faee8b73d13027cec30f395f82f1cf4ddd73",
+        "reader/visuals/Z03-P39.svg": "f49407858d811e0649c84006ee6008dce21e3289b8d3f8168b45173db846b408",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B40-VISUAL-QA.json": "54c9ebe982d90190c93bebaedb2dd890c5c248edc54a839117c6ccf25cce3264"
+      }
     },
     "Z03-P41": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Combustion equipment",
+      "group": "Combustion exclusion, fire orders, evacuation and no-fire alternatives",
       "mechanism": "Cold/altitude -> higher CO / Semi-enclosure traps exhaust / Odorless hazard -> open air only",
       "source_dependencies": "C07 §CO poisoning symptoms; what to do if suspected | C16 §Carbon Monoxide Poisoning Basics > Sources and Prevention | C21 §DANGER > Fire and explosion; Stove set-up",
       "reader_claim_ids": [
@@ -4419,22 +4442,31 @@
         "C21",
         "T02"
       ],
-      "source_basis": "C07 §CO poisoning symptoms; what to do if suspected | C16 §Carbon Monoxide Poisoning Basics > Sources and Prevention | C21 §DANGER > Fire and explosion; Stove set-up",
-      "batch": "",
+      "source_basis": "C05/C16/C21: https://www.cpsc.gov/s3fs-public/pdfs/5008.pdf — camping equipment CO hazard in tents, campers and vehicles. MSR PocketRocket 2 — Danger and Stove Setup: outdoors only. https://www.cdc.gov/carbon-monoxide/about/index.html — invisible, odorless CO. The drawing gives no enclosure-flow or elevation threshold.",
+      "batch": "W2C-B40",
       "reviewer": "Carbon monoxide safety and combustion engineering",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Carbon monoxide safety and combustion engineering review pending.",
       "predecessor_sha256": "354b220276d15ece615d57edec68fab95c82c969282d7854c66fa13169b166fe",
-      "revised_sha256": ""
+      "revised_sha256": "45430726d5f50a2b5db29d7ac62e344ca90708776d1bcff45246136ee4f56f98",
+      "inspection_inputs": {
+        "reader/Z03-P41.html": "2c9b52c94fc6f1720762e9cf59881f2c5d78c7dea144573bf2969f83127e2d49",
+        "reader/visuals/Z03-P41.svg": "45430726d5f50a2b5db29d7ac62e344ca90708776d1bcff45246136ee4f56f98",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B40-VISUAL-QA.json": "54c9ebe982d90190c93bebaedb2dd890c5c248edc54a839117c6ccf25cce3264"
+      }
     },
     "Z03-P42": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Combustion equipment",
+      "group": "Combustion exclusion, fire orders, evacuation and no-fire alternatives",
       "mechanism": "Dry layers + ground pad / High-calorie no-cook fuel / Barriered warmers; zero flame",
       "source_dependencies": "C08 §Outside > If there is no shelter nearby | E05 §Outside and find shelter | E10 §Outside > Protect yourself from frostbite and hypothermia",
       "reader_claim_ids": [
         "C08",
+        "E02",
         "E05",
         "E06",
         "E10",
@@ -4443,18 +4475,26 @@
         "T04",
         "W09"
       ],
-      "source_basis": "C08 §Outside > If there is no shelter nearby | E05 §Outside and find shelter | E10 §Outside > Protect yourself from frostbite and hypothermia",
-      "batch": "",
+      "source_basis": "C08/E05/E10/E02: https://www.weather.gov/safety/winter-during — Outside: protect from wind and stay dry. https://www.nps.gov/articles/10essentials.htm — extra clothing and no-cook nutrition. The windbreak and pad are placement examples without a thermal rating. Handwarmers are conditional on the product instructions.",
+      "batch": "W2C-B40",
       "reviewer": "Cold-weather shelter and wilderness medicine",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Cold-weather shelter and wilderness medicine review pending.",
       "predecessor_sha256": "66a3a1eaaa01e674a3d4e1b6ebdacb02fed3fad8d6a2522fabbc27f807e692d0",
-      "revised_sha256": ""
+      "revised_sha256": "e3e33d218a5b776eb81e67330c4871f547785cb4bd449e84b11c742637e470db",
+      "inspection_inputs": {
+        "reader/Z03-P42.html": "437cec8433610f163777a4a86910fd7ef8440d5e0da24a3ca9ddaa35b3a54622",
+        "reader/visuals/Z03-P42.svg": "e3e33d218a5b776eb81e67330c4871f547785cb4bd449e84b11c742637e470db",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B40-VISUAL-QA.json": "54c9ebe982d90190c93bebaedb2dd890c5c248edc54a839117c6ccf25cce3264"
+      }
     },
     "Z03-P43": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Combustion equipment",
+      "group": "Combustion exclusion, fire orders, evacuation and no-fire alternatives",
       "mechanism": "LED light + spare batteries / Whistle & high-vis fabric / Safe electronic/visual signaling",
       "source_dependencies": "C11 §Fire and illumination | E02 §Navigation; insulation; emergency shelter; emergency food and water | T06 §If you get lost or hurt; call for help",
       "reader_claim_ids": [
@@ -4465,12 +4505,20 @@
         "E02",
         "T06"
       ],
-      "source_basis": "C11 §Fire and illumination | E02 §Navigation; insulation; emergency shelter; emergency food and water | T06 §If you get lost or hurt; call for help",
-      "batch": "",
+      "source_basis": "E02/C11/T06/C18: https://www.nps.gov/articles/10essentials.htm — Illumination and extra batteries. https://www.nps.gov/articles/gtgemergencyplan.htm — Pack a whistle and Wear bright clothing. These signals are alternatives to a fire and cannot establish confirmed receipt.",
+      "batch": "W2C-B40",
       "reviewer": "Search and rescue and fire prevention",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Search and rescue and fire prevention review pending.",
       "predecessor_sha256": "6be3cef7919185014bebba28211f3954a299dbdf82a8280f5983115547cb0e88",
-      "revised_sha256": ""
+      "revised_sha256": "8f2fa7d38ecc272ec806207091d4096ff78a721052b0cdfa9562851cfb0ce86e",
+      "inspection_inputs": {
+        "reader/Z03-P43.html": "9f2a4948bbb43750369969a0f5ba4e5f38717b2610036dae71d255f726a071bd",
+        "reader/visuals/Z03-P43.svg": "8f2fa7d38ecc272ec806207091d4096ff78a721052b0cdfa9562851cfb0ce86e",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B40-VISUAL-QA.json": "54c9ebe982d90190c93bebaedb2dd890c5c248edc54a839117c6ccf25cce3264"
+      }
     },
     "Z03-P44": {
       "source_findings": [],
@@ -7802,9 +7850,9 @@
       "source_findings": [
         "W2C-E118"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Shelter and environment",
+      "group": "Combustion exclusion, fire orders, evacuation and no-fire alternatives",
       "mechanism": "Drifted snow blocks tailpipe / CO seeps into cabin silently / Shut off engine & clear exhaust",
       "source_dependencies": "E14 §In vehicles during a winter storm | E05 §Outside and find shelter | E25 §Winter Weather > Stay Safe During Winter Storms",
       "reader_claim_ids": [
@@ -7815,20 +7863,28 @@
         "E25",
         "T02"
       ],
-      "source_basis": "E14 §In vehicles during a winter storm | E05 §Outside and find shelter | E25 §Winter Weather > Stay Safe During Winter Storms",
-      "batch": "",
+      "source_basis": "E14/C16/C07: https://www.weather.gov/safety/winter-during — In Vehicles: a snow-blocked exhaust is a CO hazard. https://www.cdc.gov/carbon-monoxide/about/index.html — Sources and prevention, CO has no odor. Snowdrift detail is a reason to leave an engine off, not a clearance or runtime rule.",
+      "batch": "W2C-B40",
       "reviewer": "Winter response, carbon monoxide safety and emergency medicine",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Winter response, carbon monoxide safety and emergency medicine review pending.",
       "predecessor_sha256": "d60cf7d855beaf051734b83bb718d2a30e5defb11b439990280e306fde468f14",
-      "revised_sha256": ""
+      "revised_sha256": "81147ba1b681e6a7fb8c74f70937e9a89ffb78c6d460df684b50e5102f47e548",
+      "inspection_inputs": {
+        "reader/Z02-P51.html": "3b972017dd8f673635c7abe5a1f0b02867469a86f48d473cc655379dc794aa87",
+        "reader/visuals/Z02-P51.svg": "81147ba1b681e6a7fb8c74f70937e9a89ffb78c6d460df684b50e5102f47e548",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B40-VISUAL-QA.json": "54c9ebe982d90190c93bebaedb2dd890c5c248edc54a839117c6ccf25cce3264"
+      }
     },
     "Z02-P52": {
       "source_findings": [
         "W2C-E118"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Shelter and environment",
+      "group": "Combustion exclusion, fire orders, evacuation and no-fire alternatives",
       "mechanism": "Clear vents & CO alarms / Spot headache/dizziness/nausea / Exit immediately to fresh air",
       "source_dependencies": "C09 §Installing and maintaining CO alarms | E25 §Winter Weather > Stay Safe During Winter Storms | E24 §What to Know; Shelter in Place; Next steps",
       "reader_claim_ids": [
@@ -7840,12 +7896,20 @@
         "E25",
         "T02"
       ],
-      "source_basis": "C09 §Installing and maintaining CO alarms | E25 §Winter Weather > Stay Safe During Winter Storms | E24 §What to Know; Shelter in Place; Next steps",
-      "batch": "",
+      "source_basis": "C09/C07/C16/T02: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/CO-Alarms — alarm response and moving to fresh air. https://www.cdc.gov/carbon-monoxide/about/index.html — symptoms and people asleep. Diagram shows response, not installation spacing.",
+      "batch": "W2C-B40",
       "reviewer": "Carbon monoxide safety and emergency medicine",
-      "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Carbon monoxide safety and emergency medicine review pending.",
       "predecessor_sha256": "df8a95a572d432a1e34bf2f73ebd056cfedc347f9a65cd2307a2c52aa296f63c",
-      "revised_sha256": ""
+      "revised_sha256": "ec1849f9d9bd72f1b8772d51bf7c22224a563b2b5fdd5ead406190fa41962e88",
+      "inspection_inputs": {
+        "reader/Z02-P52.html": "0a6e5d16cbada8f1f7f5cfc8f0e435f4134bfc0ebb3f97511f8ef2b90d168b34",
+        "reader/visuals/Z02-P52.svg": "ec1849f9d9bd72f1b8772d51bf7c22224a563b2b5fdd5ead406190fa41962e88",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B40-VISUAL-QA.json": "54c9ebe982d90190c93bebaedb2dd890c5c248edc54a839117c6ccf25cce3264"
+      }
     },
     "Z02-P53": {
       "source_findings": [
@@ -12209,7 +12273,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 143
+    "P2": 135
   },
   "specialist_holds": [
     {

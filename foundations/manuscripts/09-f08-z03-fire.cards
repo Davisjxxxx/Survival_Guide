@@ -254,28 +254,28 @@ Z03-P31 | Interpret Stage 1, Stage 2 and Red Flag fire restrictions accurately |
 objective: Translate official fire-danger ratings, restriction stages and Red Flag Warnings into immediate legal compliance.
 applies: All public lands, national forests, state parks and rural camps during dry, windy or fire-season periods.
 equipment: Current agency fire-restriction order, NOAA Weather Radio or alert check and compliant stove or no-fire meal plan.
-action: Check current restrictions for the exact county, state forest, park or national forest unit immediately before travel—rules change daily with humidity and drought. @C01,C13
-action: Recognize the typical restriction progression: Stage 1 generally limits campfires to developed metal rings and bans dispersed wood fires; Stage 2 generally bans all wood and charcoal fires while sometimes allowing liquid/gas stoves with an on/off valve in cleared areas. @C13,C01
-action: Treat a Red Flag Warning (low humidity plus high wind) as an automatic stop to open flames—even where campfires are technically legal, sparks escape containment rapidly. @C18,C02
+action: Check the responsible land manager’s current order for the exact location, dates and activity. Review changes immediately before the trip. @C01,C13
+action: Stage names and stove exceptions vary. Read the written restrictions and any exemptions in the applicable order before choosing equipment. @C13,C01
+action: A Red Flag Warning concerns critical fire weather. Follow applicable restrictions and choose a no-fire plan in dangerous or uncertain conditions. @C18,C02
 failure: Assuming a fire ring at a backcountry campsite means fires are currently allowed during a regional burn ban or Red Flag Warning. @C01,C13,C18
 verify: Record the current local restriction level, effective date and whether your specific stove type is explicitly permitted before lighting. @C01,C13,ED
 stop: When local fire orders ban open flames or stoves, or when current status cannot be verified, use cold meals, battery lights and insulated layers exclusively. @C01,C13,C08
-diagram: Check local unit order | Stage 1/2 limits open wood | Red Flag = automatic no-fire
-visual: Decision tree routing local burn status, Stage 1/2 orders and Red Flag Warnings to lawful fire, shutoff-stove-only or strict no-fire compliance. Conceptual, not to scale.
+diagram: Read the local order | Read the fire-weather warning | Use the no-fire plan if uncertain
+visual: Two paper notices are shown. The land manager’s restriction order has fields for the site, dates, prohibited equipment and exceptions. The weather warning describes critical fire-weather conditions. Neither illustration grants permission to light a fire. Conceptual, not to scale.
 reviewer: Wildland fire prevention and land management
 
 Z03-P32 | Follow certified local firewood rules and designated fire-ring limits | Minnesota DNR park rules and NPS Leave No Trace; new manuscript
 objective: Prevent invasive forest-pest introductions and illegal fire scars when camping in parks and forests.
 applies: State parks, campgrounds and managed recreation areas across Minnesota and the Upper Midwest.
 equipment: Local park fire regulations, approved/certified local firewood and established designated fire ring.
-action: Buy or obtain only local or state-certified firewood approved by the park unit; transporting untreated firewood across counties spreads emerald ash borer and other destructive forest pests. @C20
-action: Build fires strictly inside designated metal or stone fire rings where required—do not stack new rock rings on untouched soil or burn trash, plastics or foil inside rings. @C20,C02,C17
-action: Burn firewood completely down to cold ash and pack out unburned food wrappers or foil after verifying full extinguishment. @C04,C17,C20
+action: Use only firewood the destination permits. At Minnesota state facilities check the current DNR categories and retain the appropriate purchase receipt or bundle label. @C20
+action: Use an open, designated fire ring where required. Do not create new rings or burn trash. @C20,C02,C17
+action: Attend any lawful fire and extinguish it completely before leaving. Pack out wrappers and other refuse. @C04,C17,C20
 failure: Hauling home yard-tree logs across regions into a state park or leaving half-burned trash smoldering in a makeshift rock circle. @C20,C04,C17
 verify: Confirm firewood meets current unit certification rules, fire stays inside the designated ring and zero trash enters the fire. @C20,C02,ED
 stop: If approved firewood is unavailable or designated rings are closed, skip open fires and use a permitted stove or no-fire food and warmth options. @C20,C01,C08
-diagram: Certified local firewood | Designated ring only | Burn clean; pack out trash
-visual: Decision tree verifying park firewood certification, designated-ring legality and Leave No Trace clean-burn requirements. Conceptual, not to scale.
+diagram: Verify eligible firewood | Keep the receipt or label | Check whether the ring is open
+visual: A bundle of split firewood has a purchase label identifying source and receipt. A separate metal campground ring is closed by a posted sign. An approved bundle cannot override a fire restriction or a closed ring. The sign is a constructed example. Conceptual, not to scale.
 reviewer: Forestry, land management and fire prevention
 
 Z03-P33 | Recognize wind-driven ember transport and dry-fuel escape hazards | NWS wildfire weather and Smokey Bear guide; new manuscript
@@ -363,17 +363,17 @@ visual: Failure-mode analysis showing fuel-thread leaks and priming flare-ups wi
 reviewer: Portable appliance safety and fire prevention
 
 Z03-P39 | Respond to an escaped campfire or approaching wildfire early | Ready.gov wildfires, NWS wildfire and ARC first aid; new manuscript
-objective: Separate instant suppression of a tiny spark from immediate life-safety evacuation when fire escapes or wildfire approaches.
+objective: Leave promptly when a fire escapes or wildfire threatens, and report it without delaying escape.
 applies: Campgrounds, backcountry trails and rural areas during dry seasons or active wildfire incidents.
 equipment: Ready water and tool for tiny immediate sparks, alert receiver, mapped open exits and emergency contact access.
-action: If a tiny stray ember ignites dry grass right beside the ring and is immediately safe to douse with staged water, drown and scrape it out at once—never delay calling help if flames grow or move into brush. @C04,C02,T01
-action: If a fire escapes instant control or an official wildfire evacuation warning arrives, abandon camp equipment immediately and evacuate upwind or crosswind along an open verified road or exit—do not stay to fight advancing wildland fire. @C19,T13,T02
-action: Call 911 as soon as safely clear to report exact location, wind direction, fuel type and any trapped people, and protect airways from heavy smoke indoors or per official guidance. @T02,T06,C19
+action: If fire spreads beyond the intended fire area or threatens people, warn the group and move away from the hazard. @C02,C19,T01
+action: Follow evacuation instructions and use a route confirmed safe. Leave gear behind if retrieving it could delay escape. Wind direction alone cannot establish a safe route. @C19,T13,T02
+action: Call 911 as soon as safely possible. Report the location, observed conditions and anyone who may need help. @T02,T06,C19
 failure: Spending minutes trying to stomp out wind-driven grass flames with boots while smoke cuts off the sole trailhead road. @C19,T13,T01
 verify: Confirm all group members know the immediate evacuation route, rally point and 911 reporting details before any fire is lit. @C19,T13,T06,ED
 stop: Life safety always overrides camp gear and fire fighting—never enter active flame corridors, dense blinding smoke or closed evacuation zones. @C19,T13,T01
-diagram: Tiny ring spark -> douse now | Escaped flame -> leave gear & exit | Call 911 from safe clear ground
-visual: Decision tree separating immediate single-spark suppression from mandatory camp abandonment, upwind/crosswind evacuation and 911 activation. Conceptual, not to scale.
+diagram: Escaped fire threatens the site | Use a verified safe exit | Report from safety
+visual: An illustrative site map shows a tent, a spreading fire area and a closed road. A different road leads away to an open exit. The arrow follows that road and avoids the closed segment. Actual evacuation routes and instructions come from local authorities. Conceptual, not to scale.
 reviewer: Wildland fire safety and emergency management
 
 Z03-P40 | Enforce zero indoor charcoal, stove or unvented heater rules | CPSC camping equipment and CDC CO basics; new manuscript
@@ -391,45 +391,45 @@ visual: Cutaway building and camp boundary marking absolute prohibition of charc
 reviewer: Carbon monoxide safety and emergency medicine
 
 Z03-P41 | Recognize invisible carbon monoxide buildup at altitude and in partial enclosures | CPSC portable camping equipment and CDC CO basics; new manuscript
-objective: Understand why cold air, high elevation and semi-enclosed spaces accelerate silent CO accumulation.
+objective: Recognize enclosure-related CO hazards and keep camping stoves outdoors within their specified operating conditions.
 applies: High-elevation camps, wind-sheltered porches, carports, snow trenches and cold-weather stove use.
 equipment: Open-air outdoor cooking location, battery lighting and symptom awareness across all group members.
-action: Recognize that carbon monoxide is completely colorless, odorless and tasteless—you cannot detect dangerous buildup by smell, smoke visibility or clean blue flame color. @C07,C16
+action: Carbon monoxide is colorless and odorless. Neither smell nor flame appearance can establish that the air is safe. @C07,C16
 action: Cold, altitude, appliance design and pot placement can affect combustion; appearance and altitude do not establish a safe CO output. Use camping stoves outdoors and follow the exact model limits. @C16,C21
-action: Treat semi-enclosed carports, screened porches, snow-walled wind pits and open-door garages as trapped-exhaust enclosures where wind eddies recirculate lethal CO back toward people. @C16,C06
+action: Keep the stove out of tents, vestibules, vehicles and garages. An open flap or vehicle window does not make enclosed stove use safe. @C05,C16,C21
 failure: Treating an open vestibule or a blue flame as proof that exhaust cannot accumulate around people. @C05,C16
 verify: Confirm all fuel combustion occurs in fully open outdoor air with exhaust carried cleanly away from occupied areas and air intakes. @C05,C06,C16,ED
 stop: Any flu-like headache, nausea, fatigue or confusion near combustion equipment demands immediate escape to open fresh air and emergency medical evaluation. @C07,T02
-diagram: Cold/altitude -> higher CO | Semi-enclosure traps exhaust | Odorless hazard -> open air only
-visual: Mechanism diagram showing incomplete combustion at altitude/cold pots combined with wind-eddy CO recirculation inside partial enclosures. Conceptual, not to scale.
+diagram: Recognize the vestibule boundary | Keep the stove outside | Exit to fresh air for suspected exposure
+visual: A side cutaway marks the sleeping enclosure and its attached vestibule. A crossed-out stove is in the vestibule. The open doorway does not make enclosed stove use safe. No wind arrow or device reading is presented as a way to clear the space of carbon monoxide. Conceptual, not to scale.
 reviewer: Carbon monoxide safety and combustion engineering
 
 Z03-P42 | Use insulated layers, warm dry food and chemical handwarmers without fire | NWS winter weather, NPS Ten Essentials and CDC hypothermia; new manuscript
 objective: Maintain core body heat and extremity function reliably when campfires are banned, impossible or unsafe.
 applies: Cold travel, burn bans, wet forests, high-wind exposure and indoor power outages without safe vented heat.
 equipment: Dry wool/synthetic layers, insulated sleeping system, ground pad, high-calorie no-cook food and optional sealed air-activated handwarmers.
-action: Reduce heat loss first by getting out of wind, insulating underneath from cold ground and changing into dry wool or synthetic layers with a hat and mittens. @C08,E05,E10
-action: Support internal metabolic heat with easy-to-eat high-calorie foods and safe hydration while pacing light gentle movement without working up a chill-inducing sweat. @E10,E05,W09,ED
-action: If using commercial air-activated chemical warmers, follow package directions and keep a cloth layer between warmers and bare or numb skin to prevent contact burns. @E05,T04,ED
+action: Get out of the wind, use insulation between your body and cold ground and change to dry layers when safely possible. @C08,E05,E10
+action: For routine cold-weather travel, carry accessible no-cook food and safe drinking water. Do not rely on food as treatment for a cold emergency. @E02,E10,W09
+action: Use any commercial warmer only as directed for that model. Observe its placement and contact-burn warnings. @E05,T04,ED
 failure: Trying desperately to build an illegal or wet wood fire for two hours instead of eating calories, putting on dry spare insulation and climbing onto a foam pad. @C08,E05,E10
 verify: Confirm wind block, dry underbody pad, dry head/hand/core layers and no-cook calories are active without needing combustion. @C08,E05,ED
 stop: If shivering worsens into fumbling, slurred speech, confusion or severe drowsiness, treat as medical hypothermia and call 911 immediately. @E06,T03,T02
-diagram: Dry layers + ground pad | High-calorie no-cook fuel | Barriered warmers; zero flame
-visual: Comparative configuration showing three non-combustion warmth pillars (insulation/wind block, caloric fueling, protected chemical warmers). Conceptual, not to scale.
+diagram: Reduce wind exposure | Insulate from the ground | Keep dry layers and no-cook food ready
+visual: A side section shows a bundled person behind a windbreak with ground insulation beneath the feet. A detail view shows a dry spare layer and sealed ready-to-eat food. Wind arrows stop at the barrier; the drawing gives no temperature or duration rating. Conceptual, not to scale.
 reviewer: Cold-weather shelter and wilderness medicine
 
 Z03-P43 | Use non-combustion signals and lighting when fires are banned or unsafe | NPS Ten Essentials and NPS outdoor emergency plan; new manuscript
 objective: Signal rescuers and illuminate camp tasks effectively without risking wildfires or wasting energy on signal fires.
 applies: Lost-person waiting, night emergencies, burn bans and wooded or windy terrain where fires are unsafe.
 equipment: Pea-less whistle, LED headlamp with spare batteries, signal mirror, high-contrast ground cloth and phone/satellite communicator.
-action: Use an LED headlamp or flashlight with spare power for night work and periodic visual signaling—keeping light independent of fuel or fire permission. @C11,E02
-action: Use a loud pea-less whistle (three sharp blasts as a widely recognized distress call) and bright contrasting fabric or mirror flashes in open clearings where searchers or aircraft can spot them. @T06,E02,ED
-action: Rely on phone/satellite location reports and non-combustion signals whenever burn bans, wind or dry fuels make an open signal fire illegal or dangerous to the stranded party. @C01,C18,T06
+action: Use a working light with spare power for night tasks and visual signaling. @C11,E02
+action: Use a whistle and pause to listen. Display contrasting gear where it is safe to do so, without moving into hazardous terrain. @T06,E02,ED
+action: Use available communications to report your location. Do not start a wildland fire to signal. @C01,C18,T06
 failure: Lighting a smoky brush fire in a dry forest to signal searchers, trapping the stranded group in a fast-moving wildfire. @C01,C18,C19
 verify: Confirm whistle, working headlamp, spare batteries and bright visibility panel are immediately accessible in the top pack pocket. @E02,C11,ED
 stop: Never ignite a wildland fire as a signal; prioritize safe open visibility, audio/LED signaling and verified electronic contact when service permits. @C01,C18,T06
-diagram: LED light + spare batteries | Whistle & high-vis fabric | Safe electronic/visual signaling
-visual: Comparative configuration contrasting reliable non-combustion audio, visual-contrast and LED/electronic signaling options against hazardous signal fires. Conceptual, not to scale.
+diagram: Use a working light | Sound a whistle and listen | Display contrast from a safe spot
+visual: Three concrete signaling items are shown: a battery light with its beam, a whistle with sound marks, and a contrast panel laid out on clear ground. Select a safe site and use available communications. No arrow implies a signal has reached a responder. Conceptual, not to scale.
 reviewer: Search and rescue and fire prevention
 
 Z03-P44 | Set up a supervised controlled practice site for ignition training | Smokey Bear guide, USFS fire safety and B008/B010; new manuscript
