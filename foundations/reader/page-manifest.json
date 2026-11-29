@@ -45970,7 +45970,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Match cord wire gauge and outdoor wet rating strictly to total connected wattage and cord length (using heavy 12-AWG or 10-AWG outdoor-rated three-prong grounded cords for refrigerators/freezers—never thin 16-AWG indoor cords) and NEVER daisy-chain cords or strip plugs together.",
+        "text": "Select an outdoor-rated, three-prong grounded extension cord rated for the exact appliance load (watts/amps), cord length, wet/cold environment, and equipment manufacturer instructions—longer runs and higher loads require heavier-gauge cord; NEVER use undersized indoor cords or daisy-chain cords or power strips.",
         "claims": [
           "U29",
           "U02",
@@ -46001,29 +46001,29 @@
     "applies": "Temporary power cord runs from outdoor generators or indoor battery stations to refrigerators, freezers, or lights.",
     "equipment": "Heavy-duty UL-listed 12-gauge or 10-gauge outdoor-rated three-prong grounded cords (marked W or W-A), intact grounding pins, and GFCI protection.",
     "failure": {
-      "text": "Running a full-size refrigerator and chest freezer off a coiled 16-gauge indoor extension cord pinched under a snow-wet door.",
+      "text": "Running a refrigerator and chest freezer off a coiled, undersized indoor extension cord pinched under a snow-wet door.",
       "claims": [
         "U29",
         "U02"
       ]
     },
     "verify": {
-      "text": "Confirm heavy outdoor-rated grounded cord, uncoiled full run, dry elevated junctions, intact ground pin, and cool-to-touch jacket under load.",
+      "text": "Confirm cord rating matches appliance load, length, outdoor environment and manual, with uncoiled run, dry elevated plugs, intact ground pin, and cool jacket.",
       "claims": [
         "U29",
         "U02"
       ]
     },
     "stop": {
-      "text": "Warm cord, burnt plastic odor, cut insulation, missing ground prong, or tripped GFCI requires unplugging safely (never touching wet/sparking plugs), retiring the cord, and leaving the load off if no rated replacement exists.",
+      "text": "Warm cord, burnt plastic odor, cut insulation, missing ground prong, overload, or tripped GFCI requires unplugging safely (never touching wet/sparking plugs), retiring the cord, and leaving the load off if no properly rated replacement exists.",
       "claims": [
         "U29",
         "U02",
         "U15"
       ]
     },
-    "diagram": "Heavy 10–12 AWG outdoor grounded cord | Uncoil fully; keep plugs dry & elevated | Warm, cut or missing ground -> retire NOW",
-    "visual": "Safe heavy 10–12 AWG uncoiled GFCI outdoor cord with dry elevated junction and intact ground pin, beside four failures: coiled overheating, pinched/under-rug routing, thin/daisy-chained cords, and wet or ungrounded plugs. Conceptual, not to scale.",
+    "diagram": "Match cord to load, length, environment & manual | Uncoil fully; keep plugs dry & elevated | Warm, cut or missing ground -> retire NOW",
+    "visual": "Safe equipment-rated outdoor three-prong GFCI cord (matched to load, length, environment and manual) with dry elevated junction and intact ground pin, beside four failures: coiled overheating, pinched/under-rug routing, undersized/daisy-chained cords, and wet or ungrounded plugs. Conceptual, not to scale.",
     "reviewer": "Licensed electrician and fire safety"
   },
   {
@@ -48835,7 +48835,7 @@
         ]
       },
       {
-        "text": "Treat sagging or downed overhead power lines as energized and LETHAL—stay at least 35 feet back from the wire and anything touching it (fences, puddles, limbs), never try to move lines with sticks, call 911/utility when phones work, and warn others back if offline.",
+        "text": "Treat sagging or downed overhead power lines as energized and LETHAL—stay at least 35 feet back as a minimum only (NOT universally safe; keep much farther back in wet ground, floodwater, or near higher-voltage lines) from the wire and anything touching it (fences, puddles, limbs), never try to move lines with sticks, call 911/utility when phones work, and warn others back if offline.",
         "claims": [
           "U30",
           "D04",
@@ -48858,14 +48858,14 @@
     "applies": "Everyday residential living, severe storms, and utility restoration periods.",
     "equipment": "Printed emergency utility numbers, flashlight, and outdoor family meeting point.",
     "failure": {
-      "text": "Ignoring a faint fishy burnt-plastic smell near a bedroom outlet or walking under a downed storm power line to check a fence.",
+      "text": "Ignoring a faint fishy burnt-plastic smell near a bedroom outlet or walking near a downed storm power line on wet ground to check a fence.",
       "claims": [
         "U28",
         "U30"
       ]
     },
     "verify": {
-      "text": "Confirm household members name the four immediate-exit utility cues (gas odor, CO alarm, arcing/burning electrical, downed lines ≥35 ft) and dry-only water shutoff rule.",
+      "text": "Confirm household members name the four immediate-exit utility cues (gas odor, CO alarm, arcing/burning electrical, downed lines ≥35 ft min—farther if wet) and dry-only water shutoff rule.",
       "claims": [
         "U11",
         "U28",
@@ -48873,7 +48873,7 @@
       ]
     },
     "stop": {
-      "text": "Active sparking, gas smell, CO alarm, downed wire (≥35 ft), or water reaching live outlets overrides property checks—evacuate immediately, call 911/utility when phones work, and stay clear if offline.",
+      "text": "Active sparking, gas smell, CO alarm, downed wire (≥35 ft min; much farther in wet/flooded ground), or water reaching live outlets overrides property checks—evacuate immediately, call 911/utility when phones work, and stay clear if offline.",
       "claims": [
         "U11",
         "C07",
@@ -48881,8 +48881,8 @@
         "U28"
       ]
     },
-    "diagram": "Gas / CO / arcing panel -> DO NOT TOUCH; EXIT | Downed lines -> stay ≥35 ft back | Water/drain cue -> dry shutoff ONLY",
-    "visual": "Four immediate-exit do-not-touch cues (gas leak, CO alarm, burning/arcing panel, downed wire ≥35 ft) beside dry-only water shutoff and sewer-backup stop boundaries. Conceptual, not to scale.",
+    "diagram": "Gas / CO / arcing panel -> DO NOT TOUCH; EXIT | Downed lines -> ≥35 ft min (farther if wet) | Water/drain cue -> dry shutoff ONLY",
+    "visual": "Four immediate-exit do-not-touch cues (gas leak, CO alarm, burning/arcing panel, downed wire ≥35 ft minimum and much farther in wet/flooded ground) beside dry-only water shutoff and sewer-backup stop boundaries. Conceptual, not to scale.",
     "reviewer": "Fire service, electrical safety, and utility operations"
   },
   {

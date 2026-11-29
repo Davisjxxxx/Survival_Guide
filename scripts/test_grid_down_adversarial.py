@@ -235,11 +235,11 @@ class GridDownAdversarialTests(unittest.TestCase):
              [r'rotten-egg|sulfur', r'not operate lights.*phones|zero.*switches', r'upwind', r'never re-enter'],
              [r'1 spot leak.*2 zero sparks.*3 exit upwind.*4 call or stay', r'no switches, phones or valves', r'no re-entry']),
             ('Z13-P63',
-             [r'touching no switches.*damaged panels', r'35 feet', r'only if access is dry', r'stop and evacuate'],
-             [r'do not touch', r'35 ft', r'only.*floor and access are dry', r'stop and evacuate']),
+             [r'touching no switches.*damaged panels', r'35 feet.*minimum only', r'not universally safe', r'wet ground|floodwater', r'only if access is dry', r'stop and evacuate'],
+             [r'do not touch', r'≥35 ft min', r'not universally safe', r'wet/flood', r'only.*floor and access are dry', r'stop and evacuate']),
             ('Z13-P16',
-             [r'12-awg|10-awg', r'never daisy-chain', r'unplugging safely', r'retiring the cord'],
-             [r'10-12 awg', r'coiled under load', r'ground pin', r'retire cord']),
+             [r'rated for the exact appliance load', r'cord length', r'environment', r'manufacturer instructions', r'never.*daisy-chain', r'unplugging safely', r'retiring the cord'],
+             [r'rated for load', r'length, environment & maker manual', r'coiled under load', r'ground pin', r'retire cord']),
             ('Z13-P07',
              [r'licensed electrician', r'never connect.*wall, dryer', r'live prongs', r'leave the generator disconnected'],
              [r'licensed transfer', r'backfeeds live', r'never diy', r'leave damaged gear disconnected']),
@@ -266,6 +266,45 @@ class GridDownAdversarialTests(unittest.TestCase):
         # Panel isolation guard on Z13-P17 and Z13-P63
         self.assertTrue(check_panel_isolation_rule(card_prose(self.cards['Z13-P17'])))
         self.assertTrue(check_panel_isolation_rule(svg_drawn_labels('Z13-P17')))
+
+    def test_z13_p63_and_z13_p16_targeted_safety_refinements(self):
+        # Z13-P63: 35-ft minimum only, never universally safe; wet-ground greater-distance uncertainty on ALL surfaces
+        p63_all = ' | '.join([
+            card_prose(self.cards['Z13-P63']),
+            self.cards['Z13-P63']['diagram'],
+            self.cards['Z13-P63']['visual'],
+            svg_desc('Z13-P63'),
+            svg_drawn_labels('Z13-P63'),
+            html_alt('Z13-P63'),
+        ]).lower()
+        for surface_name, text in [
+            ('prose', card_prose(self.cards['Z13-P63'])),
+            ('diagram', self.cards['Z13-P63']['diagram']),
+            ('visual', self.cards['Z13-P63']['visual']),
+            ('svg_desc', svg_desc('Z13-P63')),
+            ('svg_labels', svg_drawn_labels('Z13-P63')),
+            ('html_alt', html_alt('Z13-P63')),
+        ]:
+            low = text.lower()
+            self.assertRegex(low, r'35\s*(?:ft|feet).*min', f'Z13-P63 {surface_name} missing 35-ft minimum')
+            self.assertRegex(low, r'wet|flood', f'Z13-P63 {surface_name} missing wet-condition greater-distance uncertainty')
+        self.assertIn('not universally safe', p63_all)
+
+        # Z13-P16: NO universal 10-12 AWG / 16 AWG prescription anywhere; equipment-rated selection on ALL surfaces
+        for surface_name, text in [
+            ('prose', card_prose(self.cards['Z13-P16'])),
+            ('diagram', self.cards['Z13-P16']['diagram']),
+            ('visual', self.cards['Z13-P16']['visual']),
+            ('svg_desc', svg_desc('Z13-P16')),
+            ('svg_labels', svg_drawn_labels('Z13-P16')),
+            ('html_alt', html_alt('Z13-P16')),
+        ]:
+            self.assertNotRegex(text, r'\b10[–-]12\s*AWG\b|\b12-AWG\b|\b10-AWG\b|\b16-?AWG\b|\b16-gauge\b',
+                                f'Z13-P16 {surface_name} still carries universal gauge prescription')
+            low = text.lower()
+            self.assertRegex(low, r'load.*length|length.*load', f'Z13-P16 {surface_name} missing load/length rating basis')
+            self.assertRegex(low, r'environment|outdoor|wet', f'Z13-P16 {surface_name} missing environment basis')
+            self.assertRegex(low, r'manual|manufacturer', f'Z13-P16 {surface_name} missing manufacturer instructions')
 
     # --- 8. Negative mutation probes (prove checks reject unsafe text) ---
 

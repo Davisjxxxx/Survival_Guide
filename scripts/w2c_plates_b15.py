@@ -176,10 +176,11 @@ def z13_p63():
               'Left: four residential failure cues that prohibit touching equipment and require immediate exit or '
               'standoff: gas odour or hissing pipe (exit upwind, zero sparks), CO alarm or fumes (fresh air, never '
               're-enter), burning plastic or fish odour or a hot, buzzing or sparking panel (do not touch, exit), and '
-              'downed power lines (assume live, stay at least 35 feet back from the wire and anything touching it). '
-              'Right: pressurized water or sewer failure cues where homeowner isolation applies only when access is '
-              'dry and clear of electrical outlets; if water reaches outlets or panels, stop and evacuate. Conceptual, '
-              'not to scale.')
+              'downed power lines (assume live; stay at least 35 feet back as a minimum only—35 feet is not universally '
+              'safe, and wet ground, standing water, floodwater or higher-voltage lines require much greater distance '
+              'from the wire and anything touching it). Right: pressurized water or sewer failure cues where homeowner '
+              'isolation applies only when access is dry and clear of electrical outlets; if water reaches outlets or '
+              'panels, stop and evacuate. Conceptual, not to scale.')
     p.panel(24, 46, 540, 290, 'bad', '✕ EVACUATE / STAND BACK — DO NOT TOUCH')
     p.panel(578, 46, 298, 290, 'ok', '✓ WATER CUE (ONLY IF DRY)')
     # four hazard rows on left
@@ -187,7 +188,7 @@ def z13_p63():
         ('gas', 'Gas odour / hissing pipe', 'exit upwind; zero switches, phones or valves'),
         ('co', 'CO alarm / exhaust fumes', 'fresh air now; never re-enter even offline'),
         ('arc', 'Burning odour / hot, buzzing panel', 'do NOT touch panel; evacuate immediately'),
-        ('line', 'Downed power line (≥35 ft)', 'assume live; stay ≥35 ft from wire, fence, puddle'),
+        ('line', 'Downed power line (≥35 ft min; farther if wet)', 'not universally safe; keep much farther in wet/flood'),
     ]
     for i, (kind, head, body) in enumerate(rows):
         y = 100 + i * 58
@@ -210,22 +211,24 @@ def z13_p63():
     p.lines(594, 174, ['wall hiss or ceiling bulge:', 'shut main water valve ONLY', 'if floor and access are dry'], 'tiny')
     p.lines(594, 246, ['gurgling basement drain:', 'stop indoor plumbing use'], 'tiny')
     p.lines(594, 296, ['water near live outlets or', 'panel: STOP and evacuate'], 'tiny warn')
-    p.band('Gas, CO, arcing wiring, downed wire (≥35 ft) or wet outlets: exit now; call 911 if phones work.')
+    p.band('Gas, CO, arcing wiring, downed wire (≥35 ft min; farther if wet) or wet outlets: exit; call if able.')
     return p.svg()
 
 
 # ---------------------------------------------------------------- Z13-P16 extension cords
 def z13_p16():
-    p = Plate('Z13-P16', 'Heavy outdoor grounded extension cords versus overheating failures',
-              'Left: safe outdoor extension cord setup using a heavy 10 to 12 AWG outdoor-rated three-prong grounded '
-              'cord matched to load, fully uncoiled, with dry elevated junctions, intact grounding pin, GFCI outlet '
-              'and a cool-to-touch jacket. Right: four fire and shock failures crossed out: thin 16 AWG indoor cord or '
-              'daisy-chained cords, tightly coiled cord trapping heat under load, cord pinched in a door or hidden '
-              'under a rug, and plug junctions in a puddle or missing the ground prong. Warm jacket, burnt odour, cut '
-              'sheath or GFCI trip requires unplugging safely and retiring the cord. Conceptual, not to scale.')
+    p = Plate('Z13-P16', 'Equipment-rated outdoor grounded extension cords versus overheating failures',
+              'Left: safe outdoor extension cord setup using an outdoor-rated three-prong grounded cord selected for '
+              'the specific appliance load (watts and amps), cord length, wet or cold environment and equipment '
+              'manufacturer instructions (no single gauge fits all loads), fully uncoiled, with dry elevated junctions, '
+              'intact grounding pin, GFCI outlet and a cool-to-touch jacket. Right: four fire and shock failures '
+              'crossed out: undersized indoor cord or daisy-chained cords, tightly coiled cord trapping heat under '
+              'load, cord pinched in a door or hidden under a rug, and plug junctions in a puddle or missing the '
+              'ground prong. Warm jacket, burnt odour, cut sheath, overload or GFCI trip requires unplugging safely '
+              'and retiring the cord. Conceptual, not to scale.')
     p.panel(24, 46, 414, 290, 'ok', '✓ SAFE OUTDOOR CORD SETUP')
     p.panel(452, 46, 424, 290, 'bad', '✕ FIRE & SHOCK FAILURES')
-    # left: heavy uncoiled outdoor 3-prong cord on dry elevated block
+    # left: equipment-rated uncoiled outdoor 3-prong cord on dry elevated block
     p.add('<rect x="44" y="120" width="40" height="58" rx="4" fill="#eef3f0" stroke="#183a30" stroke-width="2"/>'
           '<rect x="52" y="132" width="24" height="14" rx="2" fill="#205b68"/>'
           '<text x="64" y="166" class="tiny ok" text-anchor="middle" font-size="11">GFCI</text>')
@@ -240,7 +243,7 @@ def z13_p16():
           '<path d="M394 143h14M394 150h14" stroke="#7c8c95" stroke-width="3"/>'
           '<path d="M394 157h16" stroke="#205b68" stroke-width="3.6"/>')
     p.add(check(412, 124, 10))
-    p.lines(40, 214, ['10-12 AWG outdoor grounded cord', 'matched to appliance watts & length'], 'tiny ok')
+    p.lines(40, 214, ['outdoor grounded cord rated for load,', 'length, environment & maker manual'], 'tiny ok')
     p.lines(40, 266, ['uncoiled full run; dry elevated plugs;', 'ground pin intact; jacket feels cool'], 'tiny')
     p.lines(40, 318, ['inspect before every use; replace if worn'], 'tiny mute')
     # right: 4 failure modes
@@ -253,16 +256,16 @@ def z13_p16():
     p.add('<rect x="480" y="166" width="58" height="28" fill="#d7d0bd" stroke="#183a30" stroke-width="1.8"/>'
           '<path d="M466 190H552" stroke="#c4472f" stroke-width="4"/>' + cross(552, 174, 9))
     p.lines(572, 178, ['pinched in door/window', 'or hidden under rugs'], 'tiny')
-    # 3 daisy-chained thin indoor cords
+    # 3 daisy-chained or undersized indoor cords
     p.add('<path d="M468 238h26m12 0h26" stroke="#8b3825" stroke-width="3"/>'
           '<rect x="494" y="232" width="12" height="12" fill="#2f3b40"/>'
           '<rect x="532" y="232" width="12" height="12" fill="#2f3b40"/>' + cross(552, 232, 9))
-    p.lines(572, 234, ['thin 16 AWG indoor cord', 'or daisy-chained strips'], 'tiny')
+    p.lines(572, 234, ['undersized indoor cord', 'or daisy-chained strips'], 'tiny')
     # 4 wet puddle / missing ground pin
     p.add(f'<ellipse cx="510" cy="298" rx="38" ry="11" fill="{WATER}" stroke="{WATER_EDGE}" stroke-width="1.6"/>'
           '<rect x="494" y="286" width="32" height="14" rx="3" fill="#2f3b40"/>' + cross(552, 286, 9))
     p.lines(572, 290, ['plug in puddle/snowmelt', 'or missing ground pin'], 'tiny')
-    p.band('Warm jacket, burnt odour, cut sheath, missing ground pin or GFCI trip: unplug safely & retire cord.')
+    p.band('Warm jacket, burnt odour, cut sheath, missing ground pin or overload: unplug safely & retire cord.')
     return p.svg()
 
 
@@ -471,9 +474,11 @@ def checks():
     out['Z13-P25'] = dict(steps=[s for _, s in steps], accepted=[s for _, s in steps] == ['1', '2', '3', '4'])
     root63 = ElementTree.fromstring(z13_p63())
     cues = [e.get('data-cue') for e in root63.iter(ns + 'text') if e.get('data-cue')]
-    out['Z13-P63'] = dict(cues=cues, accepted=cues == ['gas', 'co', 'arc', 'line'] and '≥35 ft' in z13_p63())
+    p63 = z13_p63()
+    out['Z13-P63'] = dict(cues=cues, accepted=cues == ['gas', 'co', 'arc', 'line'] and '≥35 ft min' in p63 and 'not universally safe' in p63)
     p16 = z13_p16()
-    out['Z13-P16'] = dict(accepted='10-12 AWG' in p16 and 'ground pin' in p16 and 'retire cord' in p16)
+    out['Z13-P16'] = dict(accepted='rated for load' in p16 and '10-12 AWG' not in p16 and '16 AWG' not in p16
+                          and 'ground pin' in p16 and 'retire cord' in p16)
     p07 = z13_p07()
     out['Z13-P07'] = dict(accepted='licensed transfer' in p07 and 'backfeeds live' in p07 and 'NEVER DIY' in p07)
     p66 = z13_p66()
