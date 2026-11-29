@@ -40880,20 +40880,22 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Anticipate four major cold breakdowns: (1) alkaline and phone batteries lose capacity rapidly (prefer cold-rated lithium cells kept warm), (2) upright butane canisters lose vapor pressure, (3) wet hollow-fiber filters crack invisibly when frozen.",
+        "text": "Anticipate three major cold breakdowns: (1) electronics and batteries drain faster and become unreliable in the cold (carry spares and a paper map), (2) upright butane canisters lose pressure because butane stays liquid below 31°F, (3) wetted hollow-fiber filters can suffer invisible freeze damage (follow manufacturer manual—replace if suspected frozen; visual inspection cannot verify integrity).",
         "claims": [
-          "E02",
+          "E46",
+          "E47",
+          "C23",
           "C15",
           "W28"
         ]
       },
       {
-        "text": "Anticipate mechanical cold brittleness: plastic pack buckles snap under sharp impact, frozen zippers jam on ice glaze, hydration hoses freeze solid and liquid white gas causes instant frostbite if spilled on bare skin.",
+        "text": "Anticipate cold handling failures: water in hoses and uninsulated bottles can freeze (use insulated bottles), stiff fingers struggle with zippers (warm hands before they stiffen), and liquid canister fuel causes frostbite on contact with bare skin.",
         "claims": [
-          "K07",
-          "E15",
-          "C15",
-          "T04"
+          "E46",
+          "E47",
+          "C23",
+          "C15"
         ]
       },
       {
@@ -40910,21 +40912,24 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Anticipate mechanical and chemical cold failures across field gear before subzero air strands a party.",
     "applies": "Any outing where temperatures dip below 20°F (−7°C) down to extreme northern cold.",
-    "equipment": "Cold-tested gear (liquid/inverted stove, lithium batteries, wide-mouth bottles, boiling backup and repair tape).",
+    "equipment": "Cold-tested gear (cold-capable stove, spare batteries, paper map, insulated bottles, gloves, boiling backup and repair tape).",
     "failure": {
       "text": "Discovering at −10°F that an upright canister stove barely flickers, the hydration tube is frozen solid and the wet water filter cracked overnight.",
       "claims": [
         "C15",
         "W28",
-        "E02"
+        "E02",
+        "E46"
       ]
     },
     "verify": {
-      "text": "Confirm lithium/warmed power, cold-capable stove/fuel, wide-mouth water carry, dry/protected filter or boiling plan and gentle buckle handling.",
+      "text": "Confirm spare batteries and a paper map, cold-capable stove/fuel, insulated water carry, dry/protected filter or boiling plan and gloves for refuelling.",
       "claims": [
-        "E02",
+        "E46",
+        "E47",
         "W28",
         "C15",
+        "C23",
         "ED"
       ]
     },
@@ -40936,8 +40941,8 @@
         "E06"
       ]
     },
-    "diagram": "Cold kills batteries, butane & filters | Plastic snaps & hoses freeze | Test cold pre-trip & carry backups",
-    "visual": "Failure-mode overview grouping battery drop, canister pressure loss, filter freeze-crack and plastic brittleness with cold-ready mitigations. Conceptual, not to scale.",
+    "diagram": "Cold drains batteries, butane & filters | Liquids freeze; liquid fuel frostbites skin | Test cold pre-trip & carry backups",
+    "visual": "Failure-mode overview grouping battery drain, canister pressure loss, filter freeze damage, frozen liquids and fuel-contact frostbite with cold-ready mitigations. Conceptual, not to scale.",
     "reviewer": "Cold-weather field equipment specialist"
   },
   {
@@ -42577,11 +42582,10 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Expect air temperatures to drop roughly 3°F–5°F for every 1,000 feet of elevation gain (plus severe wind chill on open passes)—a 75°F valley trailhead routinely meets 40°F sleet and freezing gusts at an alpine pass.",
+        "text": "Expect much colder, windier air higher up: in Rocky Mountain National Park, NPS notes temperatures are often moderate below about 9,400 feet but higher points can see snow even in July—always be prepared for sudden 10°F–20°F temperature drops (plus severe wind chill on open passes).",
         "claims": [
           "X10",
-          "E15",
-          "N06"
+          "E15"
         ]
       },
       {
@@ -42593,9 +42597,10 @@
         ]
       },
       {
-        "text": "Expect clear blue alpine mornings to build rapidly into lightning, hail or sudden summer snow squalls by early afternoon—carry full cold-wet shelter layers on EVERY mountain trip regardless of morning sun.",
+        "text": "Expect clear mornings to build into lightning, hail or summer snow squalls by early afternoon—start early and plan to be down from peaks and ridges by noon, carrying full cold-wet shelter layers on EVERY mountain trip regardless of morning sun.",
         "claims": [
           "X10",
+          "X33",
           "E18",
           "E09"
         ]
@@ -42616,24 +42621,25 @@
       ]
     },
     "verify": {
-      "text": "Check the summit/pass elevation forecast (not valley town weather) and pack warm/waterproof layers plus UV protection before departing.",
+      "text": "Check the forecast for the summit/pass you will visit (it may differ greatly from the forecast near home) and pack warm/waterproof layers plus UV protection before departing.",
       "claims": [
-        "X10",
+        "X33",
         "N06",
         "E09",
         "ED"
       ]
     },
     "stop": {
-      "text": "Rapid temperature drops, sleet, hail or building clouds above treeline trigger immediate descent back into sheltered forest before hypothermia or lightning strikes.",
+      "text": "Building clouds, thunder, sleet, hail or fast temperature drops above treeline trigger immediate descent below treeline, off ridges and toward lower trees (this only lessens lightning risk).",
       "claims": [
+        "X33",
         "X10",
         "E07",
         "E06"
       ]
     },
-    "diagram": "-3 to -5°F per 1,000 ft gain | Thinner air = stronger UV | Pack full cold/rain layers always",
-    "visual": "Atmospheric elevation cross-section showing vertical temperature lapse, increased UV intensity and alpine convective storm formation above treeline. Conceptual, not to scale.",
+    "diagram": "Higher = colder: be ready for 10–20°F drops | Thinner air = stronger UV | Start early; off ridges by noon",
+    "visual": "Elevation cross-section showing colder, windier high ground (snow possible even in July), increased UV intensity and afternoon storms above treeline, with an early-start and descend-below-treeline checklist. Conceptual, not to scale.",
     "reviewer": "Mountain safety and meteorology"
   },
   {
@@ -43003,22 +43009,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize why recent wildfire burn scars remain acutely dangerous for years: intense heat strips vegetation and turns soil water-repellent so even modest heavy rain unleashes high-speed mud, boulder and log debris flows.",
+        "text": "Recognize why recent wildfire burn scars stay dangerous for years: burned soil can be as water-repellent as pavement, so much less rain—even a few minutes of intense rain—can unleash fast mud, boulder and log debris flows.",
         "claims": [
+          "X32",
           "X11",
           "E04"
         ]
       },
       {
-        "text": "Watch and listen for immediate warning cues: a faint rumbling roar growing louder (like a freight train), sudden muddy surge or abrupt drying of a creek, newly cracking soil, leaning trees or shifting boulders on steep slopes.",
+        "text": "Watch and listen for warning cues: rushing water or mud, cracking sounds or a rumbling roar growing louder (like a freight train), a sudden rise or drop in creek flow or water turning muddy, new ground cracks or progressively leaning trees.",
         "claims": [
-          "X11"
+          "X11",
+          "X32"
         ]
       },
       {
-        "text": "Evacuate immediately PERPENDICULAR AND UPHILL out of valley floors and canyon channels if cues or warnings appear—never try to outrun a debris flow down a canyon road or creek bed.",
+        "text": "Move immediately UPHILL, out of valley floors and canyon channels, if cues or warnings appear—debris flows can travel faster than you can run, so never try to outrun one down a canyon road or creek bed; if caught, get higher than the flow.",
         "claims": [
           "X11",
+          "X32",
           "T13",
           "E04"
         ]
@@ -43046,15 +43055,16 @@
       ]
     },
     "stop": {
-      "text": "Any Flash Flood Warning near a burn scar, loud slope rumbling or sudden muddy creek surge triggers instant uphill evacuation away from the drainage.",
+      "text": "Heavy rain over a burn scar (do not wait for a warning), a Flash Flood Warning, loud rumbling or a sudden muddy creek surge triggers instant uphill evacuation out of the drainage.",
       "claims": [
+        "X32",
         "X11",
         "T16",
         "T13"
       ]
     },
-    "diagram": "Burn scar repels heavy rain | Roar/mud surge = debris flow | Evacuate uphill & perpendicular NOW",
-    "visual": "Failure-mode cross-section showing water-repellent burn-scar runoff triggering a fast canyon debris flow and perpendicular uphill escape path. Conceptual, not to scale.",
+    "diagram": "Burn scar sheds rain like pavement | Roar/mud surge = debris flow | Climb uphill, out of the channel NOW",
+    "visual": "Failure-mode cross-section showing water-repellent burn-scar runoff triggering a fast canyon debris flow and an uphill escape out of the channel. Conceptual, not to scale.",
     "reviewer": "Geological hazard specialist and emergency management"
   },
   {
@@ -43130,9 +43140,10 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Follow the CDC altitude boiling rule: above 6,500 feet water boils at a lower temperature, so maintain a full rolling boil for **3 FULL MINUTES** (rather than 1 minute below 6,500 feet) to reliably kill microbes after screening out chemical hazards.",
+        "text": "Follow altitude boiling limits: above 6,500 feet per CDC (EPA uses 5,000 feet; the sources differ), lower boiling temperature requires maintaining a full rolling boil for **3 FULL MINUTES** (rather than 1 minute at lower elevation) to kill microbes after clarifying; boiling does not remove chemical hazards.",
         "claims": [
           "W02",
+          "W40",
           "X10"
         ]
       },
@@ -43168,9 +43179,10 @@
       ]
     },
     "verify": {
-      "text": "Confirm elevation relative to 6,500 feet, time a full 3-minute rolling boil when above it and operate all fuel stoves strictly outdoors.",
+      "text": "Confirm elevation relative to altitude thresholds (CDC 6,500 ft / EPA 5,000 ft), time a full 3-minute rolling boil above threshold and operate all fuel stoves strictly outdoors.",
       "claims": [
         "W02",
+        "W40",
         "C05",
         "ED"
       ]
@@ -43183,8 +43195,8 @@
         "W26"
       ]
     },
-    "diagram": ">6,500 ft: boil full 3 minutes | Longer cook & extra stove fuel | Lower O2 = higher CO (outdoors only)",
-    "visual": "Comparative configuration contrasting boiling duration, fuel demand and carbon monoxide production below versus above 6,500 feet elevation. Conceptual, not to scale.",
+    "diagram": "High alt: boil 3 min (CDC >6,500 / EPA >5,000 ft) | Longer cook & extra stove fuel | Lower O2 = higher CO (outdoors only)",
+    "visual": "Two-panel altitude comparison showing proportional 1-minute versus 3-minute rolling-boil bars (explicitly noting CDC >6,500 ft and EPA >5,000 ft) beside crossed-out tent/vestibule stove CO hazards. Conceptual, not to scale apart from the time bars.",
     "reviewer": "Mountain safety, drinking-water safety and carbon monoxide safety"
   },
   {
@@ -43891,15 +43903,17 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Know the three **NATURAL TSUNAMI WARNINGS**: (1) strong or long coastal ground shaking (Drop, Cover, Hold On until shaking stops), (2) a sudden loud ocean roar like a jet or freight train, or (3) sudden unusual ocean recession exposing seafloor or sudden surging wall of water.",
+        "text": "Know the three **NATURAL TSUNAMI WARNINGS**: (1) strong or long coastal ground shaking (Drop, Cover, Hold On until shaking stops), (2) a sudden loud ocean roar like a jet or freight train, or (3) sudden unusual ocean recession exposing seafloor or sudden surging wall of water. A tsunami could arrive within minutes.",
         "claims": [
-          "X16"
+          "X16",
+          "X35"
         ]
       },
       {
         "text": "Move immediately out of the mapped tsunami zone to designated high ground or inland by local evacuation routes. Follow the local plan for travel mode and accessibility; do not wait for a siren after natural warning signs.",
         "claims": [
           "X16",
+          "X35",
           "X23"
         ]
       },
@@ -43964,9 +43978,10 @@
         ]
       },
       {
-        "text": "Never mistake the calm, clearing sky of a hurricane's **eye** for the end of the storm—violent winds return rapidly from the opposite direction within minutes to an hour.",
+        "text": "Never mistake the calm, clearing sky of a hurricane's **eye** for the end of the storm—at the other side of the eye, hurricane-force winds rapidly return from the opposite direction.",
         "claims": [
-          "X17"
+          "X17",
+          "X34"
         ]
       }
     ],
@@ -43993,7 +44008,7 @@
       ]
     },
     "stop": {
-      "text": "Once official evacuation orders issue for your coastal zone, depart immediately along open designated routes; if trapped late, move to the highest safe interior refuge away from storm surge and follow 911/official guidance.",
+      "text": "Once official evacuation orders issue for your coastal zone, depart immediately along open designated routes; if trapped late, move to the highest safe interior refuge away from storm surge, call 911 when reachable, and if offline stay out of floodwater and clear of downed lines until safe clearance.",
       "claims": [
         "X17",
         "T13",

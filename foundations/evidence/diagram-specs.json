@@ -2375,10 +2375,7 @@
     "type": "w2c_artwork"
   },
   "Z12-P11": {
-    "type": "failure_mode",
-    "cause": "Subzero cold drains batteries/butane & cracks wet filters",
-    "cue": "Dead phone, weak stove flame, frozen tube or snapped buckle",
-    "correction": "Use lithium/liquid fuel, wide-mouth bottles & test gear cold"
+    "type": "w2c_artwork"
   },
   "Z12-P12": {
     "type": "comparison",
@@ -2560,14 +2557,7 @@
     "callout": "Snakebite -> stay calm, immobilize limb & call 911 (no cut/tourniquet)"
   },
   "Z12-P37": {
-    "type": "cross_section",
-    "layers": [
-      "Alpine summit (-3 to -5\u00b0F per 1,000 ft + gusts)",
-      "Thinner atmosphere = stronger UV & rapid storms",
-      "Treeline transition & afternoon convective hail",
-      "Warm sunny lowland trailhead (misleading forecast)"
-    ],
-    "callout": "Always pack full rain/cold layers & check summit elevation forecast"
+    "type": "w2c_artwork"
   },
   "Z12-P38": {
     "type": "decision_tree",
@@ -2622,10 +2612,7 @@
     "callout": "Test boulders gently & keep zero companions directly downhill"
   },
   "Z12-P44": {
-    "type": "failure_mode",
-    "cause": "Heavy rain hits water-repellent wildfire burn scar or steep slope",
-    "cue": "Loud freight-train roar, cracking earth or muddy creek surge",
-    "correction": "Evacuate IMMEDIATELY uphill & perpendicular away from drainage"
+    "type": "w2c_artwork"
   },
   "Z12-P45": {
     "type": "branch",
@@ -2635,24 +2622,7 @@
     "stop": "Do not use time, depth or apparent clarity as a wading clearance"
   },
   "Z12-P46": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Below 6,500 ft",
-        "note": "Rolling boil 1 full min; standard cook times",
-        "limit": "Stoves strictly outdoors"
-      },
-      {
-        "name": "Above 6,500 ft",
-        "note": "Rolling boil FULL 3 MINUTES; extra fuel needed",
-        "limit": "Lower boiling temp"
-      },
-      {
-        "name": "Altitude CO Risk",
-        "note": "Lower O2 raises incomplete combustion CO output",
-        "limit": "ZERO tent/vestibule stoves"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z12-P47": {
     "type": "cutaway",
@@ -2765,20 +2735,10 @@
     "callout": "A quiet interval gives no clearance"
   },
   "Z12-P58": {
-    "type": "branch",
-    "question": "Natural or official tsunami warning?",
-    "yes": "Use mapped evacuation route",
-    "no": "Stay alert to official directions",
-    "stop": "Wait for official all-clear"
+    "type": "w2c_artwork"
   },
   "Z12-P59": {
-    "type": "decision_tree",
-    "gates": [
-      "Coastal surge zone ordered out?",
-      "Leave early before bridges close?",
-      "Shelter inland safely"
-    ],
-    "abort": "HURRICANE WARNING: Evacuate early; calm eye is NOT the storm's end"
+    "type": "w2c_artwork"
   },
   "Z12-P60": {
     "type": "failure_mode",

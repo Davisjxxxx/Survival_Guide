@@ -413,6 +413,29 @@ class GridDownAdversarialTests(unittest.TestCase):
         for text in (card_prose(self.cards['Z15-P42']), svg_drawn_labels('Z15-P42'), html_alt('Z15-P42')):
             self.assertNotRegex(text, r'hours to a day')
 
+    def test_b19_environmental_mountain_and_coastal_figure_alone_and_prose(self):
+        b19_cases = [
+            ('Z12-P11', [r'visual inspection cannot verify', r'replace if suspected frozen', r'abort'], [r'not trust by eye', r'abort early']),
+            ('Z12-P37', [r'10°f–20°f', r'summit/pass', r'below treeline', r'by noon', r'only lessens lightning risk'], [r'10–20°f', r'treeline', r'descend below treeline', r'by noon']),
+            ('Z12-P44', [r'water-repellent', r'uphill, out of valley floors', r'rumbling', r'faster than you can run', r'do not wait for a warning'], [r'water-repellent', r'escape uphill', r'out of channel']),
+            ('Z12-P46', [r'6,500', r'5,000', r'3 full minutes', r'zero indoor/tent/vestibule'], [r'6,500 ft', r'5,000 ft', r'3 full minutes', r'zero tent']),
+            ('Z12-P58', [r'natural tsunami', r'do not wait for a siren', r'all-clear'], [r'designated high ground', r'not wait for a siren', r'all-clear']),
+            ('Z12-P59', [r'storm surge', r'opposite direction', r'if offline'], [r'storm surge', r'calm eye', r'online or offline']),
+        ]
+        for pid, prose_req, svg_req in b19_cases:
+            with self.subTest(b19_page=pid):
+                self.assertTrue(has_all(card_prose(self.cards[pid]), prose_req), f'{pid} prose missing required boundary')
+                self.assertTrue(has_all(svg_drawn_labels(pid), svg_req), f'{pid} SVG alone missing required boundary')
+        self.assertNotRegex(card_prose(self.cards['Z12-P11']).lower(), r'instant frostbite')
+        self.assertNotRegex(card_prose(self.cards['Z12-P59']).lower(), r'within minutes to an hour')
+        # W2C-E088 to E098: unsupported figures and internal decision IDs stay out of prose, labels and alt text.
+        for pid, banned in (('Z12-P11', r'buckles? snap|lithium'), ('Z12-P37', r'per 1,000 f|3°f–5°f|3–5°f'),
+                            ('Z12-P44', r'perpendicular|sideways'), ('Z12-P46', r'w2c-e\d'),
+                            ('Z12-P58', r'jet engine')):
+            for text in (card_prose(self.cards[pid]), svg_drawn_labels(pid), html_alt(pid)):
+                with self.subTest(b19_banned=pid):
+                    self.assertNotRegex(text.lower(), banned)
+
     # --- 8. Negative mutation probes (prove checks reject unsafe text) ---
 
     def test_negative_mutation_probes_reject_unsafe_sequences(self):
