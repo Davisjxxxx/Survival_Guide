@@ -1,13 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Use whistles and voice discipline for energy-efficient audio signaling</title>
-  <desc id="desc">MECHANISM DIAGRAM: Pea-less whistle on jacket | 3 sharp blasts -&gt; pause 1 min | Listen quietly for replies — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z11-P60 · MECHANISM DIAGRAM (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="mechanism-artwork"><rect x="38" y="54" width="168" height="68" rx="10" fill="#d3e3dc" stroke="#285345" stroke-width="3"/><text x="122" y="84" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Pea-Less Whistle</text><text x="122" y="99" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">on Chest</text><path d="M208 88h56" stroke="#285345" stroke-width="4" marker-end="url(#arrow)"/><ellipse cx="360" cy="88" rx="88" ry="42" fill="#3f7566" fill-opacity="0.28" stroke="#3f7566" stroke-width="3.5"/><text x="360" y="84" font-size="12" font-weight="700" fill="#183c31" text-anchor="middle">3 Sharp Blasts -&gt;</text><text x="360" y="99" font-size="12" font-weight="700" fill="#183c31" text-anchor="middle">1 Min Pause</text><path d="M450 88h56" stroke="#285345" stroke-width="4" marker-end="url(#arrow)"/><rect x="514" y="54" width="168" height="68" rx="10" fill="#e5ebd8" stroke="#285345" stroke-width="3"/><text x="598" y="84" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Hear Faint</text><text x="598" y="99" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Responder Replies</text><path d="M360 130v14" stroke="#a05332" stroke-width="3"/><rect x="215" y="136" width="290" height="20" rx="4" fill="#faeee5" stroke="#a05332"/><text x="360" y="150" font-size="10.5" font-weight="650" fill="#7a2f15" text-anchor="middle">Carries farther than shouting and works wet or freezing</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Pea-less whistle on</text><text x="32" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">jacket</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">3 sharp blasts -&gt; pause</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">1 min</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Listen quietly for</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">replies</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Pause after signaling so a reply can be heard</title>
+<desc id="desc">A whistle is clipped within reach on a jacket. An illustrative time strip alternates sound marks and a quiet interval for listening. The strip has no time scale and does not prescribe a universal blast count or guarantee a reply. Stay at a safe, findable location. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z11-P60 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z11-p60-artwork">
+<rect x="24" y="50" width="401" height="275" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="76" class="head">Keep the whistle within reach</text>
+<rect x="439" y="50" width="436" height="275" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="455" y="76" class="head">Signal and listen</text>
+<path d="M70 277l8 -130 70 -39 51 42 44 -41 82 42 12 126Z" fill="#acb8a5" stroke="#6a7b6c" stroke-width="3"/><path d="M199 151v124m-44 -154 19 155" fill="none" stroke="#536854" stroke-width="4"/>
+<path d="M159 159q-8 -10 -15 0t4 14l16 -5" fill="none" stroke="#48554c" stroke-width="3"/>
+<g transform="translate(145 169)"><path d="M0 0h82l41 13v18l-37 -5q-8 28 -41 27Q6 51 0 25Z" fill="#9e9e79" stroke="#4b5848" stroke-width="3"/><path d="M43 5h23l-12 12H36Z" fill="#43594e"/><circle cx="11" cy="20" r="5" fill="#e0ddbc" stroke="#4b5848"/></g>
+<path d="M479 199h48l8 -33 11 64 10 -65 10 35h148" fill="none" stroke="#417178" stroke-width="3"/><path d="M728 199h73" fill="none" stroke="#417178" stroke-width="3" stroke-dasharray="4 5"/>
+<text x="481" y="270" class="small">Sound</text>
+<text x="637" y="270" class="small">Quiet • listen</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Use local or responder instructions when available. Move if the current spot is unsafe.</text>
+</g>
 </svg>

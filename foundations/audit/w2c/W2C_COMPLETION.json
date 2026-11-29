@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "3f9a34438f1a6345ebb21c7dc10991ed8f7f428e0c2615fa1c4f8cd91a16ebcf",
+  "register_sha256": "3a1d08cd1d495dc33d78366282e040bddfd7b4c8262b67f908e961e831d62611",
   "counts": {
-    "completed_editorial_candidate": 193,
-    "queued": 147,
+    "completed_editorial_candidate": 201,
+    "queued": 139,
     "specialist_blocked": 41
   },
   "tasks": {
@@ -5594,9 +5594,9 @@
     },
     "Z11-P11": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Field position, shared route and safe stationary signaling",
       "mechanism": "Visibility & contrast collapse / Compass cannot see hidden drops / Halt on stable land & shelter",
       "source_dependencies": "N07 §Fog Safety > Visibility Loss and Travel Hazards | E12 §Ice Safety > basic precautions | T06 §If you get lost or hurt; call for help",
       "reader_claim_ids": [
@@ -5606,12 +5606,20 @@
         "N07",
         "T06"
       ],
-      "source_basis": "N07 §Fog Safety > Visibility Loss and Travel Hazards | E12 §Ice Safety > basic precautions | T06 §If you get lost or hurt; call for help",
-      "batch": "",
+      "source_basis": "N07/E05/T06: https://www.nps.gov/articles/winterweather.htm — Winter storm safety: poor visibility, stop, shelter and stay put. https://www.nps.gov/articles/gtgemergencyplan.htm — If You Get Lost: stay put unless there is an immediate threat. The slope break is a constructed example with no visibility threshold.",
+      "batch": "W2C-B38",
       "reviewer": "Winter navigation and search and rescue",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Winter navigation and search and rescue review pending.",
       "predecessor_sha256": "4c662fc68f580a7dd32cca1d34ac511cf799556399dc9f8b0faca016c3abc30d",
-      "revised_sha256": ""
+      "revised_sha256": "42c1a20fad15e6ef27917c9a3e9c28a7a9ec64ab8148c897537ecb0a8cb2643f",
+      "inspection_inputs": {
+        "reader/Z11-P11.html": "c788dd160259fbd243dc576647690a5e01d49a1b52db518138659f589c317d9e",
+        "reader/visuals/Z11-P11.svg": "42c1a20fad15e6ef27917c9a3e9c28a7a9ec64ab8148c897537ecb0a8cb2643f",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B38-VISUAL-QA.json": "28d9442078a3b3022fc553dad0fcffea280bdf968ed6a0547a7fa7579d4f087a"
+      }
     },
     "Z11-P13": {
       "source_findings": [],
@@ -5635,9 +5643,9 @@
     },
     "Z11-P15": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Field position, shared route and safe stationary signaling",
       "mechanism": "Cold drains lithium battery / Track position on paper early / Switch smoothly to map & compass",
       "source_dependencies": "E02 §Navigation; insulation; emergency shelter; emergency food and water | E10 §Outside > Protect yourself from frostbite and hypothermia | N01 §US Topo Maps > Coordinate Grids, Scale and Currency",
       "reader_claim_ids": [
@@ -5648,18 +5656,26 @@
         "N08",
         "T06"
       ],
-      "source_basis": "E02 §Navigation; insulation; emergency shelter; emergency food and water | E10 §Outside > Protect yourself from frostbite and hypothermia | N01 §US Topo Maps > Coordinate Grids, Scale and Currency",
-      "batch": "",
+      "source_basis": "E02/T06: https://www.nps.gov/articles/10essentials.htm — Navigation: a physical map backup; extra battery. https://support.apple.com/en-us/101575 — Preventing unexpected shutdowns: cold and battery condition can affect peak power in iPhones. No device-independent voltage, temperature or runtime is inferred.",
+      "batch": "W2C-B38",
       "reviewer": "Navigation and cold-weather field equipment",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Navigation and cold-weather field equipment review pending.",
       "predecessor_sha256": "840eb53bc4fb1c3f5dd210fae2ee6d5a829fed770717c45d16a9455ece53abbc",
-      "revised_sha256": ""
+      "revised_sha256": "53864be0e1f119b6118a7509144c27f625bffde63f466c317268a0c55aae7bdb",
+      "inspection_inputs": {
+        "reader/Z11-P15.html": "381492e70c9961876566979234e0fccd6a79762bef96ba38600d3ed8d658876e",
+        "reader/visuals/Z11-P15.svg": "53864be0e1f119b6118a7509144c27f625bffde63f466c317268a0c55aae7bdb",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B38-VISUAL-QA.json": "28d9442078a3b3022fc553dad0fcffea280bdf968ed6a0547a7fa7579d4f087a"
+      }
     },
     "Z11-P16": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Field position, shared route and safe stationary signaling",
       "mechanism": "Sheltered near clear opening / High-contrast ground panel / Whistle & light ready on body",
       "source_dependencies": "N09 §If You Get Lost; Seek help | T06 §If you get lost or hurt; call for help | E05 §Outside and find shelter",
       "reader_claim_ids": [
@@ -5672,12 +5688,20 @@
         "N09",
         "T06"
       ],
-      "source_basis": "N09 §If You Get Lost; Seek help | T06 §If you get lost or hurt; call for help | E05 §Outside and find shelter",
-      "batch": "",
+      "source_basis": "N09/T06/E02: https://www.nps.gov/articles/gtgemergencyplan.htm — Before the Trip: Pack a whistle, Wear bright clothing. If You Get Lost: Seek Help and Signal for Help. https://www.nps.gov/articles/10essentials.htm — Illumination. The marker is one illustrative use of contrasting equipment; no visibility or rescue guarantee.",
+      "batch": "W2C-B38",
       "reviewer": "Search and rescue",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Search and rescue review pending.",
       "predecessor_sha256": "392eba25106b2c1fc7fd6d90405f0af7fcbbf97ccb0ab6022d7f291c25295cbb",
-      "revised_sha256": ""
+      "revised_sha256": "b1148576c13722d6ddc6ae3fa8eb9969305c8c243b88e7424292c2fc386acb7e",
+      "inspection_inputs": {
+        "reader/Z11-P16.html": "79418ea370454c9ea29dbd76173fe9014cf207243a7f8a2176d3d34219fcf2b5",
+        "reader/visuals/Z11-P16.svg": "b1148576c13722d6ddc6ae3fa8eb9969305c8c243b88e7424292c2fc386acb7e",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B38-VISUAL-QA.json": "28d9442078a3b3022fc553dad0fcffea280bdf968ed6a0547a7fa7579d4f087a"
+      }
     },
     "Z11-P19": {
       "source_findings": [],
@@ -6080,9 +6104,9 @@
       "source_findings": [
         "A04-N03"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Field position, shared route and safe stationary signaling",
       "mechanism": "Wishing a wrong creek fits / Group rushes past missed signs / Require 2+ solid map matches",
       "source_dependencies": "N03 §What is a Topographic Map > Contours and Relief | N09 §If You Get Lost; Seek help | E11 §Plan your hike; Stay together",
       "reader_claim_ids": [
@@ -6092,18 +6116,26 @@
         "N09",
         "T06"
       ],
-      "source_basis": "N03 §What is a Topographic Map > Contours and Relief | N09 §If You Get Lost; Seek help | E11 §Plan your hike; Stay together",
-      "batch": "",
+      "source_basis": "N03/N09/T06: https://www.nps.gov/articles/gtgemergencyplan.htm — Review your route, Stay aware, Find your location using maps and visible landmarks. The mismatch between a mapped confluence and an observed single channel is a constructed example. No fixed count verifies a location.",
+      "batch": "W2C-B38",
       "reviewer": "Search and rescue and human factors",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Search and rescue and human factors review pending.",
       "predecessor_sha256": "ab8016c5822835a35636e51a91f1fea00806eeaeb706fc5bfb843fdded40fb2d",
-      "revised_sha256": ""
+      "revised_sha256": "fb4924aa360131a073549a7d5bc3731542e380e6adb1613dc47e1a891c55d41f",
+      "inspection_inputs": {
+        "reader/Z11-P47.html": "8663d047553adf12e06d7c26c762674799aed4a480d893dd61a091a85cd27203",
+        "reader/visuals/Z11-P47.svg": "fb4924aa360131a073549a7d5bc3731542e380e6adb1613dc47e1a891c55d41f",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B38-VISUAL-QA.json": "28d9442078a3b3022fc553dad0fcffea280bdf968ed6a0547a7fa7579d4f087a"
+      }
     },
     "Z11-P53": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Field position, shared route and safe stationary signaling",
       "mechanism": "Pace to slowest member / Full head count at every fork / Announce every brief stop",
       "source_dependencies": "E11 §Plan your hike; Stay together | N07 §Fog Safety > Visibility Loss and Travel Hazards | T06 §If you get lost or hurt; call for help",
       "reader_claim_ids": [
@@ -6112,12 +6144,20 @@
         "N07",
         "T06"
       ],
-      "source_basis": "E11 §Plan your hike; Stay together | N07 §Fog Safety > Visibility Loss and Travel Hazards | T06 §If you get lost or hurt; call for help",
-      "batch": "",
+      "source_basis": "E11/T06: https://www.nps.gov/articles/gtgemergencyplan.htm — If traveling in a group: Stay together, set a pace that works for everyone; During the Trip: Stay aware of junctions. The before-fork regroup is an illustrative group agreement.",
+      "batch": "W2C-B38",
       "reviewer": "Outdoor leadership and search and rescue",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Outdoor leadership and search and rescue review pending.",
       "predecessor_sha256": "a16e2c1a7490146dafc697de17051e7fd2072267e794eb1a6e28bae5a00bec7f",
-      "revised_sha256": ""
+      "revised_sha256": "ade03f58170e7016bc55d07187d49e2132ce0a6a2d72e40f13c522327f1052b1",
+      "inspection_inputs": {
+        "reader/Z11-P53.html": "55a5b3450a90db702fc262cc5aef2c12c55ab4a0604a9bee47e0b812e06eee29",
+        "reader/visuals/Z11-P53.svg": "ade03f58170e7016bc55d07187d49e2132ce0a6a2d72e40f13c522327f1052b1",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B38-VISUAL-QA.json": "28d9442078a3b3022fc553dad0fcffea280bdf968ed6a0547a7fa7579d4f087a"
+      }
     },
     "Z11-P55": {
       "source_findings": [],
@@ -6170,9 +6210,9 @@
     },
     "Z11-P60": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Field position, shared route and safe stationary signaling",
       "mechanism": "Pea-less whistle on jacket / 3 sharp blasts -> pause 1 min / Listen quietly for replies",
       "source_dependencies": "E02 §Navigation; insulation; emergency shelter; emergency food and water | N09 §If You Get Lost; Seek help | T06 §If you get lost or hurt; call for help",
       "reader_claim_ids": [
@@ -6180,12 +6220,20 @@
         "N09",
         "T06"
       ],
-      "source_basis": "E02 §Navigation; insulation; emergency shelter; emergency food and water | N09 §If You Get Lost; Seek help | T06 §If you get lost or hurt; call for help",
-      "batch": "",
+      "source_basis": "N09/E02/T06: https://www.nps.gov/articles/gtgemergencyplan.htm — Before the Trip: Pack a whistle; If You Get Lost: conserve energy and signal for help. The sound/quiet strip is schematic. Neither the source nor the drawing sets a universal cadence or audible range.",
+      "batch": "W2C-B38",
       "reviewer": "Search and rescue",
-      "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
+      "dependencies": "Search and rescue review pending.",
       "predecessor_sha256": "ff23349002f79a14612555e9ed2c86c35bb6b12692fd3333c22a2828ae540090",
-      "revised_sha256": ""
+      "revised_sha256": "eed9d7cd0008866a4d0115e72aebf38f9a58fdfe1e2119f77f1f76660f9de666",
+      "inspection_inputs": {
+        "reader/Z11-P60.html": "f1d4d4004364b0fa9ea84a6d7828b1891dfb81609b2343ac66cb12d7a1a9e2c7",
+        "reader/visuals/Z11-P60.svg": "eed9d7cd0008866a4d0115e72aebf38f9a58fdfe1e2119f77f1f76660f9de666",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B38-VISUAL-QA.json": "28d9442078a3b3022fc553dad0fcffea280bdf968ed6a0547a7fa7579d4f087a"
+      }
     },
     "Z11-P62": {
       "source_findings": [],
@@ -6281,9 +6329,9 @@
     },
     "Z11-P67": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Field position, shared route and safe stationary signaling",
       "mechanism": "Bounded familiar dry park / Practice map, compass & offline / Rehearse STOP (no live SOS!)",
       "source_dependencies": "E01 §Before your trip and while visiting | E02 §Navigation; insulation; emergency shelter; emergency food and water | N08 §NOAA Magnetic Declination > definition and true-bearing conversion",
       "reader_claim_ids": [
@@ -6297,12 +6345,20 @@
         "T02",
         "T08"
       ],
-      "source_basis": "E01 §Before your trip and while visiting | E02 §Navigation; insulation; emergency shelter; emergency food and water | N08 §NOAA Magnetic Declination > definition and true-bearing conversion",
-      "batch": "",
+      "source_basis": "E01/E02/N05: https://www.nps.gov/articles/gtgemergencyplan.htm — Before the Trip: review the route and practice using the 10 Essentials. https://www.nps.gov/articles/10essentials.htm — Navigation. Existing N05 beacon-use restrictions apply; no live alert or device-specific test sequence is depicted.",
+      "batch": "W2C-B38",
       "reviewer": "Outdoor education, navigation and search and rescue",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Outdoor education, navigation and search and rescue review pending.",
       "predecessor_sha256": "79ad7cdb52e39f88093ba7e9ce74a5448054691a466010e00ca2f161d76a71e7",
-      "revised_sha256": ""
+      "revised_sha256": "579f04eaf30ba8f55c44b114d9d5c5feca28c773613bc060ab0967340c6b506f",
+      "inspection_inputs": {
+        "reader/Z11-P67.html": "ef1aa1efb085641ae3ef323bd301c9cfc5ce4bddafe181690a9111b7f57d7153",
+        "reader/visuals/Z11-P67.svg": "579f04eaf30ba8f55c44b114d9d5c5feca28c773613bc060ab0967340c6b506f",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B38-VISUAL-QA.json": "28d9442078a3b3022fc553dad0fcffea280bdf968ed6a0547a7fa7579d4f087a"
+      }
     },
     "Z11-P68": {
       "source_findings": [
@@ -6339,9 +6395,9 @@
     },
     "Z11-R01": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Field position, shared route and safe stationary signaling",
       "mechanism": "Trailhead & route copy / Agreed overdue cutoff / Contact confirms handoff",
       "source_dependencies": "E01 §Before your trip and while visiting | T06 §If you get lost or hurt; call for help | T11 §Make a Plan > Family Emergency Communication Plan",
       "reader_claim_ids": [
@@ -6349,12 +6405,20 @@
         "T06",
         "T11"
       ],
-      "source_basis": "E01 §Before your trip and while visiting | T06 §If you get lost or hurt; call for help | T11 §Make a Plan > Family Emergency Communication Plan",
-      "batch": "",
+      "source_basis": "E01/T06/T11: https://www.nps.gov/articles/gtgtripplan.htm — If you are visiting a park and If you are a Trusted Contact: leave the written plan, notify changes or return, attempt contact if overdue and notify authorities if contact fails. Two copies and confirmation are editorial aids.",
+      "batch": "W2C-B38",
       "reviewer": "Navigation and search and rescue",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Navigation and search and rescue review pending.",
       "predecessor_sha256": "6c6cfb5d57ddcc42ad4cccfe75de773f7f150051b6a3740b7d3edaa0e7ae0c1e",
-      "revised_sha256": ""
+      "revised_sha256": "61eb060e34419b926c00ba62e56216775b1e79743c517d43b459800640994a59",
+      "inspection_inputs": {
+        "reader/Z11-R01.html": "6c315f333d0ece54cff378e3c1e0d68fa2298a508b30a170f9c2b26983d88dcf",
+        "reader/visuals/Z11-R01.svg": "61eb060e34419b926c00ba62e56216775b1e79743c517d43b459800640994a59",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B38-VISUAL-QA.json": "28d9442078a3b3022fc553dad0fcffea280bdf968ed6a0547a7fa7579d4f087a"
+      }
     },
     "Z11-R03": {
       "source_findings": [],
@@ -12074,7 +12138,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 160
+    "P2": 152
   },
   "specialist_holds": [
     {

@@ -8,8 +8,8 @@ action: Carry a waterproof copy in your pack and check in promptly upon return s
 failure: Texting a vague message like "going hiking up north" with no trailhead, return window or confirmed contact acknowledgment. @E01,T06
 verify: Ask your emergency contact to read back the trailhead, planned return time and exact overdue escalation trigger before departure. @E01,T11,ED
 stop: If no reliable contact can act on an overdue plan, choose a shorter, lower-risk route with dependable communications or postpone. @E01,T11,ED
-diagram: Trailhead & route copy | Agreed overdue cutoff | Contact confirms handoff
-visual: Exploded trip-plan handoff layout showing route sheet, vehicle ID, overdue trigger and contact read-back confirmation. Conceptual, not to scale.
+diagram: Carry the route plan | Leave a copy with a trusted contact | Agree on overdue action
+visual: Two copies of a trip plan show the same trailhead, route and expected return fields. The traveler carries one. An off-trip contact has the other, together with what to do if the traveler is overdue. A small schematic route connects trailhead and turnaround. No real itinerary is implied. Conceptual, not to scale.
 reviewer: Navigation and search and rescue
 
 Z11-R03 | Read map legend, scale, publication date and north reference | B014 reconstruction · r01 slot R03 (original B014-P03 missing)
@@ -114,14 +114,14 @@ Z11-P11 | Halt and verify when whiteout or dense fog erases the trail | B014-P11
 objective: Prevent disorientation, cliff falls and thin-ice entry when blowing snow or dense fog destroys visual landmarks.
 applies: Blowing snow, blizzard whiteout, dense valley fog or coastal fog obscuring trail markers and terrain contrast.
 equipment: Compass, offline/paper map, warm layers, shelter and whistle.
-action: Stop travel promptly as soon as landmarks, trail treads or depth contrast fade into whiteout or dense fog—continuing blindly leads straight off ledges or onto hidden water. @N07,E12,T06
-action: Keep the entire group tightly together within arm's reach or voice range, add wind/cold protection and verify whether a short unmistakable backtrack to recent shelter exists. @N07,E05,E11
-action: Remember that a compass needle shows direction only—it CANNOT warn you of cornices, stream drop-offs, vehicle traffic or thin lake ice hidden ten feet ahead in zero visibility. @N07,E12
+action: Stop on known safe ground when landmarks, trail markings or depth contrast disappear in whiteout or dense fog. @N07,T06
+action: Keep the group together and use available protection from wind and cold. If the current spot is dangerous, move only toward verified safer ground. @E05,E11,T06
+action: A working compass gives direction. It does not show whether a drop, traffic, weak ice or open water lies ahead. @N07,E12
 failure: Pushing forward across a snow-covered clearing in blowing snow hoping to spot the next trail sign, walking straight onto a frozen marsh. @N07,E12
 verify: Confirm everyone is accounted for, sheltered from wind and holding on verified stable land until visibility returns safely. @N07,E05,E11,ED
-stop: Zero visibility with no unmistakable safe handrail or nearby refuge requires halting on stable ground, sheltering and alerting contacts or rescue. @N07,T06,E05
-diagram: Visibility & contrast collapse | Compass cannot see hidden drops | Halt on stable land & shelter
-visual: Failure-mode illustration showing how whiteout and dense fog erase terrain hazards despite a working compass, triggering immediate stay-put shelter. Conceptual, not to scale.
+stop: If safe travel cannot be verified, stop on stable ground, shelter and seek assistance using available means. @N07,T06,E05
+diagram: Recognize lost terrain contrast | A heading cannot identify a drop | Stop on verified safe ground
+visual: A side section shows a hiker stopped on level ground. Fog bands reduce the visible scene ahead. A slope break is shown dashed inside the obscured region so the reader can see the hidden hazard. The hiker has no verified route across it. The bands do not represent a distance limit. Conceptual, not to scale.
 reviewer: Winter navigation and search and rescue
 
 Z11-P12 | Detour on land rather than cutting across water or wetlands | B014-P12 water barrier and NWS flood safety; adapted historical material
@@ -170,28 +170,28 @@ Z11-P15 | Continue navigating safely when phone batteries or GPS fail in cold | 
 objective: Transition smoothly to paper map and compass when subfreezing temperatures, cracked screens or dead batteries knock out electronics.
 applies: Cold-weather travel, wet storms or multi-day trips carrying smartphone navigation apps or handheld GPS.
 equipment: Paper topographic map in waterproof sleeve, baseplate compass, warm inner pocket for phone and spare power bank.
-action: Protect phones and GPS units against rapid lithium-battery voltage drop by carrying them in an insulated inner pocket on airplane mode, pulling them out only briefly for scheduled checks. @E02,E10,ED
-action: Track your current position continuously on the paper map at each major junction BEFORE the phone dies—a paper map is far harder to match if you only open it after getting lost. @E02,N01,ED
-action: The instant electronics shut down, switch cleanly to oriented paper map, compass and unmistakable terrain handrails, or turn back early if your return margin depends on lost digital tracks. @E02,T06,N08
+action: Follow the device maker’s temperature and battery guidance. Cold can shorten the available operating time or contribute to shutdown. Keep any warning or contact channel you rely on enabled. @E02,E10,ED
+action: Mark your last confirmed position on a physical map while the landmarks can still be identified. @E02,N01,ED
+action: If electronics fail, use a map and compass only where you can verify the terrain and safe travel. Stop if your location or route is uncertain. @E02,T06,N08
 failure: Hiking six miles solely by watching a blue GPS dot on a cold phone in an outer pocket, then having the screen go black at dusk with an unopened paper map. @E02,T06
 verify: Confirm your paper map shows your current confirmed checkpoint right now and remains legible without battery power. @E02,ED
 stop: If electronic failure coincides with poor visibility or uncertain position on paper, stop moving, shelter and stay findable rather than wandering. @E02,N07,T06
-diagram: Cold drains lithium battery | Track position on paper early | Switch smoothly to map & compass
-visual: Failure-mode illustration linking cold lithium voltage collapse to sudden black-screen loss and pre-staged paper-map continuity. Conceptual, not to scale.
+diagram: Record a verified landmark on paper | Check the backup independently | Stop if position becomes uncertain
+visual: A phone with a dark screen is paired with a folded paper map. The map shows a bridge at a trail crossing and a ring around the last point confirmed in the field. The dashed trail is a map feature rather than a recorded onward track. Temperature-related shutdown is an example; no threshold or runtime is specified. Conceptual, not to scale.
 reviewer: Navigation and cold-weather field equipment
 
 Z11-P16 | Make a stationary position visible and audible to searchers | B014-P16 signaling and NPS emergency plan; adapted historical material
 objective: Increase detection range for ground teams and aircraft while staying safely together at a single sheltered site.
 applies: Overdue, injured or lost party holding position awaiting search and rescue.
 equipment: Pea-less whistle, bright contrasting tarp or clothing, LED headlamp/strobe, signal mirror and phone/beacon if available.
-action: Choose a sheltered spot adjacent to a clear natural opening (meadow, clearing edge or open ridge) where bright contrasting colors or cleared snow/ground letters stand out from overhead without exposing the group to wind or avalanche. @N09,T06,E05
-action: Deploy high-contrast panels or bright gear securely anchored against wind, keeping a whistle worn around the neck and a headlamp ready at dusk to answer searcher calls or lights. @N09,E02,C11
-action: Stay at your marked position rather than walking away from signals—abandoning a signaled spot forces searchers to search empty ground. @N09,T06
+action: Stay at a safe, findable location. Use contrasting clothing or gear that can be seen from a safe position without moving onto hazardous terrain. @N09,T06,E05
+action: Secure bright gear against the wind. Keep a whistle within reach and a working light available after dark. @N09,E02,C11
+action: Stay near the marked position while awaiting help. Move if an immediate threat makes the site unsafe. @N09,T06
 failure: Hiding completely beneath dense dark evergreen canopy wearing olive/brown jackets while search aircraft or ground teams pass nearby. @N09,T06
-verify: Confirm bright contrast is visible from above/nearby trails, whistle and light are immediately in hand and the group stays sheltered together. @N09,E05,ED
+verify: Keep the group sheltered together, the signal gear visible where feasible, and the whistle and light accessible. @N09,E05,ED
 stop: Never light uncontrolled brush fires as signals or step onto unstable ice/cliffs to improve visibility. @C01,C18,E12
-diagram: Sheltered near clear opening | High-contrast ground panel | Whistle & light ready on body
-visual: Exploded stationary-signaling site pairing sheltered waiting position, anchored bright contrast marker, audio whistle and night LED beacon. Conceptual, not to scale.
+diagram: Choose a safe waiting spot | Display contrasting gear | Keep a whistle and light accessible
+visual: A plan view shows a bright rectangular marker on open ground near a sheltered waiting spot. Two people remain together at that spot, with a whistle and light accessible. Trees border the open ground. The panel is an example of contrast, with no promise of detection from the air. Conceptual, not to scale.
 reviewer: Search and rescue
 
 Z11-P17 | Respond systematically when a child or partner disappears | B014-P17 missing companion and NPS emergency plan; adapted historical material
@@ -618,14 +618,14 @@ Z11-P47 | Diagnose common navigation errors: bending the map, confirmation bias 
 objective: Catch the psychological traps that make experienced travelers rationalize away clear evidence that they are off-route.
 applies: Every backcountry trip, especially when tired, rushed, cold or eager to reach camp before dark.
 equipment: Oriented map, watch and honest devil's-advocate check among companions.
-action: Watch for **"bending the map"**—mentally forcing mismatched real landmarks to fit where you WISH you were on the map (e.g., calling a creek a mapped river or ignoring a missing ridge). @N03,N09,ED
-action: Watch for **confirmation bias and groupthink**: accepting one confident speaker's guess without asking for two independent supporting features, or walking faster when uneasy instead of stopping to check. @E11,N09,ED
-action: Require at least two independent map-to-ground confirmations (e.g., stream flow direction PLUS trail bearing PLUS contour slope) before declaring a suspected position verified. @N03,N08,ED
+action: Watch for mentally forcing a visible landmark to match a hoped-for position. Compare the map and the ground without dismissing contradictions. @N03,N09,ED
+action: Let companions report what they can see independently. Ask what might contradict the proposed location before moving. @E11,N09,ED
+action: Use independent landmarks, terrain and direction where available. If they do not agree or visibility is poor, keep the position uncertain. @N03,N08,ED
 failure: Rationalizing away three missing trail signs and an uphill slope that should be downhill until nightfall catches the party miles off-route. @N09,T06
 verify: Ask one companion to argue honestly against your current position assumption—if the map cannot answer their objections cleanly, stop and relocate. @N09,E11,ED
-stop: Two unexplained map-to-ground contradictions equal position uncertainty—halt immediately and follow the STOP relocation protocol. @N09,T06
-diagram: Wishing a wrong creek fits | Group rushes past missed signs | Require 2+ solid map matches
-visual: Failure-mode diagram mapping cognitive confirmation bias and map-bending cues to mandatory two-feature verification and immediate halt. Conceptual, not to scale.
+stop: If the ground contradicts the proposed position, stop on safe ground and reassess before moving. @N09,T06
+diagram: Compare the mapped junction | Check what is actually visible | Stop when the position does not fit
+visual: Two plan views have the same upward page reference. The proposed mapped crossing lies below the confluence of two streams. At the observed crossing, one stream is visible and no confluence has been verified. A question mark marks the missing confirmation, without assigning a new position. Conceptual, not to scale.
 reviewer: Search and rescue and human factors
 
 Z11-P48 | Establish a deliberate relocation check when expected landmarks vanish | B014 r01 slot R09 and NPS emergency plan; new manuscript
@@ -702,14 +702,14 @@ Z11-P53 | Prevent group separation at forks, rest stops and steep terrain | NPS 
 objective: Eliminate the most common cause of preventable outdoor searches through disciplined group spacing and junction pauses.
 applies: Families, youth outings, mixed-fitness hiking groups and winter ski/snowshoe parties.
 equipment: Whistle per person, shared map copy and designated lead/sweep roles.
-action: Set group travel speed strictly to the slowest member, placing slower or less experienced hikers near the front behind the lead so they are never isolated at the back. @E11,ED
-action: Enforce a zero-exception **junction stop rule**: the lead ALWAYS halts at every trail fork, creek crossing, road intersection and major viewpoint until the rear sweep arrives and confirms the full head count. @E11,ED
-action: Keep everyone within visual or clear whistle range in poor visibility, dense woods or steep climbs, and announce every brief bathroom/pack-adjust stop directly to the sweep so nobody steps off-trail unnoticed. @E11,N07,ED
+action: Set a pace the slowest member can sustain and check often that everyone remains together. @E11,ED
+action: Agree on junction and rest-stop regroup points. Account for everyone before proceeding onto another branch. @E11,ED
+action: Tell the group when you stop. In poor visibility, shorten the spacing as needed to maintain contact or stop if continued travel is unsafe. @E11,N07,ED
 failure: Stepping fifty feet off a wooded trail for a quick break without telling the sweep, returning to find the group gone and turning the wrong way at an unmarked fork. @E11,T06
 verify: Confirm head count matches at every stop, sweep knows whenever anyone pauses and every member carries a whistle. @E11,E02,ED
 stop: If the gap between front and back stretches out of sight/voice range, stop immediately via whistle signal and regroup before moving another yard. @E11,ED
-diagram: Pace to slowest member | Full head count at every fork | Announce every brief stop
-visual: Comparative configuration showing disciplined lead/middle/sweep spacing and junction halts versus uncontrolled strung-out group separation. Conceptual, not to scale.
+diagram: Choose a common pace | Account for the group before a fork | Announce stops and regroup
+visual: An overhead route sketch shows four group members approaching one fork, with everyone on the shared approach. A second sketch shows a separated party on three segments. The paths alone no longer tell the leader which branch a missing person took. No search route is proposed. Conceptual, not to scale.
 reviewer: Outdoor leadership and search and rescue
 
 Z11-P54 | Coordinate an immediate containment and call-out check for a missing member | B014-P17 and NPS emergency plan; new manuscript
@@ -799,15 +799,15 @@ reviewer: Emergency communications and regulatory compliance
 Z11-P60 | Use whistles and voice discipline for energy-efficient audio signaling | NPS Ten Essentials and outdoor emergency plan; new manuscript
 objective: Alert nearby searchers or separated companions reliably over wind and forest noise without losing your voice.
 applies: Lost-person waiting, separated group regrouping and low-visibility contact in woods or fog.
-equipment: Loud pea-less safety whistle clipped outside clothing on a breakaway lanyard.
-action: Use a pea-less whistle (standard ball-pea whistles jam when wet or frozen in winter) clipped permanently to an accessible chest strap or jacket zipper where cold stiff hands can reach it immediately. @E02,N09,ED
-action: Sound three sharp, loud blasts spaced evenly (a widely recognized outdoor distress pattern), then PAUSE and listen quietly for at least one full minute so you can hear faint distant replies or responder whistles. @N09,E02,ED
-action: Reserve shouting for close-range confirmation—shouting strains vocal cords quickly, burns energy and carries far less distance against wind or rushing water than a sharp whistle tone. @N09,ED
-failure: Wearing no whistle, screaming hoarse continuously without pausing to listen for searchers' return calls, or carrying a wet frozen ball-pea whistle. @N09,E02
-verify: Test the whistle briefly during pre-trip check, confirm pea-less construction and verify every group member knows the three-blast distress cadence. @E02,N09,ED
-stop: Stay stationary at your sheltered spot when trading whistle calls with approaching searchers unless responders explicitly direct you to a safe visible meeting point. @N09,T06
-diagram: Pea-less whistle on jacket | 3 sharp blasts -> pause 1 min | Listen quietly for replies
-visual: Mechanism diagram contrasting high-carrying pea-less whistle cadence and silent listening intervals against rapid vocal exhaustion. Conceptual, not to scale.
+equipment: A working safety whistle attached where it is readily accessible.
+action: Keep a tested whistle where you can reach it while waiting for help. @E02,N09,ED
+action: Use the whistle to help others locate you. Pause and listen for replies. Follow local or responder directions where available. @N09,T06,ED
+action: Conserve your energy. Use your voice when someone is close enough for useful communication. @N09,ED
+failure: A whistle buried in a pack or continuous shouting can make signaling or hearing a reply more difficult. @N09,E02
+verify: Check before travel that the whistle works and the group understands the agreed signals. @E02,N09,ED
+stop: Remain at the safe waiting spot unless an immediate threat or directions from responders require a move to safety. @N09,T06
+diagram: Keep the whistle accessible | Sound and pause to listen | Remain at a safe findable spot
+visual: A whistle is clipped within reach on a jacket. An illustrative time strip alternates sound marks and a quiet interval for listening. The strip has no time scale and does not prescribe a universal blast count or guarantee a reply. Stay at a safe, findable location. Conceptual, not to scale.
 reviewer: Search and rescue
 
 Z11-P61 | Deploy high-contrast ground markers and mirror flashes for air or ground search | NPS emergency plan and B014-P16; new manuscript
@@ -904,8 +904,8 @@ action: Debrief any confusion honestly at home—discovering a reversed declinat
 failure: Unboxing a brand-new baseplate compass, satellite messenger and offline mapping app for the very first time in the trailhead parking lot. @E02,N05,N08
 verify: Confirm every participant successfully reads the map scale, opens offline tiles without signal and recites the group's lost-person stay-put rule. @E02,N01,E11,ED
 stop: Never send live 911 texts, fire flares or press live SOS/PLB buttons during practice drills; use manufacturer self-test modes only where specified. @N05,T02
-diagram: Bounded familiar dry park | Practice map, compass & offline | Rehearse STOP (no live SOS!)
-visual: Exploded four-station dry-land practice circuit covering map orientation, pace/bearing check, offline airplane-mode test and mock STOP drill. Conceptual, not to scale.
+diagram: Choose a familiar bounded site | Practice between visible landmarks | Rehearse emergencies without a live alert
+visual: A plan of a familiar park has a marked entrance, a pavilion and a surrounding walking loop. A short dotted exercise line stays inside the loop. A paper practice card shows a simulated call with no live transmission. The drawing gives no real route or location. Conceptual, not to scale.
 reviewer: Outdoor education, navigation and search and rescue
 
 Z11-P68 | Integrate map, compass, weather and rescue limits into one field checklist | B014-P20, USGS topo and NWS alerts; new manuscript

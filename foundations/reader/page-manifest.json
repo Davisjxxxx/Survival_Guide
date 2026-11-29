@@ -35968,8 +35968,8 @@
         "ED"
       ]
     },
-    "diagram": "Trailhead & route copy | Agreed overdue cutoff | Contact confirms handoff",
-    "visual": "Exploded trip-plan handoff layout showing route sheet, vehicle ID, overdue trigger and contact read-back confirmation. Conceptual, not to scale.",
+    "diagram": "Carry the route plan | Leave a copy with a trusted contact | Agree on overdue action",
+    "visual": "Two copies of a trip plan show the same trailhead, route and expected return fields. The traveler carries one. An off-trip contact has the other, together with what to do if the traveler is overdue. A small schematic route connects trailhead and turnaround. No real itinerary is implied. Conceptual, not to scale.",
     "reviewer": "Navigation and search and rescue"
   },
   {
@@ -36531,23 +36531,22 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Stop travel promptly as soon as landmarks, trail treads or depth contrast fade into whiteout or dense fog—continuing blindly leads straight off ledges or onto hidden water.",
+        "text": "Stop on known safe ground when landmarks, trail markings or depth contrast disappear in whiteout or dense fog.",
         "claims": [
           "N07",
-          "E12",
           "T06"
         ]
       },
       {
-        "text": "Keep the entire group tightly together within arm's reach or voice range, add wind/cold protection and verify whether a short unmistakable backtrack to recent shelter exists.",
+        "text": "Keep the group together and use available protection from wind and cold. If the current spot is dangerous, move only toward verified safer ground.",
         "claims": [
-          "N07",
           "E05",
-          "E11"
+          "E11",
+          "T06"
         ]
       },
       {
-        "text": "Remember that a compass needle shows direction only—it CANNOT warn you of cornices, stream drop-offs, vehicle traffic or thin lake ice hidden ten feet ahead in zero visibility.",
+        "text": "A working compass gives direction. It does not show whether a drop, traffic, weak ice or open water lies ahead.",
         "claims": [
           "N07",
           "E12"
@@ -36577,15 +36576,15 @@
       ]
     },
     "stop": {
-      "text": "Zero visibility with no unmistakable safe handrail or nearby refuge requires halting on stable ground, sheltering and alerting contacts or rescue.",
+      "text": "If safe travel cannot be verified, stop on stable ground, shelter and seek assistance using available means.",
       "claims": [
         "N07",
         "T06",
         "E05"
       ]
     },
-    "diagram": "Visibility & contrast collapse | Compass cannot see hidden drops | Halt on stable land & shelter",
-    "visual": "Failure-mode illustration showing how whiteout and dense fog erase terrain hazards despite a working compass, triggering immediate stay-put shelter. Conceptual, not to scale.",
+    "diagram": "Recognize lost terrain contrast | A heading cannot identify a drop | Stop on verified safe ground",
+    "visual": "A side section shows a hiker stopped on level ground. Fog bands reduce the visible scene ahead. A slope break is shown dashed inside the obscured region so the reader can see the hidden hazard. The hiker has no verified route across it. The bands do not represent a distance limit. Conceptual, not to scale.",
     "reviewer": "Winter navigation and search and rescue"
   },
   {
@@ -36790,7 +36789,7 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Protect phones and GPS units against rapid lithium-battery voltage drop by carrying them in an insulated inner pocket on airplane mode, pulling them out only briefly for scheduled checks.",
+        "text": "Follow the device maker’s temperature and battery guidance. Cold can shorten the available operating time or contribute to shutdown. Keep any warning or contact channel you rely on enabled.",
         "claims": [
           "E02",
           "E10",
@@ -36798,7 +36797,7 @@
         ]
       },
       {
-        "text": "Track your current position continuously on the paper map at each major junction BEFORE the phone dies—a paper map is far harder to match if you only open it after getting lost.",
+        "text": "Mark your last confirmed position on a physical map while the landmarks can still be identified.",
         "claims": [
           "E02",
           "N01",
@@ -36806,7 +36805,7 @@
         ]
       },
       {
-        "text": "The instant electronics shut down, switch cleanly to oriented paper map, compass and unmistakable terrain handrails, or turn back early if your return margin depends on lost digital tracks.",
+        "text": "If electronics fail, use a map and compass only where you can verify the terrain and safe travel. Stop if your location or route is uncertain.",
         "claims": [
           "E02",
           "T06",
@@ -36842,8 +36841,8 @@
         "T06"
       ]
     },
-    "diagram": "Cold drains lithium battery | Track position on paper early | Switch smoothly to map & compass",
-    "visual": "Failure-mode illustration linking cold lithium voltage collapse to sudden black-screen loss and pre-staged paper-map continuity. Conceptual, not to scale.",
+    "diagram": "Record a verified landmark on paper | Check the backup independently | Stop if position becomes uncertain",
+    "visual": "A phone with a dark screen is paired with a folded paper map. The map shows a bridge at a trail crossing and a ring around the last point confirmed in the field. The dashed trail is a map feature rather than a recorded onward track. Temperature-related shutdown is an example; no threshold or runtime is specified. Conceptual, not to scale.",
     "reviewer": "Navigation and cold-weather field equipment"
   },
   {
@@ -36854,7 +36853,7 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Choose a sheltered spot adjacent to a clear natural opening (meadow, clearing edge or open ridge) where bright contrasting colors or cleared snow/ground letters stand out from overhead without exposing the group to wind or avalanche.",
+        "text": "Stay at a safe, findable location. Use contrasting clothing or gear that can be seen from a safe position without moving onto hazardous terrain.",
         "claims": [
           "N09",
           "T06",
@@ -36862,7 +36861,7 @@
         ]
       },
       {
-        "text": "Deploy high-contrast panels or bright gear securely anchored against wind, keeping a whistle worn around the neck and a headlamp ready at dusk to answer searcher calls or lights.",
+        "text": "Secure bright gear against the wind. Keep a whistle within reach and a working light available after dark.",
         "claims": [
           "N09",
           "E02",
@@ -36870,7 +36869,7 @@
         ]
       },
       {
-        "text": "Stay at your marked position rather than walking away from signals—abandoning a signaled spot forces searchers to search empty ground.",
+        "text": "Stay near the marked position while awaiting help. Move if an immediate threat makes the site unsafe.",
         "claims": [
           "N09",
           "T06"
@@ -36891,7 +36890,7 @@
       ]
     },
     "verify": {
-      "text": "Confirm bright contrast is visible from above/nearby trails, whistle and light are immediately in hand and the group stays sheltered together.",
+      "text": "Keep the group sheltered together, the signal gear visible where feasible, and the whistle and light accessible.",
       "claims": [
         "N09",
         "E05",
@@ -36906,8 +36905,8 @@
         "E12"
       ]
     },
-    "diagram": "Sheltered near clear opening | High-contrast ground panel | Whistle & light ready on body",
-    "visual": "Exploded stationary-signaling site pairing sheltered waiting position, anchored bright contrast marker, audio whistle and night LED beacon. Conceptual, not to scale.",
+    "diagram": "Choose a safe waiting spot | Display contrasting gear | Keep a whistle and light accessible",
+    "visual": "A plan view shows a bright rectangular marker on open ground near a sheltered waiting spot. Two people remain together at that spot, with a whistle and light accessible. Trees border the open ground. The panel is an example of contrast, with no promise of detection from the air. Conceptual, not to scale.",
     "reviewer": "Search and rescue"
   },
   {
@@ -38803,7 +38802,7 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Watch for **\"bending the map\"**—mentally forcing mismatched real landmarks to fit where you WISH you were on the map (e.g., calling a creek a mapped river or ignoring a missing ridge).",
+        "text": "Watch for mentally forcing a visible landmark to match a hoped-for position. Compare the map and the ground without dismissing contradictions.",
         "claims": [
           "N03",
           "N09",
@@ -38811,7 +38810,7 @@
         ]
       },
       {
-        "text": "Watch for **confirmation bias and groupthink**: accepting one confident speaker's guess without asking for two independent supporting features, or walking faster when uneasy instead of stopping to check.",
+        "text": "Let companions report what they can see independently. Ask what might contradict the proposed location before moving.",
         "claims": [
           "E11",
           "N09",
@@ -38819,7 +38818,7 @@
         ]
       },
       {
-        "text": "Require at least two independent map-to-ground confirmations (e.g., stream flow direction PLUS trail bearing PLUS contour slope) before declaring a suspected position verified.",
+        "text": "Use independent landmarks, terrain and direction where available. If they do not agree or visibility is poor, keep the position uncertain.",
         "claims": [
           "N03",
           "N08",
@@ -38849,14 +38848,14 @@
       ]
     },
     "stop": {
-      "text": "Two unexplained map-to-ground contradictions equal position uncertainty—halt immediately and follow the STOP relocation protocol.",
+      "text": "If the ground contradicts the proposed position, stop on safe ground and reassess before moving.",
       "claims": [
         "N09",
         "T06"
       ]
     },
-    "diagram": "Wishing a wrong creek fits | Group rushes past missed signs | Require 2+ solid map matches",
-    "visual": "Failure-mode diagram mapping cognitive confirmation bias and map-bending cues to mandatory two-feature verification and immediate halt. Conceptual, not to scale.",
+    "diagram": "Compare the mapped junction | Check what is actually visible | Stop when the position does not fit",
+    "visual": "Two plan views have the same upward page reference. The proposed mapped crossing lies below the confluence of two streams. At the observed crossing, one stream is visible and no confluence has been verified. A question mark marks the missing confirmation, without assigning a new position. Conceptual, not to scale.",
     "reviewer": "Search and rescue and human factors"
   },
   {
@@ -39196,21 +39195,21 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Set group travel speed strictly to the slowest member, placing slower or less experienced hikers near the front behind the lead so they are never isolated at the back.",
+        "text": "Set a pace the slowest member can sustain and check often that everyone remains together.",
         "claims": [
           "E11",
           "ED"
         ]
       },
       {
-        "text": "Enforce a zero-exception **junction stop rule**: the lead ALWAYS halts at every trail fork, creek crossing, road intersection and major viewpoint until the rear sweep arrives and confirms the full head count.",
+        "text": "Agree on junction and rest-stop regroup points. Account for everyone before proceeding onto another branch.",
         "claims": [
           "E11",
           "ED"
         ]
       },
       {
-        "text": "Keep everyone within visual or clear whistle range in poor visibility, dense woods or steep climbs, and announce every brief bathroom/pack-adjust stop directly to the sweep so nobody steps off-trail unnoticed.",
+        "text": "Tell the group when you stop. In poor visibility, shorten the spacing as needed to maintain contact or stop if continued travel is unsafe.",
         "claims": [
           "E11",
           "N07",
@@ -39246,8 +39245,8 @@
         "ED"
       ]
     },
-    "diagram": "Pace to slowest member | Full head count at every fork | Announce every brief stop",
-    "visual": "Comparative configuration showing disciplined lead/middle/sweep spacing and junction halts versus uncontrolled strung-out group separation. Conceptual, not to scale.",
+    "diagram": "Choose a common pace | Account for the group before a fork | Announce stops and regroup",
+    "visual": "An overhead route sketch shows four group members approaching one fork, with everyone on the shared approach. A second sketch shows a separated party on three segments. The paths alone no longer tell the leader which branch a missing person took. No search route is proposed. Conceptual, not to scale.",
     "reviewer": "Outdoor leadership and search and rescue"
   },
   {
@@ -39643,7 +39642,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Use a pea-less whistle (standard ball-pea whistles jam when wet or frozen in winter) clipped permanently to an accessible chest strap or jacket zipper where cold stiff hands can reach it immediately.",
+        "text": "Keep a tested whistle where you can reach it while waiting for help.",
         "claims": [
           "E02",
           "N09",
@@ -39651,15 +39650,15 @@
         ]
       },
       {
-        "text": "Sound three sharp, loud blasts spaced evenly (a widely recognized outdoor distress pattern), then PAUSE and listen quietly for at least one full minute so you can hear faint distant replies or responder whistles.",
+        "text": "Use the whistle to help others locate you. Pause and listen for replies. Follow local or responder directions where available.",
         "claims": [
           "N09",
-          "E02",
+          "T06",
           "ED"
         ]
       },
       {
-        "text": "Reserve shouting for close-range confirmation—shouting strains vocal cords quickly, burns energy and carries far less distance against wind or rushing water than a sharp whistle tone.",
+        "text": "Conserve your energy. Use your voice when someone is close enough for useful communication.",
         "claims": [
           "N09",
           "ED"
@@ -39671,16 +39670,16 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Alert nearby searchers or separated companions reliably over wind and forest noise without losing your voice.",
     "applies": "Lost-person waiting, separated group regrouping and low-visibility contact in woods or fog.",
-    "equipment": "Loud pea-less safety whistle clipped outside clothing on a breakaway lanyard.",
+    "equipment": "A working safety whistle attached where it is readily accessible.",
     "failure": {
-      "text": "Wearing no whistle, screaming hoarse continuously without pausing to listen for searchers' return calls, or carrying a wet frozen ball-pea whistle.",
+      "text": "A whistle buried in a pack or continuous shouting can make signaling or hearing a reply more difficult.",
       "claims": [
         "N09",
         "E02"
       ]
     },
     "verify": {
-      "text": "Test the whistle briefly during pre-trip check, confirm pea-less construction and verify every group member knows the three-blast distress cadence.",
+      "text": "Check before travel that the whistle works and the group understands the agreed signals.",
       "claims": [
         "E02",
         "N09",
@@ -39688,14 +39687,14 @@
       ]
     },
     "stop": {
-      "text": "Stay stationary at your sheltered spot when trading whistle calls with approaching searchers unless responders explicitly direct you to a safe visible meeting point.",
+      "text": "Remain at the safe waiting spot unless an immediate threat or directions from responders require a move to safety.",
       "claims": [
         "N09",
         "T06"
       ]
     },
-    "diagram": "Pea-less whistle on jacket | 3 sharp blasts -> pause 1 min | Listen quietly for replies",
-    "visual": "Mechanism diagram contrasting high-carrying pea-less whistle cadence and silent listening intervals against rapid vocal exhaustion. Conceptual, not to scale.",
+    "diagram": "Keep the whistle accessible | Sound and pause to listen | Remain at a safe findable spot",
+    "visual": "A whistle is clipped within reach on a jacket. An illustrative time strip alternates sound marks and a quiet interval for listening. The strip has no time scale and does not prescribe a universal blast count or guarantee a reply. Stay at a safe, findable location. Conceptual, not to scale.",
     "reviewer": "Search and rescue"
   },
   {
@@ -40138,8 +40137,8 @@
         "T02"
       ]
     },
-    "diagram": "Bounded familiar dry park | Practice map, compass & offline | Rehearse STOP (no live SOS!)",
-    "visual": "Exploded four-station dry-land practice circuit covering map orientation, pace/bearing check, offline airplane-mode test and mock STOP drill. Conceptual, not to scale.",
+    "diagram": "Choose a familiar bounded site | Practice between visible landmarks | Rehearse emergencies without a live alert",
+    "visual": "A plan of a familiar park has a marked entrance, a pavilion and a surrounding walking loop. A short dotted exercise line stays inside the loop. A paper practice card shows a simulated call with no live transmission. The drawing gives no real route or location. Conceptual, not to scale.",
     "reviewer": "Outdoor education, navigation and search and rescue"
   },
   {

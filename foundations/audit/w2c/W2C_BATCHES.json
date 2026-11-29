@@ -2407,6 +2407,101 @@
           "remaining_dependencies": "Drinking-water safety and materials safety review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B38",
+      "theme": "Trip planning, route verification and signaling from a safe waiting site",
+      "relationship": "Shared route records, field-to-map matching, loss of visual reference, group position before a fork and distinguishable signaling and listening intervals",
+      "plates": [
+        {
+          "page_id": "Z11-R01",
+          "physical_relationship": "Two copies of a trip plan show the same trailhead, route and expected return fields. The traveler carries one. An off-trip contact has the other, together with what to do if the traveler is overdue. A small schematic route connects trailhead and turnaround. No real itinerary is implied. Conceptual, not to scale.",
+          "source_basis": "E01/T06/T11: https://www.nps.gov/articles/gtgtripplan.htm \u2014 If you are visiting a park and If you are a Trusted Contact: leave the written plan, notify changes or return, attempt contact if overdue and notify authorities if contact fails. Two copies and confirmation are editorial aids.",
+          "construction": "scripts/w2c_plates_b38.py",
+          "geometry_validation": "Constructed locations without real bearings, signal ranges, timing or site clearances. Comparison forks use identical geometry, the whiteout hazard is drawn solely for the reader, and no diagram authorizes a rescue maneuver.",
+          "inspection": "Checked all eight predecessor comparisons, mobile and desktop reader captures, and Letter color and A4 grayscale proof pages. The matching trip-plan copies, dashed hidden drop, marked crossing, missing stream branch, before-fork group and quiet signal interval agree with the captions. After correction, the equipment detail leads to the waiting group and the practice path connects the labeled entrance to the pavilion.",
+          "card_changes": "Made trip/contact copies physically distinct and retained the overdue handoff.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Navigation and search and rescue review pending."
+        },
+        {
+          "page_id": "Z11-P11",
+          "physical_relationship": "A side section shows a hiker stopped on level ground. Fog bands reduce the visible scene ahead. A slope break is shown dashed inside the obscured region so the reader can see the hidden hazard. The hiker has no verified route across it. The bands do not represent a distance limit. Conceptual, not to scale.",
+          "source_basis": "N07/E05/T06: https://www.nps.gov/articles/winterweather.htm \u2014 Winter storm safety: poor visibility, stop, shelter and stay put. https://www.nps.gov/articles/gtgemergencyplan.htm \u2014 If You Get Lost: stay put unless there is an immediate threat. The slope break is a constructed example with no visibility threshold.",
+          "construction": "scripts/w2c_plates_b38.py",
+          "geometry_validation": "Constructed locations without real bearings, signal ranges, timing or site clearances. Comparison forks use identical geometry, the whiteout hazard is drawn solely for the reader, and no diagram authorizes a rescue maneuver.",
+          "inspection": "Checked all eight predecessor comparisons, mobile and desktop reader captures, and Letter color and A4 grayscale proof pages. The matching trip-plan copies, dashed hidden drop, marked crossing, missing stream branch, before-fork group and quiet signal interval agree with the captions. After correction, the equipment detail leads to the waiting group and the practice path connects the labeled entrance to the pavilion.",
+          "card_changes": "Removed arbitrary visibility distance and avoided recommending an unverified backtrack.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Winter navigation and search and rescue review pending."
+        },
+        {
+          "page_id": "Z11-P15",
+          "physical_relationship": "A phone with a dark screen is paired with a folded paper map. The map shows a bridge at a trail crossing and a ring around the last point confirmed in the field. The dashed trail is a map feature rather than a recorded onward track. Temperature-related shutdown is an example; no threshold or runtime is specified. Conceptual, not to scale.",
+          "source_basis": "E02/T06: https://www.nps.gov/articles/10essentials.htm \u2014 Navigation: a physical map backup; extra battery. https://support.apple.com/en-us/101575 \u2014 Preventing unexpected shutdowns: cold and battery condition can affect peak power in iPhones. No device-independent voltage, temperature or runtime is inferred.",
+          "construction": "scripts/w2c_plates_b38.py",
+          "geometry_validation": "Constructed locations without real bearings, signal ranges, timing or site clearances. Comparison forks use identical geometry, the whiteout hazard is drawn solely for the reader, and no diagram authorizes a rescue maneuver.",
+          "inspection": "Checked all eight predecessor comparisons, mobile and desktop reader captures, and Letter color and A4 grayscale proof pages. The matching trip-plan copies, dashed hidden drop, marked crossing, missing stream branch, before-fork group and quiet signal interval agree with the captions. After correction, the equipment detail leads to the waiting group and the practice path connects the labeled entrance to the pavilion.",
+          "card_changes": "Removed blanket airplane-mode guidance and attributed cold shutdown to an example instead of diagnosing every dark screen.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Navigation and cold-weather field equipment review pending."
+        },
+        {
+          "page_id": "Z11-P16",
+          "physical_relationship": "A plan view shows a bright rectangular marker on open ground near a sheltered waiting spot. Two people remain together at that spot, with a whistle and light accessible. Trees border the open ground. The panel is an example of contrast, with no promise of detection from the air. Conceptual, not to scale.",
+          "source_basis": "N09/T06/E02: https://www.nps.gov/articles/gtgemergencyplan.htm \u2014 Before the Trip: Pack a whistle, Wear bright clothing. If You Get Lost: Seek Help and Signal for Help. https://www.nps.gov/articles/10essentials.htm \u2014 Illumination. The marker is one illustrative use of contrasting equipment; no visibility or rescue guarantee.",
+          "construction": "scripts/w2c_plates_b38.py",
+          "geometry_validation": "Constructed locations without real bearings, signal ranges, timing or site clearances. Comparison forks use identical geometry, the whiteout hazard is drawn solely for the reader, and no diagram authorizes a rescue maneuver.",
+          "inspection": "Checked all eight predecessor comparisons, mobile and desktop reader captures, and Letter color and A4 grayscale proof pages. The matching trip-plan copies, dashed hidden drop, marked crossing, missing stream branch, before-fork group and quiet signal interval agree with the captions. After correction, the equipment detail leads to the waiting group and the practice path connects the labeled entrance to the pavilion.",
+          "card_changes": "Removed the suggestion to climb to an exposed ridge or leave the group for a signal.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Search and rescue review pending."
+        },
+        {
+          "page_id": "Z11-P47",
+          "physical_relationship": "Two plan views have the same upward page reference. The proposed mapped crossing lies below the confluence of two streams. At the observed crossing, one stream is visible and no confluence has been verified. A question mark marks the missing confirmation, without assigning a new position. Conceptual, not to scale.",
+          "source_basis": "N03/N09/T06: https://www.nps.gov/articles/gtgemergencyplan.htm \u2014 Review your route, Stay aware, Find your location using maps and visible landmarks. The mismatch between a mapped confluence and an observed single channel is a constructed example. No fixed count verifies a location.",
+          "construction": "scripts/w2c_plates_b38.py",
+          "geometry_validation": "Constructed locations without real bearings, signal ranges, timing or site clearances. Comparison forks use identical geometry, the whiteout hazard is drawn solely for the reader, and no diagram authorizes a rescue maneuver.",
+          "inspection": "Checked all eight predecessor comparisons, mobile and desktop reader captures, and Letter color and A4 grayscale proof pages. The matching trip-plan copies, dashed hidden drop, marked crossing, missing stream branch, before-fork group and quiet signal interval agree with the captions. After correction, the equipment detail leads to the waiting group and the practice path connects the labeled entrance to the pavilion.",
+          "card_changes": "Removed fixed two-feature and two-contradiction thresholds.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Search and rescue and human factors review pending."
+        },
+        {
+          "page_id": "Z11-P53",
+          "physical_relationship": "An overhead route sketch shows four group members approaching one fork, with everyone on the shared approach. A second sketch shows a separated party on three segments. The paths alone no longer tell the leader which branch a missing person took. No search route is proposed. Conceptual, not to scale.",
+          "source_basis": "E11/T06: https://www.nps.gov/articles/gtgemergencyplan.htm \u2014 If traveling in a group: Stay together, set a pace that works for everyone; During the Trip: Stay aware of junctions. The before-fork regroup is an illustrative group agreement.",
+          "construction": "scripts/w2c_plates_b38.py",
+          "geometry_validation": "Constructed locations without real bearings, signal ranges, timing or site clearances. Comparison forks use identical geometry, the whiteout hazard is drawn solely for the reader, and no diagram authorizes a rescue maneuver.",
+          "inspection": "Checked all eight predecessor comparisons, mobile and desktop reader captures, and Letter color and A4 grayscale proof pages. The matching trip-plan copies, dashed hidden drop, marked crossing, missing stream branch, before-fork group and quiet signal interval agree with the captions. After correction, the equipment detail leads to the waiting group and the practice path connects the labeled entrance to the pavilion.",
+          "card_changes": "Drew both party layouts against identical fork geometry.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Outdoor leadership and search and rescue review pending."
+        },
+        {
+          "page_id": "Z11-P60",
+          "physical_relationship": "A whistle is clipped within reach on a jacket. An illustrative time strip alternates sound marks and a quiet interval for listening. The strip has no time scale and does not prescribe a universal blast count or guarantee a reply. Stay at a safe, findable location. Conceptual, not to scale.",
+          "source_basis": "N09/E02/T06: https://www.nps.gov/articles/gtgemergencyplan.htm \u2014 Before the Trip: Pack a whistle; If You Get Lost: conserve energy and signal for help. The sound/quiet strip is schematic. Neither the source nor the drawing sets a universal cadence or audible range.",
+          "construction": "scripts/w2c_plates_b38.py",
+          "geometry_validation": "Constructed locations without real bearings, signal ranges, timing or site clearances. Comparison forks use identical geometry, the whiteout hazard is drawn solely for the reader, and no diagram authorizes a rescue maneuver.",
+          "inspection": "Checked all eight predecessor comparisons, mobile and desktop reader captures, and Letter color and A4 grayscale proof pages. The matching trip-plan copies, dashed hidden drop, marked crossing, missing stream branch, before-fork group and quiet signal interval agree with the captions. After correction, the equipment detail leads to the waiting group and the practice path connects the labeled entrance to the pavilion.",
+          "card_changes": "Removed unsupported universal timing and categorical whistle-design and range claims.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Search and rescue review pending."
+        },
+        {
+          "page_id": "Z11-P67",
+          "physical_relationship": "A plan of a familiar park has a marked entrance, a pavilion and a surrounding walking loop. A short dotted exercise line stays inside the loop. A paper practice card shows a simulated call with no live transmission. The drawing gives no real route or location. Conceptual, not to scale.",
+          "source_basis": "E01/E02/N05: https://www.nps.gov/articles/gtgemergencyplan.htm \u2014 Before the Trip: review the route and practice using the 10 Essentials. https://www.nps.gov/articles/10essentials.htm \u2014 Navigation. Existing N05 beacon-use restrictions apply; no live alert or device-specific test sequence is depicted.",
+          "construction": "scripts/w2c_plates_b38.py",
+          "geometry_validation": "Constructed locations without real bearings, signal ranges, timing or site clearances. Comparison forks use identical geometry, the whiteout hazard is drawn solely for the reader, and no diagram authorizes a rescue maneuver.",
+          "inspection": "Checked all eight predecessor comparisons, mobile and desktop reader captures, and Letter color and A4 grayscale proof pages. The matching trip-plan copies, dashed hidden drop, marked crossing, missing stream branch, before-fork group and quiet signal interval agree with the captions. After correction, the equipment detail leads to the waiting group and the practice path connects the labeled entrance to the pavilion.",
+          "card_changes": "Separated walking practice and the paper simulation from any live transmission.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Outdoor education, navigation and search and rescue review pending."
+        }
+      ]
     }
   ]
 }

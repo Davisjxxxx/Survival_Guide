@@ -1535,14 +1535,7 @@
     "abort": "SEVERE BLEED / EYE TRAUMA: Call 911, pressure/shield & follow dispatch"
   },
   "Z11-R01": {
-    "type": "exploded",
-    "components": [
-      "Trailhead & Route",
-      "Party & Vehicle ID",
-      "Overdue Cutoff Time",
-      "Contact Read-Back"
-    ],
-    "callout": "Reconstructed B014-P01 \u2014 confirm contact knows who to call"
+    "type": "w2c_artwork"
   },
   "Z11-R03": {
     "type": "exploded",
@@ -1617,10 +1610,7 @@
     ]
   },
   "Z11-P11": {
-    "type": "failure_mode",
-    "cause": "Blowing snow whiteout or dense fog erases landmarks & contrast",
-    "cue": "Lost depth perception; compass cannot detect hidden drops/ice",
-    "correction": "Halt on verified stable land, group up, shelter & wait"
+    "type": "w2c_artwork"
   },
   "Z11-P12": {
     "type": "environment",
@@ -1656,20 +1646,10 @@
     "type": "v01_artwork"
   },
   "Z11-P15": {
-    "type": "failure_mode",
-    "cause": "Cold lithium voltage drop or cracked screen kills phone GPS",
-    "cue": "Sudden black screen with unopened paper map in pack",
-    "correction": "Keep phone warm/airplane mode; track checkpoints on paper early"
+    "type": "w2c_artwork"
   },
   "Z11-P16": {
-    "type": "exploded",
-    "components": [
-      "Sheltered Wait Spot",
-      "Open Clearing Contrast",
-      "Body-Worn Whistle",
-      "Night LED / Strobe"
-    ],
-    "callout": "Stay stationary at your signaled site \u2014 never wander off"
+    "type": "w2c_artwork"
   },
   "Z11-P17": {
     "type": "decision_tree",
@@ -1893,10 +1873,7 @@
     "type": "w2c_artwork"
   },
   "Z11-P47": {
-    "type": "failure_mode",
-    "cause": "Bending the map to match wishes, confirmation bias & rushing",
-    "cue": "Rationalizing missing signs or wrong slope direction",
-    "correction": "Require 2+ independent map matches; halt at contradictions"
+    "type": "w2c_artwork"
   },
   "Z11-P48": {
     "type": "decision_tree",
@@ -1945,24 +1922,7 @@
     "abort": "ROUTE UNCERTAIN / INJURED: Stay put, shelter & summon rescue"
   },
   "Z11-P53": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Paced Together",
-        "note": "Slowest hiker near front; clear lead & sweep",
-        "limit": "Announce every brief stop"
-      },
-      {
-        "name": "Junction Halts",
-        "note": "Zero-exception full head count at every fork",
-        "limit": "Never split on trails"
-      },
-      {
-        "name": "Strung-Out (Risk)",
-        "note": "Fast walkers vanish ahead out of voice range",
-        "limit": "Primary cause of searches"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P54": {
     "type": "decision_tree",
@@ -2034,14 +1994,7 @@
     "type": "v02_artwork"
   },
   "Z11-P60": {
-    "type": "mechanism",
-    "nodes": [
-      "Pea-Less Whistle on Chest",
-      "3 Sharp Blasts -> 1 Min Pause",
-      "Hear Faint Responder Replies"
-    ],
-    "callout": "Carries farther than shouting and works wet or freezing",
-    "accent": "#3f7566"
+    "type": "w2c_artwork"
   },
   "Z11-P61": {
     "type": "v02_artwork"
@@ -2089,14 +2042,7 @@
     "abort": "HIGH HAZARD WATER/CLIFF/ICE: Call 911; stay alive & guide SAR"
   },
   "Z11-P67": {
-    "type": "exploded",
-    "components": [
-      "Bounded Dry Park",
-      "Map & Compass Check",
-      "Offline Airplane Test",
-      "Mock STOP (No Live SOS)"
-    ],
-    "callout": "Rehearse every tool & drill at home before remote reliance"
+    "type": "w2c_artwork"
   },
   "Z11-P68": {
     "type": "decision_tree",
