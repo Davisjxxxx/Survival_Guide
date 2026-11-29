@@ -1617,6 +1617,57 @@
           "intermediate_commit": "28b8150f850be8b48d7c4110e583151e132b042e"
         }
       ]
+    },
+    {
+      "batch": "W2C-B26",
+      "theme": "Navigation and equipment availability",
+      "relationship": "Loss of access to a route, navigation display or signal as conditions change",
+      "plates": [
+        {
+          "page_id": "Z12-P35",
+          "physical_relationship": "A sunlit windshield admits light to a phone on the dashboard. Heat may dim or disable its display. A folded paper map remains readable without a battery or signal. Temperature response varies by device. Conceptual, not to scale.",
+          "source_basis": "X07: https://support.apple.com/en-us/118431 \u2014 If your device gets too warm; If a temperature warning screen appears. Manufacturer example only; emergency calls may remain possible.",
+          "construction": "scripts/w2c_plates_b26.py",
+          "geometry_validation": "Conceptual plan or equipment layout; boundaries depend on the actual site, vessel and device.",
+          "inspection": "Inspected comparison artwork in color and grayscale, all four reader pages at phone and desktop widths, and Letter/A4 sheets. Checked sun and chart separation, disappearance of beach at the point, position outside the traffic lane, and worn/stowed signal distinction.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Desert safety and field equipment review pending."
+        },
+        {
+          "page_id": "Z12-P55",
+          "physical_relationship": "Two plan views show a cliff-lined point from above. At lower water a beach strip extends around the foot of the point. Higher water covers that strip, separating the beaches. The cliff remains in the same position. Conceptual, not to scale.",
+          "source_basis": "X15: https://www.nps.gov/olym/planyourvisit/tides-and-your-safety.htm \u2014 Plan Ahead: tide chart, topographic map, time and tide-restricted headlands; marine forecast.",
+          "construction": "scripts/w2c_plates_b26.py",
+          "geometry_validation": "Conceptual plan or equipment layout; boundaries depend on the actual site, vessel and device.",
+          "inspection": "Inspected comparison artwork in color and grayscale, all four reader pages at phone and desktop widths, and Letter/A4 sheets. Checked sun and chart separation, disappearance of beach at the point, position outside the traffic lane, and worn/stowed signal distinction.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Coastal safety and search and rescue review pending."
+        },
+        {
+          "page_id": "Z12-P68",
+          "physical_relationship": "A plan view separates a shipping lane and large ship from a small kayak near the launch. Fog obscures the water between them. Check the chart and marine forecast before departure; avoid a crossing when visibility is poor. Conceptual, not to scale.",
+          "source_basis": "N07: https://www.weather.gov/safety/fog-boating \u2014 Boating in Fog: reduced visibility, collision avoidance, chart, safe location and shipping lanes.",
+          "construction": "scripts/w2c_plates_b26.py",
+          "geometry_validation": "Conceptual plan or equipment layout; boundaries depend on the actual site, vessel and device.",
+          "inspection": "Inspected comparison artwork in color and grayscale, all four reader pages at phone and desktop widths, and Letter/A4 sheets. Checked sun and chart separation, disappearance of beach at the point, position outside the traffic lane, and worn/stowed signal distinction.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Maritime safety and marine navigation review pending."
+        },
+        {
+          "page_id": "Z12-P69",
+          "physical_relationship": "A whistle clips to a fastened life jacket. A roll-top dry bag and closed drinking-water jug are stowed with the boat. If paddler and boat separate, only the worn whistle stays with the paddler. Conceptual, not to scale.",
+          "source_basis": "X05/W06: https://www.nps.gov/isro/planyourvisit/sea-kayaking-safety.htm \u2014 Safety Gear: signaling device attached to paddler. W06 CDC How to store emergency water > Safe storage containers. Dry gear stowage is conceptual; use craft-specific instructions.",
+          "construction": "scripts/w2c_plates_b26.py",
+          "geometry_validation": "Conceptual plan or equipment layout; boundaries depend on the actual site, vessel and device.",
+          "inspection": "Inspected comparison artwork in color and grayscale, all four reader pages at phone and desktop widths, and Letter/A4 sheets. Checked sun and chart separation, disappearance of beach at the point, position outside the traffic lane, and worn/stowed signal distinction.",
+          "card_changes": "Aligned caption and description; bounded to the equipment and conditions depicted.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Maritime safety and field equipment review pending."
+        }
+      ]
     }
   ]
 }

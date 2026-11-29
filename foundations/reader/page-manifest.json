@@ -42444,7 +42444,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Protect phones, GPS devices and lithium power banks from direct dashboard sun—modern devices trigger automatic thermal shutdown rapidly in direct 105°F+ sun, wiping out digital maps and 911 access right when needed.",
+        "text": "Protect electronics from direct sun. On an iPhone, heat can dim or disable the navigation display; emergency calls may still be possible. Other devices have their own operating limits.",
         "claims": [
           "X07",
           "E02",
@@ -42452,14 +42452,15 @@
         ]
       },
       {
-        "text": "Check vehicle tire pressure/tread, coolant level and belts before remote desert stretches, turning off air conditioning on long steep grades if the engine temperature gauge climbs toward red.",
+        "text": "Check tires and cooling equipment before remote travel, following the vehicle manual. Carry a paper map and know how to use it without a signal.",
         "claims": [
           "X07",
+          "E02",
           "ED"
         ]
       },
       {
-        "text": "Keep stored water jugs, medications (such as insulin or epinephrine) and pressurized camp fuel canisters out of direct scorching sun and hot closed trunks where pressure and thermal spoilage spike.",
+        "text": "Keep drinking water, medicines and camp fuel within their labeled storage conditions. A parked vehicle can become very hot.",
         "claims": [
           "X07",
           "W06",
@@ -42472,7 +42473,7 @@
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Prevent stranding and communication loss caused by extreme desert temperatures degrading electronics, fuel and rubber.",
-    "applies": "Summer desert driving, canyon travel and hot-weather outdoor work above 100°F.",
+    "applies": "Hot-weather travel, especially in direct sun or a parked vehicle.",
     "equipment": "Shaded phone pouch, paper backup maps, vehicle coolant/tire check and insulated water jugs.",
     "failure": {
       "text": "Leaving a smartphone navigating on a sunlit dashboard until thermal shutdown locks it out right as an overheated car stalls on an unpaved desert road.",
@@ -42497,8 +42498,8 @@
         "ED"
       ]
     },
-    "diagram": "110°F sun overheats phone/car | Thermal shutdown cuts digital map | Shade gear, carry paper & check car",
-    "visual": "Failure-mode diagram showing thermal smartphone lockout, engine/tire overheating and canister pressure spikes alongside shaded backup controls. Conceptual, not to scale.",
+    "diagram": "Keep devices off the hot dashboard | Carry a paper map | Stop for vehicle overheating",
+    "visual": "A sunlit windshield admits light to a phone on the dashboard. Heat may dim or disable its display. A folded paper map remains readable without a battery or signal. Temperature response varies by device. Conceptual, not to scale.",
     "reviewer": "Desert safety and field equipment"
   },
   {
@@ -43708,19 +43709,19 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Identify wet dark algae/barnacle lines and lodged driftwood high against cliff bases—those lines mark where breaking surf reaches at normal high tide, leaving ZERO dry refuge underneath.",
+        "text": "Use a local tide chart, watch, marine forecast and a topographic map showing tide-restricted points and mapped bypasses. Marks on a cliff cannot predict a safe crossing.",
         "claims": [
           "X15"
         ]
       },
       {
-        "text": "Recognize that incoming tides flood low channels BEHIND sandbars and around rocky points first, quietly cutting off your return path while the spot you stand on still looks dry.",
+        "text": "Rising water can cover the beach at a headland while the beach beyond still looks dry. Allow enough time for the return passage.",
         "claims": [
           "X15"
         ]
       },
       {
-        "text": "Never enter deep sea caves, narrow cliff-walled coves or distant mudflat bars on a rising tide; always keep an unmistakable climbable high-ground exit behind you.",
+        "text": "Avoid a rising-tide crossing. Use a mapped bypass or wait in a known safe location before the restriction.",
         "claims": [
           "X15",
           "T01"
@@ -43740,7 +43741,7 @@
       ]
     },
     "verify": {
-      "text": "Confirm your return point stays well above rising water and check your watch continuously against the incoming tide turn.",
+      "text": "Check the route in both directions against time, tide and current sea conditions.",
       "claims": [
         "X15",
         "ED"
@@ -43754,8 +43755,8 @@
         "X05"
       ]
     },
-    "diagram": "Incoming tide floods behind bar | Wet cliff line = zero refuge | Retreat early or call 911 high",
-    "visual": "Failure-mode coastal diagram showing incoming tide cutting off the low pass behind a tide-pool point with early-retreat and high-ledge stop options. Conceptual, not to scale.",
+    "diagram": "Plan both passages | Check tide and swell | Retreat while the route is open",
+    "visual": "Two plan views show a cliff-lined point from above. At lower water a beach strip extends around the foot of the point. Higher water covers that strip, separating the beaches. The cliff remains in the same position. Conceptual, not to scale.",
     "reviewer": "Coastal safety and search and rescue"
   },
   {
@@ -44543,7 +44544,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Stay completely outside marked commercial shipping channels, ferry tracks and harbor fairways whenever fog threatens—large ships cannot stop quickly, cannot see low kayaks on radar and travel silently until dangerously close.",
+        "text": "In fog, reduced visibility and the time vessels need to stop increase collision risk. Keep clear of shipping lanes and monitor the marine forecast.",
         "claims": [
           "N07",
           "X05",
@@ -44551,7 +44552,7 @@
         ]
       },
       {
-        "text": "Before crossing any open bay when fog may roll in, take a verified magnetic compass course to shore and keep a loud horn/whistle ready to sound navigation fog warnings per maritime rules.",
+        "text": "Identify your position with a chart and appropriate navigation equipment. Listen for vessels and navigation signals, and carry the sound device appropriate to your craft.",
         "claims": [
           "N07",
           "N08",
@@ -44559,7 +44560,7 @@
         ]
       },
       {
-        "text": "Head immediately to the nearest safe shoreline or hug shallow non-shipping edges the moment a low white marine fog bank appears offshore—do not gamble on beating advection fog across wide open water.",
+        "text": "Postpone open-water crossings in poor visibility. A shoreline can also have hazards; choose a known safe landing only if it can be reached safely.",
         "claims": [
           "N07",
           "X06"
@@ -44589,14 +44590,14 @@
       ]
     },
     "stop": {
-      "text": "Dense zero-visibility sea fog ends open-water crossings immediately—land safely on nearest dry shore or hold clear of all traffic lanes and monitor VHF 16.",
+      "text": "If disoriented in fog, stop the crossing. Hold only where safe and clear of traffic, monitor marine communications and seek assistance if needed.",
       "claims": [
         "N07",
         "X05"
       ]
     },
-    "diagram": "Advection sea fog rolls in fast | Large ships cannot see kayaks | Hug safe shore outside ship lanes",
-    "visual": "Failure-mode maritime diagram showing blind commercial ship-lane collision risk in sea fog versus hugging safe shallow shore with compass and horn. Conceptual, not to scale.",
+    "diagram": "Check visibility | Locate shipping lanes | Postpone the crossing",
+    "visual": "A plan view separates a shipping lane and large ship from a small kayak near the launch. Fog obscures the water between them. Check the chart and marine forecast before departure; avoid a crossing when visibility is poor. Conceptual, not to scale.",
     "reviewer": "Maritime safety and marine navigation"
   },
   {
@@ -44607,7 +44608,7 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Pack ALL spare dry warm layers, sleeping gear, first-aid supplies and paper charts inside double-sealed roll-top dry bags, securing them cleanly inside hatches or tied neatly so loose floating ropes cannot entangle swimmers during a capsize.",
+        "text": "Pack spare clothing and equipment in suitable closed dry bags. Stow them according to the craft’s instructions without loose entangling lines.",
         "claims": [
           "X05",
           "E10",
@@ -44615,7 +44616,7 @@
         ]
       },
       {
-        "text": "Carry verified potable freshwater inside tough, sealed, saltwater-tight containers—never assume nearshore sea/estuary water can be treated in an emergency without desalination.",
+        "text": "Carry potable water in clean, food-grade containers with tight closures. Seawater is not a drinking-water reserve.",
         "claims": [
           "W06",
           "X15",
@@ -44623,7 +44624,7 @@
         ]
       },
       {
-        "text": "Keep life-critical emergency items (whistle, VHF/PLB in waterproof case, signal light, small knife) attached DIRECTLY to your worn PFD—not inside the boat hull—so a separated craft never strips away your ability to summon rescue.",
+        "text": "Keep an appropriate sound signal with the paddler. Wear a fitted, fastened life jacket and keep emergency communications accessible and protected.",
         "claims": [
           "X04",
           "X05",
@@ -44634,7 +44635,7 @@
     "batch": "12-p11-z12-environments",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Keep freshwater, spare dry layers, electronics and rescue signals intact and floating if a craft swamps or capsizes.",
+    "objective": "Keep signaling equipment with the paddler and protect dry gear and drinking water during the trip.",
     "applies": "Canoe trips, sea kayaking, small-boat coastal passages and wet maritime landings.",
     "equipment": "Heavy-duty dry bags clipped/tied cleanly (no tangle traps), sealed rigid freshwater jugs and floating waterproof radio/phone pouch.",
     "failure": {
@@ -44661,8 +44662,8 @@
         "E02"
       ]
     },
-    "diagram": "SOS tools ON worn PFD | Dry gear in clean tied dry bags | Salt-tight potable water jugs",
-    "visual": "Exploded maritime packing layout separating body-worn PFD rescue essentials from hatch-secured dry bags and sealed freshwater jugs. Conceptual, not to scale.",
+    "diagram": "Wear the life jacket and signal | Secure dry gear | Seal potable water",
+    "visual": "A whistle clips to a fastened life jacket. A roll-top dry bag and closed drinking-water jug are stowed with the boat. If paddler and boat separate, only the worn whistle stays with the paddler. Conceptual, not to scale.",
     "reviewer": "Maritime safety and field equipment"
   },
   {

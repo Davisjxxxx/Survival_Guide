@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "2c98047e93279561431f3d438d54209088fd35d2c1e0bc850e2436d72f53c9d0",
+  "register_sha256": "e98de182ca0f9f4ed67f2b9418b1e1ff734a7c8e3e97f882c049c0a40cc7152b",
   "counts": {
-    "completed_editorial_candidate": 129,
-    "queued": 245,
+    "completed_editorial_candidate": 133,
+    "queued": 241,
     "specialist_blocked": 7
   },
   "tasks": {
@@ -1223,17 +1223,17 @@
     },
     "Z12-P35": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Environmental risk",
+      "group": "Navigation and equipment availability",
       "mechanism": "110°F sun overheats phone/car / Thermal shutdown cuts digital map / Shade gear, carry paper & check car",
       "source_dependencies": "X07 §Death Valley Safety > Desert Heat, Dehydration, Flash Floods and Vehicle Breakdown | E02 §Navigation; insulation; emergency shelter; emergency food and water | W06 §How to store emergency water; Safe storage containers",
-      "source_basis": "X07 §Death Valley Safety > Desert Heat, Dehydration, Flash Floods and Vehicle Breakdown | E02 §Navigation; insulation; emergency shelter; emergency food and water | W06 §How to store emergency water; Safe storage containers",
-      "batch": "",
+      "source_basis": "X07: https://support.apple.com/en-us/118431 — If your device gets too warm; If a temperature warning screen appears. Manufacturer example only; emergency calls may remain possible.",
+      "batch": "W2C-B26",
       "reviewer": "Desert safety and field equipment",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Desert safety and field equipment review pending.",
       "predecessor_sha256": "73279cbddf00912996773037d8b8b19c5eb0a0fb606357a8911bd282fdb7596e",
-      "revised_sha256": ""
+      "revised_sha256": "f672205b49cae39c694ab11a077239598f3869dc55c5c66bcac035fde0b7b1cf"
     },
     "Z12-P37": {
       "source_findings": [
@@ -1362,17 +1362,17 @@
     },
     "Z12-P55": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Environmental risk",
+      "group": "Navigation and equipment availability",
       "mechanism": "Incoming tide floods behind bar / Wet cliff line = zero refuge / Retreat early or call 911 high",
       "source_dependencies": "X15 §What are Tides? · tidal range and tidal current | T01 §First Aid Steps > Check the scene; check the person | T02 §First Aid Steps > Call 9-1-1",
-      "source_basis": "X15 §What are Tides? · tidal range and tidal current | T01 §First Aid Steps > Check the scene; check the person | T02 §First Aid Steps > Call 9-1-1",
-      "batch": "",
+      "source_basis": "X15: https://www.nps.gov/olym/planyourvisit/tides-and-your-safety.htm — Plan Ahead: tide chart, topographic map, time and tide-restricted headlands; marine forecast.",
+      "batch": "W2C-B26",
       "reviewer": "Coastal safety and search and rescue",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Coastal safety and search and rescue review pending.",
       "predecessor_sha256": "b829c0fbe98cc3050c86623d20c937f036519d3d0c2a71ee2eabff4998c0e021",
-      "revised_sha256": ""
+      "revised_sha256": "f48e2c6046a0f5ef12ec3210f2ad090256c5465710ad76ea47a40305e73dbf82"
     },
     "Z12-P58": {
       "source_findings": [],
@@ -1482,33 +1482,33 @@
       "source_findings": [
         "W2C-E070"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Environmental risk",
+      "group": "Navigation and equipment availability",
       "mechanism": "Advection sea fog rolls in fast / Large ships cannot see kayaks / Hug safe shore outside ship lanes",
       "source_dependencies": "N07 §Fog Safety > Visibility Loss and Travel Hazards | X05 §Boating Safety > Float Plans, VHF-DSC, Weather and Abandon-Ship Limits | X06 §Marine Weather Services > Small Craft Advisories, Gale Warnings and Sea State",
-      "source_basis": "N07 §Fog Safety > Visibility Loss and Travel Hazards | X05 §Boating Safety > Float Plans, VHF-DSC, Weather and Abandon-Ship Limits | X06 §Marine Weather Services > Small Craft Advisories, Gale Warnings and Sea State",
-      "batch": "",
+      "source_basis": "N07: https://www.weather.gov/safety/fog-boating — Boating in Fog: reduced visibility, collision avoidance, chart, safe location and shipping lanes.",
+      "batch": "W2C-B26",
       "reviewer": "Maritime safety and marine navigation",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Maritime safety and marine navigation review pending.",
       "predecessor_sha256": "e4ec0199b848a527976ef25a261e2c1f406758281e70688fe7bb0570e2c07d1d",
-      "revised_sha256": ""
+      "revised_sha256": "9054f1bdb12adcbd0b6908317e10d91bc4a5d9dd473668b9d5aa0072afaa207d"
     },
     "Z12-P69": {
       "source_findings": [
         "W2C-E004"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P1",
-      "group": "Environmental risk",
+      "group": "Navigation and equipment availability",
       "mechanism": "SOS tools ON worn PFD / Dry gear in clean tied dry bags / Salt-tight potable water jugs",
       "source_dependencies": "X05 §Boating Safety > Float Plans, VHF-DSC, Weather and Abandon-Ship Limits | E10 §Outside > Protect yourself from frostbite and hypothermia | K09 §Cordage, Anchors and Rigging Boundaries",
-      "source_basis": "X05 §Boating Safety > Float Plans, VHF-DSC, Weather and Abandon-Ship Limits | E10 §Outside > Protect yourself from frostbite and hypothermia | K09 §Cordage, Anchors and Rigging Boundaries",
-      "batch": "",
+      "source_basis": "X05/W06: https://www.nps.gov/isro/planyourvisit/sea-kayaking-safety.htm — Safety Gear: signaling device attached to paddler. W06 CDC How to store emergency water > Safe storage containers. Dry gear stowage is conceptual; use craft-specific instructions.",
+      "batch": "W2C-B26",
       "reviewer": "Maritime safety and field equipment",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Maritime safety and field equipment review pending.",
       "predecessor_sha256": "2818d2fb9cb56dc87715b82a07b4aeed702ac7aadede422858508c9d056357b1",
-      "revised_sha256": ""
+      "revised_sha256": "9548d823bc2bcd73195c4f73bd61455dcec93fd4b55053f5603895652f99bcbc"
     },
     "Z12-P70": {
       "source_findings": [
@@ -5726,7 +5726,7 @@
     }
   },
   "remaining_by_priority": {
-    "P1": 61,
+    "P1": 57,
     "P2": 191
   },
   "specialist_holds": [
