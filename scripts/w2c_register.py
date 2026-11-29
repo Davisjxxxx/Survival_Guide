@@ -43,7 +43,8 @@ BUILDERS = {'build_w2c_knots.py': ('Z09-P14', 'Z09-P15'), 'build_w2c_navigation.
             'w2c_plates_b14.py': ('Z14-P23', 'Z14-P24', 'Z14-P25', 'Z14-P26', 'Z14-P27'),
             'w2c_plates_b15.py': ('Z13-P51', 'Z13-P25', 'Z13-P63', 'Z13-P16', 'Z13-P07', 'Z13-P66', 'Z13-P17', 'Z13-P69'),
             'w2c_plates_b16.py': ('Z13-P01', 'Z13-P09', 'Z13-P15', 'Z13-P32', 'Z13-P52', 'Z13-P64'),
-            'w2c_plates_b17.py': ('Z14-P36', 'Z14-P42', 'Z14-P43', 'Z14-P75', 'Z14-P76', 'Z14-P77')}
+            'w2c_plates_b17.py': ('Z14-P36', 'Z14-P42', 'Z14-P43', 'Z14-P75', 'Z14-P76', 'Z14-P77'),
+            'w2c_plates_b18.py': ('Z15-P01', 'Z15-P06', 'Z15-P08', 'Z15-P42', 'Z15-P44', 'Z15-P50')}
 REGISTER_FIELDS = ['page_id', 'asset_id', 'priority', 'origin', 'review_family', 'w2c_status', 'batch',
                    'predecessor_sha256', 'revised_sha256', 'physical_relationship', 'source_basis',
                    'geometry_validation', 'inspection', 'card_changes', 'remaining_dependencies',

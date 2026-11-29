@@ -397,6 +397,22 @@ class GridDownAdversarialTests(unittest.TestCase):
         self.assertRegex(card_prose(self.cards['Z15-P11']).lower(), r'-19°f.*30 minutes|30 minutes')
         self.assertRegex(self.cards['Z15-P11']['diagram'].lower(), r'-19°f.*30 min')
 
+    def test_b18_disaster_continuity_and_advisories_figure_alone_and_prose(self):
+        b18_cases = [
+            ('Z15-P01', [r'wea', r'opt-in', r'noaa weather radio'], [r'wea', r'opt-in', r'noaa']),
+            ('Z15-P06', [r'waterproof', r'encrypted offline', r'small-denomination cash'], [r'waterproof', r'encrypted offline', r'\$1–\$20']),
+            ('Z15-P08', [r'grab-and-go', r'stay-home', r'never delay an urgent evacuation'], [r'72 hr', r'14–30 day', r'never delay']),
+            ('Z15-P42', [r'limited backup power', r'half-tank', r'restoration order'], [r'fuel pumps stop', r'limited', r'priority order']),
+            ('Z15-P44', [r'boil water', r'do not drink', r'do not use', r'official utility lab clearance'], [r'microbial only', r'never boil', r'no tap use', r'official clearance']),
+            ('Z15-P50', [r'evacuate immediately', r'shelter in place', r'mandatory evacuation orders always override'], [r'evacuate immediately', r'shelter in place', r'mandatory orders always override']),
+        ]
+        for pid, prose_req, svg_req in b18_cases:
+            with self.subTest(b18_page=pid):
+                self.assertTrue(has_all(card_prose(self.cards[pid]), prose_req), f'{pid} prose missing required boundary')
+                self.assertTrue(has_all(svg_drawn_labels(pid), svg_req), f'{pid} SVG alone missing required boundary')
+        for text in (card_prose(self.cards['Z15-P42']), svg_drawn_labels('Z15-P42'), html_alt('Z15-P42')):
+            self.assertNotRegex(text, r'hours to a day')
+
     # --- 8. Negative mutation probes (prove checks reject unsafe text) ---
 
     def test_negative_mutation_probes_reject_unsafe_sequences(self):

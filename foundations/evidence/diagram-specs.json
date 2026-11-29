@@ -5734,14 +5734,7 @@
     "trigger": "Publication remains HOLD \u2014 zero qualified human preservation approvals granted"
   },
   "Z15-P01": {
-    "type": "exploded",
-    "components": [
-      "County hazard map",
-      "Phone WEA alerts",
-      "County opt-in alerts",
-      "Battery NOAA radio"
-    ],
-    "callout": "Layer \u22653 independent warning channels + printed local radio/agency sheet"
+    "type": "w2c_artwork"
   },
   "Z15-P02": {
     "type": "w2c_artwork"
@@ -5793,14 +5786,7 @@
     "cue": "Never drive into closed hazard perimeters searching \u2014 reunite via relay hub"
   },
   "Z15-P06": {
-    "type": "exploded",
-    "components": [
-      "Waterproof IDs/Rx pouch",
-      "Encrypted offline USB",
-      "Room inventory photos",
-      "Small cash (\u20130s)"
-    ],
-    "callout": "Regional blackouts shut ATMs, card terminals & cloud portals immediately"
+    "type": "w2c_artwork"
   },
   "Z15-P07": {
     "type": "comparison",
@@ -5823,12 +5809,7 @@
     ]
   },
   "Z15-P08": {
-    "type": "system_boundary",
-    "variant": "shelter_seal",
-    "zone_a": "GRAB-AND-GO BAGS\n2-min lift: IDs, Rx, light, H2O, cash",
-    "barrier": "EXIT DOOR SPLIT\nRefresh 2x/yr",
-    "zone_b": "STAY-HOME RESILIENCE\n14\u201330 d pantry, water, bucket, HEPA",
-    "hazard": "Never delay an urgent evacuation trying to haul heavy stay-home tubs"
+    "type": "w2c_artwork"
   },
   "Z15-P09": {
     "type": "seasonal_timeline",
@@ -6292,37 +6273,13 @@
     "trigger": "Never delay cooling until an ambulance arrives \u2014 cool FIRST and continuously"
   },
   "Z15-P42": {
-    "type": "mechanism",
-    "nodes": [
-      "Wide-area grid blackout",
-      "Gas pumps, ATMs, towers & wells fail",
-      "Half-tank, cash, water & paper buffers"
-    ],
-    "callout": "Restore hospitals & mains before rural taps"
+    "type": "w2c_artwork"
   },
   "Z15-P43": {
     "type": "w2c_artwork"
   },
   "Z15-P44": {
-    "type": "escalation_ladder",
-    "tiers": [
-      {
-        "role": "1 \u00b7 BOIL WATER",
-        "scope": "Microbial notice",
-        "action": "Clear rolling boil 1 m (3 m >6500 ft); no ice"
-      },
-      {
-        "role": "2 \u00b7 DO NOT DRINK",
-        "scope": "Chemical/algal",
-        "action": "NEVER boil! Bottled/supplied safe H2O only"
-      },
-      {
-        "role": "3 \u00b7 DO NOT USE",
-        "scope": "Severe hazard",
-        "action": "Zero tap contact til formal utility lab clear"
-      }
-    ],
-    "trigger": "Returning tap pressure & clear water do NOT end an advisory \u2014 wait for notice"
+    "type": "w2c_artwork"
   },
   "Z15-P45": {
     "type": "system_boundary",
@@ -6394,13 +6351,7 @@
     ]
   },
   "Z15-P50": {
-    "type": "decision_tree",
-    "gates": [
-      "Mandatory evac / fire / flood / CO?",
-      "Outdoor storm/hazmat safer inside?",
-      "Follow official SHELTER order"
-    ],
-    "abort": "EVACUATE NOW: Mandatory orders, advancing fire/flood, CO or failed habitability"
+    "type": "w2c_artwork"
   },
   "Z15-P51": {
     "type": "environment",

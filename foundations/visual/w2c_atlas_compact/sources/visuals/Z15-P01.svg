@@ -1,13 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Build a local jurisdiction hazard profile and multi-channel warning stack</title>
-  <desc id="desc">EXPLODED COMPONENTS: Map county hazards &amp; evacuation zones | Layer WEA + county opt-in + NOAA radio | Print local agency &amp; radio list; review 2x/yr — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z15-P01 · EXPLODED COMPONENTS (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="exploded-artwork"><path d="M55 96h610" stroke="#7c8f83" stroke-width="2" stroke-dasharray="7 5"/><rect x="50" y="58" width="129" height="74" rx="8" fill="#d5e2d8" stroke="#285345" stroke-width="2.5"/><rect x="60" y="48" width="36" height="10" rx="3" fill="#6b8577"/><circle cx="165" cy="72" r="5" fill="#285345"/><text x="114.5" y="85" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">County hazard</text><text x="114.5" y="100" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">map</text><path d="M182 95h18" stroke="#285345" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="205" y="58" width="129" height="74" rx="8" fill="#e8dfbe" stroke="#285345" stroke-width="2.5"/><rect x="215" y="48" width="36" height="10" rx="3" fill="#6b8577"/><circle cx="320" cy="72" r="5" fill="#285345"/><text x="269.5" y="92" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Phone WEA alerts</text><path d="M337 95h18" stroke="#285345" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="360" y="58" width="129" height="74" rx="8" fill="#cde0e8" stroke="#285345" stroke-width="2.5"/><rect x="370" y="48" width="36" height="10" rx="3" fill="#6b8577"/><circle cx="475" cy="72" r="5" fill="#285345"/><text x="424.5" y="85" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">County opt-in</text><text x="424.5" y="100" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">alerts</text><path d="M492 95h18" stroke="#285345" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="515" y="58" width="129" height="74" rx="8" fill="#dfd4c7" stroke="#285345" stroke-width="2.5"/><rect x="525" y="48" width="36" height="10" rx="3" fill="#6b8577"/><circle cx="630" cy="72" r="5" fill="#285345"/><text x="579.5" y="85" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Battery NOAA</text><text x="579.5" y="100" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">radio</text><text x="360" y="149" font-size="11" font-weight="650" fill="#4c5f55" text-anchor="middle">Layer ≥3 independent warning channels + printed local radio/agency sheet</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Map county hazards &amp;</text><text x="32" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">evacuation zones</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Layer WEA + county opt-</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">in + NOAA radio</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Print local agency &amp;</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">radio list; review 2x/yr</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Layer three independent local alert channels over county hazard maps</title>
+<desc id="desc">Left: single-channel warning failure crossed out—outdoor tornado sirens or social media alone fail indoors, overnight, or when cell towers lose power. Right: three independent official warning channels anchored to your county hazard and evacuation-zone map—Wireless Emergency Alerts (WEA), county/municipal opt-in text or voice alerts, and a battery or hand-crank NOAA Weather Radio with SAME county coding, backed by a paper local agency and radio card reviewed twice yearly. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z15-P01 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z15-p01-artwork">
+<rect x="24" y="46" width="326" height="290" rx="10" fill="#fbeee7" stroke="#c08a72" stroke-width="1.6"/>
+<text x="40" y="72" class="head warn">✕ SINGLE-CHANNEL BLIND SPOT</text>
+<rect x="364" y="46" width="512" height="290" rx="10" fill="#e7f0ea" stroke="#7ea08d" stroke-width="1.6"/>
+<text x="380" y="72" class="head ok">✓ THREE-CHANNEL LOCAL ALERT STACK</text>
+<circle cx="68" cy="118" r="22" fill="#e5d5c8" stroke="#8b3825" stroke-width="2"/><text x="68" y="123" class="tiny warn" text-anchor="middle" font-size="11">SIREN</text><circle cx="90" cy="98" r="11" fill="#fff" stroke="#8b3825" stroke-width="2.6"/><path d="M85 93L95 103M95 93L85 103" stroke="#8b3825" stroke-width="3"/>
+<text x="112" y="108" class="tiny">outdoor sirens are not</text>
+<text x="112" y="130" class="tiny">designed to wake indoors</text>
+<rect x="46" y="168" width="44" height="44" rx="6" fill="#ffffff" stroke="#8b3825" stroke-width="2"/><text x="68" y="195" class="tiny warn" text-anchor="middle" font-size="11">APP</text><circle cx="90" cy="170" r="11" fill="#fff" stroke="#8b3825" stroke-width="2.6"/><path d="M85 165.1L95 174.9M95 165.1L85 174.9" stroke="#8b3825" stroke-width="3"/>
+<text x="112" y="180" class="tiny">social feeds die when</text>
+<text x="112" y="202" class="tiny">power &amp; cell towers fail</text>
+<rect x="42" y="236" width="290" height="82" rx="7" fill="#ffffff" stroke="#8b3825" stroke-width="1.6"/>
+<text x="56" y="260" class="tiny warn">never use outdated or</text>
+<text x="56" y="282" class="tiny warn">out-of-state zone maps;</text>
+<text x="56" y="304" class="tiny warn">verify with county EM</text>
+<rect x="384" y="86" width="472" height="58" rx="7" fill="#ffffff" stroke="#205b68" stroke-width="1.6"/><rect x="398" y="96" width="56" height="38" rx="4" fill="#dce6e2" stroke="#183a30" stroke-width="1.8"/><text x="426" y="120" class="tiny ok" text-anchor="middle" font-size="12">WEA</text>
+<text x="468" y="109" class="tiny">1. Smartphone Wireless Emergency Alerts (WEA)</text>
+<text x="468" y="130" class="tiny">enabled for severe weather &amp; evacuation orders</text>
+<rect x="384" y="156" width="472" height="58" rx="7" fill="#ffffff" stroke="#205b68" stroke-width="1.6"/><rect x="398" y="166" width="56" height="38" rx="4" fill="#dcecf3" stroke="#183a30" stroke-width="1.8"/><text x="426" y="190" class="tiny ok" text-anchor="middle" font-size="11">LOCAL</text>
+<text x="468" y="179" class="tiny">2. County / municipal opt-in alert enrollment</text>
+<text x="468" y="200" class="tiny">local floodplains, evacuation zones &amp; advisories</text>
+<rect x="384" y="226" width="472" height="58" rx="7" fill="#ffffff" stroke="#205b68" stroke-width="1.6"/><rect x="398" y="236" width="56" height="38" rx="4" fill="#e7f0ea" stroke="#183a30" stroke-width="1.8"/><text x="426" y="260" class="tiny ok" text-anchor="middle" font-size="11">NOAA</text>
+<text x="468" y="249" class="tiny">3. Battery / crank NOAA Weather Radio (SAME)</text>
+<text x="468" y="270" class="tiny">VHF direct from NWS; test local reception ahead</text>
+<text x="386" y="314" class="tiny ok">+ Paper list of county EM, utility &amp; local AM/FM (review 2x/yr)</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Map local county hazards; layer WEA + county opt-in + NOAA radio; verify maps with local EM</text>
+</g>
 </svg>
