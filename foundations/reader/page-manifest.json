@@ -5775,26 +5775,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Never pour gasoline, camp stove white gas, kerosene, alcohol or lighter fluid onto open flames, warm coals or unlit wood—invisible vapors pool and flash explosively back to the container.",
+        "text": "Keep flammable liquids out of a campfire and away from its preparation area.",
         "claims": [
-          "C03",
-          "C15",
-          "C02"
+          "C02",
+          "C03"
         ]
       },
       {
-        "text": "Never toss empty or partial pressurized fuel canisters, aerosol cans or sealed containers into a campfire or hot ashes; trapped pressure ruptures violently with shrapnel and fireball risk.",
+        "text": "Do not put cans, aerosol containers, glass, plastic or rubbish in the fire or hot ashes.",
         "claims": [
-          "C15",
           "C02",
           "ED"
         ]
       },
       {
-        "text": "Use only dry natural tinder or purpose-made solid fire starters (such as wax-impregnated tabs) matched to your lawful site and ignition tool.",
+        "text": "Observe the current local order and site rules. Choose a no-fire alternative when permission or control is uncertain.",
         "claims": [
-          "C03",
-          "C11"
+          "C13",
+          "C08"
         ]
       }
     ],
@@ -5805,17 +5803,18 @@
     "applies": "All outdoor campfires, grills and emergency fire-starting situations.",
     "equipment": "Approved dry tinder and commercial solid fire starters only; keep liquid stove fuels sealed and separate.",
     "failure": {
-      "text": "Squirt-squeezing stove fuel onto smoldering wet logs to speed ignition, igniting fuel vapors around hands and clothing.",
+      "text": "A fuel container placed near heat or discarded into hot ashes exposes people to injury.",
       "claims": [
-        "C03",
-        "C15"
+        "C21",
+        "C02",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm all liquid stove fuels and pressurized canisters remain capped and stored well away from the fire ring.",
+      "text": "Check that fuel containers and refuse are outside the fire area.",
       "claims": [
+        "C02",
         "C03",
-        "C15",
         "ED"
       ]
     },
@@ -5827,8 +5826,8 @@
         "C08"
       ]
     },
-    "diagram": "Liquid fuel vapors pool | Invisible flash burns back | Zero accelerants; solid dry tinder",
-    "visual": "Failure-mode illustration showing invisible vapor flashback from liquid accelerants and pressurized-can rupture alongside safe solid-tinder practice. Conceptual, not to scale.",
+    "diagram": "Exclude fuel liquids | Keep cans and refuse out | Use a no-fire alternative",
+    "visual": "An unopened fuel bottle and an aerosol can are pictured in a storage area. Across a separate panel an empty fire ring contains no containers or refuse. No fire, vapor path, pouring action or distance is shown. Conceptual, not to scale.",
     "reviewer": "Fire prevention and burn-injury safety"
   },
   {
@@ -6335,8 +6334,8 @@
         "C16"
       ]
     },
-    "diagram": "Canister: valve, cold-limited | Liquid: cold-strong, prime carefully | Solid/alcohol: often banned in stages",
-    "visual": "Comparative configuration contrasting shutoff-valve restriction compliance, cold-weather performance and handling hazards across three stove classes. Conceptual, not to scale.",
+    "diagram": "Identify appliance and fuel | Verify model limits | Check current local order",
+    "visual": "A threaded gas canister, a separate liquid-fuel bottle with pump and an unlit solid-fuel tablet in its holder are shown separately. These represent different appliance families. The fuel containers and components are not interchangeable; no operating temperature or altitude is assigned. Conceptual, not to scale.",
     "reviewer": "Portable appliance safety and fire prevention"
   },
   {
@@ -6719,63 +6718,60 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Recognize that snow is NOT a reliable fireproof floor—heat rapidly melts a deep pit straight down through snowpack, dumping water onto embers while collapsing the fuel stack sideways.",
+        "text": "Snow may cover soil, litter and an established fire ring. It cannot confirm that the site beneath it is suitable.",
         "claims": [
-          "C02",
-          "C03",
-          "ED"
-        ]
-      },
-      {
-        "text": "Recognize the opposite winter trap: once a fire melts down to ground level beneath snow, dry protected forest duff and roots underneath can ignite out of sight beneath overhanging snow shelves.",
-        "claims": [
-          "C14",
-          "C04",
-          "ED"
-        ]
-      },
-      {
-        "text": "Prefer a rated outdoor winter stove on a stable insulated base (such as a stove board per manufacturer guidance) over trying to maintain an open wood fire in deep winter snow.",
-        "claims": [
-          "C15",
+          "C25",
           "C17",
           "ED"
+        ]
+      },
+      {
+        "text": "Heat can melt the surface and change its shape. No depth of snow shown on this card establishes a stable or approved fire platform.",
+        "claims": [
+          "W41",
+          "C25",
+          "ED"
+        ]
+      },
+      {
+        "text": "Check current land-manager restrictions. In Yosemite, required existing rings may be impossible to identify in winter. Use the no-fire plan if the site is uncertain.",
+        "claims": [
+          "C25",
+          "C13"
         ]
       }
     ],
     "batch": "09-f08-z03-fire",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Understand how winter snowpack melts beneath heat, soaking fires and exposing hidden dry forest duff underneath.",
+    "objective": "Recognize how snow conceals the ground and changes support at a proposed fire site.",
     "applies": "Authorized winter campfires built where deep snow covers the forest floor.",
     "equipment": "Lawful fire authorization, heat-safe stove alternative if snow is deep, extinguishing water and stirring tool.",
     "failure": {
-      "text": "Lighting a small emergency fire directly on soft winter snow, watching it sink two feet into wet slush and exhaust the group's dry tinder.",
+      "text": "Assuming continuous snow proves a fire site is lawful or that combustible material is absent beneath it.",
       "claims": [
-        "C03",
-        "C08",
+        "C25",
+        "C17",
         "ED"
       ]
     },
     "verify": {
-      "text": "Confirm winter heat/boiling relies on a stable outdoor stove or an authorized cleared mineral-soil ring with full cold-ash verification.",
+      "text": "Identify the actual permitted facility and current rules. If either is uncertain, keep the site free of fire.",
       "claims": [
-        "C15",
-        "C14",
-        "C04",
-        "ED"
+        "C25",
+        "C13"
       ]
     },
     "stop": {
-      "text": "If melting snow collapses the fire bed or steam/smoke escapes beneath snowbanks, drown the remnants cold and shift to stove or no-fire insulation.",
+      "text": "Do not start a fire on an unidentified or unstable surface. Choose an appropriate no-fire alternative.",
       "claims": [
-        "C04",
+        "C25",
         "C08",
-        "C15"
+        "ED"
       ]
     },
-    "diagram": "Heat melts snowpit beneath | Fuel collapses & wets out | Hidden duff may ignite below",
-    "visual": "Failure-mode illustration showing snowpack melt-collapse extinguishing wood fires while risking concealed sub-snow duff ignition. Conceptual, not to scale.",
+    "diagram": "Snow can hide the site | Melting changes the surface | Use the no-fire plan",
+    "visual": "A snow cross section covers an existing fire ring shown in section beneath the surface. A second view shows an uneven melt depression above soil and buried organic litter. Neither snow nor a depression establishes a lawful, stable fire site. No ignition or platform construction is shown. Conceptual, not to scale.",
     "reviewer": "Cold-weather operations and fire prevention"
   },
   {
@@ -6912,25 +6908,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Watch and smell for liquid fuel seepage at bottle threads, hissing unlit canister valves, uneven yellow sputtering flames or sudden priming flare-ups before placing a pot on the burner.",
+        "text": "Read the model warning before use. Look for visible seal damage or a missing seal without operating a stove to test the defect.",
         "claims": [
-          "C15",
-          "C05"
+          "C21"
         ]
       },
       {
-        "text": "If a stove flares high, keep face and hands back, turn off the fuel control valve ONLY if safely reachable without crossing flame—otherwise step back on clear ground and let contained residual fuel burn out safely while protecting nearby gear.",
+        "text": "Do not light a stove when fuel leakage is suspected. If an operating appliance malfunctions, keep people clear and follow its emergency instructions from safety.",
         "claims": [
+          "C21",
           "C15",
-          "T01",
           "ED"
         ]
       },
       {
-        "text": "Never pour water directly onto a burning liquid-fuel pool (water spreads floating gasoline/white-gas flames); keep stoves strictly on cleared non-combustible surfaces outdoors.",
+        "text": "Do not diagnose or repair a pressurized, hot or leaking stove in the field. Use a safe no-fire plan and seek emergency assistance when needed.",
         "claims": [
-          "C15",
-          "C02",
+          "C21",
+          "C08",
           "ED"
         ]
       }
@@ -6938,7 +6933,7 @@
     "batch": "09-f08-z03-fire",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Spot dangerous stove malfunctions early and execute a calm outdoor shutdown without causing burns or fires.",
+    "objective": "Recognize when leakage, seal damage or abnormal operation requires withdrawing a stove.",
     "applies": "Operating canister or liquid-fuel outdoor camp stoves.",
     "equipment": "Stove manufacturer manual, cleared outdoor site, safe shutoff access and non-stove food/water backup.",
     "failure": {
@@ -6950,9 +6945,10 @@
       ]
     },
     "verify": {
-      "text": "Confirm tight leak-free fuel connections, steady blue controlled flame and unobstructed shutoff reach before cooking.",
+      "text": "Check that faulty equipment is out of service, people are clear and an alternate plan is available.",
       "claims": [
-        "C15",
+        "C21",
+        "C08",
         "ED"
       ]
     },
@@ -6964,8 +6960,8 @@
         "W09"
       ]
     },
-    "diagram": "Fuel hiss, leak or yellow flare | Never pour water on liquid fuel | Shut off safely or step back",
-    "visual": "Failure-mode analysis showing fuel-thread leaks and priming flare-ups with safe valve shutoff, cleared-ground burn-out and zero-indoor-use boundaries. Conceptual, not to scale.",
+    "diagram": "Inspect unlit equipment | Isolate suspected leaks | Use the no-fire plan",
+    "visual": "A cold stove and cartridge are shown as separate parts. A close view shows a seal with a missing segment beside an intact reference seal. A damaged seal or suspected leak is a reason to keep the appliance out of service. There is no flame test, ignition sequence or jet repair. Conceptual, not to scale.",
     "reviewer": "Portable appliance safety and fire prevention"
   },
   {
@@ -9690,26 +9686,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Backflush hollow-fiber filters or gently scrub ceramic elements strictly per manufacturer instructions using only clean treated water—never raw water.",
+        "text": "Check the exact filter model. For the compatible Sawyer example, use clean water and its specified backwashing accessory at the outlet.",
         "claims": [
+          "W43"
+        ]
+      },
+      {
+        "text": "Keep the clean side away from untreated water and inspect the housing and seals according to the manual. Do not infer intact treatment from flow alone.",
+        "claims": [
+          "W43",
           "W04",
           "W06",
           "ED"
         ]
       },
       {
-        "text": "Inspect cartridge threads, O-rings, check valves and housing seams for cracks, grit or pinched gaskets that let untreated water slip past the element.",
+        "text": "Replace a previously wetted Sawyer filter if you suspect it froze. Follow model-specific service and replacement instructions.",
         "claims": [
-          "W04",
           "W28",
-          "ED"
-        ]
-      },
-      {
-        "text": "Track cumulative volume and filter age; replace carbon or composite cartridges on schedule rather than pushing degraded media beyond rated capacity.",
-        "claims": [
-          "W21",
-          "ED"
+          "W43"
         ]
       }
     ],
@@ -9728,23 +9723,23 @@
       ]
     },
     "verify": {
-      "text": "Confirm steady normal flow rate, seated O-rings, clean backflush water source and intact housing before packing.",
+      "text": "Confirm the specified direction, clean water and compatibility. Treat questionable output as unverified.",
       "claims": [
-        "W04",
-        "W06",
+        "W43",
+        "W28",
         "ED"
       ]
     },
     "stop": {
-      "text": "If flow drops to a trickle despite clean backflushing, or if water bypasses suddenly at high speed, retire the cartridge and switch to boiling or another method.",
+      "text": "Stop when damage, freezing or treatment integrity is in doubt. Choose a safe independent supply or treatment appropriate to the hazard.",
       "claims": [
+        "W01",
         "W04",
-        "W28",
-        "W02"
+        "W28"
       ]
     },
-    "diagram": "Inspect seals and housing | Clean-water backflush only | Verify normal flow resistance",
-    "visual": "Exploded component diagram highlighting O-ring seals, cartridge thread seat, clean-side backflush port and cracked-housing bypass points. Conceptual, not to scale.",
+    "diagram": "Trace normal flow | Reverse only as directed | Check integrity separately",
+    "visual": "A simplified Sawyer Squeeze cartridge is shown twice with the feed side at left and the drinking outlet at right. Normal flow goes left to right. In the maintenance view a clean-water syringe at the outlet drives water in the reverse direction. Appearance or restored flow cannot verify filter integrity. Conceptual, not to scale.",
     "reviewer": "Drinking-water treatment and equipment maintenance"
   },
   {
@@ -10270,27 +10265,26 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Use only single-wall, unlined heat-safe metal vessels—never heat sealed bottles, vacuum-insulated flasks (which can rupture) or plastic containers over flame.",
+        "text": "Select cookware explicitly suited to the appliance and heat source. Never heat a sealed bottle or a vessel whose heating suitability is unknown.",
         "claims": [
-          "W02",
-          "C15",
+          "C21",
           "ED"
         ]
       },
       {
-        "text": "Check pot stability on stove supports or fire grates on level cleared outdoor ground so boiling water cannot tip onto legs or extinguish the burner with spilled fuel.",
+        "text": "Set the stove on a stable outdoor surface. Check the actual pot against the model’s cookware limits and supports before heating.",
         "claims": [
-          "C15",
-          "C02",
-          "ED"
+          "C21",
+          "C15"
         ]
       },
       {
-        "text": "Keep all stove and fire boiling strictly outdoors away from tents, vestibules and vehicles, and use a pot lifter or insulated grip when removing hot lids.",
+        "text": "Keep stoves out of enclosed shelters, vestibules and vehicles. Keep people clear of hot cookware and use its intended handle or grip.",
         "claims": [
           "C05",
           "C16",
-          "C15"
+          "C21",
+          "ED"
         ]
       }
     ],
@@ -10309,23 +10303,23 @@
       ]
     },
     "verify": {
-      "text": "Confirm single-wall unlined metal construction, unsealed lid venting, level outdoor support and clear space around the hot zone.",
+      "text": "Check compatible cookware, a stable base and unobstructed outdoor space.",
       "claims": [
+        "C21",
         "C15",
-        "C05",
-        "ED"
+        "C05"
       ]
     },
     "stop": {
-      "text": "If the vessel is sealed, lined, unstable or the only sheltered space is enclosed, stop heating and use an alternate safe method or supply.",
+      "text": "If cookware fit, support or an appropriate outdoor site is uncertain, stop and use a safe alternative.",
       "claims": [
+        "C21",
         "C05",
-        "C15",
         "W02"
       ]
     },
-    "diagram": "Single-wall unlined metal | Level outdoor stove support | Vent lid and clear hot zone",
-    "visual": "Exploded view of a safe outdoor boiling assembly contrasting single-wall vented pots against sealed/insulated rupture hazards. Conceptual, not to scale.",
+    "diagram": "Select compatible open cookware | Verify stable contact | Use outdoors only",
+    "visual": "An open cooking pot rests on two visible stove support tips in side view. A top-view inset shows three support contact points within the circular pot base. A sealed bottle is shown separately as an excluded vessel. No stove is lit and no universal pot dimension is supplied. Conceptual, not to scale.",
     "reviewer": "Portable appliance safety and drinking-water safety"
   },
   {
@@ -10336,25 +10330,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Prefer wide-mouth hard bottles over narrow-neck bottles or thin hydration bite-valves and tubes, which freeze shut quickly in subfreezing wind.",
+        "text": "Identify the exposed tube and valve on your actual system. Cold can block delivery even when water remains elsewhere in the reservoir.",
         "claims": [
-          "E15",
-          "E10",
+          "W44",
           "ED"
         ]
       },
       {
-        "text": "Carry water inside insulated sleeves or near the center of your pack wrapped in spare layers, storing wide-mouth bottles upside down so ice forms away from the threads first.",
+        "text": "Use a compatible insulated sleeve where appropriate. Check that water can be dispensed and carry an independent accessible backup.",
         "claims": [
-          "E15",
+          "W44",
+          "E20",
           "ED"
         ]
       },
       {
-        "text": "Check cap gaskets before stowing inside dry insulation or a sleeping bag so a leaky lid cannot soak critical dry clothing or bedding.",
+        "text": "Check cap and reservoir seals. Keep leaking containers away from dry clothing and sleep insulation.",
         "claims": [
-          "E10",
           "W06",
+          "E10",
           "ED"
         ]
       }
@@ -10373,9 +10367,10 @@
       ]
     },
     "verify": {
-      "text": "Confirm caps seal leak-free, mouth openings are accessible without frozen valves and water stays liquid at scheduled drink breaks.",
+      "text": "Check the closure and delivery mechanism without contaminating the drinking surfaces. Confirm the backup is usable.",
       "claims": [
         "W06",
+        "W44",
         "ED"
       ]
     },
@@ -10387,8 +10382,8 @@
         "ED"
       ]
     },
-    "diagram": "Wide-mouth leak-proof bottle | Insulated inner-pack carry | Avoid exposed freeze-prone tubes",
-    "visual": "Cutaway view of an insulated wide-mouth bottle stored inverted inside pack layers versus a frozen exposed hydration tube. Conceptual, not to scale.",
+    "diagram": "Identify the exposed valve | Use compatible insulation | Verify a backup supply",
+    "visual": "A reservoir sits inside a pack outline. A delivery tube passes through an insulating sleeve but its mouthpiece remains exposed. Beside it is a closed backup bottle. The diagram distinguishes parts that can freeze without specifying a temperature, carry orientation or guaranteed time. Conceptual, not to scale.",
     "reviewer": "Cold-weather operations and field equipment"
   },
   {
@@ -10602,23 +10597,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Treat sudden unusually fast filter flow, cracked housings, missing O-rings or prior freezing of a wet cartridge as signs of mechanical bypass.",
+        "text": "Isolate water from a cracked housing or a previously wetted filter suspected of freezing. Flow is not an integrity test.",
         "claims": [
           "W28",
-          "W04"
+          "W43"
         ]
       },
       {
-        "text": "Reject unlabeled, expired or contaminated reagents and any batch that did not meet its official time and dose requirements. Odor cannot verify microbial safety.",
+        "text": "Reject unidentified or unsuitable disinfectant and any batch with uncertain dose or contact time. Odor cannot confirm treatment.",
         "claims": [
           "W05",
           "W12"
         ]
       },
       {
-        "text": "Treat blinking error indicators, low-battery shutdowns, turbid water or oversized bottles as incomplete UV cycles that leave microbes active.",
+        "text": "Follow the UV unit’s specified water clarity, volume and successful-cycle indication. If the cycle is incomplete, hold the batch.",
         "claims": [
-          "W11"
+          "W11",
+          "W45"
         ]
       }
     ],
@@ -10636,24 +10632,23 @@
       ]
     },
     "verify": {
-      "text": "Confirm each treatment batch met its full mechanical integrity, dose/odor or rated UV cycle criterion before releasing it to the clean side.",
+      "text": "Check the actual treatment record and model-specific success criteria before moving water to protected storage.",
       "claims": [
         "W04",
-        "W11",
-        "W12",
-        "ED"
+        "W06",
+        "W45"
       ]
     },
     "stop": {
-      "text": "Whenever any treatment device shows bypass, power failure or uncertain dose, quarantine the batch and re-treat by boiling (if chemically safe) or switch to another supply.",
+      "text": "If treatment is uncertain, isolate the water. Use an appropriate verified alternative. For suspected fuel or toxic chemicals, select an independent safe supply.",
       "claims": [
+        "W01",
         "W02",
-        "W11",
-        "W28"
+        "W45"
       ]
     },
-    "diagram": "Abnormal flow or UV error | Quarantine suspect batch | Re-boil or switch supply",
-    "visual": "Failure-mode illustration linking filter bypass, degraded bleach and aborted UV cycles to observable cues and immediate batch quarantine. Conceptual, not to scale.",
+    "diagram": "Recognize the failed component | Hold the batch | Use a hazard-appropriate alternative",
+    "visual": "Three independent examples show a cracked filter housing, an unreadable reagent label, and a UV unit with an incomplete cycle at a water container. These are reasons to isolate the batch. Neither flow, odor nor a lit display by itself proves successful treatment. Conceptual, not to scale.",
     "reviewer": "Drinking-water treatment and equipment safety"
   },
   {

@@ -100,14 +100,14 @@ Z03-P20 | Reject liquid accelerants, aerosol cans and explosive fire starters | 
 objective: Prevent flash burns, vapor explosions and uncontrollable wildfire ignition by never pouring liquid fuels on campfires.
 applies: All outdoor campfires, grills and emergency fire-starting situations.
 equipment: Approved dry tinder and commercial solid fire starters only; keep liquid stove fuels sealed and separate.
-action: Never pour gasoline, camp stove white gas, kerosene, alcohol or lighter fluid onto open flames, warm coals or unlit wood—invisible vapors pool and flash explosively back to the container. @C03,C15,C02
-action: Never toss empty or partial pressurized fuel canisters, aerosol cans or sealed containers into a campfire or hot ashes; trapped pressure ruptures violently with shrapnel and fireball risk. @C15,C02,ED
-action: Use only dry natural tinder or purpose-made solid fire starters (such as wax-impregnated tabs) matched to your lawful site and ignition tool. @C03,C11
-failure: Squirt-squeezing stove fuel onto smoldering wet logs to speed ignition, igniting fuel vapors around hands and clothing. @C03,C15
-verify: Confirm all liquid stove fuels and pressurized canisters remain capped and stored well away from the fire ring. @C03,C15,ED
+action: Keep flammable liquids out of a campfire and away from its preparation area. @C02,C03
+action: Do not put cans, aerosol containers, glass, plastic or rubbish in the fire or hot ashes. @C02,ED
+action: Observe the current local order and site rules. Choose a no-fire alternative when permission or control is uncertain. @C13,C08
+failure: A fuel container placed near heat or discarded into hot ashes exposes people to injury. @C21,C02,ED
+verify: Check that fuel containers and refuse are outside the fire area. @C02,C03,ED
 stop: If liquid fuel accidentally spills near a fire site, do NOT ignite anything there; evacuate the vapor zone and use a different safe site or no-fire plan. @C15,C02,C08
-diagram: Liquid fuel vapors pool | Invisible flash burns back | Zero accelerants; solid dry tinder
-visual: Failure-mode illustration showing invisible vapor flashback from liquid accelerants and pressurized-can rupture alongside safe solid-tinder practice. Conceptual, not to scale.
+diagram: Exclude fuel liquids | Keep cans and refuse out | Use a no-fire alternative
+visual: An unopened fuel bottle and an aerosol can are pictured in a storage area. Across a separate panel an empty fire ring contains no containers or refuse. No fire, vapor path, pouring action or distance is shown. Conceptual, not to scale.
 reviewer: Fire prevention and burn-injury safety
 
 Z03-P21 | Compare disposable lighters, stormproof matches and ferrocerium rods | NPS Ten Essentials and B012 P19; new manuscript
@@ -218,8 +218,8 @@ action: Check whether the exact solid-fuel or alcohol appliance is permitted. If
 failure: Taking an unregulated canister stove into 5°F winter air without testing cold output, or using an open alcohol stove during a Stage 2 shutoff-valve-only restriction. @C13,C15
 verify: Confirm the stove matches local fire restriction rules (on/off valve requirement), forecast low temperature and manufacturer-approved fuel type. @C13,C15,ED
 stop: Never operate any stove indoors or in a tent vestibule, and never substitute unapproved fuels in a stove rated for a specific fuel. @C05,C15,C16
-diagram: Canister: valve, cold-limited | Liquid: cold-strong, prime carefully | Solid/alcohol: often banned in stages
-visual: Comparative configuration contrasting shutoff-valve restriction compliance, cold-weather performance and handling hazards across three stove classes. Conceptual, not to scale.
+diagram: Identify appliance and fuel | Verify model limits | Check current local order
+visual: A threaded gas canister, a separate liquid-fuel bottle with pump and an unlit solid-fuel tablet in its holder are shown separately. These represent different appliance families. The fuel containers and components are not interchangeable; no operating temperature or altitude is assigned. Conceptual, not to scale.
 reviewer: Portable appliance safety and fire prevention
 
 Z03-P29 | Refuel liquid stoves safely on cleared ground away from ignition | NPS wildland fire safety and USFS campfire guidance; new manuscript
@@ -307,17 +307,17 @@ visual: Cutaway soil profile exposing smoldering subsurface tree roots and peat 
 reviewer: Wildland fire prevention and forestry
 
 Z03-P35 | Recognize why snow platforms melt and destabilize winter fires | B012 P19 winter fire and Smokey Bear guide; adapted historical material
-objective: Understand how winter snowpack melts beneath heat, soaking fires and exposing hidden dry forest duff underneath.
+objective: Recognize how snow conceals the ground and changes support at a proposed fire site.
 applies: Authorized winter campfires built where deep snow covers the forest floor.
 equipment: Lawful fire authorization, heat-safe stove alternative if snow is deep, extinguishing water and stirring tool.
-action: Recognize that snow is NOT a reliable fireproof floor—heat rapidly melts a deep pit straight down through snowpack, dumping water onto embers while collapsing the fuel stack sideways. @C02,C03,ED
-action: Recognize the opposite winter trap: once a fire melts down to ground level beneath snow, dry protected forest duff and roots underneath can ignite out of sight beneath overhanging snow shelves. @C14,C04,ED
-action: Prefer a rated outdoor winter stove on a stable insulated base (such as a stove board per manufacturer guidance) over trying to maintain an open wood fire in deep winter snow. @C15,C17,ED
-failure: Lighting a small emergency fire directly on soft winter snow, watching it sink two feet into wet slush and exhaust the group's dry tinder. @C03,C08,ED
-verify: Confirm winter heat/boiling relies on a stable outdoor stove or an authorized cleared mineral-soil ring with full cold-ash verification. @C15,C14,C04,ED
-stop: If melting snow collapses the fire bed or steam/smoke escapes beneath snowbanks, drown the remnants cold and shift to stove or no-fire insulation. @C04,C08,C15
-diagram: Heat melts snowpit beneath | Fuel collapses & wets out | Hidden duff may ignite below
-visual: Failure-mode illustration showing snowpack melt-collapse extinguishing wood fires while risking concealed sub-snow duff ignition. Conceptual, not to scale.
+action: Snow may cover soil, litter and an established fire ring. It cannot confirm that the site beneath it is suitable. @C25,C17,ED
+action: Heat can melt the surface and change its shape. No depth of snow shown on this card establishes a stable or approved fire platform. @W41,C25,ED
+action: Check current land-manager restrictions. In Yosemite, required existing rings may be impossible to identify in winter. Use the no-fire plan if the site is uncertain. @C25,C13
+failure: Assuming continuous snow proves a fire site is lawful or that combustible material is absent beneath it. @C25,C17,ED
+verify: Identify the actual permitted facility and current rules. If either is uncertain, keep the site free of fire. @C25,C13
+stop: Do not start a fire on an unidentified or unstable surface. Choose an appropriate no-fire alternative. @C25,C08,ED
+diagram: Snow can hide the site | Melting changes the surface | Use the no-fire plan
+visual: A snow cross section covers an existing fire ring shown in section beneath the surface. A second view shows an uneven melt depression above soil and buried organic litter. Neither snow nor a depression establishes a lawful, stable fire site. No ignition or platform construction is shown. Conceptual, not to scale.
 reviewer: Cold-weather operations and fire prevention
 
 Z03-P36 | Diagnose smoky non-sustaining ignition attempts and damp fuel failures | B012 P20 and Smokey Bear campfire guide; adapted historical material
@@ -349,17 +349,17 @@ visual: Failure-mode illustration diagnosing socket glazing, cord slip and beari
 reviewer: Mechanism reviewer and fire prevention
 
 Z03-P38 | Recognize fuel leaks, flare-ups and clogged jets on portable stoves | NPS wildland fire safety and CPSC camping equipment; new manuscript
-objective: Spot dangerous stove malfunctions early and execute a calm outdoor shutdown without causing burns or fires.
+objective: Recognize when leakage, seal damage or abnormal operation requires withdrawing a stove.
 applies: Operating canister or liquid-fuel outdoor camp stoves.
 equipment: Stove manufacturer manual, cleared outdoor site, safe shutoff access and non-stove food/water backup.
-action: Watch and smell for liquid fuel seepage at bottle threads, hissing unlit canister valves, uneven yellow sputtering flames or sudden priming flare-ups before placing a pot on the burner. @C15,C05
-action: If a stove flares high, keep face and hands back, turn off the fuel control valve ONLY if safely reachable without crossing flame—otherwise step back on clear ground and let contained residual fuel burn out safely while protecting nearby gear. @C15,T01,ED
-action: Never pour water directly onto a burning liquid-fuel pool (water spreads floating gasoline/white-gas flames); keep stoves strictly on cleared non-combustible surfaces outdoors. @C15,C02,ED
+action: Read the model warning before use. Look for visible seal damage or a missing seal without operating a stove to test the defect. @C21
+action: Do not light a stove when fuel leakage is suspected. If an operating appliance malfunctions, keep people clear and follow its emergency instructions from safety. @C21,C15,ED
+action: Do not diagnose or repair a pressurized, hot or leaking stove in the field. Use a safe no-fire plan and seek emergency assistance when needed. @C21,C08,ED
 failure: Grabbing a flaring liquid-fuel stove inside a vestibule to toss it outside, splashing burning fuel across clothes and tent nylon. @C05,C15,C16
-verify: Confirm tight leak-free fuel connections, steady blue controlled flame and unobstructed shutoff reach before cooking. @C15,ED
+verify: Check that faulty equipment is out of service, people are clear and an alternate plan is available. @C21,C08,ED
 stop: Retire any leaking, damaged or persistently flaring stove immediately and switch to cold food, alternate water treatment or emergency assistance. @C15,C05,W09
-diagram: Fuel hiss, leak or yellow flare | Never pour water on liquid fuel | Shut off safely or step back
-visual: Failure-mode analysis showing fuel-thread leaks and priming flare-ups with safe valve shutoff, cleared-ground burn-out and zero-indoor-use boundaries. Conceptual, not to scale.
+diagram: Inspect unlit equipment | Isolate suspected leaks | Use the no-fire plan
+visual: A cold stove and cartridge are shown as separate parts. A close view shows a seal with a missing segment beside an intact reference seal. A damaged seal or suspected leak is a reason to keep the appliance out of service. There is no flame test, ignition sequence or jet repair. Conceptual, not to scale.
 reviewer: Portable appliance safety and fire prevention
 
 Z03-P39 | Respond to an escaped campfire or approaching wildfire early | Ready.gov wildfires, NWS wildfire and ARC first aid; new manuscript

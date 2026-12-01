@@ -352,14 +352,14 @@ Z04-P38 | Backflush and inspect field filter cartridges for flow or seal failure
 objective: Restore slowed flow safely with clean water and detect torn O-rings, loose threads or cracked housings early.
 applies: Routine field and post-trip maintenance of reusable hollow-fiber, ceramic or carbon-core portable filters.
 equipment: Manufacturer backflush syringe or clean-water port, confirmed clean water, spare O-rings if supplied and product manual.
-action: Backflush hollow-fiber filters or gently scrub ceramic elements strictly per manufacturer instructions using only clean treated water—never raw water. @W04,W06,ED
-action: Inspect cartridge threads, O-rings, check valves and housing seams for cracks, grit or pinched gaskets that let untreated water slip past the element. @W04,W28,ED
-action: Track cumulative volume and filter age; replace carbon or composite cartridges on schedule rather than pushing degraded media beyond rated capacity. @W21,ED
+action: Check the exact filter model. For the compatible Sawyer example, use clean water and its specified backwashing accessory at the outlet. @W43
+action: Keep the clean side away from untreated water and inspect the housing and seals according to the manual. Do not infer intact treatment from flow alone. @W43,W04,W06,ED
+action: Replace a previously wetted Sawyer filter if you suspect it froze. Follow model-specific service and replacement instructions. @W28,W43
 failure: Backflushing a hollow-fiber filter with raw stream water—contaminating the clean side—or forcing a clogged squeeze bag until seams burst. @W06,W04,ED
-verify: Confirm steady normal flow rate, seated O-rings, clean backflush water source and intact housing before packing. @W04,W06,ED
-stop: If flow drops to a trickle despite clean backflushing, or if water bypasses suddenly at high speed, retire the cartridge and switch to boiling or another method. @W04,W28,W02
-diagram: Inspect seals and housing | Clean-water backflush only | Verify normal flow resistance
-visual: Exploded component diagram highlighting O-ring seals, cartridge thread seat, clean-side backflush port and cracked-housing bypass points. Conceptual, not to scale.
+verify: Confirm the specified direction, clean water and compatibility. Treat questionable output as unverified. @W43,W28,ED
+stop: Stop when damage, freezing or treatment integrity is in doubt. Choose a safe independent supply or treatment appropriate to the hazard. @W01,W04,W28
+diagram: Trace normal flow | Reverse only as directed | Check integrity separately
+visual: A simplified Sawyer Squeeze cartridge is shown twice with the feed side at left and the drinking outlet at right. Normal flow goes left to right. In the maintenance view a clean-water syringe at the outlet drives water in the reverse direction. Appearance or restored flow cannot verify filter integrity. Conceptual, not to scale.
 reviewer: Drinking-water treatment and equipment maintenance
 
 Z04-P39 | Disinfect clear water with unscented household chlorine bleach | EPA and CDC emergency disinfection guidance; new manuscript
@@ -478,28 +478,28 @@ Z04-P47 | Match boiling vessels to stoves and outdoor fires safely | B009 vessel
 objective: Prevent tipping burns, vessel failure and carbon monoxide hazards when heating water for microbial treatment.
 applies: Boiling acceptable raw water outdoors on a portable camp stove or authorized campfire ring.
 equipment: Plain single-wall heat-safe metal pot with lid and lifter/handle, stable outdoor stove or authorized grate and level non-combustible base.
-action: Use only single-wall, unlined heat-safe metal vessels—never heat sealed bottles, vacuum-insulated flasks (which can rupture) or plastic containers over flame. @W02,C15,ED
-action: Check pot stability on stove supports or fire grates on level cleared outdoor ground so boiling water cannot tip onto legs or extinguish the burner with spilled fuel. @C15,C02,ED
-action: Keep all stove and fire boiling strictly outdoors away from tents, vestibules and vehicles, and use a pot lifter or insulated grip when removing hot lids. @C05,C16,C15
+action: Select cookware explicitly suited to the appliance and heat source. Never heat a sealed bottle or a vessel whose heating suitability is unknown. @C21,ED
+action: Set the stove on a stable outdoor surface. Check the actual pot against the model’s cookware limits and supports before heating. @C21,C15
+action: Keep stoves out of enclosed shelters, vestibules and vehicles. Keep people clear of hot cookware and use its intended handle or grip. @C05,C16,C21,ED
 failure: Placing a vacuum-insulated steel bottle on coals or balancing an oversized heavy pot on a narrow ultralight stove inside a tent vestibule. @C05,C15,ED
-verify: Confirm single-wall unlined metal construction, unsealed lid venting, level outdoor support and clear space around the hot zone. @C15,C05,ED
-stop: If the vessel is sealed, lined, unstable or the only sheltered space is enclosed, stop heating and use an alternate safe method or supply. @C05,C15,W02
-diagram: Single-wall unlined metal | Level outdoor stove support | Vent lid and clear hot zone
-visual: Exploded view of a safe outdoor boiling assembly contrasting single-wall vented pots against sealed/insulated rupture hazards. Conceptual, not to scale.
+verify: Check compatible cookware, a stable base and unobstructed outdoor space. @C21,C15,C05
+stop: If cookware fit, support or an appropriate outdoor site is uncertain, stop and use a safe alternative. @C21,C05,W02
+diagram: Select compatible open cookware | Verify stable contact | Use outdoors only
+visual: An open cooking pot rests on two visible stove support tips in side view. A top-view inset shows three support contact points within the circular pot base. A sealed bottle is shown separately as an excluded vessel. No stove is lit and no universal pot dimension is supplied. Conceptual, not to scale.
 reviewer: Portable appliance safety and drinking-water safety
 
 Z04-P48 | Prevent bottle, bladder and valve freezing during winter transport | NWS cold safety and CDC cold-weather limits; new manuscript
 objective: Keep treated drinking water liquid and accessible during subfreezing travel without damaging bottles or soaking insulation.
 applies: Winter hiking, skiing, snowshoeing or cold vehicle emergencies below 32°F (0°C).
 equipment: Wide-mouth insulated bottles, tight-sealing leak-proof caps and insulating sleeves or inner-pack placement.
-action: Prefer wide-mouth hard bottles over narrow-neck bottles or thin hydration bite-valves and tubes, which freeze shut quickly in subfreezing wind. @E15,E10,ED
-action: Carry water inside insulated sleeves or near the center of your pack wrapped in spare layers, storing wide-mouth bottles upside down so ice forms away from the threads first. @E15,ED
-action: Check cap gaskets before stowing inside dry insulation or a sleeping bag so a leaky lid cannot soak critical dry clothing or bedding. @E10,W06,ED
+action: Identify the exposed tube and valve on your actual system. Cold can block delivery even when water remains elsewhere in the reservoir. @W44,ED
+action: Use a compatible insulated sleeve where appropriate. Check that water can be dispensed and carry an independent accessible backup. @W44,E20,ED
+action: Check cap and reservoir seals. Keep leaking containers away from dry clothing and sleep insulation. @W06,E10,ED
 failure: Relying on an exposed shoulder-strap hose that freezes solid in the first mile, leaving liters of water inaccessible until camp. @E15,ED
-verify: Confirm caps seal leak-free, mouth openings are accessible without frozen valves and water stays liquid at scheduled drink breaks. @W06,ED
+verify: Check the closure and delivery mechanism without contaminating the drinking surfaces. Confirm the backup is usable. @W06,W44,ED
 stop: Never warm frozen plastic bottles directly over open flame or stove burners; thaw safely in warm water or sheltered body/ambient heat. @W02,C15,ED
-diagram: Wide-mouth leak-proof bottle | Insulated inner-pack carry | Avoid exposed freeze-prone tubes
-visual: Cutaway view of an insulated wide-mouth bottle stored inverted inside pack layers versus a frozen exposed hydration tube. Conceptual, not to scale.
+diagram: Identify the exposed valve | Use compatible insulation | Verify a backup supply
+visual: A reservoir sits inside a pack outline. A delivery tube passes through an insulating sleeve but its mouthpiece remains exposed. Beside it is a closed backup bottle. The diagram distinguishes parts that can freeze without specifying a temperature, carry orientation or guaranteed time. Conceptual, not to scale.
 reviewer: Cold-weather operations and field equipment
 
 Z04-P49 | Label and physically separate raw, in-treatment and potable containers | B009 hygiene and CDC storage; new manuscript
@@ -549,14 +549,14 @@ Z04-P52 | Recognize filter bypass, expired bleach and incomplete UV cycles | CDC
 objective: Catch silent treatment failures before anyone drinks an inadequately treated batch of water.
 applies: Field and household operation of portable filters, chemical disinfectants and battery-powered UV purifiers.
 equipment: Working backup treatment method, product labels, watch/timer and batch tracking log.
-action: Treat sudden unusually fast filter flow, cracked housings, missing O-rings or prior freezing of a wet cartridge as signs of mechanical bypass. @W28,W04
-action: Reject unlabeled, expired or contaminated reagents and any batch that did not meet its official time and dose requirements. Odor cannot verify microbial safety. @W05,W12
-action: Treat blinking error indicators, low-battery shutdowns, turbid water or oversized bottles as incomplete UV cycles that leave microbes active. @W11
+action: Isolate water from a cracked housing or a previously wetted filter suspected of freezing. Flow is not an integrity test. @W28,W43
+action: Reject unidentified or unsuitable disinfectant and any batch with uncertain dose or contact time. Odor cannot confirm treatment. @W05,W12
+action: Follow the UV unit’s specified water clarity, volume and successful-cycle indication. If the cycle is incomplete, hold the batch. @W11,W45
 failure: Drinking a batch after a UV wand flickered out mid-cycle or after a frozen squeeze filter suddenly flowed twice as fast as normal. @W11,W28
-verify: Confirm each treatment batch met its full mechanical integrity, dose/odor or rated UV cycle criterion before releasing it to the clean side. @W04,W11,W12,ED
-stop: Whenever any treatment device shows bypass, power failure or uncertain dose, quarantine the batch and re-treat by boiling (if chemically safe) or switch to another supply. @W02,W11,W28
-diagram: Abnormal flow or UV error | Quarantine suspect batch | Re-boil or switch supply
-visual: Failure-mode illustration linking filter bypass, degraded bleach and aborted UV cycles to observable cues and immediate batch quarantine. Conceptual, not to scale.
+verify: Check the actual treatment record and model-specific success criteria before moving water to protected storage. @W04,W06,W45
+stop: If treatment is uncertain, isolate the water. Use an appropriate verified alternative. For suspected fuel or toxic chemicals, select an independent safe supply. @W01,W02,W45
+diagram: Recognize the failed component | Hold the batch | Use a hazard-appropriate alternative
+visual: Three independent examples show a cracked filter housing, an unreadable reagent label, and a UV unit with an incomplete cycle at a water container. These are reasons to isolate the batch. Neither flow, odor nor a lit display by itself proves successful treatment. Conceptual, not to scale.
 reviewer: Drinking-water treatment and equipment safety
 
 Z04-P53 | Recognize chemical odor, sheen, industrial runoff and taste warnings | CDC and EPA chemical water hazards; new manuscript

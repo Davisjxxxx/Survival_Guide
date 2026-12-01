@@ -3649,6 +3649,101 @@
           "remaining_dependencies": "Cold-weather shelter and equipment safety review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B52",
+      "theme": "Outdoor water and stove equipment, contamination and exclusion conditions",
+      "relationship": "Direction of treatment flow, contact between cookware and supports, exposed tubing, damaged seals and confirmation of treatment.",
+      "plates": [
+        {
+          "page_id": "Z03-P20",
+          "physical_relationship": "An unopened fuel bottle and an aerosol can are pictured in a storage area. Across a separate panel an empty fire ring contains no containers or refuse. No fire, vapor path, pouring action or distance is shown. Conceptual, not to scale.",
+          "source_basis": "C02/C03 Smokey Bear Campfire Safety Guide, Before and During, pp. 1\u20132. C21 MSR PocketRocket 2 DANGER.",
+          "construction": "scripts/w2c_plates_b52.py",
+          "geometry_validation": "Separate object views and sections. No heat source is operated. No universal operating range, cartridge disinfectant setting or universal cookware dimensions.",
+          "inspection": "Inspected the eight corrected figures and reader views in mobile, desktop, color and grayscale context and paired Letter/A4 sheets. Confirmed clean backwash opposes normal flow, the burner arms contact the head, and the full independent-water warning fits the figure.",
+          "card_changes": "Removed detailed ignition behavior and left only the prevention boundary.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Fire prevention and burn-injury safety review pending."
+        },
+        {
+          "page_id": "Z03-P28",
+          "physical_relationship": "A threaded gas canister, a separate liquid-fuel bottle with pump and an unlit solid-fuel tablet in its holder are shown separately. These represent different appliance families. The fuel containers and components are not interchangeable; no operating temperature or altitude is assigned. Conceptual, not to scale.",
+          "source_basis": "C21 MSR PocketRocket 2 product identification, compatible fuel and outdoors-only warning. C13 USDA Forest Service Know Before You Go, current fire restrictions.",
+          "construction": "scripts/w2c_plates_b52.py",
+          "geometry_validation": "Separate object views and sections. No heat source is operated. No universal operating range, cartridge disinfectant setting or universal cookware dimensions.",
+          "inspection": "Inspected the eight corrected figures and reader views in mobile, desktop, color and grayscale context and paired Letter/A4 sheets. Confirmed clean backwash opposes normal flow, the burner arms contact the head, and the full independent-water warning fits the figure.",
+          "card_changes": "Removed categorical cold-weather superiority and assumptions about seasonal restrictions.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Portable appliance safety and fire prevention review pending."
+        },
+        {
+          "page_id": "Z03-P35",
+          "physical_relationship": "A snow cross section covers an existing fire ring shown in section beneath the surface. A second view shows an uneven melt depression above soil and buried organic litter. Neither snow nor a depression establishes a lawful, stable fire site. No ignition or platform construction is shown. Conceptual, not to scale.",
+          "source_basis": "C25 Yosemite Wilderness in Winter, Campfires are often impractical. W41 USGS snow water equivalent. C17 NPS Minimize Campfire Impacts.",
+          "construction": "scripts/w2c_plates_b52.py",
+          "geometry_validation": "Separate object views and sections. No heat source is operated. No universal operating range, cartridge disinfectant setting or universal cookware dimensions.",
+          "inspection": "Inspected the eight corrected figures and reader views in mobile, desktop, color and grayscale context and paired Letter/A4 sheets. Confirmed clean backwash opposes normal flow, the burner arms contact the head, and the full independent-water warning fits the figure.",
+          "card_changes": "Removed unsupported melt rate and any suggestion to construct a platform.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-weather operations and fire prevention review pending."
+        },
+        {
+          "page_id": "Z03-P38",
+          "physical_relationship": "A cold stove and cartridge are shown as separate parts. A close view shows a seal with a missing segment beside an intact reference seal. A damaged seal or suspected leak is a reason to keep the appliance out of service. There is no flame test, ignition sequence or jet repair. Conceptual, not to scale.",
+          "source_basis": "C21 MSR PocketRocket 2 DANGER, leaking gas and seal checks. C05/C16 enclosure exclusions.",
+          "construction": "scripts/w2c_plates_b52.py",
+          "geometry_validation": "Separate object views and sections. No heat source is operated. No universal operating range, cartridge disinfectant setting or universal cookware dimensions.",
+          "inspection": "Inspected the eight corrected figures and reader views in mobile, desktop, color and grayscale context and paired Letter/A4 sheets. Confirmed clean backwash opposes normal flow, the burner arms contact the head, and the full independent-water warning fits the figure.",
+          "card_changes": "Removed flame-color diagnosis and in-field leak or jet troubleshooting.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Portable appliance safety and fire prevention review pending."
+        },
+        {
+          "page_id": "Z04-P38",
+          "physical_relationship": "A simplified Sawyer Squeeze cartridge is shown twice with the feed side at left and the drinking outlet at right. Normal flow goes left to right. In the maintenance view a clean-water syringe at the outlet drives water in the reverse direction. Appearance or restored flow cannot verify filter integrity. Conceptual, not to scale.",
+          "source_basis": "W43 Sawyer Squeeze Filter, cleaning and backwashing FAQs and manufacturer cleaning demonstration. W28 freeze FAQ, W04 CDC filter limits.",
+          "construction": "scripts/w2c_plates_b52.py",
+          "geometry_validation": "Separate object views and sections. No heat source is operated. No universal operating range, cartridge disinfectant setting or universal cookware dimensions.",
+          "inspection": "Inspected the eight corrected figures and reader views in mobile, desktop, color and grayscale context and paired Letter/A4 sheets. Confirmed clean backwash opposes normal flow, the burner arms contact the head, and the full independent-water warning fits the figure.",
+          "card_changes": "Removed universal scrubbing and release by normal flow resistance.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Drinking-water treatment and equipment maintenance review pending."
+        },
+        {
+          "page_id": "Z04-P47",
+          "physical_relationship": "An open cooking pot rests on two visible stove support tips in side view. A top-view inset shows three support contact points within the circular pot base. A sealed bottle is shown separately as an excluded vessel. No stove is lit and no universal pot dimension is supplied. Conceptual, not to scale.",
+          "source_basis": "C21 MSR PocketRocket 2 instructions, Set up stove and use stove to cook, cookware restrictions. C05/C16 combustion exclusion; W02 CDC safe water.",
+          "construction": "scripts/w2c_plates_b52.py",
+          "geometry_validation": "Separate object views and sections. No heat source is operated. No universal operating range, cartridge disinfectant setting or universal cookware dimensions.",
+          "inspection": "Inspected the eight corrected figures and reader views in mobile, desktop, color and grayscale context and paired Letter/A4 sheets. Confirmed clean backwash opposes normal flow, the burner arms contact the head, and the full independent-water warning fits the figure.",
+          "card_changes": "Replaced universal material rules with fit and stove/pot manufacturer instructions.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Portable appliance safety and drinking-water safety review pending."
+        },
+        {
+          "page_id": "Z04-P48",
+          "physical_relationship": "A reservoir sits inside a pack outline. A delivery tube passes through an insulating sleeve but its mouthpiece remains exposed. Beside it is a closed backup bottle. The diagram distinguishes parts that can freeze without specifying a temperature, carry orientation or guaranteed time. Conceptual, not to scale.",
+          "source_basis": "W44 CamelBak Crux Insulated Tube, description and included components. W06 protected water storage; E10 NWS dry gear.",
+          "construction": "scripts/w2c_plates_b52.py",
+          "geometry_validation": "Separate object views and sections. No heat source is operated. No universal operating range, cartridge disinfectant setting or universal cookware dimensions.",
+          "inspection": "Inspected the eight corrected figures and reader views in mobile, desktop, color and grayscale context and paired Letter/A4 sheets. Confirmed clean backwash opposes normal flow, the burner arms contact the head, and the full independent-water warning fits the figure.",
+          "card_changes": "Removed universal freezing order and upside-down storage advice.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-weather operations and field equipment review pending."
+        },
+        {
+          "page_id": "Z04-P52",
+          "physical_relationship": "Three independent examples show a cracked filter housing, an unreadable reagent label, and a UV unit with an incomplete cycle at a water container. These are reasons to isolate the batch. Neither flow, odor nor a lit display by itself proves successful treatment. Conceptual, not to scale.",
+          "source_basis": "W28/W43 Sawyer suspected freezing; W45 Steripen Ultra User Guide, OLED Display Key. W05/W12 CDC water disinfection directions and W01 chemical exclusion.",
+          "construction": "scripts/w2c_plates_b52.py",
+          "geometry_validation": "Separate object views and sections. No heat source is operated. No universal operating range, cartridge disinfectant setting or universal cookware dimensions.",
+          "inspection": "Inspected the eight corrected figures and reader views in mobile, desktop, color and grayscale context and paired Letter/A4 sheets. Confirmed clean backwash opposes normal flow, the burner arms contact the head, and the full independent-water warning fits the figure.",
+          "card_changes": "Separated failed-cycle recognition from proof of microbial or chemical safety.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Drinking-water treatment and equipment safety review pending."
+        }
+      ]
     }
   ]
 }
