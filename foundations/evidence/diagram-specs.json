@@ -5492,24 +5492,7 @@
     "hazard": "Crumbling ledges & quartz dust"
   },
   "Z08-P13": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Gneiss / Schist",
-        "note": "Aligned bands or shiny mica",
-        "limit": "Splits on foliation; watch fibers"
-      },
-      {
-        "name": "Slate",
-        "note": "Very fine flat platy sheets",
-        "limit": "Brittle edges; slippery when wet"
-      },
-      {
-        "name": "Quartzite",
-        "note": "Fused glassy quartz grains",
-        "limit": "Hard; fractures create silica dust"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z08-P14": {
     "type": "w2c_artwork"
@@ -5560,15 +5543,7 @@
     "type": "v02_artwork"
   },
   "Z08-P21": {
-    "type": "hazard_exclusion_map",
-    "variant": "ore",
-    "zones": [
-      "Metallic ore / tailings: zero contact or heat",
-      "Hand-wash & gear-clean perimeter",
-      "Safe photo-only observation station"
-    ],
-    "buffer": "Observe intact; wash hands thoroughly",
-    "report": "Suspected ingestion -> Poison Help 1-800-222-1222"
+    "type": "w2c_artwork"
   },
   "Z08-P22": {
     "type": "failure_mode",
@@ -5577,19 +5552,7 @@
     "correction": "Keep unknown stone out of direct fire"
   },
   "Z08-P23": {
-    "type": "correct_vs_wrong",
-    "variant": "abrasion",
-    "correct_title": "Controlled Tool Maintenance",
-    "correct_items": [
-      "Carry maintained manufactured hone",
-      "Observe sandstone intact without dust"
-    ],
-    "wrong_title": "Uncontrolled Stone Grinding",
-    "wrong_items": [
-      "Dry-grind unknown sandstone blocks",
-      "Assume gritty stone equals safe hone"
-    ],
-    "reason": "Quartz dust harms lungs and irregular grit damages edges"
+    "type": "w2c_artwork"
   },
   "Z08-P24": {
     "type": "w2c_artwork"
@@ -5632,10 +5595,7 @@
     "type": "w2c_artwork"
   },
   "Z08-P28": {
-    "type": "failure_mode",
-    "cause": "Uneven clay shrinkage, steam pockets & unknown metals",
-    "cue": "Cracking, spalling, or porous seepage under heat",
-    "correction": "Use tested metal vessels; keep wild clay non-food"
+    "type": "w2c_artwork"
   },
   "Z08-P29": {
     "type": "geological_strata",
@@ -5649,12 +5609,7 @@
     "hazard": "Wet clay flats pool cold runoff"
   },
   "Z08-P30": {
-    "type": "system_boundary",
-    "variant": "ash_carbon",
-    "zone_a": "Caustic wet wood ash & crude char",
-    "zone_b": "Validated NSF carbon & water care",
-    "barrier": "Keep ash out of eyes, skin & water",
-    "hazard": "STOP: Treated-wood ash holds toxic metals"
+    "type": "w2c_artwork"
   },
   "Z08-P31": {
     "type": "geological_strata",
@@ -5668,10 +5623,7 @@
     "hazard": "Subterranean fire & sudden sink risk"
   },
   "Z08-P32": {
-    "type": "failure_mode",
-    "cause": "Freeze-thaw, saturation & undercut erosion",
-    "cue": "Rim tension cracks, leaning trees, fresh talus",
-    "correction": "Maintain wide setback on stable upland ground"
+    "type": "w2c_artwork"
   },
   "Z08-P33": {
     "type": "geological_strata",
@@ -5830,15 +5782,7 @@
     "cue": "Surface appearance does not establish suitability for heat service"
   },
   "Z08-P51": {
-    "type": "hazard_exclusion_map",
-    "variant": "flakes",
-    "zones": [
-      "Active edge: razor-cut & chip zone",
-      "Bystander eye-safety setback",
-      "First-aid & clean-up perimeter"
-    ],
-    "buffer": "ANSI eye protection + leather gloves",
-    "report": "Deep laceration -> direct pressure & EMS"
+    "type": "w2c_artwork"
   },
   "Z08-P52": {
     "type": "w2c_artwork"
