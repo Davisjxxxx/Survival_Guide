@@ -2,6 +2,12 @@
 
 **Publication: HOLD. No qualified human approval was added; every acceptance below is an AI-checked editorial candidate.**
 
+## December 1 review edition through W2C-B48
+
+The reader has 271 provisional technical plates. B47 adds seven geological material plates and B48 adds six shelter and campsite plates. Of the 110 remaining technical tasks, 63 are queued, 45 require specialists and two require authenticated comparison photographs. The 25 project-wide specialist sign-offs remain open.
+
+Decision W2C-E135 resolves the Z02-P50 follow-up recorded in the November report. The corrected C05 limitation covers the 39 previously citing pages. After the separate shelter-material revision removed C05 from Z02-P37, 38 cards still cite it. The reader QA receipt records the affected page hashes and expanded evidence-panel checks at two widths. All five affected historical batch proofs were recaptured.
+
 ## December 1 review edition through W2C-B46
 
 The review edition contains 258 provisional technical plates across 16 zones and 1,016 allocated pages. B44 added six navigation plates, B45 added eight water and shore-safety plates, and B46 added eight cordage and materials plates. The 381-task completion register lists 76 open production tasks, 45 specialist-blocked tasks and two tasks awaiting authenticated matched imagery. All 28 remaining P1 tasks have a specialist dependency. The older counts below describe the November 29 checkpoint.

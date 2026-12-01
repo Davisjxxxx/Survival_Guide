@@ -3269,6 +3269,79 @@
           "remaining_dependencies": "Industrial hygienist and outdoor safety instructor review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B48",
+      "theme": "Shelter fabrics, attachment points and campsite exposure",
+      "relationship": "A sewn loop carries guy tension, stake displacement releases tension, and overhead material adds weight above an occupied space.",
+      "plates": [
+        {
+          "page_id": "Z02-P36",
+          "physical_relationship": "An enlarged rainfly corner shows a sewn reinforcement patch, a webbing loop emerging from it and a cord attached at the loop. The neighboring single panel has no attachment. A separate plan shows the tent entrance and the clear approach between the side guylines. The model manual determines the actual points and tension. Conceptual, not to scale.",
+          "source_basis": "E51 MSR Tents and Shelters Owner\u2019s Manual, Setup and Use, Using Guy-Outs, detail 2 and Staking, printed pp. 4\u20135. E03 NPS How to Lay Out a Campsite, tripping hazards.",
+          "construction": "scripts/w2c_plates_b48.py",
+          "geometry_validation": "Schematic sections and plan views with independent scales. No prescribed anchor angle, capacity, hazard radius or fire clearance.",
+          "inspection": "Inspected six original and revised color and grayscale figures, actual mobile and desktop pages and six paired Letter/A4 sheets. Verified fly loop and stake connections, open exit, film tear, downward weight and separation of spark detail. Z02-P37 now cites coating compatibility. No load rating or safe clearance is inferred.",
+          "card_changes": "Removed universal equal-tension and pole-crossing directions.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Shelter equipment specialist review pending."
+        },
+        {
+          "page_id": "Z02-P37",
+          "physical_relationship": "A magnified cutaway separates the surface coating and crossing yarns of a woven shelter fabric. A second window shows a continuous sheet with a tear that opens at its edge. These are material constructions only. Neither a tear strength nor wet stretch can be read from the picture. Conceptual, not to scale.",
+          "source_basis": "K16 GEAR AID Silnylon Patches, Product Specifications and fabric compatibility. Gear Aid Which Sealant Should I Use, manufacturer coating on each face. E03 NPS How to Lay Out a Campsite, sparks and tent fabric.",
+          "construction": "scripts/w2c_plates_b48.py",
+          "geometry_validation": "Schematic sections and plan views with independent scales. No prescribed anchor angle, capacity, hazard radius or fire clearance.",
+          "inspection": "Inspected six original and revised color and grayscale figures, actual mobile and desktop pages and six paired Letter/A4 sheets. Verified fly loop and stake connections, open exit, film tear, downward weight and separation of spark detail. Z02-P37 now cites coating compatibility. No load rating or safe clearance is inferred.",
+          "card_changes": "Replaced unsupported universal stretch and tear rankings with construction and compatibility checks.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Shelter materials and fire safety review pending."
+        },
+        {
+          "page_id": "Z02-P38",
+          "physical_relationship": "In the first side view wind approaches an existing low rise with a dry pad on level ground beyond it and an open way out. A separate view shows a dead branch above an otherwise clear campsite. No lee distance, site clearance or weather rating is implied. Conceptual, not to scale.",
+          "source_basis": "E03 NPS Finding and Setting Up a Campsite, Which Campsite is the Best? and How to Lay Out a Campsite. E05 NWS Winter Weather, Outside. E13 USFS Hazard Tree Safety, What You Can Do to Reduce Risk.",
+          "construction": "scripts/w2c_plates_b48.py",
+          "geometry_validation": "Schematic sections and plan views with independent scales. No prescribed anchor angle, capacity, hazard radius or fire clearance.",
+          "inspection": "Inspected six original and revised color and grayscale figures, actual mobile and desktop pages and six paired Letter/A4 sheets. Verified fly loop and stake connections, open exit, film tear, downward weight and separation of spark detail. Z02-P37 now cites coating compatibility. No load rating or safe clearance is inferred.",
+          "card_changes": "Removed claims that one can verify zero overhead risk or a universally safe lee.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-weather shelter and wilderness safety review pending."
+        },
+        {
+          "page_id": "Z02-P39",
+          "physical_relationship": "A weathered overhead branch and wet debris span an empty space. Downward arrows represent gravity on the accumulated material. A split is visible in the wood. The drawing omits supports and joints and gives no estimate of capacity or safe occupancy. Conceptual, not to scale.",
+          "source_basis": "E03 NPS Which Campsite is the Best?, dead branches overhead. E13 USFS Hazard Tree Safety, What You Can Do to Reduce Risk. Downward gravity arrows are a schematic explanation only.",
+          "construction": "scripts/w2c_plates_b48.py",
+          "geometry_validation": "Schematic sections and plan views with independent scales. No prescribed anchor angle, capacity, hazard radius or fire clearance.",
+          "inspection": "Inspected six original and revised color and grayscale figures, actual mobile and desktop pages and six paired Letter/A4 sheets. Verified fly loop and stake connections, open exit, film tear, downward weight and separation of spark detail. Z02-P37 now cites coating compatibility. No load rating or safe clearance is inferred.",
+          "card_changes": "Removed implication of a validated improvised alternative or predictable failure timing.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-weather shelter and structural safety review pending."
+        },
+        {
+          "page_id": "Z02-P40",
+          "physical_relationship": "An open-sided windbreak covers an insulated ground pad. In a separate detail, a moving spark reaches the surface of a fabric swatch and a small hole interrupts the fabric. The two drawings have independent scales and show no campfire-to-shelter setback. Conceptual, not to scale.",
+          "source_basis": "E03 NPS How to Lay Out a Campsite, paragraph on fire sparks and tent fabric. C01/C02/C04 fire law and supervision. C05/C16 CPSC and CDC enclosure exclusions.",
+          "construction": "scripts/w2c_plates_b48.py",
+          "geometry_validation": "Schematic sections and plan views with independent scales. No prescribed anchor angle, capacity, hazard radius or fire clearance.",
+          "inspection": "Inspected six original and revised color and grayscale figures, actual mobile and desktop pages and six paired Letter/A4 sheets. Verified fly loop and stake connections, open exit, film tear, downward weight and separation of spark detail. Z02-P37 now cites coating compatibility. No load rating or safe clearance is inferred.",
+          "card_changes": "Paired an open sleeping space and enlarged fabric damage without implying a safe setback.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Fire prevention and cold-weather shelter review pending."
+        },
+        {
+          "page_id": "Z02-P46",
+          "physical_relationship": "Two sections show the same fly attachment and stake. A straight guy joins the seated stake in the first. In the second the stake has moved toward the fly, leaving disturbed soil and a slack, curved line. The sections show a possible failure, not a method of storm repair. Conceptual, not to scale.",
+          "source_basis": "E51 MSR Setup and Use, Staking and Using Guy-Outs. E16 NWS During a High Wind Event, Take Shelter and If Caught Outside or Driving, https://www.weather.gov/safety/wind-during. E13 USFS What You Can Do to Reduce Risk.",
+          "construction": "scripts/w2c_plates_b48.py",
+          "geometry_validation": "Schematic sections and plan views with independent scales. No prescribed anchor angle, capacity, hazard radius or fire clearance.",
+          "inspection": "Inspected six original and revised color and grayscale figures, actual mobile and desktop pages and six paired Letter/A4 sheets. Verified fly loop and stake connections, open exit, film tear, downward weight and separation of spark detail. Z02-P37 now cites coating compatibility. No load rating or safe clearance is inferred.",
+          "card_changes": "Removed storm retensioning and assurances based on trees showing no damage.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Weather safety and shelter equipment review pending."
+        }
+      ]
     }
   ]
 }

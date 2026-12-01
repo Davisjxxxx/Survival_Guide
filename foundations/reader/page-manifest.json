@@ -3387,26 +3387,22 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Attach guylines strictly to manufacturer-reinforced seam loops and pole-crossing tabs—never pinch unreinforced fabric panels that tear under gust loads.",
+        "text": "Locate the guy points on the fly using the instructions for that tent. Attach cords to those points.",
         "claims": [
-          "E20",
-          "E16",
+          "E51"
+        ]
+      },
+      {
+        "text": "Follow the model directions for stake placement and tension. An adjacent fabric panel does not substitute for a missing attachment.",
+        "claims": [
+          "E51",
           "ED"
         ]
       },
       {
-        "text": "Set guyline angles cleanly outward along seam load lines and equalize tension across opposing sides so no single windward corner takes the full shock load.",
+        "text": "Keep the entrance and walking route clear of lines and stakes.",
         "claims": [
-          "E16",
-          "E20",
-          "ED"
-        ]
-      },
-      {
-        "text": "Use high-visibility cordage or mark lines clearly at walking routes so companions do not trip in the dark, snapping stakes or ripping seams.",
-        "claims": [
-          "E02",
-          "E20",
+          "E03",
           "ED"
         ]
       }
@@ -3414,21 +3410,22 @@
     "batch": "08-f07-z02-shelter",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Share wind loads across multiple reinforced attachment points rather than stressing a single fabric corner.",
+    "objective": "Identify the model’s intended guy points and keep lines clear of the entrance.",
     "applies": "Securing tents and tarps in open, breezy or storm-prone camps using manufacturer tie-out loops.",
     "equipment": "High-visibility reflective guyline cord, line tensioners or adjustable hitches and suitable stakes.",
     "failure": {
-      "text": "Guying out only one windward corner tightly while leaving pole-midpoints unguyed, snapping a flexed tent pole during a cross-gust.",
+      "text": "A cord attached to plain fabric lacks the sewn connection shown in the manual. A line across the entrance creates a trip hazard.",
       "claims": [
-        "E16",
-        "E20"
+        "E51",
+        "E03",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Walk around the shelter checking that all windward guylines share even tension, stay clear of exit paths and keep rainfly separated from inner walls.",
+      "text": "Trace each cord from its designated attachment to its stake. Check the entrance and footpaths in daylight.",
       "claims": [
-        "E16",
-        "E20",
+        "E51",
+        "E03",
         "ED"
       ]
     },
@@ -3439,8 +3436,8 @@
         "E17"
       ]
     },
-    "diagram": "Reinforced seam loops | Even outward tension angles | Visible lines clear of exits",
-    "visual": "Exploded layout showing reinforced guyline attachment points, balanced opposing tension vectors and unobstructed walking/exit corridors. Conceptual, not to scale.",
+    "diagram": "Identify the designated loop | Follow the model instructions | Keep the approach clear",
+    "visual": "An enlarged rainfly corner shows a sewn reinforcement patch, a webbing loop emerging from it and a cord attached at the loop. The neighboring single panel has no attachment. A separate plan shows the tent entrance and the clear approach between the side guylines. The model manual determines the actual points and tension. Conceptual, not to scale.",
     "reviewer": "Shelter equipment specialist"
   },
   {
@@ -3451,50 +3448,47 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that silicone- or polyurethane-coated nylon sags when wet and requires re-tensioning in rain, whereas polyester stretches less when wet but varies by denier and coating quality.",
+        "text": "Use the manufacturer’s material description to identify the fabric, coating and permitted adjustments. A woven nylon or polyester face may have a different coating on each side.",
         "claims": [
-          "E20",
+          "E52"
+        ]
+      },
+      {
+        "text": "In the film example, a tear opens at the sheet edge. Check the specified substrate before choosing any repair product. A drawing cannot establish anchor capacity.",
+        "claims": [
+          "K16",
+          "E52",
           "ED"
         ]
       },
       {
-        "text": "Recognize that disposable polyethylene sheeting tears rapidly along small punctures, traps heavy condensation and offers low wind resistance compared to ripstop fabrics.",
+        "text": "Keep sparks, flames and hot coals away from fabric and film. Sparks can perforate or ignite a tent.",
         "claims": [
-          "E09",
-          "E16",
-          "ED"
-        ]
-      },
-      {
-        "text": "Keep ALL synthetic fabrics and plastic sheets well away from stove flames, campfire sparks and hot coals—ultralight synthetics melt and ignite rapidly, causing severe burns.",
-        "claims": [
+          "E03",
           "C02",
-          "C15",
-          "C05"
+          "ED"
         ]
       }
     ],
     "batch": "08-f07-z02-shelter",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Account for wet stretch, UV degradation, tear propagation and heat/spark vulnerability across common shelter fabrics.",
+    "objective": "Distinguish woven shelter fabric from continuous film and check a product’s specified uses and repair compatibility.",
     "applies": "Selecting, pitching and caring for manufactured tarps, tents and improvised plastic sheeting.",
     "equipment": "Shelter material specification sheet, compatible repair tape and fire-separation awareness.",
     "failure": {
-      "text": "Pitching a nylon rainfly tightly in dry afternoon air without re-checking wet sag at night, letting wet fabric droop onto sleeping bags, or sparking a synthetic tarp near a stove.",
+      "text": "A repair product chosen solely because the face looks smooth may be incompatible with its coating.",
       "claims": [
-        "E20",
-        "C15",
-        "ED"
+        "K16",
+        "E52"
       ]
     },
     "verify": {
-      "text": "Identify your shelter's primary fabric class, check wet-tension adjustment access and confirm zero flame or spark sources operate nearby.",
+      "text": "Identify the coating on the repair face, check compatibility in the product instructions and keep ignition sources away.",
       "claims": [
-        "E20",
-        "C02",
-        "C15",
-        "ED"
+        "E52",
+        "K16",
+        "E03"
       ]
     },
     "stop": {
@@ -3504,8 +3498,8 @@
         "E20"
       ]
     },
-    "diagram": "Nylon: retension when wet | Polyester: lower wet sag | All synthetics: melt near flame",
-    "visual": "Comparative configuration contrasting wet-stretch, tear behavior, UV aging and spark/heat sensitivity across nylon, polyester and plastic film. Conceptual, not to scale.",
+    "diagram": "Distinguish weave from film | Identify coating before repair | Protect fabric from sparks",
+    "visual": "A magnified cutaway separates the surface coating and crossing yarns of a woven shelter fabric. A second window shows a continuous sheet with a tear that opens at its edge. These are material constructions only. Neither a tear strength nor wet stretch can be read from the picture. Conceptual, not to scale.",
     "reviewer": "Shelter materials and fire safety"
   },
   {
@@ -3516,15 +3510,16 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Select an immovable natural barrier—such as a terrain rise, solid rock outcrop or firmly embedded low log—after confirming zero overhead dead limbs, rolling rocks or runoff channels.",
+        "text": "Look for low terrain cover from wind. Avoid drainage channels, unstable slopes and trees with dead limbs over the site.",
         "claims": [
-          "E05",
+          "E03",
           "E04",
+          "E05",
           "E13"
         ]
       },
       {
-        "text": "Position your dry insulated bed tightly on the calmer leeward side while keeping an open, unobstructed exit path clear of stacked sticks or snow banks.",
+        "text": "If a site remains suitable, use dry ground insulation and keep a clear route away. The sheltered side changes as the wind changes.",
         "claims": [
           "E05",
           "E15",
@@ -3532,9 +3527,9 @@
         ]
       },
       {
-        "text": "Resist stacking heavy dead branches overhead to create a roof; a low open windbreak paired with dry insulation avoids overhead collapse hazards and saves critical energy.",
+        "text": "Leave branches and overhead debris in place. Move to another site if a hazard is present or uncertain.",
         "claims": [
-          "E05",
+          "E03",
           "E13",
           "ED"
         ]
@@ -3543,7 +3538,7 @@
     "batch": "08-f07-z02-shelter",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Use sound natural terrain features or low fallen logs for wind shelter while keeping overhead collapse risk zero.",
+    "objective": "Assess wind protection, drainage, overhead hazards and an unobstructed route away from a site.",
     "applies": "Emergency exposure reduction on stable ground when no manufactured shelter or building is available.",
     "equipment": "Existing stable natural feature (terrain rise, sound boulder or immovable grounded log), dry insulation and wind clothing.",
     "failure": {
@@ -3555,9 +3550,9 @@
       ]
     },
     "verify": {
-      "text": "Confirm the natural barrier cannot roll or shift, zero load hangs overhead and you can stand and exit freely.",
+      "text": "Check the overhead view, surface drainage and way out while you can still relocate.",
       "claims": [
-        "E05",
+        "E03",
         "E13",
         "ED"
       ]
@@ -3570,8 +3565,8 @@
         "T06"
       ]
     },
-    "diagram": "Stable grounded barrier | Dry bed in leeward eddy | Zero overhead load; clear exit",
-    "visual": "Cutaway view comparing a safe low grounded windbreak and insulated bed against an unsafe stacked-limb overhead load. Conceptual, not to scale.",
+    "diagram": "Observe wind and terrain | Reject dead overhead limbs | Keep an exit open",
+    "visual": "In the first side view wind approaches an existing low rise with a dry pad on level ground beyond it and an open way out. A separate view shows a dead branch above an otherwise clear campsite. No lee distance, site clearance or weather rating is implied. Conceptual, not to scale.",
     "reviewer": "Cold-weather shelter and wilderness safety"
   },
   {
@@ -3582,7 +3577,7 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Inspect site safety first—reject dead standing trees, runoff channels and snow-loaded canopies before considering any natural materials.",
+        "text": "Check the site for overhead deadwood, drainage channels and material that could fall. Choose another site when a hazard is present.",
         "claims": [
           "E03",
           "E04",
@@ -3590,18 +3585,17 @@
         ]
       },
       {
-        "text": "Recognize that deadfall ridgepoles and side ribs have unpredictable internal rot, knots and joint slippage; fallen-branch framing carries ZERO validated snow-load or wind-load rating.",
+        "text": "A branch can be split or decayed. A field sketch cannot establish its strength or the capacity of its connections.",
         "claims": [
           "E13",
-          "E05",
           "ED"
         ]
       },
       {
-        "text": "Recognize that wet leaves, damp moss or melting snow piled onto an improvised frame soak bedding rapidly and add sudden roof weight that can collapse onto an occupied sleeping area.",
+        "text": "Water and snow add weight above the empty space. The arrows show its direction only. Do not occupy an improvised roof of unknown capacity.",
         "claims": [
           "E05",
-          "E10",
+          "E13",
           "ED"
         ]
       }
@@ -3621,9 +3615,9 @@
       ]
     },
     "verify": {
-      "text": "Confirm you can explain why a low windbreak plus dry ground insulation beats an untested overhead roof when wood soundness or weather loading is uncertain.",
+      "text": "Identify the overhead material and the space exposed below. Move to another refuge when capacity is uncertain.",
       "claims": [
-        "E05",
+        "E03",
         "E13",
         "ED"
       ]
@@ -3636,8 +3630,8 @@
         "ED"
       ]
     },
-    "diagram": "Unrated deadfall support | Unknown rot and roof weight | Prefer safe windbreak or rated tent",
-    "visual": "Cutaway hazard schematic of an improvised branch A-frame labeling unvalidated ridge support, wet debris weight and collapse risk. Conceptual, not to scale.",
+    "diagram": "Recognize added weight | Keep the space empty | Select another refuge",
+    "visual": "A weathered overhead branch and wet debris span an empty space. Downward arrows represent gravity on the accumulated material. A split is visible in the wood. The drawing omits supports and joints and gives no estimate of capacity or safe occupancy. Conceptual, not to scale.",
     "reviewer": "Cold-weather shelter and structural safety"
   },
   {
@@ -3703,8 +3697,8 @@
         "C08"
       ]
     },
-    "diagram": "Open windbreak shelter | Unvalidated clearance zone | Separate attended lawful fire",
-    "visual": "Cutaway schematic highlighting swirling wind/spark hazard between an open lean-to and an outdoor fire, explicitly noting no universal safe distance. Conceptual, not to scale.",
+    "diagram": "Separate sleeping and fire areas | Recognize spark damage | Use the no-fire plan",
+    "visual": "An open-sided windbreak covers an insulated ground pad. In a separate detail, a moving spark reaches the surface of a fabric swatch and a small hole interrupts the fabric. The two drawings have independent scales and show no campfire-to-shelter setback. Conceptual, not to scale.",
     "reviewer": "Fire prevention and cold-weather shelter"
   },
   {
@@ -4046,26 +4040,23 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Watch and listen for flapping panels, rhythmic pole slapping, creeping ground stakes, elongated needle holes along seams and slackening guylines as gusts increase.",
+        "text": "In suitable weather, check the fly attachment, line and stake against the model’s pitching instructions. A moved stake or slack guy can reduce support.",
         "claims": [
-          "E16",
-          "E20",
+          "E51",
           "ED"
         ]
       },
       {
-        "text": "Re-tension guylines, add secondary anchors or lower windward tarp edges ONLY while conditions outside remain safe and clear of falling limbs.",
+        "text": "Wind can change before damage is visible. Do not stay to repair a shelter during a high wind or severe thunderstorm warning. Seek a sturdy building.",
         "claims": [
-          "E16",
-          "E13",
-          "E20"
+          "E16"
         ]
       },
       {
-        "text": "Reassess surrounding trees immediately whenever wind picks up—sound shelters cannot protect occupants from falling trunks or snapped overhead branches.",
+        "text": "If caught outside without a building nearby, follow NWS guidance and stay away from trees and power lines.",
         "claims": [
-          "E13",
-          "E16"
+          "E16",
+          "E13"
         ]
       }
     ],
@@ -4083,10 +4074,10 @@
       ]
     },
     "verify": {
-      "text": "Confirm all windward stakes remain seated, guylines hold steady tension and surrounding timber shows zero active limb failure.",
+      "text": "Identify the intended anchor location and a route to substantial shelter before severe weather arrives.",
       "claims": [
         "E16",
-        "E13",
+        "E51",
         "ED"
       ]
     },
@@ -4098,8 +4089,8 @@
         "E18"
       ]
     },
-    "diagram": "Gusts loosen stakes & seams | Flapping & bowed poles warn | Retension early or vacate",
-    "visual": "Failure-mode illustration linking wind gusts and saturated soil to creeping stakes, seam stress cues and early relocation triggers. Conceptual, not to scale.",
+    "diagram": "Trace the line to its stake | Recognize displacement or slack | Leave for substantial shelter",
+    "visual": "Two sections show the same fly attachment and stake. A straight guy joins the seated stake in the first. In the second the stake has moved toward the fly, leaving disturbed soil and a slack, curved line. The sections show a possible failure, not a method of storm repair. Conceptual, not to scale.",
     "reviewer": "Weather safety and shelter equipment"
   },
   {
@@ -4308,10 +4299,11 @@
         ]
       },
       {
-        "text": "Recognize that cracking a tent door, roof vent or garage door does NOT prevent lethal carbon monoxide accumulation—and high altitude worsens incomplete combustion.",
+        "text": "An open vent or partly open door does not make fuel use safe inside. At high altitude, CPSC reports increased risk of carbon monoxide poisoning.",
         "claims": [
           "C05",
-          "C16"
+          "C16",
+          "C24"
         ]
       },
       {

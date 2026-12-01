@@ -49,7 +49,7 @@
         "bookmarks": 6,
         "extracted_section_order": true
       },
-      "sha256": "d6faa704c62dd999014ac8684625f8239ceae6e44b471ae29932b15532c3e86c"
+      "sha256": "797aafb463a8980495681526b7be2a73230bc1319e9f7543e35876eb70cb6bc4"
     },
     "visual/w2c_context/W2C-B19/W2C-B19-a4.pdf": {
       "inspection": {
@@ -61,7 +61,7 @@
         "bookmarks": 6,
         "extracted_section_order": true
       },
-      "sha256": "23c29313a1cbe124bf59c45ded12c3c786d6dcd86b8aa9913eeb43ec5a54270b"
+      "sha256": "8e94f727f7b13ba2737d0b825c90a14388f3a6ee8ea7f5f8caddfcb29be840e3"
     },
     "visual/w2c_context/W2C-B19/W2C-B19-compare.jpg": {
       "sha256": "bd46fd264fc9b302a9dc9fb228aed99ff06f8a45f1aacc5c08514dd449d021e1",
@@ -97,6 +97,76 @@
         1570,
         1675
       ]
+    }
+  },
+  "comparison_inputs": {
+    "Z12-P11": {
+      "path": "original/Z12-P11.svg",
+      "sha256": "73571c56d89789b3d4c99d3643f881f6baacf2581783a5a2907158d7a70eb6bb"
+    },
+    "Z12-P37": {
+      "path": "original/Z12-P37.svg",
+      "sha256": "442d8409fec04d0fc4947f29369d1e6425b407f496fa86b523650309fd481f60"
+    },
+    "Z12-P44": {
+      "path": "original/Z12-P44.svg",
+      "sha256": "020aed3e5e2804d7229905432719bc843d9dec37834d8e347c2d482ee785c6c2"
+    },
+    "Z12-P46": {
+      "path": "original/Z12-P46.svg",
+      "sha256": "fa24f104be32f7935741937b271c8cc6dc34a92626f7da57e75f519c2f0930e0"
+    },
+    "Z12-P58": {
+      "path": "original/Z12-P58.svg",
+      "sha256": "e37b0dd5ceef8713aa5bc5d5384c055068aab83d076e7c357607317b2950b849"
+    },
+    "Z12-P59": {
+      "path": "original/Z12-P59.svg",
+      "sha256": "ab605290d925485f848b2013437eaec1021c4032c15c4fa5012c5dee4ea72390"
+    }
+  },
+  "rendered_inputs": {
+    "Z12-P11": {
+      "reader/Z12-P11.html": "37aeddada421b7c66b0a715fd05ba543db6eb64010239089ed43057faf80279d",
+      "reader/visuals/Z12-P11.svg": "7703477926b957529b7dc200e4e84196f08e2d6dae0d86098ea317d7719d6e26",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
+    },
+    "Z12-P37": {
+      "reader/Z12-P37.html": "1ec737388e388c512dbe4e35eee4f3f05af678093f9f9792c6fa32604e29933b",
+      "reader/visuals/Z12-P37.svg": "d5954cdb8413a03ca60b9adb5ed3fcd6e5dc4eca29666ecaa27af486046f351d",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
+    },
+    "Z12-P44": {
+      "reader/Z12-P44.html": "541f6ddf7dfc0552df2068dc47de6260e11d368f93b312e95ae9a983b645cc2f",
+      "reader/visuals/Z12-P44.svg": "ce3d0b52977417f502416da0c47c273eff80f6d61f4c34439c52ace749162898",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
+    },
+    "Z12-P46": {
+      "reader/Z12-P46.html": "7caba0d005d0717145c27996be06318b779443b2d78b5ea420c9090de7dd19c3",
+      "reader/visuals/Z12-P46.svg": "153bac994024911df6411ffe6bec9007ff24c51a886c4fec8de0b1e6a50b176e",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
+    },
+    "Z12-P58": {
+      "reader/Z12-P58.html": "af5d9b4fdf1d59a9f029c96890fd21482e17f89e167f962c5d1aa8a1792e2d29",
+      "reader/visuals/Z12-P58.svg": "1ba4f843843799e8bf23dfba01a7c416ae297c3a20d8cc339a1f57b06686e85d",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
+    },
+    "Z12-P59": {
+      "reader/Z12-P59.html": "5fbd8316f4f27d029eeb93a5a93d510c6ee2898635da5d791cf0d26e64ed781b",
+      "reader/visuals/Z12-P59.svg": "0f75d6515beb91fd60236af0a413f28831fe7dc71fb6b8fafed668fb967ce8fe",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
     }
   },
   "chromium": "155.0.8059.79"
