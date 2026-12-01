@@ -10920,14 +10920,14 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Record accepted Latin binomial, naming authority, and key historical synonyms for every profile because common names like hemlock, nightshade, elder, or wild carrot span unrelated safe and lethal taxa.",
+        "text": "Record the scientific name and author exactly as used by the named authority. Preserve linked synonyms as separate names under that treatment.",
         "claims": [
-          "B03",
+          "B27",
           "B04"
         ]
       },
       {
-        "text": "Keep plant taxonomy (USDA PLANTS, Bell Museum Herbarium) strictly separate from fungal taxonomy (MyCoPortal, Bell Museum Fungarium) because naming rules and revisions diverge.",
+        "text": "Use the appropriate plant or fungal reference and the voucher record for the material under review. A common name alone cannot establish identity.",
         "claims": [
           "B02",
           "B03",
@@ -10935,10 +10935,12 @@
         ]
       },
       {
-        "text": "Log the exact taxonomic reference date on every voucher sheet because genetic studies periodically split familiar species complexes.",
+        "text": "Record the source and review date. A taxonomic crosswalk does not authenticate a specimen or authorize consumption.",
         "claims": [
-          "B04",
-          "B05"
+          "B27",
+          "B02",
+          "B24",
+          "ED"
         ]
       }
     ],
@@ -10948,8 +10950,8 @@
     "objective": "Eliminate dangerous common-name collisions by anchoring every species record to accepted Latin binomials, authorities, and verified synonyms.",
     "applies": "Cross-referencing regional field guides, USDA PLANTS, ITIS, Bell Museum Atlas, and MyCoPortal.",
     "equipment": "USDA PLANTS / ITIS / MyCoPortal taxonomic reference, notebook.",
-    "diagram": "Anchor to Latin binomial & author | Track regional legacy synonyms | Reject ambiguous common names",
-    "visual": "Conceptual nomenclature gate separating verified Latin binomials from ambiguous overlapping common names.",
+    "diagram": "Record name and author | Preserve the source’s synonym | Leave specimen determination to review",
+    "visual": "A specimen-independent name record displays the accepted name and its author under the ITIS treatment for TSN 530811. The synonym is paired with its own author. A separate voucher label leaves the specimen determination blank. A name crosswalk alone provides no identification or consumption clearance. Conceptual, not to scale.",
     "failure": {
       "text": "Confusing Eastern hemlock conifer (Tsuga) with lethal water hemlock (Cicuta) or poison hemlock (Conium) through common names risks fatal ingestion.",
       "claims": [
@@ -11532,27 +11534,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Reject the so-called universal edibility test (rubbing unknown plants on wrists, lips, or tongue in timed steps) completely: tiny doses of water hemlock or amatoxin mushrooms cause delayed fatal organ failure without immediate lip burn.",
+        "text": "Do not taste, chew or rub unidentified material on skin to decide whether it is edible. Keep it out of food.",
         "claims": [
-          "B07",
+          "B24",
           "B11",
-          "B24"
+          "ED"
         ]
       },
       {
-        "text": "Reject wildlife-browsing myths (\"if squirrels or deer eat it, humans can\"), silver-spoon tarnish tests, cap-peeling rules, and garlic-cooking myths—animals tolerate toxins lethal to humans, and amanitin/gyromitrin/alkaloids fail every folk cue.",
+        "text": "Wildlife feeding or an apparent match to a familiar specimen does not establish human food safety. Keep identification and consumption withheld.",
         "claims": [
-          "B07",
-          "B24"
+          "B24",
+          "ED"
         ]
       },
       {
-        "text": "Reject the myth that boiling destroys all plant and mushroom toxins: amatoxins in lethal Amanita and Galerina species are not removed by boiling, cooking or drying.",
+        "text": "Cooking does not reliably destroy toxins in poisonous wild mushrooms. Do not use heating as a safety test.",
         "claims": [
-          "B26",
-          "B06",
-          "B07",
-          "B24"
+          "B24",
+          "B26"
         ]
       }
     ],
@@ -11562,15 +11562,13 @@
     "objective": "Explicitly dismantle dangerous survival folklore—skin/lip rub tests, animal-browsing myths, silver-spoon tests, and universal boiling myths.",
     "applies": "All wild plant and fungal safety education.",
     "equipment": "CDC MMWR toxicology reports, Poison Control guidance.",
-    "diagram": "Reject lip/skin rub edibility tests | Reject animal-eating safety myths | Know toxins that survive boiling",
-    "visual": "Conceptual correct-versus-incorrect plate contrasting scientific multi-character verification against lethal folk edibility tests.",
+    "diagram": "Exclude unidentified material | Reject taste and cooking tests | Contact poison experts after exposure",
+    "visual": "A lidded food pot and an independently sourced meal stand apart from an unverified item represented by a closed sample envelope with a question mark. A cooking lid cannot establish the contents or safety of that sample. No edible or poisonous species or testing procedure is depicted. Conceptual, not to scale.",
     "failure": {
-      "text": "Trusting a lip-rub test or boiling an unknown woodland mushroom directly causes fatal liver failure or neurotoxic seizures.",
+      "text": "Treating a cooked or familiar-looking wild mushroom as edible can lead to poisoning; symptoms may be delayed.",
       "claims": [
-        "B06",
-        "B07",
-        "B11",
-        "B24"
+        "B24",
+        "B26"
       ]
     },
     "verify": {
@@ -11580,9 +11578,10 @@
       ]
     },
     "stop": {
-      "text": "Stop immediately if anyone proposes a taste test, skin-rub test, or folk-cooking shortcut on an unknown plant or mushroom.",
+      "text": "Stop any proposed taste or skin test. After suspected ingestion, promptly contact Poison Control; use emergency services for a medical emergency.",
       "claims": [
-        "B24"
+        "B24",
+        "B26"
       ]
     },
     "reviewer": "Medical toxicologist, botanist, and mycologist"
@@ -11806,8 +11805,8 @@
     "objective": "Integrate historical B011 botanical and fungal lead pointers cleanly under modern P19-A/B voucher, rights, and consumption HOLD gates.",
     "applies": "Editorial lineage bridging frozen Track B B011 leads to the Z05 atlas.",
     "equipment": "Frozen B011 crosswalk record, z05-taxonomic-register.tsv, photo-requirements.tsv.",
-    "diagram": "Audit historical B011 species leads | Bind each to current Latin taxonomy | Keep zero fabricated photo plates",
-    "visual": "Conceptual lineage governance plate showing historical B011 leads routed through taxonomic register, open photo queue, and specialist HOLD.",
+    "diagram": "Read the B011 crosswalk | Track the authenticated evidence | Preserve consumption HOLD",
+    "visual": "A B011 archive slip records a research lead and zero acquired diagnostic plates. Beside it, the current review record has separate boxes for the named taxon, authenticated photographic view and qualified review. The photo space is empty and the decision remains on hold. No specimen is invented. Conceptual, not to scale.",
     "failure": {
       "text": "Treating historical lead spreadsheets as verified field identification plates bypasses taxonomy, lookalike screening, and image rights.",
       "claims": [
@@ -19801,23 +19800,23 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Verify special reciprocal or separate border-water regulations on Minnesota boundary waters with Wisconsin, Iowa, North Dakota, South Dakota, and Ontario.",
+        "text": "Identify the precise water and proposed route. Border waters can have separate entries. Check the current rule for both the water and activity.",
         "claims": [
-          "H01",
-          "H02"
+          "H20",
+          "H01"
         ]
       },
       {
-        "text": "Recognize that tribal reservation lands and ceded-territory treaty frameworks carry distinct sovereign wildlife and fisheries authorities; check applicable tribal and DNR notices.",
+        "text": "Consult the relevant tribal authority for tribal or treaty jurisdiction. Reservation boundaries and ceded territories are distinct and cannot be inferred from a generic state map.",
         "claims": [
-          "H01",
-          "H02"
+          "H21",
+          "H20"
         ]
       },
       {
-        "text": "Obtain explicit permission before entering posted or agricultural private land, obeying Minnesota trespass statutes and leaving gates and crops undisturbed.",
+        "text": "Use a lawful public entry point or obtain permission to cross private land. Public water does not itself grant access over private property.",
         "claims": [
-          "H02"
+          "H20"
         ]
       }
     ],
@@ -19827,8 +19826,8 @@
     "objective": "Respect overlapping state-border, federal, tribal, and private-property jurisdictions governing hunting and fishing access.",
     "applies": "Boundary waters, Lake Superior, Mississippi/St. Croix/Red River borders, tribal reservations, and private farmland/forests.",
     "equipment": "Current parcel/public-land map, written landowner permission where applicable, border-water rules.",
-    "diagram": "Confirm exact water or parcel jurisdiction | Respect tribal and border treaties | Secure private landowner permission",
-    "visual": "Conceptual spatial boundary diagram distinguishing state public lands, tribal jurisdictions, border waters, and private property.",
+    "diagram": "Verify the exact water | Identify applicable authorities | Use a lawful access route",
+    "visual": "A schematic shoreline has public access on one parcel and private land on another. A dashed jurisdiction boundary crosses the water away from the parcel edge. A separate map-key panel names the authorities to check, including the relevant tribal authority. No actual treaty line or entitlement is mapped. Conceptual, not to scale.",
     "failure": {
       "text": "Assuming a Minnesota state license authorizes entry onto private agricultural fields, reservation waters, or opposite-state shorelines causes trespass and poaching violations.",
       "claims": [
@@ -20091,33 +20090,34 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Confirm whether a stream or lake is a Minnesota DNR Designated Trout Water requiring a valid trout stamp, specific open seasons, and artificial-only or barbless gear rules.",
+        "text": "Read the waterbody or reach listing and effective dates. Check trout stamp, license, season and gear requirements, including applicable exceptions.",
         "claims": [
+          "H20",
           "H01"
         ]
       },
       {
-        "text": "Distinguish native brook trout (light worm-like vermiculations on dark back, white-edged lower fins) from brown and rainbow trout, obeying strict North Shore steelhead and brook-trout regulations.",
+        "text": "Use official identification resources and water-specific retention rules. The map does not identify any fish; if identification is uncertain, do not retain it.",
         "claims": [
-          "H01",
-          "H06"
+          "H06",
+          "H20"
         ]
       },
       {
-        "text": "Keep hands wet when unhooking trout and stop catch-and-release fishing when stream temperatures climb into thermal-stress levels during hot summer afternoons.",
+        "text": "Warm water can stress fish. Follow current DNR and local guidance and stop when conditions threaten fish welfare.",
         "claims": [
-          "H06"
+          "H24"
         ]
       }
     ],
     "batch": "18-p17-z06-harvest",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Verify trout-stamp requirements, designated trout-stream boundaries, and cold-water conservation rules.",
+    "objective": "Determine which reach and current rules apply, and recognize when uncertainty or warm-water stress should stop fishing.",
     "applies": "Southeastern spring creeks, North Shore tributaries, and deep northern lake-trout lakes.",
     "equipment": "Minnesota trout/salmon stamp, DNR designated trout-stream map, thermometer for stream-temp checks.",
-    "diagram": "Verify designated stream boundaries | Confirm trout stamp & gear rules | Halt fishing in warm summer water",
-    "visual": "Conceptual regulatory boundary highlighting designated trout waters, trout-stamp mandate, and summer thermal-stress cutoff.",
+    "diagram": "Verify named reach and date | Check stamp rules and exceptions | Stop for uncertainty or heat stress",
+    "visual": "A schematic stream passes two labeled reference crossings. A dark patterned segment marks only the example reach between them. A separate lookup record has fields for the water, reach, date, license or stamp exception and special rules. The map is fictitious and cannot determine legal access or fish identity. Conceptual, not to scale.",
     "failure": {
       "text": "Using prohibited live bait on an artificial-only trout stream or handling trout with dry hands strips protective slime and causes delayed mortality.",
       "claims": [
@@ -20126,9 +20126,9 @@
       ]
     },
     "verify": {
-      "text": "Trout stamp, stream-specific gear rules, species identity, and cool water conditions are verified before fishing.",
+      "text": "Check the current reach, season, rule exceptions and identification requirements before acting.",
       "claims": [
-        "H01",
+        "H20",
         "H06"
       ]
     },
@@ -20661,23 +20661,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Understand that white-tailed deer thrive along forest-opening edges, shifting from herbaceous summer forage to woody browse and sheltered conifer yards during deep northern winters.",
+        "text": "Compare the leafy forage available in the growing season with winter browse and cover. Conditions vary locally.",
         "claims": [
           "H16",
           "H17"
         ]
       },
       {
-        "text": "Recognize heart-shaped cloven hoof prints, woody twig browse with ragged torn ends (deer lack upper incisors), autumn antler rubs, and matted snow beds in context.",
+        "text": "In Minnesota winters, stands of conifers can provide shallower snow and reduce the energy deer need to move.",
         "claims": [
-          "H16"
+          "H22"
         ]
       },
       {
-        "text": "Avoid pushing or chasing deer out of winter yarding cover because forced flight in deep snow rapidly depletes critical fat reserves.",
+        "text": "Observe habitat and possible sign from a distance. Do not enter occupied winter cover to confirm a track or bedding site.",
         "claims": [
-          "H16",
-          "H17"
+          "H22",
+          "H17",
+          "ED"
         ]
       }
     ],
@@ -20687,8 +20688,8 @@
     "objective": "Interpret white-tailed deer habitat use, seasonal rut and winter yarding, and browse sign without misreading or harassing wildlife.",
     "applies": "Upper Midwest hardwood-conifer edges, agricultural margins, and winter cedar yards.",
     "equipment": "Binoculars, metric scale ruler, notebook.",
-    "diagram": "Read edge habitat and food cover | Recognize autumn rut and winter yards | Avoid disturbing winter-stressed deer",
-    "visual": "Conceptual seasonal timeline tracking white-tailed deer spring fawning, summer browse, autumn rut, and winter energy conservation.",
+    "diagram": "Compare seasonal habitat | Recognize winter cover | Observe without disturbance",
+    "visual": "Two side views contrast leafy plants along an opening with a group of conifers above snow. Winter snow is shown shallower under the crowns in this example. The panels describe habitat use by white-tailed deer, without marking an occupied bed or identifying an animal from sign. Conceptual, not to scale.",
     "failure": {
       "text": "Confusing domestic sheep/goat tracks or clean rabbit-clipped twigs with deer sign—or harassing winter-yarded herds—misreads ecology and harms wildlife.",
       "claims": [
@@ -20697,9 +20698,11 @@
       ]
     },
     "verify": {
-      "text": "Multiple signs (cloven track dimensions, ragged browse, and habitat cover) corroborate observation without disturbing resting animals.",
+      "text": "Record habitat and season as observations. Leave species identity or occupancy unconfirmed when the evidence is limited.",
       "claims": [
-        "H16"
+        "H16",
+        "H22",
+        "ED"
       ]
     },
     "stop": {
@@ -21015,22 +21018,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Inspect animal scat visually with a nearby ruler for approximate diameter, segmented shape, and visible hair, seeds, or bone without poking or breaking it dry.",
-        "claims": [
-          "H16"
-        ]
-      },
-      {
-        "text": "Never touch wild carnivore or raccoon scat barehanded—and avoid sweeping dry raccoon latrines—because Baylisascaris roundworm eggs and Echinococcus tapeworm eggs cause severe human disease if ingested or inhaled.",
+        "text": "Observe possible feeding, tracks or bedding sign from an established path. Note uncertainty without approaching suspected feces.",
         "claims": [
           "H16",
-          "M22"
+          "H23",
+          "ED"
         ]
       },
       {
-        "text": "Cross-check scat observations with clipped twigs (clean diagonal rabbit cut vs ragged deer tear), bark gnawing (beaver/porcupine), and habitat.",
+        "text": "Do not handle or disturb suspected raccoon feces. Keep food, children and pets away, and wash hands after outdoor activity.",
         "claims": [
-          "H16"
+          "H23"
+        ]
+      },
+      {
+        "text": "A browsed twig or dropping cannot establish the species, time of use or pathogen status by itself. Record the observation from a distance.",
+        "claims": [
+          "H16",
+          "H23",
+          "ED"
         ]
       }
     ],
@@ -21039,9 +21045,9 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Interpret wildlife feeding and scat sign visually from safe distance without bare-hand contact or aerosolized parasite risk.",
     "applies": "Forests, shorelines, and campsites with animal sign.",
-    "equipment": "Metric scale placed nearby without touching scat, camera, hand sanitizer/soap.",
-    "diagram": "Observe scat visually without touch | Check browse cuts and bedding cover | Guard against raccoon roundworm",
-    "visual": "Conceptual sign hygiene plate separating visual measurement of scat and browse from hazardous bare-hand contact.",
+    "equipment": "A notebook or camera used from the established path; soap and water for hand hygiene.",
+    "diagram": "Observe from the path | Leave suspected feces undisturbed | Wash hands",
+    "visual": "A plan view keeps the observer’s camera on a path while a separate patch of ground contains an unidentified dropping and a bent twig. The sight line crosses open space. No ruler or hand touches the material, and the drawing supplies no species or parasite diagnosis. Conceptual, not to scale.",
     "failure": {
       "text": "Breaking open dry scat with bare fingers or camping beside active raccoon latrines risks catastrophic parasitic infection.",
       "claims": [
@@ -21049,9 +21055,11 @@
       ]
     },
     "verify": {
-      "text": "All scat observations remain strictly no-contact, and hands are washed before eating.",
+      "text": "Keep equipment and hands away from suspect material. Record uncertain signs without manipulating them.",
       "claims": [
-        "H16"
+        "H23",
+        "H16",
+        "ED"
       ]
     },
     "stop": {
@@ -26610,56 +26618,59 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Distinguish northern white cedar (Thuja occidentalis, flat scale-leaf sprays and shredding fibrous bark) and eastern cottonwood (Populus deltoides, furrowed bark and triangular leaves) using verified multi-trait keys.",
+        "text": "Northern white cedar and eastern cottonwood are different taxa. Obtain an attributed identification for a real specimen. The section here is generic.",
         "claims": [
           "R15",
-          "B16"
+          "B03",
+          "ED"
         ]
       },
       {
-        "text": "Reject resin-soaked cedar knots or ground-soaked floodplain cottonwood because sticky resin glazes surfaces and damp heartwood resists drying.",
+        "text": "A piece may include heartwood and sapwood. The handbook defines moisture relative to oven-dry mass, and published species averages are not measurements of a field sample.",
         "claims": [
-          "R15",
-          "C04"
+          "R38"
         ]
       },
       {
-        "text": "Respect wetland, shoreline, and park prohibitions; never peel living cedar bark or disturb protected cedar swamp communities.",
+        "text": "Do not cut or collect wood without permission. Bark, sheen and floodplain setting alone cannot establish moisture, decay, load capacity or suitability for a fire.",
         "claims": [
           "R09",
           "R10",
-          "R18"
+          "R38",
+          "ED"
         ]
       }
     ],
     "batch": "17-p16-z08-materials",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Assess dead dry northern white cedar and floodplain cottonwood while screening out resin glaze, rot, and wet-ground decay.",
+    "objective": "Separate the names northern white cedar and eastern cottonwood from evidence about an individual piece of wood.",
     "applies": "Upper Midwest wetland-edge and river-valley educational wood study.",
-    "equipment": "Dead downed branches on lawful sites; visual moisture check.",
-    "diagram": "Separate dry wood from resin glaze | Watch wet-ground decay in cedar | Obey shoreline and park rules",
-    "visual": "Conceptual wood comparison highlighting cedar resin-pocket exclusion and floodplain cottonwood bark/moisture screening.",
+    "equipment": "A reference diagram, an attributed wood record and the applicable land-manager rules.",
+    "diagram": "Distinguish sapwood and heartwood | Read moisture data as measurements | Verify species and collection rights separately",
+    "visual": "An enlarged trunk section distinguishes an outer sapwood band from inner heartwood. Beside it, a measurement record has separate entries for sample identity, initial mass and oven-dry mass. No measurements or species identification are asserted. A published species average cannot clear a field sample. Conceptual, not to scale.",
     "failure": {
-      "text": "Using pitch-glazed cedar or wet riverside cottonwood causes persistent glazing, wasted effort, and ecological harm if live trees are stripped.",
+      "text": "Assigning a moisture value or clearance for use from the tree name, appearance or habitat alone.",
       "claims": [
-        "R09",
-        "R15"
+        "R38",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Evaluated sample is lawfully gathered dead wood free of sticky resin streaks and spongy waterlogged decay.",
+      "text": "Check specimen identity and the origin of any measurement separately. Leave unmeasured material unqualified.",
       "claims": [
-        "R09",
-        "R15"
+        "R38",
+        "R15",
+        "ED"
       ]
     },
     "stop": {
-      "text": "Stop collecting in cedar swamps, SNAs, or state parks, and abandon damp wood rather than forcing exhausted trials.",
+      "text": "Leave uncertain material and protected sites undisturbed. Do not treat a generic section as a tree identification.",
       "claims": [
         "R09",
         "R10",
-        "R15"
+        "R38",
+        "ED"
       ]
     },
     "reviewer": "Forestry botanist and materials specialist"

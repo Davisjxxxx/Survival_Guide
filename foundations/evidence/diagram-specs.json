@@ -5247,19 +5247,7 @@
     "hold": "HOLD: No live cutting; not emergency backup"
   },
   "Z08-P42": {
-    "type": "correct_vs_wrong",
-    "variant": "cedar_cotton",
-    "correct_title": "Dry Sound Deadfall",
-    "correct_items": [
-      "Shaved face dry & crisp",
-      "Zero sticky pitch glaze"
-    ],
-    "wrong_title": "Reject Wood Conditions",
-    "wrong_items": [
-      "Damp ground-contact logs",
-      "Live tree bark stripping"
-    ],
-    "reason": "Wet or resinous wood glazes; live stripping harms trees"
+    "type": "w2c_artwork"
   },
   "Z08-P43": {
     "type": "lookalike_diagnostic",
@@ -5473,15 +5461,7 @@
     "prohibition": "STOP: Never shoot outside legal hours or across uncertain lines"
   },
   "Z06-P06": {
-    "type": "hazard_exclusion_map",
-    "variant": "jurisdiction",
-    "zones": [
-      "Private posted / agricultural land: permission needed",
-      "Tribal / border waters: distinct authority rules",
-      "Verified public WMA/forest: current DNR rules"
-    ],
-    "buffer": "Confirm parcel & authority before entry",
-    "report": "Verify official county/DNR/tribal maps"
+    "type": "w2c_artwork"
   },
   "Z06-P07": {
     "type": "wildlife_track_plate",
@@ -5535,15 +5515,7 @@
     "limit": "Keep air exposure minimal on release"
   },
   "Z06-P11": {
-    "type": "regulation_boundary",
-    "variant": "trout",
-    "authority": "MN DNR Designated Trout Waters",
-    "checks": [
-      "Confirm trout stamp & designated stream map",
-      "Verify artificial-only & hook/bait restrictions",
-      "Identify brook, brown, rainbow & lake trout"
-    ],
-    "prohibition": "STOP: Cease catch-and-release during summer thermal stress"
+    "type": "w2c_artwork"
   },
   "Z06-P12": {
     "type": "lookalike_diagnostic",
@@ -5674,27 +5646,7 @@
     "type": "w2c_artwork"
   },
   "Z06-P21": {
-    "type": "seasonal_timeline",
-    "variant": "deer_cycle",
-    "phases": [
-      {
-        "window": "Spring",
-        "focus": "Fawning; leave fawns alone"
-      },
-      {
-        "window": "Summer",
-        "focus": "Edge forage & thick cover"
-      },
-      {
-        "window": "Autumn",
-        "focus": "Rut travel & rubs/scrapes"
-      },
-      {
-        "window": "Winter",
-        "focus": "Conifer yards; zero chase"
-      }
-    ],
-    "threshold": "Do not approach solitary fawns or push winter-stressed deer"
+    "type": "w2c_artwork"
   },
   "Z06-P22": {
     "type": "wildlife_track_plate",
@@ -5759,12 +5711,7 @@
     "limit": "Deep snow alters normal gait patterns"
   },
   "Z06-P27": {
-    "type": "system_boundary",
-    "variant": "scat_hygiene",
-    "zone_a": "Wild scat & raccoon latrine dust",
-    "zone_b": "No-contact visual scale observation",
-    "barrier": "Zero bare-hand touch or dry breaking",
-    "hazard": "STOP: Raccoon/canid scat holds dangerous parasite eggs"
+    "type": "w2c_artwork"
   },
   "Z06-P28": {
     "type": "regulation_boundary",
@@ -6498,19 +6445,7 @@
     "hold": "WITHHELD_HOLD \u00b7 expert review pending"
   },
   "Z05-P02": {
-    "type": "correct_vs_wrong",
-    "variant": "nomenclature",
-    "correct_title": "Controlled Taxonomy",
-    "correct_items": [
-      "Accepted binomial + author + date",
-      "Separate Plantae & Fungi schemas"
-    ],
-    "wrong_title": "Ambiguous Common Names",
-    "wrong_items": [
-      "Rely on folk names (hemlock/berry)",
-      "Mix obsolete & current species names"
-    ],
-    "reason": "Common names overlap lethal and unrelated species"
+    "type": "w2c_artwork"
   },
   "Z05-P03": {
     "type": "specimen_doc_plate",
@@ -6607,19 +6542,7 @@
     "type": "w2c_artwork"
   },
   "Z05-P12": {
-    "type": "correct_vs_wrong",
-    "variant": "folklore_ban",
-    "correct_title": "Scientific Safety Standard",
-    "correct_items": [
-      "Multi-trait key + voucher + SME",
-      "Call 1-800-222-1222 on exposure"
-    ],
-    "wrong_title": "Lethal Folklore Myths",
-    "wrong_items": [
-      "Skin/lip rub or small taste test",
-      "Boiling or animal-browsing proves safe"
-    ],
-    "reason": "Heat-stable amatoxins and hemlocks defeat every folk test"
+    "type": "w2c_artwork"
   },
   "Z05-P13": {
     "type": "comparison",
@@ -6675,12 +6598,7 @@
     "hold": "HOLD: Expert validation required"
   },
   "Z05-P16": {
-    "type": "system_boundary",
-    "variant": "b011_z05",
-    "zone_a": "Frozen B011 unverified leads",
-    "zone_b": "Z05 taxonomic & photo register",
-    "barrier": "Zero fabricated plates; HOLD active",
-    "hazard": "STOP: Expert review required before release"
+    "type": "w2c_artwork"
   },
   "Z05-P17": {
     "type": "botanical_morphology",

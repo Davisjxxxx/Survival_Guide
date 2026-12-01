@@ -16,11 +16,11 @@ Z05-P02 | Accepted Scientific Names, Authorities and Synonym Tracking | New manu
 objective: Eliminate dangerous common-name collisions by anchoring every species record to accepted Latin binomials, authorities, and verified synonyms.
 applies: Cross-referencing regional field guides, USDA PLANTS, ITIS, Bell Museum Atlas, and MyCoPortal.
 equipment: USDA PLANTS / ITIS / MyCoPortal taxonomic reference, notebook.
-diagram: Anchor to Latin binomial & author | Track regional legacy synonyms | Reject ambiguous common names
-visual: Conceptual nomenclature gate separating verified Latin binomials from ambiguous overlapping common names.
-action: Record accepted Latin binomial, naming authority, and key historical synonyms for every profile because common names like hemlock, nightshade, elder, or wild carrot span unrelated safe and lethal taxa. @B03,B04
-action: Keep plant taxonomy (USDA PLANTS, Bell Museum Herbarium) strictly separate from fungal taxonomy (MyCoPortal, Bell Museum Fungarium) because naming rules and revisions diverge. @B02,B03,B05
-action: Log the exact taxonomic reference date on every voucher sheet because genetic studies periodically split familiar species complexes. @B04,B05
+diagram: Record name and author | Preserve the source’s synonym | Leave specimen determination to review
+visual: A specimen-independent name record displays the accepted name and its author under the ITIS treatment for TSN 530811. The synonym is paired with its own author. A separate voucher label leaves the specimen determination blank. A name crosswalk alone provides no identification or consumption clearance. Conceptual, not to scale.
+action: Record the scientific name and author exactly as used by the named authority. Preserve linked synonyms as separate names under that treatment. @B27,B04
+action: Use the appropriate plant or fungal reference and the voucher record for the material under review. A common name alone cannot establish identity. @B02,B03,B05
+action: Record the source and review date. A taxonomic crosswalk does not authenticate a specimen or authorize consumption. @B27,B02,B24,ED
 failure: Confusing Eastern hemlock conifer (Tsuga) with lethal water hemlock (Cicuta) or poison hemlock (Conium) through common names risks fatal ingestion. @B03,B11
 verify: Every species profile lists accepted binomial, authority, synonym notes, and separate Plantae or Fungi schema. @B03,B04,B05
 stop: Stop relying on any plant or mushroom note that supplies only a folk common name without a verified Latin binomial. @B03,B04
@@ -156,14 +156,14 @@ Z05-P12 | Rejecting Universal Edibility Test Folklore and Cooking Myths | New ma
 objective: Explicitly dismantle dangerous survival folklore—skin/lip rub tests, animal-browsing myths, silver-spoon tests, and universal boiling myths.
 applies: All wild plant and fungal safety education.
 equipment: CDC MMWR toxicology reports, Poison Control guidance.
-diagram: Reject lip/skin rub edibility tests | Reject animal-eating safety myths | Know toxins that survive boiling
-visual: Conceptual correct-versus-incorrect plate contrasting scientific multi-character verification against lethal folk edibility tests.
-action: Reject the so-called universal edibility test (rubbing unknown plants on wrists, lips, or tongue in timed steps) completely: tiny doses of water hemlock or amatoxin mushrooms cause delayed fatal organ failure without immediate lip burn. @B07,B11,B24
-action: Reject wildlife-browsing myths ("if squirrels or deer eat it, humans can"), silver-spoon tarnish tests, cap-peeling rules, and garlic-cooking myths—animals tolerate toxins lethal to humans, and amanitin/gyromitrin/alkaloids fail every folk cue. @B07,B24
-action: Reject the myth that boiling destroys all plant and mushroom toxins: amatoxins in lethal Amanita and Galerina species are not removed by boiling, cooking or drying. @B26,B06,B07,B24
-failure: Trusting a lip-rub test or boiling an unknown woodland mushroom directly causes fatal liver failure or neurotoxic seizures. @B06,B07,B11,B24
+diagram: Exclude unidentified material | Reject taste and cooking tests | Contact poison experts after exposure
+visual: A lidded food pot and an independently sourced meal stand apart from an unverified item represented by a closed sample envelope with a question mark. A cooking lid cannot establish the contents or safety of that sample. No edible or poisonous species or testing procedure is depicted. Conceptual, not to scale.
+action: Do not taste, chew or rub unidentified material on skin to decide whether it is edible. Keep it out of food. @B24,B11,ED
+action: Wildlife feeding or an apparent match to a familiar specimen does not establish human food safety. Keep identification and consumption withheld. @B24,ED
+action: Cooking does not reliably destroy toxins in poisonous wild mushrooms. Do not use heating as a safety test. @B24,B26
+failure: Treating a cooked or familiar-looking wild mushroom as edible can lead to poisoning; symptoms may be delayed. @B24,B26
 verify: Zero folklore tests appear in field decision-making, and unrecognized specimens remain strictly untouched. @B24
-stop: Stop immediately if anyone proposes a taste test, skin-rub test, or folk-cooking shortcut on an unknown plant or mushroom. @B24
+stop: Stop any proposed taste or skin test. After suspected ingestion, promptly contact Poison Control; use emergency services for a medical emergency. @B24,B26
 reviewer: Medical toxicologist, botanist, and mycologist
 
 Z05-P13 | Natural Plant Toxins: Oxalates, Cyanogenic Compounds, Tannins and Alkaloids | New manuscript (Z05 P19-C phytotoxicology)
@@ -212,8 +212,8 @@ Z05-P16 | Reconciling Historical B011 Botanical and Fungal Atlas Leads | Adapted
 objective: Integrate historical B011 botanical and fungal lead pointers cleanly under modern P19-A/B voucher, rights, and consumption HOLD gates.
 applies: Editorial lineage bridging frozen Track B B011 leads to the Z05 atlas.
 equipment: Frozen B011 crosswalk record, z05-taxonomic-register.tsv, photo-requirements.tsv.
-diagram: Audit historical B011 species leads | Bind each to current Latin taxonomy | Keep zero fabricated photo plates
-visual: Conceptual lineage governance plate showing historical B011 leads routed through taxonomic register, open photo queue, and specialist HOLD.
+diagram: Read the B011 crosswalk | Track the authenticated evidence | Preserve consumption HOLD
+visual: A B011 archive slip records a research lead and zero acquired diagnostic plates. Beside it, the current review record has separate boxes for the named taxon, authenticated photographic view and qualified review. The photo space is empty and the decision remains on hold. No specimen is invented. Conceptual, not to scale.
 action: Preserve the historical B011 crosswalk finding accurately: zero diagnostic atlas specimen plates were acquired in B011—only preliminary research leads existed. @B01,B02
 action: Map relevant Upper Midwest taxa into the controlled Z05 taxonomic register with accepted binomials, authorities, lookalikes, and open authentic diagnostic photography requirements. @B02,B03,B05
 action: Maintain permanent WITHHELD_HOLD consumption status and zero fabricated specialist approvals across every B011-linked and newly authored Z05 profile. @B24

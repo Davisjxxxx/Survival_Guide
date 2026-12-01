@@ -1,10 +1,10 @@
 {
   "publication": "HOLD",
-  "register_sha256": "04958337cd59a7a6f28fbf8804668012ca414b4c8d936de1d32bff2c6b610084",
+  "register_sha256": "1cc0b1c4fa2bad528d4f87099eed9544d7778b1e0aa0ca61fd457048a48b1345",
   "counts": {
-    "completed_editorial_candidate": 314,
+    "completed_editorial_candidate": 322,
     "external_asset_blocked": 2,
-    "queued": 17,
+    "queued": 9,
     "source_blocked": 1,
     "specialist_blocked": 47
   },
@@ -4679,9 +4679,9 @@
         "A04-B03",
         "A04-B05"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Diagnostic evidence boundary",
+      "group": "Taxonomic records, jurisdiction and non-contact observation",
       "mechanism": "Anchor to Latin binomial & author / Track regional legacy synonyms / Reject ambiguous common names",
       "source_dependencies": "B03 §Accepted botanical nomenclature, authorities, and synonyms | B04 §Integrated Taxonomic Information System verification | B02 §Curated herbarium and fungarium voucher specimen standards",
       "reader_claim_ids": [
@@ -4689,14 +4689,24 @@
         "B03",
         "B04",
         "B05",
-        "B11"
+        "B11",
+        "B24",
+        "B27"
       ],
-      "source_basis": "B03 §Accepted botanical nomenclature, authorities, and synonyms | B04 §Integrated Taxonomic Information System verification | B02 §Curated herbarium and fungarium voucher specimen standards",
-      "batch": "",
+      "source_basis": "B27 USDA PLANTS Help, Taxonomy and Nomenclature. A04 TAXONOMIC_RECONCILIATION.csv Z05-P62 and ITIS TSN 530811, accepted name and synonyms. B02 Bell voucher distinction.",
+      "batch": "W2C-B54",
       "reviewer": "Plant and fungal taxonomist",
-      "dependencies": "Generic correct_vs_wrong box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Plant and fungal taxonomist review pending.",
       "predecessor_sha256": "d480e542289531ea7a16e5a487f505b7a0113445f508d1b54c98ab3cbd6e868b",
-      "revised_sha256": ""
+      "revised_sha256": "298a84458d392f9741c04b0d77d93fd07e2e5e67e466dff85499d810bbbc3461",
+      "inspection_inputs": {
+        "reader/Z05-P02.html": "d1dae704df416984342eb9c5f3bff637160d0529680ba27e498271cb9a302ce6",
+        "reader/visuals/Z05-P02.svg": "298a84458d392f9741c04b0d77d93fd07e2e5e67e466dff85499d810bbbc3461",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B54-VISUAL-QA.json": "3f8f2f39e17e86ef44a22dbdc31dfa798a3bdb543977548a53164ac5453dbe82"
+      }
     },
     "Z05-P07": {
       "source_findings": [],
@@ -4753,24 +4763,30 @@
       "source_findings": [
         "A04-B07"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Diagnostic evidence boundary",
+      "group": "Taxonomic records, jurisdiction and non-contact observation",
       "mechanism": "Reject lip/skin rub edibility tests / Reject animal-eating safety myths / Know toxins that survive boiling",
       "source_dependencies": "B07 §Amanita phalloides outbreak and amatoxin lethality (MMWR 75:20) | B11 §Maine case description and editorial note | B24 §Prevention tips and what to do after ingestion",
       "reader_claim_ids": [
-        "B06",
-        "B07",
         "B11",
         "B24",
         "B26"
       ],
-      "source_basis": "B07 §Amanita phalloides outbreak and amatoxin lethality (MMWR 75:20) | B11 §Maine case description and editorial note | B24 §Prevention tips and what to do after ingestion",
-      "batch": "",
+      "source_basis": "B24 National Capital Poison Center, Wild Mushroom Warning, prevention and suspected ingestion. B26 CDPH amatoxin alert; no species diagnosis from the drawing.",
+      "batch": "W2C-B54",
       "reviewer": "Medical toxicologist, botanist, and mycologist",
-      "dependencies": "Generic correct_vs_wrong box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Medical toxicologist, botanist, and mycologist review pending.",
       "predecessor_sha256": "5e237a6278276be422da01dfe667dcb8ba85397012733e37c6957ce94bf7e858",
-      "revised_sha256": ""
+      "revised_sha256": "2543f83dd2e9ef2ed81ae0a6b7ad9b4e80896423169fc86f999c161c40b7a5fb",
+      "inspection_inputs": {
+        "reader/Z05-P12.html": "93f0a327f9b2217f66ddded5f3863b40739a9a6efd4dba53a40435696969f00d",
+        "reader/visuals/Z05-P12.svg": "2543f83dd2e9ef2ed81ae0a6b7ad9b4e80896423169fc86f999c161c40b7a5fb",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B54-VISUAL-QA.json": "3f8f2f39e17e86ef44a22dbdc31dfa798a3bdb543977548a53164ac5453dbe82"
+      }
     },
     "Z05-P13": {
       "source_findings": [
@@ -4802,9 +4818,9 @@
         "A04-B03",
         "A04-B05"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Diagnostic evidence boundary",
+      "group": "Taxonomic records, jurisdiction and non-contact observation",
       "mechanism": "Audit historical B011 species leads / Bind each to current Latin taxonomy / Keep zero fabricated photo plates",
       "source_dependencies": "B01 §Minnesota Biodiversity Atlas regional occurrence and specimen data | B02 §Curated herbarium and fungarium voucher specimen standards | B03 §Accepted botanical nomenclature, authorities, and synonyms",
       "reader_claim_ids": [
@@ -4814,12 +4830,20 @@
         "B05",
         "B24"
       ],
-      "source_basis": "B01 §Minnesota Biodiversity Atlas regional occurrence and specimen data | B02 §Curated herbarium and fungarium voucher specimen standards | B03 §Accepted botanical nomenclature, authorities, and synonyms",
-      "batch": "",
+      "source_basis": "Project evidence/track-b-crosswalk.tsv, B011 atlas archive row: zero acquired diagnostic plates; evidence/z05-taxonomic-register.tsv and the diagnostic acquisition register. B01/B02/B05 linked collection sources.",
+      "batch": "W2C-B54",
       "reviewer": "Archival editor, botanist, and mycologist",
-      "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
+      "dependencies": "Archival editor, botanist, and mycologist review pending.",
       "predecessor_sha256": "541550f56408be49fd2a599ba0abf499419e90ecba358b31c723827b333e9939",
-      "revised_sha256": ""
+      "revised_sha256": "23e7d336051dac9b08dbab998bfc629055043a0a453003f3929951f9d2a51c4f",
+      "inspection_inputs": {
+        "reader/Z05-P16.html": "ce4ebffce8ec4771899eb31d934d0d4ba6d5ded40a3736fdc38b9744899060b2",
+        "reader/visuals/Z05-P16.svg": "23e7d336051dac9b08dbab998bfc629055043a0a453003f3929951f9d2a51c4f",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B54-VISUAL-QA.json": "3f8f2f39e17e86ef44a22dbdc31dfa798a3bdb543977548a53164ac5453dbe82"
+      }
     },
     "Z05-P97": {
       "source_findings": [
@@ -5619,27 +5643,34 @@
     },
     "Z08-P42": {
       "source_findings": [
-        "A04-R18"
+        "A04-B03"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Geological specimen and material",
+      "group": "Taxonomic records, jurisdiction and non-contact observation",
       "mechanism": "Separate dry wood from resin glaze / Watch wet-ground decay in cedar / Obey shoreline and park rules",
       "source_dependencies": "R15 §Regional wood species, grain, bark, and moisture variability | B16 §Native Minnesota trees: bark, buds, leaves, cones, and nuts | C04 §Maintain and extinguish a campfire",
       "reader_claim_ids": [
-        "B16",
-        "C04",
+        "B03",
         "R09",
         "R10",
         "R15",
-        "R18"
+        "R38"
       ],
-      "source_basis": "R15 §Regional wood species, grain, bark, and moisture variability | B16 §Native Minnesota trees: bark, buds, leaves, cones, and nuts | C04 §Maintain and extinguish a campfire",
-      "batch": "",
+      "source_basis": "R38 USDA Forest Products Laboratory Wood Handbook, Chapter 3, Moisture Content and Table 3–3, green wood average by species/wood region. R15 MN DNR tree records; collection rules R09/R10.",
+      "batch": "W2C-B54",
       "reviewer": "Forestry botanist and materials specialist",
-      "dependencies": "Generic correct_vs_wrong box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Forestry botanist and materials specialist review pending.",
       "predecessor_sha256": "62f465ada82cd15154db61f08268ab2590ed1c3be0431293694b5efb9dae9817",
-      "revised_sha256": ""
+      "revised_sha256": "c715bd740aa71aaf47c3f05b9fb5a5c2ba4a45f08992e7b7f0dd94e458cb4cd2",
+      "inspection_inputs": {
+        "reader/Z08-P42.html": "edaf24ce957e32c00106b5eeb91c04a0806c9d977fcf761b4cb2481fcf197d77",
+        "reader/visuals/Z08-P42.svg": "c715bd740aa71aaf47c3f05b9fb5a5c2ba4a45f08992e7b7f0dd94e458cb4cd2",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B54-VISUAL-QA.json": "3f8f2f39e17e86ef44a22dbdc31dfa798a3bdb543977548a53164ac5453dbe82"
+      }
     },
     "Z08-P43": {
       "source_findings": [],
@@ -9434,21 +9465,31 @@
     },
     "Z06-P06": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Taxonomic records, jurisdiction and non-contact observation",
       "mechanism": "Confirm exact water or parcel jurisdiction / Respect tribal and border treaties / Secure private landowner permission",
       "source_dependencies": "H01 §Licensing, seasons, limits, and waterbody-specific rules | H02 §Hunting licenses, zones, seasons, and legal methods",
       "reader_claim_ids": [
         "H01",
-        "H02"
+        "H02",
+        "H20",
+        "H21"
       ],
-      "source_basis": "H01 §Licensing, seasons, limits, and waterbody-specific rules | H02 §Hunting licenses, zones, seasons, and legal methods",
-      "batch": "",
+      "source_basis": "H20 Minnesota 2026 Fishing Regulations, access/trespass p.12 and Border Waters. H21 GLIFWC Mazina’igan Winter 2024–25, p.23, treaty regulation summaries.",
+      "batch": "W2C-B54",
       "reviewer": "Wildlife legal and tribal/jurisdictional reviewer",
-      "dependencies": "Generic hazard_exclusion_map box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Wildlife legal and tribal/jurisdictional reviewer review pending.",
       "predecessor_sha256": "8c705be59b76ce78ace90a504958a6269562ed6012906cdf24c882516b0a82bb",
-      "revised_sha256": ""
+      "revised_sha256": "146e1a18c3edbd51c260665ffe95f8b981f100568201fd5bf99de3c94f4bb917",
+      "inspection_inputs": {
+        "reader/Z06-P06.html": "27bcea212c3f41922b650121f19cd869e9bf70a573085cba916d358dea3b21dd",
+        "reader/visuals/Z06-P06.svg": "146e1a18c3edbd51c260665ffe95f8b981f100568201fd5bf99de3c94f4bb917",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B54-VISUAL-QA.json": "3f8f2f39e17e86ef44a22dbdc31dfa798a3bdb543977548a53164ac5453dbe82"
+      }
     },
     "Z06-P09": {
       "source_findings": [],
@@ -9471,21 +9512,31 @@
     },
     "Z06-P11": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Taxonomic records, jurisdiction and non-contact observation",
       "mechanism": "Verify designated stream boundaries / Confirm trout stamp & gear rules / Halt fishing in warm summer water",
       "source_dependencies": "H01 §Licensing, seasons, limits, and waterbody-specific rules | H06 §Positive fish species identification before keeping catch",
       "reader_claim_ids": [
         "H01",
-        "H06"
+        "H06",
+        "H20",
+        "H24"
       ],
-      "source_basis": "H01 §Licensing, seasons, limits, and waterbody-specific rules | H06 §Positive fish species identification before keeping catch",
-      "batch": "",
+      "source_basis": "H20 Minnesota 2026 Fishing Regulations, trout and salmon p.25 and waterbody-specific special regulations. H24 DNR prolonged heat advisory July 24, 2026. H06 DNR species identification.",
+      "batch": "W2C-B54",
       "reviewer": "Cold-water fisheries biologist",
-      "dependencies": "Generic regulation_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Cold-water fisheries biologist review pending.",
       "predecessor_sha256": "171a143a4f4f3e3887b65fdd6018edb6959c8cf6ced55feff9434175f752c9a7",
-      "revised_sha256": ""
+      "revised_sha256": "7609dc951889f335eb84ec0338d089fda46c9447382b81d17f424caa118b16d2",
+      "inspection_inputs": {
+        "reader/Z06-P11.html": "4ad825ed757ba6df6a22a039f5cf4f74c6030e9fc92b3ca94024049f02da7596",
+        "reader/visuals/Z06-P11.svg": "7609dc951889f335eb84ec0338d089fda46c9447382b81d17f424caa118b16d2",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B54-VISUAL-QA.json": "3f8f2f39e17e86ef44a22dbdc31dfa798a3bdb543977548a53164ac5453dbe82"
+      }
     },
     "Z06-P12": {
       "source_findings": [
@@ -9567,22 +9618,31 @@
     },
     "Z06-P21": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Taxonomic records, jurisdiction and non-contact observation",
       "mechanism": "Read edge habitat and food cover / Recognize autumn rut and winter yards / Avoid disturbing winter-stressed deer",
       "source_dependencies": "H16 §Mammal ecology, seasonal movement, and sign interpretation | H17 §Big-game seasonal ecology and field-hygiene cooling | H02 §Hunting licenses, zones, seasons, and legal methods",
       "reader_claim_ids": [
         "H02",
         "H16",
-        "H17"
+        "H17",
+        "H22"
       ],
-      "source_basis": "H16 §Mammal ecology, seasonal movement, and sign interpretation | H17 §Big-game seasonal ecology and field-hygiene cooling | H02 §Hunting licenses, zones, seasons, and legal methods",
-      "batch": "",
+      "source_basis": "H22 Minnesota DNR How winter impacts deer survival, snow and conifer cover. H16/H17 DNR white-tailed deer habitat and sign.",
+      "batch": "W2C-B54",
       "reviewer": "Wildlife ecologist",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Wildlife ecologist review pending.",
       "predecessor_sha256": "d4a21f16657a8001b1b9f444427a12a5e356da64810b55f5917d98e2f281857b",
-      "revised_sha256": ""
+      "revised_sha256": "f4e6dbc3f8d6c813ee7f21cadd9e6a2dec8b349404db61ad41e7079b382a43bb",
+      "inspection_inputs": {
+        "reader/Z06-P21.html": "87b714f8a912f7571582b415ac42603cc9fa6834b133246e4c30bbebb462d352",
+        "reader/visuals/Z06-P21.svg": "f4e6dbc3f8d6c813ee7f21cadd9e6a2dec8b349404db61ad41e7079b382a43bb",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B54-VISUAL-QA.json": "3f8f2f39e17e86ef44a22dbdc31dfa798a3bdb543977548a53164ac5453dbe82"
+      }
     },
     "Z06-P23": {
       "source_findings": [
@@ -9608,21 +9668,29 @@
     },
     "Z06-P27": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Taxonomic records, jurisdiction and non-contact observation",
       "mechanism": "Observe scat visually without touch / Check browse cuts and bedding cover / Guard against raccoon roundworm",
       "source_dependencies": "H16 §Mammal ecology, seasonal movement, and sign interpretation | M22 §Positioning of the Ill or Injured Person",
       "reader_claim_ids": [
         "H16",
-        "M22"
+        "H23"
       ],
-      "source_basis": "H16 §Mammal ecology, seasonal movement, and sign interpretation | M22 §Positioning of the Ill or Injured Person",
-      "batch": "",
+      "source_basis": "H23 CDC Preventing Raccoon Roundworm, Prevention tips. H16 DNR animal tracks and signs.",
+      "batch": "W2C-B54",
       "reviewer": "Wildlife veterinarian and parasitologist",
-      "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
+      "dependencies": "Wildlife veterinarian and parasitologist review pending.",
       "predecessor_sha256": "da91bbac65e7151427125bf029c65baf46b74f3c131dc9949b96b4e17ffd6beb",
-      "revised_sha256": ""
+      "revised_sha256": "efbba7bb3d16cc64806558d83553cca83e0eb0b1106ab79419906b304705ff99",
+      "inspection_inputs": {
+        "reader/Z06-P27.html": "038c6a92c22e4e814d0369784b1a170dc5ce746d647eb5b76080dfa6664efde8",
+        "reader/visuals/Z06-P27.svg": "efbba7bb3d16cc64806558d83553cca83e0eb0b1106ab79419906b304705ff99",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B54-VISUAL-QA.json": "3f8f2f39e17e86ef44a22dbdc31dfa798a3bdb543977548a53164ac5453dbe82"
+      }
     },
     "Z06-P32": {
       "source_findings": [],
@@ -10056,14 +10124,6 @@
       "url": "https://extension.umn.edu/identify-invasive-species/wild-parsnip",
       "revision": "Current web edition"
     },
-    "B16": {
-      "source_id": "MN-DNR-TREES",
-      "section": "Native Minnesota trees: bark, buds, leaves, cones, and nuts",
-      "conditions": "Identifying oaks, pines, birches, maples, basswood, walnut, and spruce across seasons",
-      "limitations": "Tree nuts and bark materials can require specific processing (e.g., tannin leaching) and remain on consumption HOLD until reviewed.",
-      "url": "https://www.dnr.state.mn.us/trees/native-trees.html",
-      "revision": "Current web edition"
-    },
     "B17": {
       "source_id": "MN-DNR-PLANTS",
       "section": "Protected rare plants and harvest conservation boundaries",
@@ -10127,6 +10187,14 @@
       "limitations": "California outbreak alert; it does not address freezing or every amatoxin-containing genus.",
       "url": "https://www.cdph.ca.gov/Programs/OPA/Pages/CAHAN/Foraged-Wild-Mushrooms.aspx",
       "revision": "2025-12-05"
+    },
+    "B27": {
+      "source_id": "USDA-PLANTS-HELP",
+      "section": "Taxonomy and Nomenclature, accepted scientific name and synonyms",
+      "conditions": "Reading a named botanical treatment",
+      "limitations": "Name agreement does not identify a specimen or establish edibility.",
+      "url": "https://plants.usda.gov/DocumentLibrary/Pdf/PLANTS_Help_Document.pdf",
+      "revision": "Taxonomy and Nomenclature, profile name and synonyms"
     },
     "C01": {
       "source_id": "MN-FIRE",
@@ -11263,6 +11331,46 @@
       "limitations": "The diagram supplies no numerical vessel limit or weather clearance.",
       "url": "https://files.dnr.state.mn.us/education_safety/safety/boatwater/boat-and-water-book.pdf",
       "revision": "Fishing Tips, printed page 82"
+    },
+    "H20": {
+      "source_id": "MN-DNR-REG-26",
+      "section": "Access and trespass, p.12; trout and salmon, p.25; special regulations and border waters",
+      "conditions": "Minnesota waters under the applicable current rules and exceptions",
+      "limitations": "The example map authorizes no real access, gear or possession. Check current amendments.",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+      "revision": "Access and trespass; Trout and salmon; Special regulations; Border waters"
+    },
+    "H21": {
+      "source_id": "GLIFWC-REG",
+      "section": "Pocket-sized or online: updated regulation booklets, p.23",
+      "conditions": "GLIFWC member tribes and off-reservation regulation summaries described there",
+      "limitations": "The summary does not grant permission to the general public or resolve every jurisdiction.",
+      "url": "https://glifwc.org/sites/default/files/uploads/documents/2025-01/Winter24.pdf",
+      "revision": "Regulation booklets and the ceded territories, p. 23"
+    },
+    "H22": {
+      "source_id": "MN-DEER-WINTER",
+      "section": "Movement to conifer snow shelter",
+      "conditions": "White-tailed deer in Minnesota winters",
+      "limitations": "No particular stand, track or season establishes current occupancy.",
+      "url": "https://www.dnr.state.mn.us/mammals/deer/management/wsi.html",
+      "revision": "Conifer snow shelter and energy conservation"
+    },
+    "H23": {
+      "source_id": "CDC-RAC-PREV",
+      "section": "Prevention tips",
+      "conditions": "Avoiding contact with raccoons and their feces",
+      "limitations": "Appearance alone cannot establish species or pathogen status.",
+      "url": "https://www.cdc.gov/baylisascaris/prevention/index.html",
+      "revision": "Prevention tips"
+    },
+    "H24": {
+      "source_id": "MN-DNR-HEAT-FISH",
+      "section": "July 24, 2026 heat-stress guidance",
+      "conditions": "Warm water and prolonged heat in Minnesota",
+      "limitations": "No universal water temperature is used on the plate.",
+      "url": "https://www.dnr.state.mn.us/news/2026/07/24/minnesota-dnr-reports-heightened-fish-mortality-during-prolonged-heat",
+      "revision": "July 24, 2026 heat stress and fishing guidance"
     },
     "K01": {
       "source_id": "OSHA-HAND",
@@ -12536,6 +12644,14 @@
       "url": "https://home.nps.gov/articles/archeology-obsidian-mvp-yellowstone-stones.htm",
       "revision": "Obsidian glass structure and conchoidal fracture"
     },
+    "R38": {
+      "source_id": "USFS-WOOD-MC",
+      "section": "Moisture Content and Table 3–3, average moisture content of green wood",
+      "conditions": "Distinguishing sample moisture from published species averages",
+      "limitations": "Sample moisture, decay and species identity cannot be determined from a generic section.",
+      "url": "https://research.fs.usda.gov/download/treesearch/7150.pdf",
+      "revision": "Chapter 3, Moisture Content; Table 3–3"
+    },
     "T01": {
       "source_id": "ARC",
       "section": "First Aid Steps > Check the scene; check the person",
@@ -13555,7 +13671,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 39
+    "P2": 31
   },
   "specialist_holds": [
     {

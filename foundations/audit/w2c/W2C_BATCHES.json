@@ -3850,6 +3850,101 @@
           "remaining_dependencies": "Fire prevention, editorial governance and mechanism reviewer review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B54",
+      "theme": "Taxonomic records, jurisdiction, wildlife observations and wood evidence",
+      "relationship": "An attributed name or material record is distinct from a field specimen; mapped reach and access boundaries constrain wildlife decisions.",
+      "plates": [
+        {
+          "page_id": "Z05-P02",
+          "physical_relationship": "A specimen-independent name record displays the accepted name and its author under the ITIS treatment for TSN 530811. The synonym is paired with its own author. A separate voucher label leaves the specimen determination blank. A name crosswalk alone provides no identification or consumption clearance. Conceptual, not to scale.",
+          "source_basis": "B27 USDA PLANTS Help, Taxonomy and Nomenclature. A04 TAXONOMIC_RECONCILIATION.csv Z05-P62 and ITIS TSN 530811, accepted name and synonyms. B02 Bell voucher distinction.",
+          "construction": "scripts/w2c_plates_b54.py",
+          "geometry_validation": "Document facsimiles, fictional site plans, non-diagnostic sections and habitat views. No real boundary, specimen image, consumption approval or field measurement is invented.",
+          "inspection": "Inspected eight figures at both reader widths, color/grayscale and tagged Letter/A4. Verified taxon authority/synonym separation, unfilled voucher and photo fields, independent habitat and access boundaries and the measurement record. Rechecked the dashed A–B reach in grayscale and the shortened Poison Control stop line.",
+          "card_changes": "Separated named treatment, synonym and undetermined specimen, preserving the existing A04 nomenclature decision.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Plant and fungal taxonomist review pending."
+        },
+        {
+          "page_id": "Z05-P12",
+          "physical_relationship": "A lidded food pot and an independently sourced meal stand apart from an unverified item represented by a closed sample envelope with a question mark. A cooking lid cannot establish the contents or safety of that sample. No edible or poisonous species or testing procedure is depicted. Conceptual, not to scale.",
+          "source_basis": "B24 National Capital Poison Center, Wild Mushroom Warning, prevention and suspected ingestion. B26 CDPH amatoxin alert; no species diagnosis from the drawing.",
+          "construction": "scripts/w2c_plates_b54.py",
+          "geometry_validation": "Document facsimiles, fictional site plans, non-diagnostic sections and habitat views. No real boundary, specimen image, consumption approval or field measurement is invented.",
+          "inspection": "Inspected eight figures at both reader widths, color/grayscale and tagged Letter/A4. Verified taxon authority/synonym separation, unfilled voucher and photo fields, independent habitat and access boundaries and the measurement record. Rechecked the dashed A–B reach in grayscale and the shortened Poison Control stop line.",
+          "card_changes": "Removed universal symptom onset and deterministic poisoning outcomes.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Medical toxicologist, botanist, and mycologist review pending."
+        },
+        {
+          "page_id": "Z05-P16",
+          "physical_relationship": "A B011 archive slip records a research lead and zero acquired diagnostic plates. Beside it, the current review record has separate boxes for the named taxon, authenticated photographic view and qualified review. The photo space is empty and the decision remains on hold. No specimen is invented. Conceptual, not to scale.",
+          "source_basis": "Project evidence/track-b-crosswalk.tsv, B011 atlas archive row: zero acquired diagnostic plates; evidence/z05-taxonomic-register.tsv and the diagnostic acquisition register. B01/B02/B05 linked collection sources.",
+          "construction": "scripts/w2c_plates_b54.py",
+          "geometry_validation": "Document facsimiles, fictional site plans, non-diagnostic sections and habitat views. No real boundary, specimen image, consumption approval or field measurement is invented.",
+          "inspection": "Inspected eight figures at both reader widths, color/grayscale and tagged Letter/A4. Verified taxon authority/synonym separation, unfilled voucher and photo fields, independent habitat and access boundaries and the measurement record. Rechecked the dashed A–B reach in grayscale and the shortened Poison Control stop line.",
+          "card_changes": "Made the historical zero and the currently missing qualified receipt visible.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Archival editor, botanist, and mycologist review pending."
+        },
+        {
+          "page_id": "Z06-P06",
+          "physical_relationship": "A schematic shoreline has public access on one parcel and private land on another. A dashed jurisdiction boundary crosses the water away from the parcel edge. A separate map-key panel names the authorities to check, including the relevant tribal authority. No actual treaty line or entitlement is mapped. Conceptual, not to scale.",
+          "source_basis": "H20 Minnesota 2026 Fishing Regulations, access/trespass p.12 and Border Waters. H21 GLIFWC Mazina\u2019igan Winter 2024\u201325, p.23, treaty regulation summaries.",
+          "construction": "scripts/w2c_plates_b54.py",
+          "geometry_validation": "Document facsimiles, fictional site plans, non-diagnostic sections and habitat views. No real boundary, specimen image, consumption approval or field measurement is invented.",
+          "inspection": "Inspected eight figures at both reader widths, color/grayscale and tagged Letter/A4. Verified taxon authority/synonym separation, unfilled voucher and photo fields, independent habitat and access boundaries and the measurement record. Rechecked the dashed A–B reach in grayscale and the shortened Poison Control stop line.",
+          "card_changes": "Separated water boundaries, parcel access and applicable tribal authority in a fictional map.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wildlife legal and tribal/jurisdictional reviewer review pending."
+        },
+        {
+          "page_id": "Z06-P11",
+          "physical_relationship": "A schematic stream passes two labeled reference crossings. A dark patterned segment marks only the example reach between them. A separate lookup record has fields for the water, reach, date, license or stamp exception and special rules. The map is fictitious and cannot determine legal access or fish identity. Conceptual, not to scale.",
+          "source_basis": "H20 Minnesota 2026 Fishing Regulations, trout and salmon p.25 and waterbody-specific special regulations. H24 DNR prolonged heat advisory July 24, 2026. H06 DNR species identification.",
+          "construction": "scripts/w2c_plates_b54.py",
+          "geometry_validation": "Document facsimiles, fictional site plans, non-diagnostic sections and habitat views. No real boundary, specimen image, consumption approval or field measurement is invented.",
+          "inspection": "Inspected eight figures at both reader widths, color/grayscale and tagged Letter/A4. Verified taxon authority/synonym separation, unfilled voucher and photo fields, independent habitat and access boundaries and the measurement record. Rechecked the dashed A–B reach in grayscale and the shortened Poison Control stop line.",
+          "card_changes": "Removed universal stamp mandate, single-trait identification and a fixed thermal cutoff.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-water fisheries biologist review pending."
+        },
+        {
+          "page_id": "Z06-P21",
+          "physical_relationship": "Two side views contrast leafy plants along an opening with a group of conifers above snow. Winter snow is shown shallower under the crowns in this example. The panels describe habitat use by white-tailed deer, without marking an occupied bed or identifying an animal from sign. Conceptual, not to scale.",
+          "source_basis": "H22 Minnesota DNR How winter impacts deer survival, snow and conifer cover. H16/H17 DNR white-tailed deer habitat and sign.",
+          "construction": "scripts/w2c_plates_b54.py",
+          "geometry_validation": "Document facsimiles, fictional site plans, non-diagnostic sections and habitat views. No real boundary, specimen image, consumption approval or field measurement is invented.",
+          "inspection": "Inspected eight figures at both reader widths, color/grayscale and tagged Letter/A4. Verified taxon authority/synonym separation, unfilled voucher and photo fields, independent habitat and access boundaries and the measurement record. Rechecked the dashed A–B reach in grayscale and the shortened Poison Control stop line.",
+          "card_changes": "Removed species confirmation by track shape and marked no occupied sites.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wildlife ecologist review pending."
+        },
+        {
+          "page_id": "Z06-P27",
+          "physical_relationship": "A plan view keeps the observer\u2019s camera on a path while a separate patch of ground contains an unidentified dropping and a bent twig. The sight line crosses open space. No ruler or hand touches the material, and the drawing supplies no species or parasite diagnosis. Conceptual, not to scale.",
+          "source_basis": "H23 CDC Preventing Raccoon Roundworm, Prevention tips. H16 DNR animal tracks and signs.",
+          "construction": "scripts/w2c_plates_b54.py",
+          "geometry_validation": "Document facsimiles, fictional site plans, non-diagnostic sections and habitat views. No real boundary, specimen image, consumption approval or field measurement is invented.",
+          "inspection": "Inspected eight figures at both reader widths, color/grayscale and tagged Letter/A4. Verified taxon authority/synonym separation, unfilled voucher and photo fields, independent habitat and access boundaries and the measurement record. Rechecked the dashed A–B reach in grayscale and the shortened Poison Control stop line.",
+          "card_changes": "Removed need to approach droppings with a scale or inspect contents.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Wildlife veterinarian and parasitologist review pending."
+        },
+        {
+          "page_id": "Z08-P42",
+          "physical_relationship": "An enlarged trunk section distinguishes an outer sapwood band from inner heartwood. Beside it, a measurement record has separate entries for sample identity, initial mass and oven-dry mass. No measurements or species identification are asserted. A published species average cannot clear a field sample. Conceptual, not to scale.",
+          "source_basis": "R38 USDA Forest Products Laboratory Wood Handbook, Chapter 3, Moisture Content and Table 3\u20133, green wood average by species/wood region. R15 MN DNR tree records; collection rules R09/R10.",
+          "construction": "scripts/w2c_plates_b54.py",
+          "geometry_validation": "Document facsimiles, fictional site plans, non-diagnostic sections and habitat views. No real boundary, specimen image, consumption approval or field measurement is invented.",
+          "inspection": "Inspected eight figures at both reader widths, color/grayscale and tagged Letter/A4. Verified taxon authority/synonym separation, unfilled voucher and photo fields, independent habitat and access boundaries and the measurement record. Rechecked the dashed A–B reach in grayscale and the shortened Poison Control stop line.",
+          "card_changes": "Removed a visual moisture/resin test and extrapolation from habitat to sample quality.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Forestry botanist and materials specialist review pending."
+        }
+      ]
     }
   ]
 }
