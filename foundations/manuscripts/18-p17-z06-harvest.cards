@@ -1,13 +1,13 @@
 Z06-P01 | Fishing Is Never the First Survival Priority | Adapted historical material (B013-P15 fishing decisions)
 objective: Keep warmth, shelter, water, and rescue signaling strictly ahead of risky angling or unverified ice access.
 applies: Winter and open-water emergencies where fishing competes with life-safety decisions.
-equipment: Appropriate flotation/cold gear, current license, lawful shore access only.
-diagram: Prioritize shelter and signaling first | Reject risky ice or swift banks | Fish only when safe and lawful
-visual: Conceptual decision boundary adapted from B013-P15 separating safe land refuge from unverified ice-fishing exposure.
-action: Keep shelter, dry insulation, water, and rescue signaling ahead of food gathering because no fish harvest offsets cold-water immersion or hypothermia. @H01,H18,T01
-action: Choose lawful open-water shore access only when weather, footing, and current Minnesota DNR rules permit rather than venturing onto unverified ice. @H01,H18,X03
-action: Check lake-specific fishing regulations, license requirements, and waterbody consumption advisories before planning any angling activity. @H01,H04
-failure: Treating tracks on ice or visible fish as permission to cross thin ice leads to rapid fatal cold-water immersion. @H18,X03
+equipment: Usable land shelter, dry insulation, verified potable water and signaling equipment.
+diagram: Secure warmth and safe water | Keep signaling available | Leave fishing gear put away when uncertain
+visual: A folded insulating layer, a sealed water container and a whistle are on the land side of a shore plan. A rod lies unused beside the supplies. No route onto the water is shown and no fish harvest is assumed. Conceptual, not to scale.
+action: Attend first to immediate danger, shelter, warmth, safe water and emergency signaling. Fishing equipment does not address those needs. @T01,T06,H18,ED
+action: Remain on stable land. Tracks and fishing activity elsewhere do not prove the ice or access is safe for this party. @E12,H18,X03
+action: Before any separate recreational plan, verify lawful access, current waterbody rules and applicable health advisories. @H01,H04
+failure: Following tracks onto unknown ice to search for food can expose a party to cold-water immersion. @H18,X03,E12
 verify: Party remains on stable ground, emergency priorities are secured, and angling proceeds only with verified lawful access and gear. @H01,H18
 stop: Stop angling plans immediately whenever ice is unverified, wind or lightning builds, or cold stress begins. @H18,X03
 reviewer: Ice-safety, wilderness rescue, and DNR fisheries reviewer
@@ -15,15 +15,15 @@ reviewer: Ice-safety, wilderness rescue, and DNR fisheries reviewer
 Z06-P02 | Zero-Tool Ice-Hole Prohibition and Shore Fallback | Adapted historical material (B013-P16 zero-equipment ice limits)
 objective: Reject improvised ice-hole chipping, burning, or stomping when proper augers and ice-safety gear are absent.
 applies: Frozen-lake environments without verified ice thickness, flotation, and proper cutting tools.
-equipment: Shoreline shelter and signaling gear; lawful ice auger and rescue picks only on verified recreational trips.
-diagram: Recognize zero-tool stop condition | Reject chipping or melting holes | Stay ashore and signal help
-visual: Conceptual failure analysis adapted from B013-P16 showing why breaking or melting natural lake ice creates immediate fall hazards.
-action: Stay completely off frozen water when lacking ice-assessment tools, personal flotation, rescue picks, and a verified route. @H18,X03
-action: Never stomp, strike with rocks, chop haphazardly, or build fires to melt a fishing hole through natural ice because localized fractures trigger sudden breakthrough. @H18,X03
-action: Limit angling strictly to lawful open-water shore sites when physically safe, recognizing that conserving calories and warmth beats speculative winter fishing. @H01,H18
+equipment: Land-based shelter, insulation and signaling gear.
+diagram: Observe from stable land | Avoid ice access and hole cutting | Protect warmth and signaling
+visual: A shore cross-section shows an observer standing on solid land, with open water below an uneven sheet of lake ice. Snow partly covers the ice surface and conceals changes in thickness. No hole, test route or approved thickness is marked. Conceptual, not to scale.
+action: Remain on firm land in this emergency scenario. Tracks, snow cover or a shore view cannot establish ice strength. @E12,H18,X03
+action: Do not try to make an improvised hole or venture onto the ice for food. Having tools or flotation does not establish safe access. @E12,E38,E39,ED
+action: Prioritize warmth, shelter and signaling. Check current rules before considering any separate lawful, safely accessible shore activity. @H01,H18
 failure: Attempting to smash or burn a hole in lake ice compromises surrounding ice strength and creates an unguarded immersion trap. @H18,X03
 verify: No improvised ice-hole cutting occurs and all group members stay on stable land when proper ice gear is absent. @H18,X03
-stop: Stop immediately at the shoreline if proper ice tools, flotation, verified rules, or safe ice conditions are absent. @H01,H18,X03
+stop: Stay ashore when ice conditions or access are uncertain. Never treat possession of gear as permission to travel on ice. @H01,E12,E38,ED
 reviewer: Ice-rescue and DNR fisheries reviewer
 
 Z06-P03 | No Automatic Emergency Legal Exemption for Wildlife Harvest | New manuscript (Z06 P17 legal boundary)
@@ -268,14 +268,14 @@ Z06-P20 | Open-Water Shore, Wading and Cold-Water Angling Safety | New manuscrip
 objective: Prevent drowning, cold-water shock, and lightning strikes while shore-angling, wading rivers, or fishing from small watercraft.
 applies: Rivers, rocky North Shore ledges, reservoirs, and small fishing boats/kayaks.
 equipment: USCG-approved PFD worn buckled, wading belt/staff where appropriate, weather radio.
-diagram: Wear buckled PFD on boats/kayaks | Check river current and drop-offs | Exit water early for lightning
-visual: Conceptual hazard zone map highlighting slippery undercut banks, swift river drop-offs, and cold-water PFD requirements.
-action: Wear a buckled USCG-approved personal flotation device whenever fishing from kayaks, canoes, or small boats—especially in spring and autumn cold water when immersion rapidly disables swimming. @H18,X17
-action: Assess river current, submerged drop-offs, and slick algae boulders before wading; wear a snug wading belt over chest waders and never wade fast flood-swollen streams. @H18
-action: Move off open lakes, rocky points, and metal boats immediately when thunder is heard or storm fronts build because graphite rods and open water heighten lightning danger. @H18,N05
-failure: Sitting on a stowed life jacket in cold spring water or wading above waist-deep swift currents leads to rapid drowning. @H18,X17
-verify: PFDs are worn buckled afloat, wading stays shallow and stable, and weather is monitored continuously. @H18
-stop: Stop angling and move to safe shore shelter immediately if wind builds whitecaps, river flow rises, or lightning approaches. @H18,N05
+diagram: Wear correctly fitted flotation | Avoid dangerous water access | Seek enclosed lightning shelter
+visual: A life jacket has two front panels, a neck opening and two fastened straps. A separate shoreline view shows a substantial enclosed building set inland. Wearing flotation addresses immersion; it does not shelter an angler from lightning. Conceptual, not to scale.
+action: Wear a correctly sized and properly secured USCG-approved life jacket suitable for the activity when afloat. Check its condition and manufacturer instructions. @X04,X24,H18
+action: Stay out of swift or flood-swollen water and away from unstable banks. Shallow-looking water can hide drop-offs, current and poor footing. @H18,N10,ED
+action: Plan to be off the water before storms. At thunder, seek a substantial enclosed building or enclosed hard-topped vehicle. A shoreline or open shelter alone is insufficient. @E07
+failure: A stowed life jacket cannot provide flotation when worn gear is needed. A tree or open-sided pavilion provides no reliable lightning shelter. @X04,E07
+verify: Confirm properly fitted flotation, a safe access decision and an identified enclosed lightning refuge. @X04,E07,H18
+stop: Stop angling for unsafe wind, rising water or thunder. Move to an appropriate enclosed lightning shelter when thunder threatens. @H18,N10,E07
 reviewer: Water-safety and USCG/boating reviewer
 
 Z06-P21 | White-Tailed Deer Ecology, Seasonal Movement and Habitat Sign | New manuscript (Z06 P17 wildlife ecology)
@@ -492,14 +492,14 @@ Z06-P36 | Cold-Water Waterfowl Boating and Overloading Limits | New manuscript (
 objective: Prevent cold-water capsizing in small hunting skiffs, canoes, and johnboats carrying heavy seasonal gear.
 applies: Late-autumn lakes, marshes, and rivers with near-freezing water.
 equipment: USCG-approved PFD worn buckled, capacity plate check, dry emergency thermal kit, VHF/whistle.
-diagram: Obey boat capacity plate strictly | Wear buckled PFD over layers | Stay ashore in high autumn winds
-visual: Conceptual cutaway showing low freeboard overloading risk, centered gear trim, and mandatory PFD flotation in cold water.
-action: Never exceed the boat capacity plate for combined weight of people, dogs, decoys, motor, and gear, keeping loads low and centered to preserve freeboard in chop. @H18,X17
-action: Wear a buckled USCG-approved PFD or flotation coat at all times afloat because cold-water shock causes involuntary gasping and rapid swim failure within minutes. @H18,X17
-action: Carry waterproof communication and thermal recovery gear on shore or in a clipped dry bag, and cancel open-water crossings whenever autumn gusts build steep waves. @H18,X17
-failure: Overloading a flat-bottom skiff with wet gear and standing up to shoot in cold wind causes instantaneous capsizing and hypothermia. @H18,X17
-verify: Load stays well below rated capacity, all occupants wear buckled PFDs, and wind/wave forecast supports safe return. @H18,X17
-stop: Stop launching or immediately head for the nearest lee shore if waves splash over the bow or gusts intensify. @H18,X17
+diagram: Compare freeboard | Check actual boat limits | Wear flotation and check weather
+visual: Two cutaway side views show the same small-boat hull on level water. The more heavily loaded hull sits lower so the vertical distance from the waterline to the gunwale is smaller. No load mass, rated capacity or approved sea state is given. Conceptual, not to scale.
+action: Check the applicable limits for people, weight and power on the actual boat and its instructions. Account for all occupants and gear; heavy loading reduces freeboard. @H19,H18,ED
+action: Wear a correctly fitted and fastened USCG-approved life jacket appropriate to the activity and conditions. @X04,X24,H18
+action: Check forecast, communications and a safe return plan. Keep essential signaling equipment accessible and stay ashore if conditions exceed the boat or party. @H18,H19,T06,ED
+failure: A heavily loaded small boat has less freeboard. Waves can enter more readily, and unnecessary movement can increase instability. @H19,H18,ED
+verify: Check the actual vessel limits, worn flotation and a weather-appropriate plan independently. The sketch gives no approved load. @H19,X24,H18
+stop: Do not launch if loading or weather is unsafe or uncertain. If conditions deteriorate afloat, seek safe assistance and follow the emergency plan. @H19,H18,T06,ED
 reviewer: Boating-safety and cold-water rescue reviewer
 
 Z06-P37 | Field-Dressing Hygiene and Contamination Prevention | New manuscript (Z06 P17 field hygiene)

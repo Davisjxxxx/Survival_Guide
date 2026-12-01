@@ -112,24 +112,7 @@
     "hazard": "Do not drink flooded well"
   },
   "Z04-P21": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Household Floor",
-        "note": "\u22651 gal/person/day for 3+ days baseline",
-        "limit": "Add for pets & medical"
-      },
-      {
-        "name": "Warm / Active",
-        "note": "Higher sweat loss; verify seasonal refills",
-        "limit": "Streams dry in drought"
-      },
-      {
-        "name": "Cold / Winter",
-        "note": "Dry air + stove fuel needed to melt snow",
-        "limit": "Sources freeze solid"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z04-P22": {
     "type": "cutaway",
@@ -167,24 +150,7 @@
     "type": "v02_artwork"
   },
   "Z04-P28": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Loose Dry Snow",
-        "note": "Safe land collection; high stove fuel per liter",
-        "limit": "Treat after melting"
-      },
-      {
-        "name": "Shoreline Clear Ice",
-        "note": "Higher yield per pot if safely on solid land",
-        "limit": "Freezing \u2260 sterilization"
-      },
-      {
-        "name": "Lake / River Ice",
-        "note": "Unverified thickness & immersion hazard",
-        "limit": "STOP: Stay on solid land"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z04-P29": {
     "type": "environment",
@@ -197,19 +163,10 @@
     "callout": "Match pre-filter, reserve volume & freeze plan to season"
   },
   "Z04-P30": {
-    "type": "failure_mode",
-    "cause": "Wet hollow-fiber / ceramic filter exposed below 32 F",
-    "cue": "No external crack visible; sudden fast flow bypass",
-    "correction": "Retire suspect filter; keep dry/warm or boil instead"
+    "type": "w2c_artwork"
   },
   "Z04-P31": {
-    "type": "decision_tree",
-    "gates": [
-      "Firm bank & safe current?",
-      "Clear of shelf ice?",
-      "Collect from edge"
-    ],
-    "abort": "UNSAFE ACCESS: Step back, find shallow bank or melt snow"
+    "type": "w2c_artwork"
   },
   "Z04-P32": {
     "type": "cutaway",
@@ -6032,25 +5989,10 @@
     "cue": "Mine and industrial residues may need specialist handling"
   },
   "Z06-P01": {
-    "type": "correct_vs_wrong",
-    "variant": "b013_p15",
-    "correct_title": "Safe Lawful Priority",
-    "correct_items": [
-      "Warmth, shelter & signaling first",
-      "Verify license, rules & shore footing"
-    ],
-    "wrong_title": "Fatal Angling Shortcuts",
-    "wrong_items": [
-      "Cross unverified ice for fish",
-      "Follow old tracks as safety proof"
-    ],
-    "reason": "No fish harvest justifies cold-water immersion risk"
+    "type": "w2c_artwork"
   },
   "Z06-P02": {
-    "type": "failure_mode",
-    "cause": "Chipping, stomping, or fire-melting weakens lake ice",
-    "cue": "Radiating cracks, wet slush, unmeasured thin cover",
-    "correction": "Stay ashore; never improvise ice holes"
+    "type": "w2c_artwork"
   },
   "Z06-P03": {
     "type": "regulation_boundary",
@@ -6284,15 +6226,7 @@
     ]
   },
   "Z06-P20": {
-    "type": "hazard_exclusion_map",
-    "variant": "angling_water",
-    "zones": [
-      "Fast drop-off / cold open water: PFD mandatory",
-      "Slick wave-washed bank: stay back",
-      "Stable shore refuge: weather exit"
-    ],
-    "buffer": "Cold water disables un-vested swimmers fast",
-    "report": "Exit water at first thunder or whitecaps"
+    "type": "w2c_artwork"
   },
   "Z06-P21": {
     "type": "seasonal_timeline",
@@ -6498,10 +6432,7 @@
     "cue": "Most treestand fatalities occur while climbing or stepping in"
   },
   "Z06-P36": {
-    "type": "failure_mode",
-    "cause": "Overloaded low-freeboard skiff + shifting weight in chop",
-    "cue": "Bow taking spray, rolling instability, cold wind rise",
-    "correction": "Stay below capacity plate; wear PFD; abort in wind"
+    "type": "w2c_artwork"
   },
   "Z06-P37": {
     "type": "sequence_plate",

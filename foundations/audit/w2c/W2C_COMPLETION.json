@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "8ec8d92d93a56fd336ecf8301990ef220dd16f1116d8c1c97b8f3b6394e5936b",
+  "register_sha256": "1022a911bd2ac64966430fcdc4d5e3304cb1aee8c0df0867d5d2364d9c6c3839",
   "counts": {
-    "completed_editorial_candidate": 242,
-    "queued": 98,
+    "completed_editorial_candidate": 250,
+    "queued": 90,
     "specialist_blocked": 41
   },
   "tasks": {
@@ -8234,9 +8234,9 @@
     },
     "Z04-P21": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Water system",
+      "group": "Water supply, shoreline access and cold-water equipment",
       "mechanism": "Baseline daily need / Adjust for heat and effort / Map verified refill checkpoints",
       "source_dependencies": "W14 §How Much Water to Store; Rotation | E08 §Protect yourself from heat | E01 §Before your trip and while visiting",
       "reader_claim_ids": [
@@ -8247,12 +8247,20 @@
         "W25",
         "W26"
       ],
-      "source_basis": "W14 §How Much Water to Store; Rotation | E08 §Protect yourself from heat | E01 §Before your trip and while visiting",
-      "batch": "",
+      "source_basis": "W14 CDC Emergency Water Supply, How Much Water to Store (household emergency storage); E01 Minnesota DNR trip planning; W09 CDC backcountry treatment; W25 USGS seasonal hydrology.",
+      "batch": "W2C-B45",
       "reviewer": "Drinking-water safety and wilderness medicine",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Drinking-water safety and wilderness medicine review pending.",
       "predecessor_sha256": "2db11ab79331ee20bb243acf5a13249ee0ddb502edc01d32448314420bbb4c4c",
-      "revised_sha256": ""
+      "revised_sha256": "ab35ac3674123579b31dc495868ad087f4869bd7d85e51f6f1f8c777e0be540b",
+      "inspection_inputs": {
+        "reader/Z04-P21.html": "80a9b0158e7f9a9e9983af0f504a027003990e401ed8adb623d0b3dbc2f8576a",
+        "reader/visuals/Z04-P21.svg": "ab35ac3674123579b31dc495868ad087f4869bd7d85e51f6f1f8c777e0be540b",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B45-VISUAL-QA.json": "b5d755dbd2e6d44c49fc5b7a5f126afee8aca27442151e2da8c7fe45e4f8ee97"
+      }
     },
     "Z04-P24": {
       "source_findings": [
@@ -8319,69 +8327,94 @@
       "source_findings": [
         "W2C-E047"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Water system",
+      "group": "Water supply, shoreline access and cold-water equipment",
       "mechanism": "Stay on stable land / Dense ice saves stove fuel / Freezing does not kill germs",
       "source_dependencies": "W25 §Snowmelt Runoff and the Water Cycle · runoff | W26 §Two Ways to Purify Water | E12 §Ice Safety > basic precautions",
       "reader_claim_ids": [
         "E12",
         "E13",
+        "W01",
         "W02",
         "W09",
         "W19",
-        "W25",
-        "W26"
+        "W41"
       ],
-      "source_basis": "W25 §Snowmelt Runoff and the Water Cycle · runoff | W26 §Two Ways to Purify Water | E12 §Ice Safety > basic precautions",
-      "batch": "",
+      "source_basis": "W41 USGS From Snow to Flow, snow water equivalent; E12 Minnesota DNR Ice safety, When is ice safe?; W09/W19 CDC backcountry water; W01 CDC chemical contamination.",
+      "batch": "W2C-B45",
       "reviewer": "Cold-weather operations and ice safety",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Cold-weather operations and ice safety review pending.",
       "predecessor_sha256": "270e05dcd8c852150f647adc0820b7c22e090096ecab42a236f6f0f5404064be",
-      "revised_sha256": ""
+      "revised_sha256": "389fbc83063d398b550a22ebea86bdb0d6713b497690ac23ca785f122f20c434",
+      "inspection_inputs": {
+        "reader/Z04-P28.html": "80f65f699a61bf4122dba5864f9a474affe71b127ab79ede423bf64379876958",
+        "reader/visuals/Z04-P28.svg": "389fbc83063d398b550a22ebea86bdb0d6713b497690ac23ca785f122f20c434",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B45-VISUAL-QA.json": "b5d755dbd2e6d44c49fc5b7a5f126afee8aca27442151e2da8c7fe45e4f8ee97"
+      }
     },
     "Z04-P30": {
       "source_findings": [
         "W2C-E047"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Water system",
+      "group": "Water supply, shoreline access and cold-water equipment",
       "mechanism": "Subfreezing air hits wet filter / Invisible internal fiber crack / Retire filter and switch to boil",
       "source_dependencies": "W28 §Water filtration FAQ > filter freezing | W02 §Boil > Steps for boiling water | W05 §Disinfect; Using light",
       "reader_claim_ids": [
-        "E10",
+        "W01",
         "W02",
         "W05",
         "W12",
-        "W26",
         "W28"
       ],
-      "source_basis": "W28 §Water filtration FAQ > filter freezing | W02 §Boil > Steps for boiling water | W05 §Disinfect; Using light",
-      "batch": "",
+      "source_basis": "W28 Sawyer Squeeze FAQ, Can my filter be frozen?; W02 CDC Boil; W05 disinfectant label conditions; W01 chemical contamination. Cross-section of invisible fissures replaced by observable custody information.",
+      "batch": "W2C-B45",
       "reviewer": "Cold-weather operations and drinking-water treatment",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Cold-weather operations and drinking-water treatment review pending.",
       "predecessor_sha256": "de44ae9dfa1ba767dc00b83079aea789526c5daddc7e8ad3404fa59e333d601d",
-      "revised_sha256": ""
+      "revised_sha256": "18c6bebf268ce631d1f9fa6f787e4f8a62141b9826d86905ae151a795dd108ab",
+      "inspection_inputs": {
+        "reader/Z04-P30.html": "bbf324a88351f5c7cc2bb978b6866a498d9f76944be18cea860e2c4cf399a434",
+        "reader/visuals/Z04-P30.svg": "18c6bebf268ce631d1f9fa6f787e4f8a62141b9826d86905ae151a795dd108ab",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B45-VISUAL-QA.json": "b5d755dbd2e6d44c49fc5b7a5f126afee8aca27442151e2da8c7fe45e4f8ee97"
+      }
     },
     "Z04-P31": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Water system",
+      "group": "Water supply, shoreline access and cold-water equipment",
       "mechanism": "Check bank, ice and current / Use firm shallow access / Never risk immersion for water",
       "source_dependencies": "E12 §Ice Safety > basic precautions | T07 §How to stay safe when a flood threatens; take an active role | T01 §First Aid Steps > Check the scene; check the person",
       "reader_claim_ids": [
         "E12",
-        "T01",
-        "T07"
+        "N10",
+        "T07",
+        "W39",
+        "W42"
       ],
-      "source_basis": "E12 §Ice Safety > basic precautions | T07 §How to stay safe when a flood threatens; take an active role | T01 §First Aid Steps > Check the scene; check the person",
-      "batch": "",
+      "source_basis": "W42 EPA National Rivers and Streams Assessment 2018/19, Wadeable Field Operations Manual v1.1, Figure 8.9(C,D). Corroborating NPS Stream Ecological Integrity SOP v1.0 Figure 8-4(c,d): https://irma.nps.gov/DataStore/FileSource/Get/2227434?filename=ROMN_Stream_Ecological_Integrity_Monitoring_SOP_for_print.pdf. E12 Minnesota DNR ice edge variability; W39 CDC floodwater; N10 NWS flooding.",
+      "batch": "W2C-B45",
       "reviewer": "Swiftwater safety, ice safety and search and rescue",
-      "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Swiftwater safety, ice safety and search and rescue review pending.",
       "predecessor_sha256": "9d27a8787328cc1f15fcf4deb3684d5d2bdf5b9134e9ca83fbbc8601aaf5e4b5",
-      "revised_sha256": ""
+      "revised_sha256": "57fe8dee17d516c7aaf628dac66e0212b6e6d94ef6f9ec67825dd58bb90ec403",
+      "inspection_inputs": {
+        "reader/Z04-P31.html": "e620037be29022784bd16c062d0f998be1d3fa62f5e99372c891f613c6c8894b",
+        "reader/visuals/Z04-P31.svg": "57fe8dee17d516c7aaf628dac66e0212b6e6d94ef6f9ec67825dd58bb90ec403",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B45-VISUAL-QA.json": "b5d755dbd2e6d44c49fc5b7a5f126afee8aca27442151e2da8c7fe45e4f8ee97"
+      }
     },
     "Z04-P35": {
       "source_findings": [
@@ -8798,43 +8831,64 @@
     },
     "Z06-P01": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Water supply, shoreline access and cold-water equipment",
       "mechanism": "Prioritize shelter and signaling first / Reject risky ice or swift banks / Fish only when safe and lawful",
       "source_dependencies": "H01 §Licensing, seasons, limits, and waterbody-specific rules | H18 §Waterfowl cold-water capsizing and non-toxic shot compliance | T01 §First Aid Steps > Check the scene; check the person",
       "reader_claim_ids": [
+        "E12",
         "H01",
         "H04",
         "H18",
         "T01",
+        "T06",
         "X03"
       ],
-      "source_basis": "H01 §Licensing, seasons, limits, and waterbody-specific rules | H18 §Waterfowl cold-water capsizing and non-toxic shot compliance | T01 §First Aid Steps > Check the scene; check the person",
-      "batch": "",
+      "source_basis": "H01 Minnesota DNR licensing and water-specific rules; H04 MDH consumption advice; T06 NPS emergency plan; E12 DNR ice safety; E07 NWS thunder. Historical fishing proposal retained as provenance only.",
+      "batch": "W2C-B45",
       "reviewer": "Ice-safety, wilderness rescue, and DNR fisheries reviewer",
-      "dependencies": "Generic correct_vs_wrong box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Ice-safety, wilderness rescue, and DNR fisheries reviewer review pending.",
       "predecessor_sha256": "1445ed85bd959362eb7e76a03f6baa752e5e0a11df3d8a4e59a2d0f8cf561a2a",
-      "revised_sha256": ""
+      "revised_sha256": "34c1caca8e0dbd211fc333131df16eb46534639a5f43690791ff9d12363824f1",
+      "inspection_inputs": {
+        "reader/Z06-P01.html": "7feb322be72d0b9660d790ed0d1593b364dddd4cbe97f4954fd2bf230b8341fb",
+        "reader/visuals/Z06-P01.svg": "34c1caca8e0dbd211fc333131df16eb46534639a5f43690791ff9d12363824f1",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B45-VISUAL-QA.json": "b5d755dbd2e6d44c49fc5b7a5f126afee8aca27442151e2da8c7fe45e4f8ee97"
+      }
     },
     "Z06-P02": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Water supply, shoreline access and cold-water equipment",
       "mechanism": "Recognize zero-tool stop condition / Reject chipping or melting holes / Stay ashore and signal help",
       "source_dependencies": "H18 §Waterfowl cold-water capsizing and non-toxic shot compliance | X03 §Cold Water Hazards > 1-10-1 Principle and Survival Actions | H01 §Licensing, seasons, limits, and waterbody-specific rules",
       "reader_claim_ids": [
+        "E12",
+        "E38",
+        "E39",
         "H01",
         "H18",
         "X03"
       ],
-      "source_basis": "H18 §Waterfowl cold-water capsizing and non-toxic shot compliance | X03 §Cold Water Hazards > 1-10-1 Principle and Survival Actions | H01 §Licensing, seasons, limits, and waterbody-specific rules",
-      "batch": "",
+      "source_basis": "E12 Minnesota DNR Ice Safety, When is ice safe? and Did you know? E38/E39 gear and travel limits; H01 lawful access; H18 cold-water exposure.",
+      "batch": "W2C-B45",
       "reviewer": "Ice-rescue and DNR fisheries reviewer",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Ice-rescue and DNR fisheries reviewer review pending.",
       "predecessor_sha256": "91de9d892590c4919cb72697ae830c6f12de6659b1e9c399a67422c053a910a1",
-      "revised_sha256": ""
+      "revised_sha256": "424b49acc0524363eec5c2dda718b3842534c0922a6ca9f2e91683a04db4ea2d",
+      "inspection_inputs": {
+        "reader/Z06-P02.html": "ae728a8b0947ae9d5c9623db9f9b197dbcfe6ac928b825198502a94394289b58",
+        "reader/visuals/Z06-P02.svg": "424b49acc0524363eec5c2dda718b3842534c0922a6ca9f2e91683a04db4ea2d",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B45-VISUAL-QA.json": "b5d755dbd2e6d44c49fc5b7a5f126afee8aca27442151e2da8c7fe45e4f8ee97"
+      }
     },
     "Z06-P06": {
       "source_findings": [],
@@ -8942,22 +8996,32 @@
     },
     "Z06-P20": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Water supply, shoreline access and cold-water equipment",
       "mechanism": "Wear buckled PFD on boats/kayaks / Check river current and drop-offs / Exit water early for lightning",
       "source_dependencies": "H18 §Waterfowl cold-water capsizing and non-toxic shot compliance | X17 §Hurricane Safety > Storm Surge, Coastal Flooding and Inland Wind | N05 §Emergency beacon types and registration",
       "reader_claim_ids": [
+        "E07",
         "H18",
-        "N05",
-        "X17"
+        "N10",
+        "X04",
+        "X24"
       ],
-      "source_basis": "H18 §Waterfowl cold-water capsizing and non-toxic shot compliance | X17 §Hurricane Safety > Storm Surge, Coastal Flooding and Inland Wind | N05 §Emergency beacon types and registration",
-      "batch": "",
+      "source_basis": "X04/X24 US Coast Guard Wearing Your Life Jacket, Things to Know; E07 NWS Lightning Safety, when thunder is heard; N10 NWS flooding; H18 Minnesota DNR cold-water safety.",
+      "batch": "W2C-B45",
       "reviewer": "Water-safety and USCG/boating reviewer",
-      "dependencies": "Generic hazard_exclusion_map box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Water-safety and USCG/boating reviewer review pending.",
       "predecessor_sha256": "a7571d7d5fd32cd18a0d990aeddde596be5c8f97405f06c71b0aa827e6d67bb0",
-      "revised_sha256": ""
+      "revised_sha256": "b42a596f1f8860dc8b34a57b574b22073b64805a6ce05e1784ba09115a734e4e",
+      "inspection_inputs": {
+        "reader/Z06-P20.html": "07a71a5409c989ffaeebadca6958f43bc7143cf3e0676dc8f44ecfba60492423",
+        "reader/visuals/Z06-P20.svg": "b42a596f1f8860dc8b34a57b574b22073b64805a6ce05e1784ba09115a734e4e",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B45-VISUAL-QA.json": "b5d755dbd2e6d44c49fc5b7a5f126afee8aca27442151e2da8c7fe45e4f8ee97"
+      }
     },
     "Z06-P21": {
       "source_findings": [],
@@ -9074,21 +9138,32 @@
     },
     "Z06-P36": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Wildlife and equipment safety",
+      "group": "Water supply, shoreline access and cold-water equipment",
       "mechanism": "Obey boat capacity plate strictly / Wear buckled PFD over layers / Stay ashore in high autumn winds",
       "source_dependencies": "H18 §Waterfowl cold-water capsizing and non-toxic shot compliance | X17 §Hurricane Safety > Storm Surge, Coastal Flooding and Inland Wind",
       "reader_claim_ids": [
         "H18",
-        "X17"
+        "H19",
+        "T06",
+        "X04",
+        "X24"
       ],
-      "source_basis": "H18 §Waterfowl cold-water capsizing and non-toxic shot compliance | X17 §Hurricane Safety > Storm Surge, Coastal Flooding and Inland Wind",
-      "batch": "",
+      "source_basis": "H19 Minnesota DNR Boating & Water Safety p. 82, Fishing Tips (capacity plate); X04/X24 USCG life jacket fit and wear; H18 DNR Water Safety for Duck Hunters, Avoid Common Mistakes.",
+      "batch": "W2C-B45",
       "reviewer": "Boating-safety and cold-water rescue reviewer",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Boating-safety and cold-water rescue reviewer review pending.",
       "predecessor_sha256": "ec5aa6168f01272f330bf8e289e6c52153ff62fe6e9f3dd884e5799434c1e4b9",
-      "revised_sha256": ""
+      "revised_sha256": "8ac3064550f234796fb258caae5149f265b7f93093899aa9a3499adc8f249888",
+      "inspection_inputs": {
+        "reader/Z06-P36.html": "d10b45a38ac403d34c58d4918683b3108c458ead935fd91a2d7b1ae7066bd8a5",
+        "reader/visuals/Z06-P36.svg": "8ac3064550f234796fb258caae5149f265b7f93093899aa9a3499adc8f249888",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B45-VISUAL-QA.json": "b5d755dbd2e6d44c49fc5b7a5f126afee8aca27442151e2da8c7fe45e4f8ee97"
+      }
     },
     "Z06-P41": {
       "source_findings": [],
@@ -10542,6 +10617,14 @@
       "limitations": "Emergencies and weather shifts override harvest goals; stay ashore in high wind or unverified ice.",
       "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html",
       "revision": "Current web edition"
+    },
+    "H19": {
+      "source_id": "DNR-BOAT-LOAD",
+      "section": "Fishing Tips, printed page 82, weight and capacity plate",
+      "conditions": "Recreational small boats with the applicable capacity information",
+      "limitations": "The diagram supplies no numerical vessel limit or weather clearance.",
+      "url": "https://files.dnr.state.mn.us/education_safety/safety/boatwater/boat-and-water-book.pdf",
+      "revision": "Fishing Tips, printed page 82"
     },
     "K01": {
       "source_id": "OSHA-HAND",
@@ -12343,6 +12426,22 @@
       "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
       "revision": "current web edition"
     },
+    "W41": {
+      "source_id": "USGS-SWE",
+      "section": "Snow water equivalent and differences between fluffy and compacted snow",
+      "conditions": "Equal bulk volumes of differing snow density",
+      "limitations": "No inference about pot fuel use, water purity or safe access.",
+      "url": "https://water.usgs.gov/vizlab/snow-to-flow/index.html",
+      "revision": "USGS VizLab, snow water equivalent"
+    },
+    "W42": {
+      "source_id": "EPA-BANK-PROFILE",
+      "section": "Figure 8.9(C) undercut bank and (D) overhanging bank",
+      "conditions": "Geometric examples of stream bank profiles",
+      "limitations": "A profile does not give a safe loading distance or an access procedure.",
+      "url": "https://www.epa.gov/sites/default/files/2018-10/documents/nrsa1819_fom_wadeable_version_1.1_june_2018.pdf",
+      "revision": "Version 1.1, June 2018, Figure 8.9"
+    },
     "X01": {
       "source_id": "MN-ICE-THICK",
       "section": "General Ice Thickness Guidelines > New Clear Ice Only",
@@ -12594,7 +12693,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 111
+    "P2": 103
   },
   "specialist_holds": [
     {

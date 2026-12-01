@@ -114,14 +114,14 @@ Z04-P21 | Estimate group hydration needs and reserve margins before travel | CDC
 objective: Plan carried water capacity and refill checkpoints so the group does not run dry in uncertain watersheds.
 applies: Day hikes, overnight trips and household preparedness across warm, cold and arid or frozen seasons.
 equipment: Leak-proof potable containers, route map marking reliable water sources and weather forecast.
-action: Use the CDC household floor of at least 1 gallon per person per day for basic emergency storage, adjusting upward for heat, exertion, pregnancy, illness or pets. @W14,E08
-action: Map verified water refill points along backcountry routes and check seasonal status; streams can dry up in late summer or freeze solid in winter. @E01,W09,W25,ED
-action: Carry enough verified potable water to reach the next reliable checkpoint plus a delay reserve, along with a working treatment method matched to the route. @W09,W26,ED
+action: Use CDC household emergency storage guidance when stocking a home. Field water planning depends on the people, route, exertion, weather and likelihood of delays. @W14,E08,ED
+action: Check seasonal availability and treatment needs at planned refills. A mapped stream is not a verified water supply. @E01,W09,W25,ED
+action: Carry enough potable water and a delay reserve for the actual plan. Change the route if you cannot reach a reliable source and still return safely. @W09,W26,E01,ED
 failure: Starting a hot or strenuous route with minimal carried water while assuming a seasonal creek shown on an old map will still be flowing. @W14,E08,ED
 verify: Confirm total group liters carried, next reliable refill point and backup plan if that source is dry or contaminated. @W14,W09,ED
 stop: Turn back early when carried water drops to the return-trip reserve and no verified refill source is confirmed ahead. @E01,W09,ED
-diagram: Baseline daily need | Adjust for heat and effort | Map verified refill checkpoints
-visual: Comparative configuration showing household reserve baselines versus increased field hydration demand under heat, exertion and cold dry air. Conceptual, not to scale.
+diagram: Record carried potable water | Verify refill status | Preserve the return reserve
+visual: Two sealed containers represent carried potable water and a note calls for recording capacity and reserve. On a separate route sketch a seasonal creek crosses the intended route beyond a known checkpoint. The creek label calls for verification. The drawing gives no prescribed field drinking volume. Conceptual, not to scale.
 reviewer: Drinking-water safety and wilderness medicine
 
 Z04-P22 | Select safe food-contact surfaces for rain catchment | B003 rain catchment and CDC rainwater guidance; new manuscript
@@ -209,17 +209,17 @@ visual: Mechanism diagram comparing conductive heat transfer in seeded meltwater
 reviewer: Cold-weather operations and portable appliance safety
 
 Z04-P28 | Decide when to melt clear ice versus loose snow | USGS snowmelt and MN DNR ice safety; new manuscript
-objective: Weigh fuel savings of solid ice against ice-access drowning hazards and mandatory microbial treatment.
-applies: Winter camp where loose snow and safe shoreline or icicle ice fragments are available without stepping onto frozen water bodies.
+objective: Compare the liquid yield of loose snow and denser ice while screening access and water quality separately.
+applies: Winter conditions with material accessible from safe land, away from contaminated ground and overhead hazards.
 equipment: Safe land-based access, heat-safe metal pot, outdoor stove and validated microbial treatment.
-action: Recognize that dense, bubble-free ice yields far more liquid water per pot volume and requires less stove fuel than fluffy dry snow. @W25,W26,ED
-action: Collect ice only from stable land—such as safe broken shoreline pieces or clean ground-accessible blocks—never step onto uncertain lake or river ice to chop water holes. @E12,ED
-action: Treat melted ice as microbiologically raw water; freezing slows bacteria and preserves cysts rather than sterilizing the source. @W09,W19,W02
+action: At the same bulk volume, loose dry snow contains more air and less water mass than a dense block of ice. The comparison does not predict stove fuel use. @W41
+action: Do not approach uncertain lake or river ice to obtain water. Use only a source reachable from safe land without exposure to an unstable bank or overhead ice. @E12,ED
+action: Treat meltwater as raw water. Use an appropriate microbial treatment where applicable; choose another supply if fuel or toxic chemicals are suspected. @W01,W09,W19,W02
 failure: Walking onto thin river ice to reach open water or drinking melted lake ice under the myth that freezing kills germs. @E12,W09,W19
 verify: Confirm collection occurred strictly from stable land and that meltwater undergoes boiling or rated microbial treatment before drinking. @E12,W02,ED
-stop: If reaching ice requires stepping onto unverified lake or stream ice or beneath hanging roof icicles, stay on safe land and melt clean snow instead. @E12,E13,ED
-diagram: Stay on stable land | Dense ice saves stove fuel | Freezing does not kill germs
-visual: Comparative configuration contrasting water yield, fuel use and access hazards across loose snow, shoreline ice and unsafe lake ice. Conceptual, not to scale.
+stop: Reject the source if access or contamination is uncertain. Use carried safe water or another safe supply and shorten the trip if needed. @W01,E12,E13,ED
+diagram: Compare equal sample volumes | Stay on safe land | Treat the meltwater
+visual: Two identical sampling volumes are shown as cutaways. Many air gaps separate loose snow grains in the first; an intact block nearly fills the second. The example compares water yield for this material, without specifying fuel use, purity or an approved ice-access route. Conceptual, not to scale.
 reviewer: Cold-weather operations and ice safety
 
 Z04-P29 | Account for seasonal drought, low flow and warm-water bloom shifts | USGS water cycle and Minnesota PCA HAB guidance; new manuscript
@@ -237,31 +237,31 @@ visual: Environmental relationship diagram mapping seasonal changes in turbidity
 reviewer: Field hydrology and drinking-water safety
 
 Z04-P30 | Manage winter freeze-up of surface sources and intake gear | CDC freeze-damage limits and NWS cold safety; new manuscript
-objective: Prevent hoses, valves, squeeze bags and filter elements from freezing solid during cold-weather collection.
+objective: Protect model-specific equipment during cold travel and switch to a safe supply if a used filter may have frozen.
 applies: Backcountry travel when air temperatures approach or fall below freezing (32°F / 0°C).
-equipment: Wide-mouth bottles, insulated carry sleeves, chemical or boiling backup and dry storage bag for wet filter elements.
-action: Prefer boiling or chemical disinfection matched to cold-water contact times when subfreezing temperatures threaten mechanical filters and pump hoses. @W28,W02,W05,W26
-action: Drain excess water from squeeze filters and hoses immediately after use and store wet cartridges inside an insulated inner jacket pocket or sleeping bag to prevent freezing. @W28,E10,ED
-action: Recognize that cold water slows chemical disinfectant reactions; check product labels for cold-water extended wait times before drinking. @W05,W12
+equipment: Exact filter instructions, protected potable supply and verified backup treatment suitable for the source.
+action: Check the model instructions before cold-weather travel. Plan an independent safe supply or an appropriate backup treatment. @W28,W02,W01
+action: For a used Sawyer squeeze filter, replace it if you suspect it has frozen. An intact exterior or flowing water cannot establish internal integrity. @W28
+action: If using a chemical product for microbial treatment, follow its label, including the applicable cold-water contact time. Suspected chemical contamination requires a different supply. @W05,W12,W01
 failure: Leaving a damp hollow-fiber filter in an outside pack pocket overnight below freezing, cracking fibers invisibly and continuing to drink bypassed water. @W28
-verify: Confirm every wet filter stayed continuously above freezing or switch immediately to boiling or a verified unaffected backup. @W28,W02,ED
-stop: Discard or retire any hollow-fiber or ceramic filter suspected of freezing while wet; never guess whether internal fibers survived intact. @W28
-diagram: Subfreezing air hits wet filter | Invisible internal fiber crack | Retire filter and switch to boil
-visual: Failure-mode illustration showing ice expansion inside wet filter fibers leading to invisible bypass channels and mandatory retirement. Conceptual, not to scale.
+verify: Verify the exposure history against the exact model instructions. If a used Sawyer filter may have frozen, set it aside and use the backup. @W28,W02,ED
+stop: Replace a used Sawyer filter after suspected freezing. For other models, follow their own damage and replacement instructions. @W28
+diagram: Record prior use and freeze exposure | Set suspect filter aside | Use independent safe supply
+visual: An intact-looking squeeze filter is shown next to a separate service tag recording prior use, suspected freezing and replacement. A sealed water container represents an independent safe supply. External appearance cannot reveal whether the filter was damaged inside. Conceptual, not to scale.
 reviewer: Cold-weather operations and drinking-water treatment
 
 Z04-P31 | Avoid unsafe stream banks, thin ice and steep water access | MN DNR ice safety and NWS flood guidance; new manuscript
 objective: Prevent slips, cold-water immersion and falls when approaching rivers, lakes, ravines or winter shorelines for water.
 applies: Collecting raw water along steep embankments, mossy rocks, fast currents, flood-swollen rivers or frozen edges.
-equipment: Dedicated weighted scoop or cord-tied raw container if needed, stable footwear and partner spotter.
-action: Inspect bank stability, current speed, slippery algae-covered rock and ice shelves before stepping toward the water's edge. @E12,T07,ED
-action: Choose a gently sloping, firm gravel or rock access point out of fast current; keep one partner back on solid ground when collection footing is awkward. @E12,T01,ED
-action: Stay completely off overhanging snow cornices, shelf ice and undercut mud banks that can collapse into deep or cold water. @E12,T07
+equipment: Potable reserve and an alternative source reachable from firm ground.
+action: Observe from established safe ground. Erosion can hollow a bank below its lip; a snow-covered edge can hide unstable ground or ice. @W42,E12,ED
+action: Do not lean over a projecting bank or enter a flooded channel to collect water. Choose an independent source when access is uncertain. @W42,W39,N10,ED
+action: Remain off overhanging snow, shelf ice and undercut banks. A cord or another person does not demonstrate that the edge can support weight. @E12,W42,ED
 failure: Leaning over a fast flooded bank or stepping onto a snowy shoreline shelf to reach open water, causing an immersion emergency. @E12,T07
-verify: Confirm solid dry footing and an easy step-back path before dipping the raw vessel. @T01,ED
-stop: If the only reachable water requires risking a fall, fast current or uncertain ice, abandon that access point and melt snow or move to a safer site. @E12,T07,ED
-diagram: Check bank, ice and current | Use firm shallow access | Never risk immersion for water
-visual: Decision tree gating water-edge approach on firm footing, safe current and absence of shelf ice before dipping a raw vessel. Conceptual, not to scale.
+verify: Confirm a verified supply with a safe approach. The drawn bank does not specify a safe setback. @W42,E12,ED
+stop: If access exposes anyone to falling, immersion, flooding or uncertain ice, abandon that site and use another safe supply. @E12,W39,N10,ED
+diagram: Observe bank shape from safe ground | Stay off weak edges | Select another water supply
+visual: A section through a stream shows a projecting bank lip and a recess eroded beneath it. Water occupies the recess. A person remains on inland ground, away from the overhang. No safe setback, standing place on the lip or collection reach is specified. Conceptual, not to scale.
 reviewer: Swiftwater safety, ice safety and search and rescue
 
 Z04-P32 | Match gravity settling time and decanting to turbid water | B009 settling and USGS turbidity; new manuscript

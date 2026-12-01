@@ -8604,14 +8604,15 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Use the CDC household floor of at least 1 gallon per person per day for basic emergency storage, adjusting upward for heat, exertion, pregnancy, illness or pets.",
+        "text": "Use CDC household emergency storage guidance when stocking a home. Field water planning depends on the people, route, exertion, weather and likelihood of delays.",
         "claims": [
           "W14",
-          "E08"
+          "E08",
+          "ED"
         ]
       },
       {
-        "text": "Map verified water refill points along backcountry routes and check seasonal status; streams can dry up in late summer or freeze solid in winter.",
+        "text": "Check seasonal availability and treatment needs at planned refills. A mapped stream is not a verified water supply.",
         "claims": [
           "E01",
           "W09",
@@ -8620,10 +8621,11 @@
         ]
       },
       {
-        "text": "Carry enough verified potable water to reach the next reliable checkpoint plus a delay reserve, along with a working treatment method matched to the route.",
+        "text": "Carry enough potable water and a delay reserve for the actual plan. Change the route if you cannot reach a reliable source and still return safely.",
         "claims": [
           "W09",
           "W26",
+          "E01",
           "ED"
         ]
       }
@@ -8658,8 +8660,8 @@
         "ED"
       ]
     },
-    "diagram": "Baseline daily need | Adjust for heat and effort | Map verified refill checkpoints",
-    "visual": "Comparative configuration showing household reserve baselines versus increased field hydration demand under heat, exertion and cold dry air. Conceptual, not to scale.",
+    "diagram": "Record carried potable water | Verify refill status | Preserve the return reserve",
+    "visual": "Two sealed containers represent carried potable water and a note calls for recording capacity and reserve. On a separate route sketch a seasonal creek crosses the intended route beyond a known checkpoint. The creek label calls for verification. The drawing gives no prescribed field drinking volume. Conceptual, not to scale.",
     "reviewer": "Drinking-water safety and wilderness medicine"
   },
   {
@@ -9062,23 +9064,22 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that dense, bubble-free ice yields far more liquid water per pot volume and requires less stove fuel than fluffy dry snow.",
+        "text": "At the same bulk volume, loose dry snow contains more air and less water mass than a dense block of ice. The comparison does not predict stove fuel use.",
         "claims": [
-          "W25",
-          "W26",
-          "ED"
+          "W41"
         ]
       },
       {
-        "text": "Collect ice only from stable land—such as safe broken shoreline pieces or clean ground-accessible blocks—never step onto uncertain lake or river ice to chop water holes.",
+        "text": "Do not approach uncertain lake or river ice to obtain water. Use only a source reachable from safe land without exposure to an unstable bank or overhead ice.",
         "claims": [
           "E12",
           "ED"
         ]
       },
       {
-        "text": "Treat melted ice as microbiologically raw water; freezing slows bacteria and preserves cysts rather than sterilizing the source.",
+        "text": "Treat meltwater as raw water. Use an appropriate microbial treatment where applicable; choose another supply if fuel or toxic chemicals are suspected.",
         "claims": [
+          "W01",
           "W09",
           "W19",
           "W02"
@@ -9088,8 +9089,8 @@
     "batch": "07-f06-z04-water",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Weigh fuel savings of solid ice against ice-access drowning hazards and mandatory microbial treatment.",
-    "applies": "Winter camp where loose snow and safe shoreline or icicle ice fragments are available without stepping onto frozen water bodies.",
+    "objective": "Compare the liquid yield of loose snow and denser ice while screening access and water quality separately.",
+    "applies": "Winter conditions with material accessible from safe land, away from contaminated ground and overhead hazards.",
     "equipment": "Safe land-based access, heat-safe metal pot, outdoor stove and validated microbial treatment.",
     "failure": {
       "text": "Walking onto thin river ice to reach open water or drinking melted lake ice under the myth that freezing kills germs.",
@@ -9108,15 +9109,16 @@
       ]
     },
     "stop": {
-      "text": "If reaching ice requires stepping onto unverified lake or stream ice or beneath hanging roof icicles, stay on safe land and melt clean snow instead.",
+      "text": "Reject the source if access or contamination is uncertain. Use carried safe water or another safe supply and shorten the trip if needed.",
       "claims": [
+        "W01",
         "E12",
         "E13",
         "ED"
       ]
     },
-    "diagram": "Stay on stable land | Dense ice saves stove fuel | Freezing does not kill germs",
-    "visual": "Comparative configuration contrasting water yield, fuel use and access hazards across loose snow, shoreline ice and unsafe lake ice. Conceptual, not to scale.",
+    "diagram": "Compare equal sample volumes | Stay on safe land | Treat the meltwater",
+    "visual": "Two identical sampling volumes are shown as cutaways. Many air gaps separate loose snow grains in the first; an intact block nearly fills the second. The example compares water yield for this material, without specifying fuel use, purity or an approved ice-access route. Conceptual, not to scale.",
     "reviewer": "Cold-weather operations and ice safety"
   },
   {
@@ -9193,36 +9195,34 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Prefer boiling or chemical disinfection matched to cold-water contact times when subfreezing temperatures threaten mechanical filters and pump hoses.",
+        "text": "Check the model instructions before cold-weather travel. Plan an independent safe supply or an appropriate backup treatment.",
         "claims": [
           "W28",
           "W02",
-          "W05",
-          "W26"
+          "W01"
         ]
       },
       {
-        "text": "Drain excess water from squeeze filters and hoses immediately after use and store wet cartridges inside an insulated inner jacket pocket or sleeping bag to prevent freezing.",
+        "text": "For a used Sawyer squeeze filter, replace it if you suspect it has frozen. An intact exterior or flowing water cannot establish internal integrity.",
         "claims": [
-          "W28",
-          "E10",
-          "ED"
+          "W28"
         ]
       },
       {
-        "text": "Recognize that cold water slows chemical disinfectant reactions; check product labels for cold-water extended wait times before drinking.",
+        "text": "If using a chemical product for microbial treatment, follow its label, including the applicable cold-water contact time. Suspected chemical contamination requires a different supply.",
         "claims": [
           "W05",
-          "W12"
+          "W12",
+          "W01"
         ]
       }
     ],
     "batch": "07-f06-z04-water",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Prevent hoses, valves, squeeze bags and filter elements from freezing solid during cold-weather collection.",
+    "objective": "Protect model-specific equipment during cold travel and switch to a safe supply if a used filter may have frozen.",
     "applies": "Backcountry travel when air temperatures approach or fall below freezing (32°F / 0°C).",
-    "equipment": "Wide-mouth bottles, insulated carry sleeves, chemical or boiling backup and dry storage bag for wet filter elements.",
+    "equipment": "Exact filter instructions, protected potable supply and verified backup treatment suitable for the source.",
     "failure": {
       "text": "Leaving a damp hollow-fiber filter in an outside pack pocket overnight below freezing, cracking fibers invisibly and continuing to drink bypassed water.",
       "claims": [
@@ -9230,7 +9230,7 @@
       ]
     },
     "verify": {
-      "text": "Confirm every wet filter stayed continuously above freezing or switch immediately to boiling or a verified unaffected backup.",
+      "text": "Verify the exposure history against the exact model instructions. If a used Sawyer filter may have frozen, set it aside and use the backup.",
       "claims": [
         "W28",
         "W02",
@@ -9238,13 +9238,13 @@
       ]
     },
     "stop": {
-      "text": "Discard or retire any hollow-fiber or ceramic filter suspected of freezing while wet; never guess whether internal fibers survived intact.",
+      "text": "Replace a used Sawyer filter after suspected freezing. For other models, follow their own damage and replacement instructions.",
       "claims": [
         "W28"
       ]
     },
-    "diagram": "Subfreezing air hits wet filter | Invisible internal fiber crack | Retire filter and switch to boil",
-    "visual": "Failure-mode illustration showing ice expansion inside wet filter fibers leading to invisible bypass channels and mandatory retirement. Conceptual, not to scale.",
+    "diagram": "Record prior use and freeze exposure | Set suspect filter aside | Use independent safe supply",
+    "visual": "An intact-looking squeeze filter is shown next to a separate service tag recording prior use, suspected freezing and replacement. A sealed water container represents an independent safe supply. External appearance cannot reveal whether the filter was damaged inside. Conceptual, not to scale.",
     "reviewer": "Cold-weather operations and drinking-water treatment"
   },
   {
@@ -9255,26 +9255,28 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Inspect bank stability, current speed, slippery algae-covered rock and ice shelves before stepping toward the water's edge.",
+        "text": "Observe from established safe ground. Erosion can hollow a bank below its lip; a snow-covered edge can hide unstable ground or ice.",
         "claims": [
+          "W42",
           "E12",
-          "T07",
           "ED"
         ]
       },
       {
-        "text": "Choose a gently sloping, firm gravel or rock access point out of fast current; keep one partner back on solid ground when collection footing is awkward.",
+        "text": "Do not lean over a projecting bank or enter a flooded channel to collect water. Choose an independent source when access is uncertain.",
         "claims": [
-          "E12",
-          "T01",
+          "W42",
+          "W39",
+          "N10",
           "ED"
         ]
       },
       {
-        "text": "Stay completely off overhanging snow cornices, shelf ice and undercut mud banks that can collapse into deep or cold water.",
+        "text": "Remain off overhanging snow, shelf ice and undercut banks. A cord or another person does not demonstrate that the edge can support weight.",
         "claims": [
           "E12",
-          "T07"
+          "W42",
+          "ED"
         ]
       }
     ],
@@ -9283,7 +9285,7 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Prevent slips, cold-water immersion and falls when approaching rivers, lakes, ravines or winter shorelines for water.",
     "applies": "Collecting raw water along steep embankments, mossy rocks, fast currents, flood-swollen rivers or frozen edges.",
-    "equipment": "Dedicated weighted scoop or cord-tied raw container if needed, stable footwear and partner spotter.",
+    "equipment": "Potable reserve and an alternative source reachable from firm ground.",
     "failure": {
       "text": "Leaning over a fast flooded bank or stepping onto a snowy shoreline shelf to reach open water, causing an immersion emergency.",
       "claims": [
@@ -9292,22 +9294,24 @@
       ]
     },
     "verify": {
-      "text": "Confirm solid dry footing and an easy step-back path before dipping the raw vessel.",
+      "text": "Confirm a verified supply with a safe approach. The drawn bank does not specify a safe setback.",
       "claims": [
-        "T01",
+        "W42",
+        "E12",
         "ED"
       ]
     },
     "stop": {
-      "text": "If the only reachable water requires risking a fall, fast current or uncertain ice, abandon that access point and melt snow or move to a safer site.",
+      "text": "If access exposes anyone to falling, immersion, flooding or uncertain ice, abandon that site and use another safe supply.",
       "claims": [
         "E12",
-        "T07",
+        "W39",
+        "N10",
         "ED"
       ]
     },
-    "diagram": "Check bank, ice and current | Use firm shallow access | Never risk immersion for water",
-    "visual": "Decision tree gating water-edge approach on firm footing, safe current and absence of shelf ice before dipping a raw vessel. Conceptual, not to scale.",
+    "diagram": "Observe bank shape from safe ground | Stay off weak edges | Select another water supply",
+    "visual": "A section through a stream shows a projecting bank lip and a recess eroded beneath it. Water occupies the recess. A person remains on inland ground, away from the overhang. No safe setback, standing place on the lip or collection reach is specified. Conceptual, not to scale.",
     "reviewer": "Swiftwater safety, ice safety and search and rescue"
   },
   {
@@ -19508,23 +19512,24 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Keep shelter, dry insulation, water, and rescue signaling ahead of food gathering because no fish harvest offsets cold-water immersion or hypothermia.",
+        "text": "Attend first to immediate danger, shelter, warmth, safe water and emergency signaling. Fishing equipment does not address those needs.",
         "claims": [
-          "H01",
+          "T01",
+          "T06",
           "H18",
-          "T01"
+          "ED"
         ]
       },
       {
-        "text": "Choose lawful open-water shore access only when weather, footing, and current Minnesota DNR rules permit rather than venturing onto unverified ice.",
+        "text": "Remain on stable land. Tracks and fishing activity elsewhere do not prove the ice or access is safe for this party.",
         "claims": [
-          "H01",
+          "E12",
           "H18",
           "X03"
         ]
       },
       {
-        "text": "Check lake-specific fishing regulations, license requirements, and waterbody consumption advisories before planning any angling activity.",
+        "text": "Before any separate recreational plan, verify lawful access, current waterbody rules and applicable health advisories.",
         "claims": [
           "H01",
           "H04"
@@ -19536,14 +19541,15 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Keep warmth, shelter, water, and rescue signaling strictly ahead of risky angling or unverified ice access.",
     "applies": "Winter and open-water emergencies where fishing competes with life-safety decisions.",
-    "equipment": "Appropriate flotation/cold gear, current license, lawful shore access only.",
-    "diagram": "Prioritize shelter and signaling first | Reject risky ice or swift banks | Fish only when safe and lawful",
-    "visual": "Conceptual decision boundary adapted from B013-P15 separating safe land refuge from unverified ice-fishing exposure.",
+    "equipment": "Usable land shelter, dry insulation, verified potable water and signaling equipment.",
+    "diagram": "Secure warmth and safe water | Keep signaling available | Leave fishing gear put away when uncertain",
+    "visual": "A folded insulating layer, a sealed water container and a whistle are on the land side of a shore plan. A rod lies unused beside the supplies. No route onto the water is shown and no fish harvest is assumed. Conceptual, not to scale.",
     "failure": {
-      "text": "Treating tracks on ice or visible fish as permission to cross thin ice leads to rapid fatal cold-water immersion.",
+      "text": "Following tracks onto unknown ice to search for food can expose a party to cold-water immersion.",
       "claims": [
         "H18",
-        "X03"
+        "X03",
+        "E12"
       ]
     },
     "verify": {
@@ -19570,21 +19576,24 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Stay completely off frozen water when lacking ice-assessment tools, personal flotation, rescue picks, and a verified route.",
+        "text": "Remain on firm land in this emergency scenario. Tracks, snow cover or a shore view cannot establish ice strength.",
         "claims": [
+          "E12",
           "H18",
           "X03"
         ]
       },
       {
-        "text": "Never stomp, strike with rocks, chop haphazardly, or build fires to melt a fishing hole through natural ice because localized fractures trigger sudden breakthrough.",
+        "text": "Do not try to make an improvised hole or venture onto the ice for food. Having tools or flotation does not establish safe access.",
         "claims": [
-          "H18",
-          "X03"
+          "E12",
+          "E38",
+          "E39",
+          "ED"
         ]
       },
       {
-        "text": "Limit angling strictly to lawful open-water shore sites when physically safe, recognizing that conserving calories and warmth beats speculative winter fishing.",
+        "text": "Prioritize warmth, shelter and signaling. Check current rules before considering any separate lawful, safely accessible shore activity.",
         "claims": [
           "H01",
           "H18"
@@ -19596,9 +19605,9 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Reject improvised ice-hole chipping, burning, or stomping when proper augers and ice-safety gear are absent.",
     "applies": "Frozen-lake environments without verified ice thickness, flotation, and proper cutting tools.",
-    "equipment": "Shoreline shelter and signaling gear; lawful ice auger and rescue picks only on verified recreational trips.",
-    "diagram": "Recognize zero-tool stop condition | Reject chipping or melting holes | Stay ashore and signal help",
-    "visual": "Conceptual failure analysis adapted from B013-P16 showing why breaking or melting natural lake ice creates immediate fall hazards.",
+    "equipment": "Land-based shelter, insulation and signaling gear.",
+    "diagram": "Observe from stable land | Avoid ice access and hole cutting | Protect warmth and signaling",
+    "visual": "A shore cross-section shows an observer standing on solid land, with open water below an uneven sheet of lake ice. Snow partly covers the ice surface and conceals changes in thickness. No hole, test route or approved thickness is marked. Conceptual, not to scale.",
     "failure": {
       "text": "Attempting to smash or burn a hole in lake ice compromises surrounding ice strength and creates an unguarded immersion trap.",
       "claims": [
@@ -19614,11 +19623,12 @@
       ]
     },
     "stop": {
-      "text": "Stop immediately at the shoreline if proper ice tools, flotation, verified rules, or safe ice conditions are absent.",
+      "text": "Stay ashore when ice conditions or access are uncertain. Never treat possession of gear as permission to travel on ice.",
       "claims": [
         "H01",
-        "H18",
-        "X03"
+        "E12",
+        "E38",
+        "ED"
       ]
     },
     "reviewer": "Ice-rescue and DNR fisheries reviewer"
@@ -20605,23 +20615,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Wear a buckled USCG-approved personal flotation device whenever fishing from kayaks, canoes, or small boats—especially in spring and autumn cold water when immersion rapidly disables swimming.",
+        "text": "Wear a correctly sized and properly secured USCG-approved life jacket suitable for the activity when afloat. Check its condition and manufacturer instructions.",
         "claims": [
-          "H18",
-          "X17"
-        ]
-      },
-      {
-        "text": "Assess river current, submerged drop-offs, and slick algae boulders before wading; wear a snug wading belt over chest waders and never wade fast flood-swollen streams.",
-        "claims": [
+          "X04",
+          "X24",
           "H18"
         ]
       },
       {
-        "text": "Move off open lakes, rocky points, and metal boats immediately when thunder is heard or storm fronts build because graphite rods and open water heighten lightning danger.",
+        "text": "Stay out of swift or flood-swollen water and away from unstable banks. Shallow-looking water can hide drop-offs, current and poor footing.",
         "claims": [
           "H18",
-          "N05"
+          "N10",
+          "ED"
+        ]
+      },
+      {
+        "text": "Plan to be off the water before storms. At thunder, seek a substantial enclosed building or enclosed hard-topped vehicle. A shoreline or open shelter alone is insufficient.",
+        "claims": [
+          "E07"
         ]
       }
     ],
@@ -20631,26 +20643,29 @@
     "objective": "Prevent drowning, cold-water shock, and lightning strikes while shore-angling, wading rivers, or fishing from small watercraft.",
     "applies": "Rivers, rocky North Shore ledges, reservoirs, and small fishing boats/kayaks.",
     "equipment": "USCG-approved PFD worn buckled, wading belt/staff where appropriate, weather radio.",
-    "diagram": "Wear buckled PFD on boats/kayaks | Check river current and drop-offs | Exit water early for lightning",
-    "visual": "Conceptual hazard zone map highlighting slippery undercut banks, swift river drop-offs, and cold-water PFD requirements.",
+    "diagram": "Wear correctly fitted flotation | Avoid dangerous water access | Seek enclosed lightning shelter",
+    "visual": "A life jacket has two front panels, a neck opening and two fastened straps. A separate shoreline view shows a substantial enclosed building set inland. Wearing flotation addresses immersion; it does not shelter an angler from lightning. Conceptual, not to scale.",
     "failure": {
-      "text": "Sitting on a stowed life jacket in cold spring water or wading above waist-deep swift currents leads to rapid drowning.",
+      "text": "A stowed life jacket cannot provide flotation when worn gear is needed. A tree or open-sided pavilion provides no reliable lightning shelter.",
       "claims": [
-        "H18",
-        "X17"
+        "X04",
+        "E07"
       ]
     },
     "verify": {
-      "text": "PFDs are worn buckled afloat, wading stays shallow and stable, and weather is monitored continuously.",
+      "text": "Confirm properly fitted flotation, a safe access decision and an identified enclosed lightning refuge.",
       "claims": [
+        "X04",
+        "E07",
         "H18"
       ]
     },
     "stop": {
-      "text": "Stop angling and move to safe shore shelter immediately if wind builds whitecaps, river flow rises, or lightning approaches.",
+      "text": "Stop angling for unsafe wind, rising water or thunder. Move to an appropriate enclosed lightning shelter when thunder threatens.",
       "claims": [
         "H18",
-        "N05"
+        "N10",
+        "E07"
       ]
     },
     "reviewer": "Water-safety and USCG/boating reviewer"
@@ -21535,24 +21550,28 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Never exceed the boat capacity plate for combined weight of people, dogs, decoys, motor, and gear, keeping loads low and centered to preserve freeboard in chop.",
+        "text": "Check the applicable limits for people, weight and power on the actual boat and its instructions. Account for all occupants and gear; heavy loading reduces freeboard.",
         "claims": [
+          "H19",
           "H18",
-          "X17"
+          "ED"
         ]
       },
       {
-        "text": "Wear a buckled USCG-approved PFD or flotation coat at all times afloat because cold-water shock causes involuntary gasping and rapid swim failure within minutes.",
+        "text": "Wear a correctly fitted and fastened USCG-approved life jacket appropriate to the activity and conditions.",
         "claims": [
-          "H18",
-          "X17"
+          "X04",
+          "X24",
+          "H18"
         ]
       },
       {
-        "text": "Carry waterproof communication and thermal recovery gear on shore or in a clipped dry bag, and cancel open-water crossings whenever autumn gusts build steep waves.",
+        "text": "Check forecast, communications and a safe return plan. Keep essential signaling equipment accessible and stay ashore if conditions exceed the boat or party.",
         "claims": [
           "H18",
-          "X17"
+          "H19",
+          "T06",
+          "ED"
         ]
       }
     ],
@@ -21562,27 +21581,31 @@
     "objective": "Prevent cold-water capsizing in small hunting skiffs, canoes, and johnboats carrying heavy seasonal gear.",
     "applies": "Late-autumn lakes, marshes, and rivers with near-freezing water.",
     "equipment": "USCG-approved PFD worn buckled, capacity plate check, dry emergency thermal kit, VHF/whistle.",
-    "diagram": "Obey boat capacity plate strictly | Wear buckled PFD over layers | Stay ashore in high autumn winds",
-    "visual": "Conceptual cutaway showing low freeboard overloading risk, centered gear trim, and mandatory PFD flotation in cold water.",
+    "diagram": "Compare freeboard | Check actual boat limits | Wear flotation and check weather",
+    "visual": "Two cutaway side views show the same small-boat hull on level water. The more heavily loaded hull sits lower so the vertical distance from the waterline to the gunwale is smaller. No load mass, rated capacity or approved sea state is given. Conceptual, not to scale.",
     "failure": {
-      "text": "Overloading a flat-bottom skiff with wet gear and standing up to shoot in cold wind causes instantaneous capsizing and hypothermia.",
+      "text": "A heavily loaded small boat has less freeboard. Waves can enter more readily, and unnecessary movement can increase instability.",
       "claims": [
+        "H19",
         "H18",
-        "X17"
+        "ED"
       ]
     },
     "verify": {
-      "text": "Load stays well below rated capacity, all occupants wear buckled PFDs, and wind/wave forecast supports safe return.",
+      "text": "Check the actual vessel limits, worn flotation and a weather-appropriate plan independently. The sketch gives no approved load.",
       "claims": [
-        "H18",
-        "X17"
+        "H19",
+        "X24",
+        "H18"
       ]
     },
     "stop": {
-      "text": "Stop launching or immediately head for the nearest lee shore if waves splash over the bow or gusts intensify.",
+      "text": "Do not launch if loading or weather is unsafe or uncertain. If conditions deteriorate afloat, seek safe assistance and follow the emergency plan.",
       "claims": [
+        "H19",
         "H18",
-        "X17"
+        "T06",
+        "ED"
       ]
     },
     "reviewer": "Boating-safety and cold-water rescue reviewer"
