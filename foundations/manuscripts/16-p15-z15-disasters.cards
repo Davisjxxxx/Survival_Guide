@@ -16,28 +16,28 @@ Z15-P02 | Distinguish Watch, Warning, Advisory, and Emergency alert tiers cleanl
 objective: Match household urgency accurately to official NWS and emergency-management alert language so action starts early without confusion.
 applies: Severe thunderstorm, tornado, flash flood, blizzard, ice storm, extreme heat, and wildfire alerts.
 equipment: NOAA Weather Radio, smartphone WEA, and written household Watch-vs-Warning action triggers.
-action: Treat a **WATCH** (conditions are favorable for dangerous weather to develop across the area) as your **PREPARE & STAGE** trigger: finish fuel/supply staging, charge batteries, monitor live updates closely, cancel exposed outdoor travel, and verify shelter readiness. @T16,D03,D01
-action: Treat a **WARNING** (hazardous weather or flooding is imminent or ALREADY OCCURRING in your warned polygon) as your **ACT IMMEDIATELY** trigger: move straight to lowest interior shelter (tornado), high ground (flash flood), or off roads (blizzard) without waiting to look outside. @T16,D03,D05
+action: Treat a **WATCH** (conditions are favorable for dangerous weather to develop across the area) as your **PREPARE & STAGE** trigger: finish fuel/supply staging, charge batteries, monitor live updates closely, cancel exposed outdoor travel, and verify shelter readiness. @D24,T16,D03,D01
+action: Treat a **WARNING** (hazardous weather or flooding is imminent or ALREADY OCCURRING in your warned polygon) as your **ACT IMMEDIATELY** trigger: move straight to lowest interior shelter (tornado), high ground (flash flood), or off roads (blizzard) without waiting to look outside. @D24,D25,T16,D03,D05
 action: Treat an **EMERGENCY** tier (Tornado Emergency, Flash Flood Emergency, Evacuation Order) as an extreme life-threatening rare escalation demanding maximum immediate protective action or mandatory departure. @D03,D05,D14
 failure: Confusing a Tornado Warning with a Watch and stepping onto the porch to film dark clouds instead of moving immediately to the basement. @D03,T16
 verify: Confirm every adult and older child knows Watch = prepare/monitor and Warning = act NOW without visual confirmation. @T16,D03
 stop: Never wait to see a funnel cloud, wall of water, or flames before executing Warning-level protective actions. @D03,D05,D08
-diagram: WATCH = conditions favorable -> prepare | WARNING = imminent/occurring -> act NOW | EMERGENCY = extreme threat -> max shelter
-visual: Three-tier NWS alert escalation ladder differentiating Watch preparation, Warning immediate shelter/evacuation, and rare Emergency life-threat escalations. Conceptual, not to scale.
+diagram: WATCH = conditions favorable -> prepare | WARNING = imminent/occurring -> act NOW | Warning polygon follows the threat, not county lines
+visual: County map with a broad watch area and a storm-based warning polygon around the threat path and a town ahead of the storm, with each tier's household action. Conceptual map, not to scale.
 reviewer: Meteorology and emergency management
 
 Z15-P04 | Anticipate Minnesota and Upper Midwest four-season disaster patterns | MN HSEM Weather Awareness; new manuscript
 objective: Stage seasonal gear, alerts, and household drills ahead of each Upper Midwest hazard peak while staying alert for off-season extremes.
 applies: Residents and travelers across Minnesota, Wisconsin, Iowa, the Dakotas, and northern continental climates.
 equipment: Annual four-season preparedness calendar, NOAA Weather Radio, and seasonal home/vehicle kits.
-action: Align seasonal staging with Upper Midwest risk windows: **Spring** (rapid snowmelt river flooding, ice jams, early severe storms), **Summer** (tornadoes, straight-line derechos, flash floods, extreme heat domes, regional wildfire smoke plumes), **Autumn** (early wet snow/windstorms, harvest fire/smoke), and **Winter** (blizzards, freezing-rain ice storms, extreme wind-chill blackouts). @D02,D06,D10
-action: Refresh vehicle and household kits proactively twice a year (spring severe-storm/flood switchover and autumn winter-storm/heating switchover) rather than hunting for shovels or HEPA filters mid-crisis. @D02,U10
+action: Align seasonal staging with Upper Midwest risk windows: **Spring** (rapid snowmelt river flooding, ice jams, early severe storms), **Summer** (tornadoes, straight-line derechos, flash floods, extreme heat domes, regional wildfire smoke plumes), **Autumn** (early wet snow/windstorms, harvest fire/smoke), and **Winter** (blizzards, freezing-rain ice storms, extreme wind-chill blackouts). @D02,D06,D35
+action: Refresh vehicle and household kits proactively twice a year (spring severe-storm/flood switchover and autumn winter-storm/heating switchover) rather than hunting for shovels or HEPA filters mid-crisis. @D29,ED
 action: Treat seasonal calendars strictly as planning aids—unseasonal December tornadoes, November blizzards, and early-spring droughts occur, so live NWS warnings ALWAYS govern daily decisions. @D02,D01
-failure: Leaving winter blankets, snow shovel, and jumper gear out of the car trunk until late November and getting stranded in an early-season freezing sleet storm. @D02,D10
+failure: Leaving winter blankets, snow shovel, and jumper gear out of the car trunk until late November and getting stranded in an early-season freezing sleet storm. @D29
 verify: Confirm spring and autumn seasonal kit switchovers scheduled on calendar and live NWS/MN HSEM alerts active year-round. @D02
 stop: Never dismiss an off-season NWS Warning because "it is too early/late in the year for that hazard." @D02
-diagram: Spring: snowmelt flood & early storms | Summer: tornado, derecho, heat & smoke | Winter: blizzard, ice storm & wind chill
-visual: Four-season Upper Midwest disaster timeline mapping spring flood, summer storm/heat/smoke, autumn transition, and winter blizzard/ice-storm readiness. Conceptual, not to scale.
+diagram: Spring river conditions | Summer storms and autumn readiness | Winter snow and wind
+visual: Four small scenes show a rising river, summer lightning, an autumn supply check and a winter snowdrift. They illustrate recurring planning needs in the Upper Midwest. Hazard seasons overlap and local warnings govern the response. Conceptual, not to scale.
 reviewer: Regional emergency management and meteorology
 
 Z15-P05 | Maintain household communication cards, out-of-area relays, and rally points | FEMA Ready.gov Make a Plan; new manuscript
@@ -72,14 +72,14 @@ Z15-P07 | Account for children, older adults, disabilities, and pets in every pl
 objective: Eliminate life-threatening last-minute gaps for household members who need extra time, mobility assistance, medications, or animal transport.
 applies: Every household caring for children, older adults, individuals with access/functional needs, service animals, or pets.
 equipment: Written individual support plans, spare medical/mobility aids, labeled comfort/care bags, and pet leashes/carriers.
-action: Build explicit individualized plans BEFORE disasters: identify personal support buddies for older or mobility-limited adults, pack spare eyeglasses/hearing-aid batteries/mobility chargers and 7+ days of prescriptions, and confirm accessible evacuation vehicles ahead of time. @T10,D17
-action: Pre-pack sturdy leashes, carriers, collars with current ID tags, vaccination records, and 7+ days of food/water for companion pets and service animals—NEVER leave pets chained or locked inside homes during mandatory evacuations. @D17,P15
-action: Verify school, daycare, and senior-facility emergency evacuation locations and authorized pick-up lists twice a year so parents/caregivers know exact institutional reunification rules. @T11,D17
+action: Build explicit individualized plans BEFORE disasters: identify personal support buddies for older or mobility-limited adults, pack spare eyeglasses/hearing-aid batteries/mobility chargers and prescription supplies arranged with their pharmacist, and confirm accessible evacuation vehicles ahead of time. @T10,D17
+action: Pre-pack sturdy leashes, carriers, collars with current ID tags, vaccination records, and several days of food/water for companion pets and service animals—NEVER leave pets chained or locked inside homes during mandatory evacuations. @D17,P15
+action: Verify school, daycare, and senior-facility emergency evacuation locations and authorized pick-up lists in advance so parents/caregivers know exact institutional reunification rules. @T11,D17
 failure: Trying to wrangle two terrified loose cats during a 10-minute wildfire evacuation without carriers, or forgetting a grandparent's hearing-aid batteries and wheelchair charger. @T10,D17
 verify: Confirm buddy assignments, spare sensory/mobility/medication items packed, pet carriers staged by exits, and school/care-facility plans verified. @T10,D17
 stop: Extra evacuation lead time is non-negotiable for households with access needs—leave on early advisory/voluntary notices rather than waiting for final-hour orders. @T10,D14
-diagram: Buddy plans + spare Rx/mobility/hearing | Carriers, tags & food staged for ALL pets | Leave EARLY when access needs add time
-visual: Comparative household-needs matrix mapping children/school reunification, disability/medical power spares, and pet vs ADA service-animal transport prep. Conceptual, not to scale.
+diagram: Agree on pickup | Pack device supplies and a pet carrier | Allow extra time
+visual: A support contact card and a bag for device supplies sit beside a pet carrier. A clear doorway leads to prearranged accessible transport. Confirm the pickup and allow extra departure time. Conceptual, not to scale.
 reviewer: Accessible emergency management and animal welfare
 
 Z15-P08 | Separate grab-and-go evacuation bags from multi-week stay-home kits | FEMA Ready.gov Build a Kit; new manuscript
@@ -100,63 +100,63 @@ Z15-P09 | Stage household supplies and vehicles before Blizzard and Ice Storm Wa
 objective: Complete all fuel, food, prescription, battery, and shelter preparations 12 to 24 hours before severe winter storms immobilize roads.
 applies: Approaching Winter Storm Warnings, Blizzard Warnings, and Ice Storm Warnings across northern regions.
 equipment: Vehicle fuel tank ≥half/full, stocked pantry/water, charged power banks, snow shovel indoors, and NOAA Weather Radio.
-action: Complete errands EARLY on Winter Storm Watch days: top off vehicle fuel tanks, fill critical prescription refills, stage stored drinking water and no-cook pantry foods, fully charge all phones/power banks/medical batteries, and bring a snow shovel and ice-melt/sand inside near the door. @D10,U01,U10
-action: Clear gutters/downspouts before freezing-rain ice storms, check exterior furnace/dryer vent locations, test smoke and CO alarms, and confirm family warming-center backup options before whiteouts begin. @D10,U12,U17
-action: Cancel non-essential travel completely once a Blizzard Warning or Ice Storm Warning takes effect—highway closures and multi-vehicle pileups trap drivers far faster than plows can clear drifts. @D10
-failure: Driving to the grocery store after freezing rain begins coating overhead tree limbs and roadways, sliding into a ditch as power lines snap. @D10
-verify: Confirm vehicle fueled, meds/water/batteries topped off, alarms tested, and non-essential trips cancelled pre-onset. @D10,U12
-stop: Active Blizzard Warnings, freezing-rain glaze, or state DOT "No Travel Advised" orders halt road departure immediately. @D10
-diagram: Watch day: fuel, Rx, charge, shovel in | Clear vents & test CO/smoke alarms | Warning issued -> cancel ALL non-essential drive
-visual: Four-step pre-blizzard staging timeline covering 24-hour Watch supply run, alarm/vent check, battery charging, and strict Warning travel halt. Conceptual, not to scale.
+action: Use Winter Storm Watch lead time (usually 12–48 hours): fill the vehicle tank, refill critical prescriptions, stage water and no-cook food for several days without power, charge phones, power banks and medical batteries, and bring a shovel and sand inside near the door. @D29,U01,ED
+action: Test smoke and CO alarms (with battery backups), note where outdoor appliance vents are so drifts can be cleared, and check with local officials which heating locations will open near you. @D29,U12,D30
+action: Under a Winter Storm, Blizzard or Ice Storm Warning, find shelter right away and stay off roads if at all possible—cancel non-essential travel. @D29
+failure: Driving to the grocery store after freezing rain begins coating overhead tree limbs and roadways, sliding into a ditch as power lines snap. @D29
+verify: Confirm vehicle fueled, meds/water/batteries topped off, alarms tested, heating locations known, and non-essential trips cancelled before onset. @D29,D30,U12
+stop: An active Blizzard or Ice Storm Warning, freezing-rain glaze, or a state "No Travel Advised" notice halts road departure immediately. @D29,ED
+diagram: Watch (12–48 h): fuel, Rx, charge, supplies | Test smoke/CO alarms; know warming sites | Warning: shelter now; stay off roads
+visual: Proportional lead-time bar placing the usual Watch (12–48 h) and Warning (12–24 h) windows before storm onset, with staging tasks under the Watch and shelter-in under the Warning. Conceptual, not to scale apart from the hours axis.
 reviewer: Cold-weather emergency management
 
 Z15-P10 | Navigate multi-day regional ice-storm blackouts and downed-wire hazards | FEMA Power Outages and NWS Winter Safety; new manuscript
 objective: Protect household occupants from snapping ice-laden branches, energized downed power lines, and prolonged sub-zero heating loss.
 applies: Freezing rain depositing ¼ to ½+ inch radial ice glaze across trees, power lines, and roadways.
 equipment: Interior warm-room setup, LED lighting, NOAA radio, indoor thermometer, and strict outdoor exclusion awareness.
-action: Stay INDOORS away from ice-loaded trees and sagging overhead utility lines during and immediately after an ice storm—even light wind gusts hours after rain stops snap heavy frozen limbs and energized high-voltage cables unpredictably. @D10,D04,E13
-action: Recognize that widespread ice storms break thousands of utility poles simultaneously, routinely producing **3-to-14-day blackouts** across rural and suburban feeders—conserve battery power immediately, seal off one interior warm room with zero indoor combustion, and monitor indoor temperature closely. @D10,D11,U10
+action: Stay INDOORS away from ice-loaded trees and sagging or downed utility lines during and after an ice storm—heavy ice can bring down limbs and energized wires; treat every downed wire as live and stay at least 35 feet back as a minimum (farther on wet ground). @D35,E13,U30
+action: Expect an ice storm to cut heat, power and communications for several days—conserve battery power immediately, close off unneeded rooms to hold heat in one warm room with zero indoor combustion, and track indoor temperature. @D35,D34,D11
 action: Keep at least 35+ feet clear of ANY downed or low-hanging power line, metal fence, puddle, or tree branch touching a cable—assume every downed wire is live and lethal, and call 911/utility immediately. @D04,T01
-failure: Walking outside under cracking ice-coated oak limbs to drag a fallen branch off a downed neighborhood wire. @D10,D04
-verify: Confirm family stays indoors away from heavy ice-glazed trees/wires, warm-room insulation active, and relocation threshold monitored. @D10,U10,U17
-stop: Indoor freezing temps, exhausted medical batteries, or a tree crashing onto the roof/utility mast triggers immediate safe exit away from wires and calling 911. @D10,U17,D04
-diagram: Ice snaps trees & live wires hours later | Stay ≥35 ft clear of ALL downed cables | Plan 3–14 d blackout; relocate pre-freeze
+failure: Walking outside under cracking ice-coated oak limbs to drag a fallen branch off a downed neighborhood wire. @E13,U30
+verify: Confirm family stays indoors away from heavy ice-glazed trees and wires, the warm room is set up, and the household's own relocation point is agreed. @D34,E13,D30,ED
+stop: Indoor cold you cannot hold off, exhausted medical batteries, or a tree crashing onto the roof or utility mast means leaving early for a heated location, or calling 911 when phones work, while staying well away from wires. @D30,D31,U30
+diagram: Ice can bring down limbs & live wires | Stay ≥35 ft clear of ALL downed cables (more if wet) | Expect days without power; relocate before unsafe cold
 visual: Environmental ice-storm hazard schematic illustrating ice-loaded canopy drop zone, ≥35-ft downed-wire exclusion perimeter, and interior safe room. Conceptual, not to scale.
 reviewer: Utility safety and cold-weather emergency management
 
 Z15-P11 | Respond safely to extreme wind-chill warnings and sub-zero cold emergencies | NWS Cold Weather Safety and CDC Hypothermia; new manuscript
-objective: Prevent rapid frostbite (under 10 minutes on exposed skin) and vehicle/home mechanical failures during Arctic polar-vortex outbreaks.
-applies: Extreme Cold Warnings / Wind Chill Warnings (air and wind chills plunging minus 25°F to minus 50°F across the Upper Midwest).
+objective: Prevent rapid frostbite on exposed skin and vehicle/home mechanical failures during Arctic polar-vortex outbreaks.
+applies: Extreme Cold Warnings / Wind Chill Warnings during severe sub-zero winter outbreaks.
 equipment: Windproof layered outerwear covering every inch of skin, insulated boots/mittens, indoor warmth plan, and neighbor wellness-check list.
-action: Restrict outdoor exposure strictly to brief essential tasks during Extreme Cold Warnings—wind chill below minus 30°F freezes exposed cheeks, nose tips, and bare fingers in minutes, while metal door handles and bare fuel nozzles cause instant contact frostbite. @E15,T04
+action: Restrict outdoor exposure strictly to brief essential tasks during Extreme Cold Warnings—per NWS guidance, a wind chill of -19°F (0°F air with 15 mph wind) can freeze exposed skin in 30 minutes, and colder air or stronger winds freeze exposed skin even faster. @E29,E15,T04
 action: Cover 100% of exposed skin before stepping outside (windproof shell, insulated mittens over gloves, face mask/balaclava, goggles, warm hat, dry wool socks), buddy-check faces frequently, and bring pets indoors into heated shelter. @E15,D17
-action: Watch vulnerable plumbing pipes, check that car batteries crank before urgent trips, check on elderly/solo neighbors by phone or safe daytime knock, and never let anyone venture out alone in extreme cold without a check-in time. @U10,U14,E15
-failure: Stepping outside bare-handed in minus 35°F wind chill to shovel snow or pump gas for "just five minutes," freezing fingertips white and numb. @E15,T04
-verify: Confirm zero exposed skin during brief outdoor tasks, pets sheltered warm, exterior-wall sink cabinets open, and vulnerable neighbors checked. @E15,U10,D17
+action: Watch vulnerable plumbing pipes, check that car batteries crank before urgent trips, check on elderly/solo neighbors by phone or safe daytime knock, and never let anyone venture out alone in extreme cold without a check-in time. @U40,E15,ED
+failure: Stepping outside bare-handed in sub-zero wind chill to shovel snow or handle cold metal until fingertips turn white and numb. @E29,E15,T04
+verify: Confirm zero exposed skin during brief outdoor tasks, pets sheltered warm, exterior-wall sink cabinets open, and vulnerable neighbors checked. @E15,U40,D17
 stop: Tingling/numb white skin, shivering/clumsiness, or outdoor work that can wait until midday warmth halts exposure immediately. @E15,T04,E06
-diagram: Extreme cold freezes skin in minutes | Cover 100% skin; mittens + face/eye shield | Bring pets in; check pipes & solo neighbors
-visual: Escalation ladder linking cold advisories to Extreme Cold Warnings (100% skin cover, brief essential tasks only, pet/pipe/neighbor protection). Conceptual, not to scale.
+diagram: NWS: -19°F wind chill freezes skin in 30 min | Cover 100% skin; mittens + face/eye shield | Bring pets in; check pipes & solo neighbors
+visual: Wind chill computed with the NWS formula for air at 10, 0 and -10 F against wind speed, marking the NWS example (0 F and 15 mph give -19 F; exposed skin can freeze in 30 minutes), with full skin cover and brief essential tasks. Conceptual, not to scale apart from the curves.
 reviewer: Cold-weather safety and wilderness medicine
 
 Z15-P12 | Make conservative winter highway abort decisions before whiteouts trap vehicles | NWS Winter Storm and MN HSEM; new manuscript
 objective: Prevent fatal roadside strandings and multi-car pileups by halting winter trips early at safe towns or staying home.
 applies: Driving across rural plains, interstates, or forested highways during snowstorms, ground blizzards, or freezing rain.
 equipment: State DOT 511 road-condition app/radio, winter car kit (blankets, shovel, sand/traction, water, snacks, headlamp, charger), and ≥half tank fuel.
-action: Check live state DOT road reports (such as Minnesota 511) AND NWS forecasts BEFORE leaving—Remember clear blue sky plus 35 mph wind over open farmland still generates zero-visibility ground blizzards and black-ice whiteouts. @D10,D02,N07
-action: Keep winter gas tanks above HALF-FULL at all times and pack a real winter trunk kit (wool blankets/sleeping bags, dry hats/mittens, metal shovel, traction sand/cat litter, tow strap, jumper pack, headlamp, snacks, water, high-visibility cloth). @D10,T12
-action: Exit early into a safe open town, motel, or rest stop the moment visibility drops, wipers freeze solid, or plows pull off the road—NEVER push past closed-road gates or follow tail lights blindly into whiteouts. @D10,N07
-failure: Driving past a "Road Closed" winter gate on a rural highway at dusk trying to beat a blizzard home, getting buried in a six-foot snowdrift. @D10
-verify: Confirm 511 road status open, fuel >half-tank, full winter trunk kit loaded, and someone knows your route and ETA before departing. @D10,E01
-stop: Freezing rain glaze, zero-visibility whiteout, or DOT "No Travel Advised" / closed gates mandate halting immediately at the nearest safe town. @D10
-diagram: Check 511 roads + keep fuel >half-tank | Pack shovel, warm bags, light & traction | Visibility drops -> exit early at safe town
-visual: Decision tree screening DOT 511 road status, fuel/kit readiness, and whiteout visibility to trigger early safe-town stops. Conceptual, not to scale.
+action: Check NWS forecasts and warnings and your state's road reports (such as Minnesota 511) BEFORE leaving, and tell someone your route—ground blizzards can form with little or no new snow when strong wind lifts snow already on the ground into whiteouts. @D29,D32,D33,ED
+action: Keep a full tank of gas in winter and carry a car kit (jumper cables, sand, flashlight, warm clothes, blankets, bottled water and snacks), plus a charged phone and car charger. @D29,D32,T12
+action: If you have trouble seeing, pull over and stop until visibility improves, with lights off and the parking brake set so no one follows your tail lights; never drive past a closed-road gate. @D32,ED
+failure: Driving past a "Road Closed" winter gate on a rural highway at dusk trying to beat a blizzard home, getting buried in a six-foot snowdrift. @D29,D33
+verify: Confirm forecast and road reports checked, full tank, car kit loaded, phone charged, and someone knows your route before departing. @D29,D32,E01
+stop: Zero visibility, freezing-rain glaze or a closed road means stop: pull off and wait, or if stuck stay in the car—run the motor about 10 minutes each hour with a window cracked and keep the exhaust pipe clear of snow. @D32,D29,ED
+diagram: Check forecast & roads; full tank; tell route | Kit: blankets, sand, light, water, food | Can't see: pull over, lights off; stuck: stay in car
+visual: Three-stage winter drive plate: plan before leaving, pull over when visibility fails, and stay with a stuck car, with a proportional 10-minutes-per-hour engine bar. Conceptual, not to scale apart from the time bar.
 reviewer: Winter transportation safety and emergency management
 
 Z15-P13 | Shelter safely inside a stranded winter vehicle and guard against exhaust CO | NWS In Vehicles During a Winter Storm; new manuscript
 objective: Survive being snowbound in a vehicle without wandering to death in whiteouts or dying silently from snow-blocked tailpipe CO.
 applies: Vehicles stuck in ditches, highway closures, or rural snowdrifts during blizzards and extreme cold.
 equipment: Vehicle winter kit, shovel, bright signal cloth, phone/911, and strict tailpipe inspection routine.
-action: **STAY WITH YOUR VEHICLE** if stranded in a winter storm unless a clearly visible, open, heated building is literally yards away—wandering on foot into blowing snow disorients travelers within seconds and causes fatal hypothermia. @E14,D10
+action: **STAY WITH YOUR VEHICLE** if stranded in a winter storm unless a clearly visible, open, heated building is a few steps away—leaving on foot in wind-driven snow disorients people quickly and risks fatal hypothermia. @E14,D32,D29
 action: When safely stranded outside, NWS describes running the engine for about ten minutes each hour if the tailpipe is clear and a window is open slightly. Check conditions first. Do not run with blocked exhaust or suspected CO. @D19,C07
 action: Before running the engine for brief 10-minute-per-hour warming cycles, step out ONLY if safe to **PHYSICALLY CLEAR SNOW FROM THE ENTIRE TAILPIPE AND UNDERBODY**, crack a downwind window slightly for fresh air, and NEVER let everyone sleep while the engine idles (snowdrifts plug tailpipes silently and fill cabins with lethal CO!). @E14,C05,C07
 failure: Leaving a stranded car's engine running continuously all night while occupants sleep as drifting snow seals the exhaust pipe beneath the bumper. @E14,C05
@@ -170,11 +170,11 @@ Z15-P14 | Avoid snow-shoveling cardiac strain and manage post-blizzard exterior 
 objective: Prevent preventable post-storm heart attacks, back injuries, and roof/vent failures while digging out after heavy snowfalls.
 applies: Post-blizzard residential cleanup, especially wet heavy snowfalls and sub-zero mornings.
 equipment: Ergonomic push shovel, traction cleats/warm layers, buddy awareness, and snow-blower safety discipline.
-action: Recognize that heavy wet snow shoveling in freezing air spikes heart rate and blood pressure dramatically—push snow rather than lifting heavy loads, take small scoops, pace slowly with frequent warm indoor breaks, stay hydrated, and let younger/fitter helpers or hired plows clear driveways for older adults or anyone with heart history. @D10,T02
-action: Clear exterior furnace/water-heater PVC exhaust vents, fire hydrants near the curb, and primary exit doors FIRST before tackling full driveways—and NEVER stick hands or feet inside a clogged snowblower chute (always shut the engine completely OFF and use a wooden clearing stick!). @U12,K02,D10
-action: Watch overhead for hanging icicles and sliding roof snow avalanches when clearing walkways right along building eaves. @U10,D10
-failure: Rushing out at dawn with known high blood pressure to heave waist-deep wet snow nonstop, ignoring chest tightness and shortness of breath. @D10,T02
-verify: Confirm exterior exhaust vents and exit doors cleared first, slow push-and-rest pacing used, and zero hands placed near snowblower chutes. @U12,D10
+action: Shovel slowly and avoid overexertion—the strain of shoveling heavy snow can cause a heart attack; push rather than lift heavy loads, take small scoops and frequent warm breaks, and let others clear snow for anyone with heart disease or poor health. @D34,D29,ED
+action: Clear snowdrifts from exterior furnace and water-heater vents and keep primary exit doors and a path clear FIRST, before full driveways—and NEVER put hands or feet into a clogged snowblower chute: shut the engine completely off and use a clearing stick. @D34,U12,ED
+action: Watch overhead for hanging icicles and roof snow that can slide off when clearing walkways along building eaves. @U32,ED
+failure: Rushing out at dawn with known high blood pressure to heave waist-deep wet snow nonstop, ignoring chest tightness and shortness of breath. @D34,T02
+verify: Confirm exterior exhaust vents and exit doors cleared first, slow push-and-rest pacing used, and zero hands placed near snowblower chutes. @D34,U12,ED
 stop: ANY chest pressure, jaw/arm pain, unusual shortness of breath, dizziness, or cold sweat while shoveling requires stopping immediately, sitting inside, and calling 911. @T02,M05
 diagram: Clear PVC vents & doors FIRST | Push small loads; rest often (heart risk!) | Chest pain/dizzy -> stop NOW & call 911
 visual: Four-step post-blizzard dig-out plate prioritizing PVC vents/exits, small push-scoop heart pacing, off-engine stick clearing, and 911 cardiac stop cues. Conceptual, not to scale.
@@ -184,14 +184,14 @@ Z15-P15 | Transition safely to community warming centers when winter home heat f
 objective: Move household occupants cleanly to public heated facilities before indoor cold causes hypothermia or frozen roads prevent exit.
 applies: Multi-day winter blackouts or furnace failures where home indoor temperatures drop toward unsafe levels.
 equipment: Local 211 / county emergency-management shelter listings, pre-packed go-bags, prescriptions, pet transport plan, and safe winter vehicle.
-action: Monitor county emergency management, local AM/FM radio, or dial **211** (where active) as soon as a prolonged winter outage begins so you know exact community warming-center addresses, hours (daytime vs overnight), accessibility features, and pet policies BEFORE nightfall. @U17,D10,D14
-action: Trigger departure proactively during safe daylight if indoor temperatures trend steadily downward toward unsafe cold (especially with infants, older adults, or medically fragile occupants) rather than waiting for midnight emergencies. @U17,D10
-action: Shut off home space heaters/stoves, protect water lines if freezing is imminent, pack medications/chargers/warm bedding/IDs, and check in with your out-of-area relay upon arrival. @U17,U10,D14
-failure: Waiting until indoor temperature hits 36°F at 2 a.m. in a blizzard only to find the nearest daytime library warming center closed at 6 p.m. @U17,D10
-verify: Confirm shelter hours/overnight status verified, roads passable, home shutoffs secured, and medications/IDs/pets accounted for. @U17,D14,D17
-stop: If impassable blizzard roads make driving unsafe while indoor heat fails and life safety is threatened, call 911 for coordinated emergency rescue rather than driving into whiteouts. @D10,U17
-diagram: Verify open overnight shelter via radio/211 | Leave in safe daylight BEFORE deep cold | Secure water/heaters; grab Rx, IDs & pets
-visual: Three-tier winter shelter transition ladder separating manageable warm-room hold, daylight warming-center move, and 911 impassable-road rescue. Conceptual, not to scale.
+action: As soon as a prolonged winter outage begins, check with local officials (battery radio, or 211 where active) about heating locations open near you—addresses, overnight hours, accessibility and pet policies—before nightfall. @D30,D31,D14,ED
+action: Go to a community location with power if the cold becomes extreme, leaving early enough—ideally in daylight—to avoid being trapped by severe weather, especially with infants, older adults or medically fragile occupants. @D30,D31,D29
+action: Turn off space heaters and stoves, protect water lines if freezing is likely, take your emergency kit, medications, chargers and IDs, and bring pets (public shelters may admit only service animals). @D31,D29,U40,D14
+failure: Waiting until indoor temperature hits 36°F at 2 a.m. in a blizzard only to find the nearest daytime library warming center closed at 6 p.m. @D30,D31
+verify: Confirm shelter hours/overnight status verified, roads passable, home shutoffs secured, and medications/IDs/pets accounted for. @D30,D31,D14,D17
+stop: If roads are impassable and indoor heat fails, do not drive into whiteouts: gather everyone in one small room with layers and blankets, never heat with a stove, oven or grill indoors, and call 911 if phones work. @D29,D32,ED
+diagram: Ask officials which warming sites are open | Leave early, in daylight, before deep cold | Heaters off; take kit, meds, IDs & pets
+visual: Daylight move from a cooling home to a community warming location, with a night departure crossed out, a departure checklist and a stay-put fallback when roads are impassable. Conceptual, not to scale.
 reviewer: Emergency management and cold-weather operations
 
 Z15-P16 | Move immediately to lowest interior tornado shelter on Tornado Warnings | FEMA Ready.gov Tornadoes and NWS; new manuscript
@@ -226,14 +226,14 @@ Z15-P18 | Protect yourself during Tornado Warnings in stores, schools, or workpl
 objective: Identify safe interior shelter pockets quickly inside unfamiliar public buildings and avoid deadly wide-span roof collapse.
 applies: Grocery stores, big-box retail shops, warehouses, offices, gyms, churches, and schools during severe weather.
 equipment: Situational awareness of posted Severe Weather Shelter signs and interior restrooms/hallways.
-action: Move immediately AWAY from wide-span unsupported roofs (big-box retail floors, auditoriums, cafeterias, gymnasiums, and atrium lobbies) and tall glass storefronts—wide-span roofs are the first structural elements to lift and collapse in violent winds. @D03
-action: Follow staff promptly to designated Severe Weather Shelter areas, basement levels, or sturdy interior small-span rooms (interior concrete-block restrooms, windowless interior stairwells, or central reinforced hallways away from heavy overhead stock racks). @D03
+action: Move immediately AWAY from wide-span unsupported roofs (big-box retail floors, auditoriums, cafeterias, gymnasiums, and atrium lobbies) and tall glass storefronts—wide-span roofs are the first structural elements to lift and collapse in violent winds. @D22,D03
+action: Follow staff promptly to designated Severe Weather Shelter areas, basement levels, or sturdy interior small-span rooms (interior concrete-block restrooms, windowless interior stairwells, or central reinforced hallways away from heavy overhead stock racks). @D22,D03
 action: Crouch low facing interior walls, cover head and neck firmly with arms, coats, or sturdy bags, and stay clear of exterior doors until staff/officials confirm the Warning has passed. @D03
 failure: Running out to a retail parking lot to drive home mid-Warning, or sheltering right beside towering glass store doors and stacked warehouse pallets. @D03
-verify: Confirm public-building shelter avoids wide-span roofs, glass doors, and heavy high shelving, prioritizing small interior masonry rooms. @D03
-stop: Never step outside into active wind/hail to move a parked car during a Tornado Warning. @D03
+verify: Confirm public-building shelter avoids wide-span roofs, glass doors, and heavy high shelving, prioritizing small interior masonry rooms. @D22,D03
+stop: Never step outside into active wind/hail to move a parked car during a Tornado Warning. @D22,D03
 diagram: Exit wide-span floors, gyms & glass doors | Move to interior masonry restrooms/halls | Crouch low; protect head; stay off parking lot
-visual: Cutaway public building plan contrasting hazardous wide-span retail/gym roof and glass walls against sturdy interior masonry restroom/corridor shelter. Conceptual, not to scale.
+visual: Floor plan of a large public building: leave large open rooms and the glass storefront for the designated shelter or an interior room on the lowest floor; vehicles are not safe. Conceptual, not to scale.
 reviewer: Emergency management and structural safety
 
 Z15-P19 | Prepare for straight-line derechos and damaging hail before outflow gusts hit | FEMA Ready.gov Thunderstorms and NWS; new manuscript
@@ -269,11 +269,11 @@ objective: Prevent electrocution, gas explosions, puncture wounds, and structura
 applies: Exiting shelters and inspecting damaged neighborhoods after tornadoes, derechos, or severe windstorms.
 equipment: Sturdy thick-soled boots, heavy work gloves, N95 mask, flashlight (no open flames), and phone for 911/utility reporting.
 action: Wait until official storm warnings clear before leaving shelter, put on sturdy thick-soled boots and heavy work gloves immediately, and watch every step for shattered glass, upturned nails, splintered lumber, and unstable leaning walls or hanging "widowmaker" tree limbs overhead. @D03,D04,E13
-action: Assume EVERY downed or tangled utility wire is **ENERGIZED AND LETHAL** (stay ≥35+ feet back; never touch wet metal fences, aluminum siding, or tree limbs touching wires), and evacuate immediately if you smell rotten-egg natural gas or hear hissing pipes—using flashlights ONLY, never matches or lighters. @D04,U11,D03
+action: Assume EVERY downed or tangled utility wire is **ENERGIZED AND LETHAL** (stay ≥35+ feet back; never touch wet metal fences, aluminum siding, or tree limbs touching wires), and evacuate immediately if you smell rotten-egg natural gas or hear hissing pipes—using flashlights ONLY, never matches or lighters. @D04,U35,D03,U30
 action: Do NOT enter heavily damaged buildings or crawl into collapsed debris looking for belongings—account for household members/neighbors verbally from safe ground and leave structural search-and-rescue to trained fire/USAR teams. @D03,T01
-failure: Walking barefoot out of a basement in the dark with a cigarette lighter after a tornado when a broken gas line is hissing beside a downed power wire. @D03,U11,D04
-verify: Confirm boots/gloves worn, flashlights only (zero open flames), ≥35 ft clear of downed wires, and damaged buildings left to responders. @D03,D04,U11
-stop: Any gas odor, sizzling/sparking wire, creaking unstable wall, or bleeding injury halts cleanup immediately in favor of retreat and 911. @D03,U11,M01
+failure: Walking barefoot out of a basement in the dark with a cigarette lighter after a tornado when a broken gas line is hissing beside a downed power wire. @D03,U35,D04
+verify: Confirm boots/gloves worn, flashlights only (zero open flames), ≥35 ft clear of downed wires, and damaged buildings left to responders. @D03,D04,U35
+stop: Any gas odor, sizzling/sparking wire, creaking unstable wall, or bleeding injury halts cleanup immediately in favor of retreat to safety and a 911 call when phones work. @D03,U35,M01
 diagram: Boots, gloves & LED light (zero flames) | Stay ≥35 ft clear of ALL downed wires | Gas smell or damaged walls -> stay out & 911
 visual: Four-step post-windstorm hazard plate covering protective boots/gloves, overhead snag/wire screening, gas-odor exclusion, and responder handoff. Conceptual, not to scale.
 reviewer: Urban search and rescue and utility safety
@@ -282,28 +282,28 @@ Z15-P22 | Recognize why outdoor sirens never replace indoor nighttime warning re
 objective: Eliminate deadly nighttime tornado vulnerability caused by expecting outdoor municipal sirens to wake sleeping families inside insulated homes.
 applies: All residential neighborhoods, rural areas, and nocturnal severe-weather seasons.
 equipment: Bedside battery-backed NOAA Weather Radio with SAME alarm and smartphone set to bypass Do-Not-Disturb for WEA alerts.
-action: Understand explicitly that municipal **outdoor warning sirens** are engineered ONLY to alert people who are OUTDOORS—modern double-pane windows, air conditioners, heavy rain, wind roar, and rural distances routinely make sirens completely inaudible inside sleeping bedrooms. @D03,T14
-action: Place a loud battery-backed **NOAA Weather Radio** programmed with your county SAME code inside your bedroom AND verify smartphone **Wireless Emergency Alerts (WEA)** remain turned ON and allowed to sound through nighttime Do-Not-Disturb settings. @T15,D01,D03
+action: Understand explicitly that municipal **outdoor warning sirens** are engineered ONLY to alert people who are OUTDOORS—modern double-pane windows, air conditioners, heavy rain, wind roar, and rural distances routinely make sirens completely inaudible inside sleeping bedrooms. @D23,D03,T14
+action: Place a loud battery-backed **NOAA Weather Radio** programmed with your county SAME code inside your bedroom AND verify smartphone **Wireless Emergency Alerts (WEA)** remain turned ON and allowed to sound through nighttime Do-Not-Disturb settings. @D23,T15,D01,D03
 action: Keep sturdy shoes, a flashlight, and phone charger beside the bed on evening Tornado Watch nights so waking to an alarm leads straight to basement shelter in seconds. @D03
 failure: Going to bed during a summer Tornado Watch with phone on silent, no NOAA radio, and assuming "the town siren will wake us up." @D03,T15
 verify: Confirm bedside NOAA SAME radio tested with fresh backup batteries and phone WEA enabled to override silent/sleep modes. @T15,D01
 stop: Never rely on a single power-dependent or outdoor-only warning method during overnight severe-weather watches. @D01,T15
 diagram: Outdoor sirens are NOT indoor wake alarms | Bedside NOAA SAME radio + phone WEA ON | Stage shoes & flashlight by bed on Watch nights
-visual: System boundary diagram contrasting muffled outdoor siren sound stopped by insulated bedroom walls against loud bedside NOAA SAME and WEA alerts. Conceptual, not to scale.
+visual: An outdoor siren reaching a person outside but not designed to wake people inside, beside a bedside NOAA Weather Radio and phone alerts sounding in the bedroom. Conceptual, not to scale.
 reviewer: Meteorology and emergency communications
 
 Z15-P23 | Distinguish slow river/snowmelt floods from sudden Flash Flood Warnings | FEMA Ready.gov Floods and NWS; new manuscript
 objective: Match household preparation lead times and immediate high-ground evacuation urgency to the exact flood mechanism.
 applies: River valleys, snowmelt basins, urban storm-drain low spots, creek canyons, and properties below dams or levees.
 equipment: Local river-gauge/NWS alert feeds, county flood-zone map, high-ground evacuation route, and pre-packed go-bags.
-action: Distinguish **river/snowmelt flooding** (builds over hours to days with predictable crest forecasts—allowing early document/vehicle moving, utility prep, and orderly evacuation) from **Flash Flooding** (erupts within minutes from intense rainstorms, clogged urban drains, ice jams, or dam/levee failures with violent wall-of-water surges). @D05,T16,E04
-action: Act IMMEDIATELY on a **Flash Flood Warning** or **Flash Flood Emergency**: move straight to verified higher ground on foot or along open high roads BEFORE low streets, underpasses, and creek bridges vanish underwater. @D05,T16
+action: Distinguish **river/snowmelt flooding** (builds over hours to days with predictable crest forecasts—allowing early document/vehicle moving, utility prep, and orderly evacuation) from **Flash Flooding** (erupts within minutes from intense rainstorms, clogged urban drains, ice jams, or dam/levee failures with violent wall-of-water surges). @D26,D05,T16,E04
+action: Act IMMEDIATELY on a **Flash Flood Warning** or **Flash Flood Emergency**: move straight to verified higher ground on foot or along open high roads BEFORE low streets, underpasses, and creek bridges vanish underwater. @D24,D26,D05,T16
 action: Remember that levees and dams reduce risk rather than eliminating it—any official levee-breach or dam-failure evacuation order demands instant high-ground departure with zero delay. @D05,D14
 failure: Waiting to watch a rising neighborhood creek out the window during a Flash Flood Warning until the single exit road washes out. @D05,T16
 verify: Confirm home flood-zone status checked, two elevated exit routes mapped, and Flash Flood Warnings treated as instant high-ground triggers. @D05,D14
 stop: Rising water in basements, rushing street gutters, or official evacuation orders halt packing immediately—move people to high ground NOW. @D05
 diagram: River flood: days lead -> prep & evac early | Flash flood: minutes -> move high NOW | Dam/levee order -> instant high-ground exit
-visual: Comparative flood-mechanism timeline contrasting multi-day snowmelt/river crests against sudden minutes-scale flash floods and dam-failure surges. Conceptual, not to scale.
+visual: Schematic water-level curves: a flash flood rising rapidly within about 6 hours of its cause beside a slower river flood toward a forecast crest, with the ice jam and dam or levee warning. Conceptual, not to scale.
 reviewer: Flood hydrology and emergency management
 
 Z15-P24 | Obey Turn Around Don't Drown: 6-inch walking and 12-inch vehicle flood physics | NWS Turn Around Don't Drown and Ready.gov Floods; new manuscript
@@ -380,12 +380,12 @@ Z15-P29 | Follow strict structural, utility, and mold clearance before post-floo
 objective: Protect returning families from collapsing floors, gas explosions, hidden electrical shorts, and toxic mold growth after floodwaters recede.
 applies: Returning home after mandatory flood evacuation or severe basement/first-floor inundation.
 equipment: Official local all-clear notice, daylight entry only, camera for insurance photos, boots/gloves/N95, and licensed utility/structural contacts.
-action: Return ONLY after local officials declare the area safe, enter in **DAYLIGHT** using flashlights (zero matches/lighters), inspect exterior walls/foundation/porches for tilting, washed-out soil, or sagging ceilings BEFORE stepping inside, and exit immediately if you smell gas or hear hissing. @D05,U11,D14
+action: Return ONLY after local officials declare the area safe, enter in **DAYLIGHT** using flashlights (zero matches/lighters), inspect exterior walls/foundation/porches for tilting, washed-out soil, or sagging ceilings BEFORE stepping inside, and exit immediately if you smell gas or hear hissing. @D05,U35,D14
 action: Keep main electricity OFF until a licensed electrician/utility verifies wet panels, outlets, and submerged appliances are safe, do NOT drink municipal tap or private well water until utility/certified-lab clearance issues, and photograph all damage thoroughly for insurance/FEMA BEFORE stripping debris. @D05,U01,W18,D16
 action: Remove soaked drywall, insulation, carpet padding, and porous furniture cleanly wearing N95/gloves/goggles to halt rapid 24-to-48-hour mold growth, and NEVER run fuel-powered generators or dewatering pumps inside wet basements or garages. @D05,C16,U13
 failure: Flipping the basement breaker back ON to run a wet shop-vac in a damp flooded basement before an electrician inspects submerged outlets. @D05,U01
-verify: Confirm official all-clear, daylight structural check, zero gas odor, utility/lab clearances, photo records, and outdoor-only generators/pumps. @D05,U11,C16
-stop: Bowed foundation walls, sagging ceilings, submerged breaker panels, gas smell, or widespread black sewage require exiting and hiring licensed pros. @D05,U11
+verify: Confirm official all-clear, daylight structural check, zero gas odor, utility/lab clearances, photo records, and outdoor-only generators/pumps. @D05,U35,C16
+stop: Bowed foundation walls, sagging ceilings, submerged breaker panels, gas smell, or widespread black sewage require exiting and hiring licensed pros. @D05,U35,U28
 diagram: Official clear + daylight + structure look | Power/gas/water pro-cleared before use | Photo claims; strip wet porous; outdoor pumps
 visual: Escalation ladder ordering post-flood official all-clear, structural/gas/electrical pro clearance, water lab clearance, and safe PPE mold cleanup. Conceptual, not to scale.
 reviewer: Disaster restoration, building safety, and environmental health
@@ -400,8 +400,8 @@ action: Never stay behind trying to defend a house with a garden hose when manda
 failure: Waiting on the porch during a Level 2 "Set" advisory to see flames before loading the car, only to find smoke and fire trucks blocking the sole forest road. @D08,D14
 verify: Confirm vehicle parked nose-out with fuel full during Set stage, go-bags/pets/meds loaded, and immediate departure on Go orders. @D08,D14
 stop: Advancing flames, falling burning embers, or official Go orders override every property task—drive out immediately along official open routes. @D08,D14
-diagram: READY: kits & 2 routes | SET: nose-out car loaded | GO: leave NOW on official open route
-visual: Three-tier Ready-Set-Go wildfire evacuation ladder pairing alert posture with vehicle nose-out staging and immediate departure rules. Conceptual, not to scale.
+diagram: Stage go-bag aboard | Face the open street | Leave early by an official open route
+visual: Side view of a car facing away from the garage toward the street. The go-bag is in the rear cargo space. Follow the open official route and leave promptly if threatened or ordered. Conceptual, not to scale.
 reviewer: Wildland fire management and emergency services
 
 Z15-P31 | Drive safely through wildfire evacuation corridors and avoid trap roads | FEMA Ready.gov Wildfires and Evacuation; new manuscript
@@ -422,14 +422,14 @@ Z15-P32 | Use live AirNow AQI categories to protect lungs from regional wildfire
 objective: Scale outdoor exertion, indoor filtration, and vulnerable-person protections objectively using official PM2.5 Air Quality Index readings.
 applies: Local wildfires AND long-range Canadian/western smoke plumes routinely blanketing Minnesota and the Upper Midwest.
 equipment: Official AirNow.gov / local air-quality alerts, indoor clean-room HEPA purifier, and own prescribed asthma/heart inhalers.
-action: Check live official **AirNow AQI** (PM2.5) readings rather than relying only on haze appearance: **Moderate (51–100)** alerts unusually sensitive groups; **Unhealthy for Sensitive Groups (101–150)** moves children, older adults, pregnant individuals, and people with asthma/heart/lung disease indoors; **Unhealthy (151–200)** and **Very Unhealthy / Hazardous (201+)** require EVERYONE to move indoors, close windows, and cancel heavy outdoor exertion. @D06
+action: Check live **AirNow AQI** (PM2.5) when online and follow EPA's guide (figure): sensitive groups ease off at **101**, avoid long/intense effort at **151**, avoid all outdoor activity at **201**; everyone else reduces long/intense effort at **151**, avoids it at **201**, avoids all outdoor activity at **301**. Offline, treat heavy visible smoke, ashfall or airway irritation as severe smoke and move to a clean room or cooled clean-air space. @D27,D28,D06
 action: Cut heavy outdoor running, yard work, and sports immediately as AQI climbs—strenuous breathing pulls deep fine PM2.5 particles far deeper into lung alveoli and bloodstream than quiet indoor rest. @D06
-action: Keep windows, doors, and fresh-air HVAC intakes tightly closed during high-AQI plumes, switching immediately to indoor clean-room filtration and keeping personal prescribed rescue inhalers at hand. @D06,D07,M08
+action: Keep windows, doors and fresh-air HVAC intakes closed during high-AQI plumes, run indoor clean-room filtration and keep prescribed rescue inhalers at hand; without air conditioning in extreme heat a closed house can itself be dangerous, so go to a cooled space. @D06,D07,D27,M08
 failure: Holding outdoor youth soccer practice or heavy wood-splitting in Purple "Very Unhealthy" (AQI 230) smoke haze because "the fire is 500 miles away." @D06
-verify: Confirm official AirNow AQI checked, outdoor exertion scaled back/cancelled at thresholds, windows shut, and vulnerable members monitored. @D06,D07
-stop: Wheezing, persistent cough, chest tightness, shortness of breath, or dizziness during smoke events requires clean indoor air immediately and 911/clinical evaluation. @D06,M08,T02
-diagram: AQI 101–150: protect sensitive groups | AQI 151+: ALL move indoors & halt exertion | Close windows; activate HEPA clean room
-visual: Three-tier AirNow AQI escalation ladder linking Moderate/USG, Unhealthy, and Very Unhealthy/Hazardous PM2.5 bands to concrete indoor protective actions. Conceptual, not to scale.
+verify: Confirm AirNow AQI checked when online (or conservative severe-smoke rules offline), exertion scaled back, windows shut, and vulnerable members monitored. @D06,D07
+stop: Wheezing, chest tightness, shortness of breath or dizziness requires clean air immediately, prescribed rescue inhaler, calling 911 when severe and phones work, or moving safely to care offline. @D06,M08,T02
+diagram: AQI 101–150: sensitive groups ease off | Offline/heavy smoke: treat as severe | Close windows; clean room unless too hot
+visual: Six AirNow AQI categories (0–500) with EPA actions, offline heavy-smoke fallback and closed-house heat caution. Conceptual, not to scale apart from AQI bar.
 reviewer: Air quality, pulmonology, and public health
 
 Z15-P33 | Assemble and run an indoor HEPA clean room during prolonged wildfire smoke | US EPA Create a Clean Room; new manuscript
@@ -480,10 +480,10 @@ applies: Residents returning to wildfire-affected neighborhoods, rural propertie
 equipment: Official re-entry clearance, leather boots, long sleeves, gloves, NIOSH N95 respirator, and flash-flood/debris-flow alert channel.
 action: Return ONLY after fire officials lift evacuation closures; walk carefully wearing thick leather boots, gloves, and N95 masks because gray ash heaps conceal **smoldering underground root embers and hot ash pits** capable of melting soles and causing deep burns weeks after flames pass. @D08,C14,M07
 action: Watch overhead constantly for silent falling fire-weakened trees ("snags"), burned wooden utility poles, damaged propane tanks, and downed power lines—and NEVER wet down deep toxic structural ash indiscriminately without PPE and local hazmat/debris guidance. @E13,D08,D04
-action: Stay alert for **years after a wildfire** during heavy rainstorms: burned hillsides lose root-soil stability and shed rain violently into fast-moving **flash floods and deadly debris flows** even from modest downpours. @X11,D05
+action: Stay alert for **years after a wildfire** during heavy rain: a burned slope raises landslide chances for several years, and burned soil can shed rain like pavement, so much less rain can unleash **flash floods and deadly debris flows**. @X37,X32,D05
 failure: Letting children and pets run across soft gray ash in sneakers the morning after a neighborhood wildfire closure lifts. @D08,C14
-verify: Confirm official re-entry clearance, leather boots/gloves/N95 worn, overhead snags/poles checked, and post-fire flood alerts active. @D08,X11
-stop: Smoldering hot spots, hissing propane/gas lines, leaning burned trees, or heavy rain over upslope burn scars require immediate withdrawal and 911/official report. @D08,X11,U11
+verify: Confirm official re-entry clearance, leather boots/gloves/N95 worn, overhead snags/poles checked, and post-fire flood alerts active. @D08,X37
+stop: Smoldering hot spots, hissing propane/gas lines, leaning burned trees, or heavy rain over upslope burn scars require immediate withdrawal and a 911 or official report when phones work. @D08,X32,U35
 diagram: Gray ash hides burning root pits for weeks | Watch overhead fire-weakened trees/poles | Burn scars trigger fast rain debris flows
 visual: Environmental burn-scar hazard cutaway illustrating hidden hot ash pits, falling snags/burned poles, and post-fire rainstorm debris-flow chutes. Conceptual, not to scale.
 reviewer: Wildland fire safety and geological hazards
@@ -497,7 +497,7 @@ action: Reschedule outdoor work, athletics, and errands strictly to early mornin
 action: Check TWICE DAILY on older adults, infants, pregnant individuals, outdoor workers, and neighbors taking heat-sensitive medications (such as diuretics or certain psychiatric/heart drugs). @D09,T10
 failure: Ignoring day three of a humid heat wave in an upstairs apartment because daytime air dropped two degrees while indoor walls radiate 92°F heat all night. @D09,E08
 verify: Confirm live NWS heat alerts monitored, sun-facing blinds shut early, exertion shifted to dawn, and vulnerable neighbors checked twice daily. @D09
-stop: Indoor living temperatures climbing into dangerous heat stress without working AC triggers immediate relocation to an air-conditioned cooling center. @D09,U17
+stop: Indoor living temperatures climbing into dangerous heat stress without working AC triggers immediate relocation to an air-conditioned cooling center. @D09,D30
 diagram: Warm humid nights block body heat recovery | Draw sun shades; shift tasks to early dawn | Check elders & ill neighbors twice daily
 visual: Multi-day heat-wave timeline illustrating cumulative daytime Heat Index plus warm-night thermal buildup and twice-daily neighbor checks. Conceptual, not to scale.
 reviewer: Public health and heat-illness medicine
@@ -507,7 +507,7 @@ objective: Prevent false reliance on electric box fans at extreme indoor tempera
 applies: Un-air-conditioned homes, apartments, and summer power outages during Excessive Heat Warnings.
 equipment: Indoor thermometer, cool damp cloths/cool showers, blackout window shades, and verified AC cooling-center locations.
 action: CDC recommends fans only when indoor temperatures are below 90°F (32°C). In hotter rooms, use a cooler location or air conditioning rather than relying on a fan for protection. @D21
-action: Choose the coolest safe location and use cool showers or wet cloths if available. Avoid a basement if flood, gas or utility hazards make it unsafe. @D21,D05,U11
+action: Choose the coolest safe location and use cool showers or wet cloths if available. Avoid a basement if flood, gas or utility hazards make it unsafe. @D21,D05,U35
 action: Preserve grid stability safely when utilities issue conservation appeals only within safe indoor temperatures—never turn AC off for frail, elderly, or heat-vulnerable household members during Excessive Heat Warnings. @D09,T10
 failure: Leaving a frail older adult in a 98°F closed apartment with a single oscillating floor fan believing the moving air prevents heat stroke. @D09,E08
 verify: Check indoor heat independently and confirm a reachable cooled alternative. Do not rely on a fan at 90°F or above. @D21,ED
@@ -534,7 +534,7 @@ Z15-P40 | Locate public cooling centers early and run twice-daily neighbor heat 
 objective: Keep lower-income, elderly, medically fragile, and un-air-conditioned households connected to free air-conditioned refuge during heat waves.
 applies: Multi-day Excessive Heat Warnings, urban heat domes, and summer power blackouts.
 equipment: County 211 / municipal cooling-center map, transit/ride plan, charged phone, and neighbor check-in roster.
-action: Identify nearby public **cooling centers** (public libraries, community centers, senior centers, malls, county emergency cooling sites via 211 or local broadcast radio) BEFORE peak afternoon temperatures hit, checking accessible transit and pet/service-animal rules in advance. @D09,D17,U17
+action: Identify nearby public **cooling centers** (public libraries, community centers, senior centers, malls, county emergency cooling sites via 211 or local broadcast radio) BEFORE peak afternoon temperatures hit, checking accessible transit and pet/service-animal rules in advance. @D09,D17,D30
 action: Plan spending the hottest peak hours (roughly 11 a.m. to 6 p.m.) inside air-conditioned spaces whenever home cooling fails—just several continuous hours in cool AC dramatically lowers cumulative cardiovascular and kidney strain. @D09
 action: Check in by phone or brief daytime door knock at least TWICE DAILY on older neighbors, people living alone, and households without AC—summoning 911 promptly if someone fails to answer or appears flushed, confused, or dizzy. @D09,U14,T09
 failure: Staying isolated inside a top-floor un-air-conditioned bedroom through day four of an Excessive Heat Warning without telling family or visiting a free library cooling center. @D09,U14
@@ -562,28 +562,28 @@ Z15-P42 | Anticipate cascading infrastructure failures during prolonged grid bla
 objective: Prepare realistically for how a single wide-area electrical blackout disables fuel pumps, payment networks, water pressure, and communications simultaneously.
 applies: Regional ice storms, derechos, severe heat-wave blackouts, or multi-day utility transmission failures.
 equipment: Pre-outage cash, ≥half-tank vehicle fuel, stored drinking water, NOAA/AM-FM radio, and paper contact/medication binder.
-action: Map the cascading chain BEFORE storms hit: when regional power drops, **gas-station fuel pumps stop**, **ATMs and credit-card terminals go offline**, **cell-tower backup batteries drain within hours to a day**, **elevators and residential well/septic pumps stop**, and **municipal water pressure may drop** triggering Boil Water notices. @D11,U01,U16
-action: Build simple everyday habits that buffer cascading failures automatically: keep vehicle fuel above **HALF-TANK** year-round, maintain small-denomination cash, keep stored potable water and FIFO pantry food ready, and store critical phone numbers and medication lists on paper. @D11,D16,W14
+action: Map the cascading chain BEFORE storms hit: when regional power drops, **gas-station fuel pumps stop**, **ATMs and credit-card terminals go offline**, **cell towers rely on limited backup power**, **elevators and residential well/septic pumps stop**, and **municipal water pressure may drop** triggering Boil Water notices. @D11,U01,U16
+action: Build practical pre-storm household planning buffers: keep vehicle fuel above **HALF-TANK** year-round, maintain small-denomination cash, keep stored potable water and FIFO pantry food ready, and store critical phone numbers and medication lists on paper. @D11,D16,W14
 action: Understand utility restoration order realistically: crews clear life-threatening downed wires first, then restore high-voltage transmission lines, substations, hospitals/water plants, main feeders, and finally isolated residential tap lines—so individual rural or side-street homes can wait days longer than downtown corridors. @D11
 failure: Waiting until a regional derecho cuts power across five counties to drive on an empty gas tank to an ATM and grocery store. @D11,D16
 verify: Confirm half-tank fuel habit, small cash staged, stored water independent of electric pumps, and paper contact binder ready. @D11,D16,U08
-stop: Cascading utility losses combining dead heat/cooling, lost water, and failing medical power trigger early relocation outside the affected grid zone. @D11,U17
-diagram: Grid loss kills gas pumps, ATMs & cell towers | Keep fuel >1/2 tank, cash, water & paper list | Utilities restore hospitals & mains before taps
-visual: Mechanism cascade diagram tracing a regional grid blackout across fuel pumps, card/ATM networks, cell-tower batteries, and water pumps to household buffers. Conceptual, not to scale.
+stop: Cascading utility losses combining dead heat/cooling, lost water, and failing medical power trigger early relocation outside the affected grid zone. @D11,D30
+diagram: Grid loss hits fuel, ATMs, comms & water | Stage 1/2 tank, cash, H2O & paper list | Utilities restore hospitals & mains before taps
+visual: Two-panel blackout cascade plate tracing wide-area grid loss across fuel pumps, card/ATM networks, limited cellular backup, and water pressure alongside household planning buffers and utility restoration priority order. Conceptual, not to scale.
 reviewer: Critical infrastructure and emergency management
 
 Z15-P43 | Manage multi-day electrical outages safely without indoor combustion or fires | FEMA Power Outages and CPSC; new manuscript
-objective: Sustain safe lighting, food triage, temperature control, and battery conservation across 3-to-14-day regional blackouts.
+objective: Sustain safe lighting, food triage, temperature control, and battery conservation across multi-day regional blackouts.
 applies: Multi-day residential power loss across winter or summer disaster scenarios.
 equipment: LED lanterns, UL battery power banks, outdoor-only ≥20 ft generator (if owned), CO/smoke alarms, and appliance thermometers.
-action: Establish a calm daily blackout rhythm right away: switch to low-mode LED lighting (zero candles), log power-off times and guard refrigerator/freezer doors, unplug surge-sensitive electronics/heaters, and conserve smartphone power strictly for brief SMS check-ins and 911. @U01,U04,F04,U16
-action: Enforce ZERO indoor combustion compromises across every day of the outage—keep portable generators ≥20 feet outdoors with exhaust away from structures, cook strictly outdoors on grills/camp stoves (or eat no-cook pantry meals), and never heat homes with gas ovens or charcoal. @C06,C16,U02
-action: Track household health, indoor room temperature, water supply, and fuel/battery burn rate daily so you relocate cleanly to powered shelter or community hubs BEFORE reserves hit zero. @U17,D18
+action: Establish a calm daily blackout rhythm right away: switch to low-mode LED lighting (zero candles), log power-off times and guard refrigerator/freezer doors, unplug surge-sensitive electronics/heaters, and conserve smartphone power strictly for brief SMS check-ins and 911. @U25,U01,U04,F04,U16
+action: Enforce ZERO indoor combustion compromises across every day of the outage—keep portable generators ≥20 feet outdoors with exhaust away from structures, cook strictly outdoors on grills/camp stoves (or eat no-cook pantry meals), and never heat homes with gas ovens or charcoal. @U25,C06,C16,U02
+action: Track household health, indoor room temperature, water supply, and fuel/battery burn rate daily so you relocate cleanly to powered shelter or community hubs BEFORE reserves hit zero. @D30,D18,ED
 failure: Staying disciplined on day one of a blackout, then pulling a generator into the garage on day four out of fatigue and rain frustration. @C06,C16
 verify: Confirm zero indoor combustion, active battery CO/smoke alarms, logged fridge/freezer temps, and daily reserve tracking. @C06,U12,F04
-stop: Any indoor CO alarm, unsafe cold/heat indoors, or exhausted medical power ends home sheltering immediately in favor of relocation or 911. @C07,U17
+stop: Any indoor CO alarm, unsafe cold/heat indoors, or exhausted medical power ends home sheltering immediately—get everyone to fresh air or relocate early in daylight, call 911 when phones work, and if phones are down never re-enter after a CO alarm or improvise indoor heat. @C07,D30
 diagram: LED low-mode, shut cold doors & unplug surges | Zero indoor gens/stoves/ovens EVERY day | Track daily temp & reserves; move early
-visual: Four-phase multi-day blackout timeline tracking Hour 1 stabilization, Day 1–2 cold-chain triage, Day 3+ battery/temp rationing, and safe relocation/restoration. Conceptual, not to scale.
+visual: Scaled plan of a home in an outage: generator outside at least 20 ft from windows, doors and the attached garage with exhaust pointed away, LED lanterns, closed refrigerator and freezer, unplugged electronics and a CO alarm, with cold-holding times and exit triggers. Conceptual plan.
 reviewer: Emergency management and electrical/CO safety
 
 Z15-P44 | Navigate municipal water-system interruptions and multi-tier advisories | CDC Drinking Water Advisories; new manuscript
@@ -609,7 +609,7 @@ action: Monitor county radio/211 for official municipal bulk-water tanker or bot
 action: Track household drinking-water gallons remaining every evening so you trigger distribution pickups, safe validated treatment, or relocation with at least 48 hours of buffer left. @W14,D18
 failure: Forcing family members to skip drinking water to save gallons for flushing toilets, causing severe dehydration and urinary/heat illness. @M17,U13
 verify: Confirm drinking hydration prioritized first, non-potable flushing cut via bucket sanitation, and clean food-grade jugs ready for hub refills. @W14,U13,W13
-stop: Dropping below a 48-hour drinking-water buffer without confirmed safe resupply or validated treatment triggers immediate relocation to serviced areas. @W14,U17
+stop: Running low on drinking water without confirmed safe resupply or validated treatment triggers early relocation to a serviced area, before you run out. @W14,ED
 diagram: Never starve daily drinking hydration | Cut flush/dish waste via paper & buckets | Refill sanitized food-grade jugs at hubs early
 visual: System boundary water-budget diagram protecting daily drinking/medical hydration inside a locked tier while shifting flushing/dishes to non-potable/bucket savings. Conceptual, not to scale.
 reviewer: Public health, drinking-water safety, and emergency management
@@ -623,7 +623,7 @@ action: Keep phones in Airplane Mode or Low-Power Mode between scheduled check-i
 action: Note that Text-to-911 availability varies by county (call voice 911 first whenever possible; use Text-to-911 only where supported or if unable to speak)—and if ALL phone networks fail completely during a life-threatening emergency, know the physical address of your nearest staffed fire station, police precinct, or hospital. @D13,T02
 failure: Making twenty frantic back-to-back voice calls on a congested network until the battery dies before an important evacuation update arrives. @D13,U16
 verify: Confirm SMS priority habit, paper address of nearest fire station/hospital logged, and battery NOAA/AM-FM radios active. @D13,U16
-stop: Medically fragile households facing complete loss of 911 access during an active hazard should relocate early to a staffed serviced area. @D13,T10,U17
+stop: Medically fragile households facing complete loss of 911 access during an active hazard should relocate early to a staffed serviced area. @D13,T10,D31
 diagram: Voice jams fast -> send brief SMS texts | Use battery NOAA/AM-FM for county updates | Know nearest staffed fire station / hospital
 visual: Four-step communications-outage fallback plate ordering low-power SMS, out-of-area relay, NOAA/AM-FM broadcasts, and physical fire-station/hospital fallback. Conceptual, not to scale.
 reviewer: Emergency communications specialist
@@ -648,10 +648,10 @@ applies: Train derailments, highway tanker spills, anhydrous-ammonia releases, o
 equipment: A reliable local alert channel and the shelter-in-place supplies recommended by local authorities.
 action: When local officials direct chemical shelter-in-place, go indoors and follow their directions for windows, doors and shutting off outside-air systems. Keep an alert channel active. @D15
 action: Use the interior room and temporary sealing measures specified by authorities. Room location depends on the release, building and local instructions. Do not infer a safe floor from the chemical name or odor. @D15
-action: Stay alert for changes. Follow official all-clear instructions on when to leave, ventilate or evacuate. A gas leak or carbon monoxide alarm inside the dwelling calls for getting out and calling 911 from safety. @D15,U11,C07
+action: Stay alert for changes. Follow official all-clear instructions on when to leave, ventilate or evacuate. A gas leak or carbon monoxide alarm inside the dwelling calls for getting out and calling 911 from safety. @D15,U35,C07
 failure: Leaving central air conditioning or bathroom exhaust fans running during a nearby rail-tanker ammonia leak, pulling toxic vapors straight through wall leaks. @D15
 verify: Confirm all exterior doors/windows locked, all HVAC/exhaust fans switched OFF, occupants gathered in an above-ground interior room, and live official radio monitored. @D15
-stop: An official evacuation order, fire or internal gas or CO hazard overrides a generic stay-put rule. Use the safest available exit and follow dispatch. @D15,U11,C07
+stop: An official evacuation order, fire or internal gas or CO hazard overrides a generic stay-put rule. Use the safest available exit and follow dispatch. @D15,U35,C07
 diagram: Follow official shelter or evacuation instructions | Use the directed room and ventilation steps | Follow all-clear or revised order
 visual: External chemical release decision schematic. Room, duration and ventilation depend on official direction.
 reviewer: Hazardous-materials response and emergency management
@@ -663,7 +663,7 @@ equipment: Official agency alert channel, portable HEPA purifier (smoke only), a
 action: For wildfire particles use cleaner indoor air and filtered recirculation if the building can stay cool. Relocate early if it cannot. For an external chemical release follow specific directions on room and ventilation controls. @D07,D15,D20
 action: HEPA filters remove particles. They do not make a room safe from all chemicals or carbon monoxide. Follow emergency directions rather than substituting one shelter method for another. @D07,D15,C07
 action: Always follow live local fire, hazmat, and emergency-management directives first—never apply a wildfire smoke guide to a chemical tanker spill or an indoor CO alarm. @D15,D07,C07
-failure: Running a portable HEPA fan expecting it to filter chlorine gas during a rail spill, OR sealing windows tight during an indoor natural-gas leak. @D15,U11
+failure: Running a portable HEPA fan expecting it to filter chlorine gas during a rail spill, OR sealing windows tight during an indoor natural-gas leak. @D15,U35
 verify: Confirm household distinguishes particulate smoke (HEPA), short-term outdoor chemical gas (HVAC OFF + above-ground seal), and indoor CO/gas/fire (EXIT NOW). @D07,D15,C07
 stop: Any confusion about airborne hazard type paired with eye/throat burning or dizziness triggers calling 911/local dispatch immediately for authoritative direction. @D15,M15
 diagram: Smoke = closed + HEPA recirc (particles) | Outdoor chem = HVAC OFF + short seal | Indoor gas/CO/flames = EXIT IMMEDIATELY
@@ -674,9 +674,9 @@ Z15-P50 | Decide objectively between shelter-in-place and evacuation by hazard a
 objective: Eliminate hesitation by anchoring stay-vs-go decisions to clear hazard physics, official orders, and household vulnerability.
 applies: Any rapidly developing storm, flood, wildfire, hazmat spill, or prolonged utility collapse.
 equipment: Official local alert channels, printed evacuation triggers, and pre-packed go-bags.
-action: **EVACUATE IMMEDIATELY** whenever authorities issue a mandatory evacuation order, flames/floodwater threaten routes, indoor gas/CO/structural hazards occur, or prolonged utility loss pushes indoor heat/cold/medical batteries past safe floors while roads remain open. @D14,T13,U17
-action: **SHELTER IN PLACE** when moving outside exposes occupants to greater immediate danger than staying inside—such as active Tornado Warnings, lightning/derecho squalls, blinding whiteout blizzards, impassable flash floods, or official short-term hazmat Shelter-in-Place orders. @E24,D03,D10,D15
-action: Re-evaluate continuously as conditions evolve: a safe blizzard shelter-in-place on Day 1 can shift into a necessary daylight warming-center evacuation on Day 3 once roads plow open and indoor temperatures fall. @U17,D10
+action: **EVACUATE IMMEDIATELY** whenever authorities issue a mandatory evacuation order, flames/floodwater threaten routes, indoor gas/CO/structural hazards occur, or prolonged utility loss pushes indoor heat/cold/medical batteries past safe floors while roads remain open. @D14,T13,U35,C07,D30
+action: **SHELTER IN PLACE** when moving outside exposes occupants to greater immediate danger than staying inside—such as active Tornado Warnings, lightning/derecho squalls, blinding whiteout blizzards, impassable flash floods, or official short-term hazmat Shelter-in-Place orders. @E24,D03,D29,D15
+action: Re-evaluate continuously as conditions evolve: a safe blizzard shelter-in-place on Day 1 can shift into a necessary daylight warming-center evacuation on Day 3 once roads plow open and indoor temperatures fall. @D30,D31,D29
 failure: Trying to drive across town during an active Tornado Warning, OR stubbornly sheltering in place inside a mandatory wildfire evacuation zone. @D03,D08
 verify: Confirm household checks official orders first, compares outdoor vs indoor lethality honestly, and revisits stay/go triggers as conditions shift. @D14,E24
 stop: Official mandatory evacuation orders ALWAYS override personal preference to stay and guard property. @D14,T13
@@ -705,9 +705,9 @@ equipment: Written household headcount and buddy list, school/daycare emergency 
 action: Assign a specific adult **BUDDY** to every young child, older adult, mobility-limited member, and pet carrier BEFORE an evacuation begins—loud alarms and smoke cause people to assume "someone else grabbed them." @T11,D17
 action: Run a verbal headcount at THREE fixed checkpoints: 1) before leaving the building, 2) inside the vehicle or at the neighborhood rally point, and 3) upon arriving at the shelter or out-of-town rally point—immediately texting status to your out-of-area relay contact. @T11,D14
 action: Know exact school and daycare emergency reunification rules (official photo ID required, pre-listed backup authorized adults, designated off-site reunification center)—never rush an active emergency perimeter without following official reunification instructions. @T11,D14
-failure: Two parents assuming the other checked the basement bedroom for a sleeping teenager during a hurried midnight gas-leak evacuation. @T11,U11
+failure: Two parents assuming the other checked the basement bedroom for a sleeping teenager during a hurried midnight gas-leak evacuation. @T11,U35
 verify: Confirm explicit buddy assignments, three-point headcount habit, updated school pick-up lists, and out-of-area relay number memorized/printed. @T11,D14
-stop: Any missing household member at a rally point triggers immediate notification to arriving fire/police/SAR commanders—NEVER re-enter a burning, gas-filled, or collapsing building yourself. @T01,U11,U04
+stop: Any missing household member at a rally point triggers immediate notification to arriving fire/police/SAR commanders—NEVER re-enter a burning, gas-filled, or collapsing building yourself. @T01,U35,U04
 diagram: Assign 1 adult buddy per child/elder/pet | Headcount: exit door -> vehicle -> arrival | Text out-of-area relay; obey school ID rules
 visual: Four-step group accountability plate tracking buddy assignment, three-checkpoint headcount, school/workplace ID reunification, and out-of-area relay update. Conceptual, not to scale.
 reviewer: Emergency management and family reunification
@@ -715,15 +715,15 @@ reviewer: Emergency management and family reunification
 Z15-P53 | Register safely at public emergency shelters and know ADA service-animal rules | FEMA Evacuation and Pets; new manuscript
 objective: Transition smoothly into municipal or Red Cross shelters while respecting shelter safety rules, medical needs, and legal animal distinctions.
 applies: Evacuees using community warming/cooling centers or overnight disaster shelters.
-equipment: Go-bags, photo IDs (helpful, though shelters do not turn away disaster victims lacking ID), prescriptions, personal hygiene items, and comfort items.
-action: Check in through the shelter’s locally designated process and let your out-of-area contact know where you are if safe. Ask staff about accessibility and reunification support. @D14,T10
-action: Bring personal medications, hearing/mobility aids, infant formula/diapers, pillow/blanket, phone chargers, and earplugs—remember general public shelters prohibit weapons, alcohol, illegal drugs, and personal cooking flames indoors. @D14,T10
-action: Understand the exact legal distinction for animals: **ADA-defined trained service animals** are legally admitted inside general public emergency shelters with their handler, whereas **companion pets** typically require designated pet-friendly shelters or co-located animal-shelter bays—verify county pet-shelter sites BEFORE storms hit! @D17
+equipment: Go-bags, prescribed medicines, personal hygiene items, assistive devices and comfort items, if they are available when leaving.
+action: Check in with shelter staff and, when safe and possible, update your out-of-area contact. Ask about accessibility and reunification support. @D14,T10
+action: Bring personal medicines, mobility or hearing aids, infant supplies and comfort items if time allows. Leave danger promptly even when you have had no time to pack. @D14,T10
+action: At Red Cross shelters, service animals stay with their handlers. Staff can explain whether household pets can stay on site or need separate accommodation. Check local arrangements ahead of time. @D14,D17
 failure: Refusing mandatory flood evacuation because of assuming no county pet-friendly shelter exists, or arriving without critical prescription medications. @D17,D14
 verify: Confirm shelter registration completed, out-of-area relay notified, prescriptions carried on-person, and local pet-shelter options mapped beforehand. @D14,D17
 stop: Acute medical symptoms, contagious vomiting/diarrhea, or depleted oxygen/dialysis supplies inside a general shelter must be reported immediately to the shelter nurse/manager. @T10,D14
-diagram: Register at desk & notify out-of-area relay | Bring own Rx, chargers, formula & comfort gear | ADA service animals IN; pets -> pet shelter
-visual: System boundary shelter guide distinguishing general-population shelter rules and ADA service-animal access from co-located pet-shelter staging. Conceptual, not to scale.
+diagram: Check in with staff | Keep service animal with handler | Ask about local pet arrangements
+visual: A handler and service dog stand together at the shelter desk. A separate carrier beside a sign represents household pets. Shelter staff can explain arrangements for pets at that location. Conceptual, not to scale.
 reviewer: Shelter operations, ADA accessibility, and emergency management
 
 Z15-P54 | Execute accessible evacuations for disability, mobility, and medical-power needs | FEMA People with Disabilities; new manuscript
@@ -735,7 +735,7 @@ action: Pack a laminated **medical and communication summary card** (diagnoses, 
 action: Confirm accessible vehicle transport (wheelchair-lift van or local paratransit emergency registration) and ADA-accessible shelter capabilities ahead of time, alerting arriving responders immediately to any power-dependent life-support device. @T10,U02
 failure: Relying solely on a 300-pound powered wheelchair with no manual backup or pre-arranged lift-van network during an apartment power outage and flood evacuation. @T10,U01
 verify: Confirm 3-person personal support network briefed, medical summary card packed, spare sensory/battery supplies charged, and accessible exit pre-mapped. @T10
-stop: Imminent medical-battery exhaustion or blocked accessible exit requires calling 911 early to request specialized EMS/fire accessible extraction. @T10,U17
+stop: Imminent medical-battery exhaustion or blocked accessible exit requires calling 911 early to request specialized EMS/fire accessible extraction. @T10,D30
 diagram: Activate 3-person support network EARLY | Pack Rx, spares, device watts & comms card | Pre-arrange accessible transport & 911 early
 visual: Four-step accessible evacuation plate mapping early Watch activation, personal support network, laminated medical/comms card, and accessible shelter/911 handoff. Conceptual, not to scale.
 reviewer: Disability/accessible emergency management and EMS
@@ -743,15 +743,15 @@ reviewer: Disability/accessible emergency management and EMS
 Z15-P55 | Evacuate companion animals and prepare rural livestock contingencies safely | FEMA Ready.gov Pets; new manuscript
 objective: Prevent both animal tragedies and dangerous delayed human evacuations caused by unplanned pet or livestock scrambles.
 applies: Households with dogs, cats, small cage pets, or small-acreage horses/chickens/livestock.
-equipment: Sturdy carriers/leashes, current ID tags + microchip records, 7-day pet food/water, vaccination proof, and pre-arranged rural boarding/trailer contacts.
-action: Follow the universal preparedness rule: **"If it is not safe for you, it is not safe for your pets"**—keep sturdy labeled carriers, leashes, collars with ID tags, microchip numbers, vaccination copies (required by most pet shelters/boarding kennels), and a 7-day supply of pet food, water, and medications packed beside human go-bags. @D17
+equipment: Sturdy carriers/leashes, current ID tags + microchip records, several days of pet food/water, vaccination proof, and pre-arranged rural boarding/trailer contacts.
+action: Keep sturdy labeled carriers, leashes, collars with ID tags, microchip numbers, vaccination copies, and several days of pet food, water, and medications packed beside human go-bags. @D17
 action: Practice loading nervous cats and dogs into carriers calmly during normal weeks and map pet-friendly motels, relatives, and county co-located animal shelters along BOTH evacuation routes ahead of disaster season. @D17,D14
 action: For small-acreage horses or livestock, plan high-ground pasture access, sturdy fencing identification, and early trailer hauling agreements with neighbors/fairgrounds well ahead of fire or flood—never risk human lives trying to haul panicked livestock into active flames or floodwater. @D17,D08
 failure: Leaving panicked pets untagged inside a house during a wildfire evacuation, then sneaking back across police lines and getting trapped by flames. @D17,D08
-verify: Confirm carriers/leashes/ID tags/vaccination papers/7-day pet food staged by exits and pet-friendly hotels/shelters mapped beforehand. @D17
+verify: Confirm carriers/leashes/ID tags/vaccination papers/several days of pet food staged by exits and pet-friendly hotels/shelters mapped beforehand. @D17
 stop: Never re-enter a closed disaster perimeter for animals—coordinate strictly with official animal-control and fire/rescue teams once cleared. @D17,D08
-diagram: Stage carriers, leashes, IDs & vaccine papers | Map pet-friendly hotels & county pet shelters | Move livestock EARLY; never re-enter fire lines
-visual: Exploded four-part animal-evacuation kit covering sturdy carrier/leash, microchip/vaccination folder, 7-day food/water/Rx, and pre-mapped pet-friendly stops. Conceptual, not to scale.
+diagram: Stage carrier and ID | Protect records and supplies | Confirm destination and livestock transport
+visual: A ventilated carrier with a handle and barred door is paired with an ID collar, sealed records pouch and food and water. Confirm a destination that accepts the animal before leaving. Arrange early livestock transport separately. Conceptual, not to scale.
 reviewer: Animal emergency management and Extension
 
 Z15-P56 | Follow official re-entry orders and safe post-disaster inspection sequences | FEMA Ready.gov Evacuation and Recovery; new manuscript
@@ -759,11 +759,11 @@ objective: Prevent preventable post-disaster injuries during emotional homecomin
 applies: Any household returning home after a mandatory or voluntary disaster evacuation.
 equipment: Official local all-clear announcement, photo ID (often needed at neighborhood checkpoints), boots/gloves/N95, flashlight, and camera.
 action: Wait strictly for official county/city re-entry authorization (bringing photo ID and proof of address for law-enforcement checkpoints) and return in **DAYLIGHT** so structural damage, downed wires, and road washouts are clearly visible. @D14,D05,D08
-action: Walk a complete **360-degree exterior inspection** BEFORE unlocking the door—checking for downed utility drops, leaning walls, shifted foundations, broken propane/gas lines (rotten-egg odor → leave immediately!), and hanging storm-broken tree limbs overhead. @D05,U11,D03
+action: Walk a complete **360-degree exterior inspection** BEFORE unlocking the door—checking for downed utility drops, leaning walls, shifted foundations, broken propane/gas lines (rotten-egg odor → leave immediately!), and hanging storm-broken tree limbs overhead. @D05,U35,U37,D03
 action: Photograph and video ALL exterior and interior damage thoroughly BEFORE moving debris or beginning cleanup for insurance and FEMA assistance, and keep children and pets safely away until broken glass, sewage, ash, and utility hazards are fully cleared. @D16,D05
 failure: Driving around a police checkpoint at dusk right after a flood or tornado and stepping straight into an energized flooded hallway. @D14,D05
 verify: Confirm official all-clear received, daylight 360-degree exterior utility/structural check passed, damage documented visually, and kids/pets kept clear. @D14,D16,D05
-stop: Any visible structural tilt, sagging ceiling, gas odor, sparking line, or submerged breaker panel halts entry immediately—step back and call utility/pros. @D05,U11
+stop: Any visible structural tilt, sagging ceiling, gas odor, sparking line, or submerged breaker panel halts entry immediately—step back and call utility/pros. @D05,U35
 diagram: Wait for official all-clear + daylight + ID | Walk 360° exterior check (wires/gas/walls) | Photo ALL damage before moving debris
 visual: Four-step safe re-entry inspection plate ordering official clearance, 360-degree exterior utility/structure walk, damage photo logging, and controlled cleanup. Conceptual, not to scale.
 reviewer: Emergency management and building safety
@@ -774,10 +774,10 @@ applies: Extended regional ice-storm blackouts, major flood isolation, pandemic/
 equipment: Written 30-day household logbook, daily inventory tracker, NOAA/AM-FM radio, and community resource list.
 action: Organize prolonged emergencies intentionally into THREE operational phases, beginning with **Days 1–3 (Stabilize)**: secure life safety, CO/smoke alarms, shelter warmth/cooling, fridge/freezer outage triage, family check-ins, and zero indoor combustion. @D18,U01,F04
 action: Shift purposefully into **Days 4–14 (Adapt):** Establish daily water/food/battery pacing logs, reliable sanitation and hygiene stations, neighborhood wellness check-ins, and safe resupply trips to county distribution hubs or open towns. @D18,U13,U16
-action: Transition cleanly into **Days 15–30 (Sustain & Recover):** Maintain health/morale routines, monitor reserve replenishment triggers with 48-hour buffers, coordinate mutual aid and county/FEMA assistance claims, and execute safe phased utility restoration as infrastructure returns. @D18,D16,U01
+action: Transition cleanly into **Days 15–30 (Sustain & Recover):** Maintain health/morale routines, monitor household resupply triggers, coordinate mutual aid and county/FEMA assistance claims, and execute safe phased utility restoration as infrastructure returns. @D18,D16,U01
 failure: Burning through all stored generator fuel, fresh batteries, and favorite pantry foods during Days 1–3 with no written pacing log for Weeks 2–4. @D18,U01
 verify: Confirm household transitions deliberately from Day 1–3 emergency response into steady Day 4–30 logging, sanitation, and community resupply cadence. @D18
-stop: Any unresolvable medical depletion, unsafe indoor temperature, or collapsed sanitation ends home stay immediately in favor of relocation or county aid. @D18,U17
+stop: Any unresolvable medical depletion, unsafe indoor temperature, or collapsed sanitation ends home stay immediately in favor of relocation or county aid. @D18,D30
 diagram: Days 1–3: life safety, cold doors & comms | Days 4–14: daily logs, sanitation & hub resupply | Days 15–30: morale, mutual aid & recovery
 visual: Three-phase 30-day disruption timeline structuring Days 1–3 stabilization, Days 4–14 adaptation, and Days 15–30 sustained recovery and relocation gates. Conceptual, not to scale.
 reviewer: Emergency management and community resilience
@@ -788,12 +788,12 @@ applies: Multi-week outages, supply-chain disruptions, or winter isolation event
 equipment: Paper notebook, pencil, and four-column daily reserve log (Drinking Water, Food Days, Fuel/Heat, Battery/Med Power).
 action: Spend five calm minutes every evening writing down FOUR concrete numbers on paper: **potable drinking-water gallons left**, **days of familiar pantry food left**, **heating/generator/vehicle fuel left**, and **battery/medical-power charge state** (plus prescription days remaining). @D18,W14,T10
 action: Eat household food in smart spoilage order across weeks: **1)** Safe-temp refrigerated perishables first, **2)** Safe frozen items if power fails, **3)** Root-cellar/fresh produce showing early age, and **4)** Rotated shelf-stable canned and dry pantry staples last. @D18,F04,P15
-action: Set a hard **RED-LINE RESUPPLY TRIGGER** at 48 to 72 hours of remaining critical supply (water, prescriptions, infant formula, or heating fuel)—never wait until the last bottle or last pill before seeking county hubs or relocating. @D18,T10,U17
+action: Set a household **RED-LINE RESUPPLY TRIGGER** while a few days of critical supply (water, prescriptions, infant formula or heating fuel) are still in hand—never wait until the last bottle or last pill before seeking county hubs or relocating. @D18,T10,D30,ED
 failure: Discovering on Day 12 of a regional disruption that insulin, drinking water, and vehicle gas all hit zero on the exact same snowy evening. @D18,T10
-verify: Confirm nightly 5-minute paper log tracks water, food, fuel, batteries, and prescriptions against a 48–72-hour action floor. @D18
-stop: Reaching a 48–72-hour critical reserve floor with no confirmed resupply triggers immediate relocation or county emergency-management assistance. @D18,U17
-diagram: Log 4 numbers nightly: H2O, food, fuel, meds | Eat order: fridge -> freezer -> cellar -> pantry | Trigger resupply/move at 48–72 h buffer
-visual: Four-step daily reserve-pacing plate covering nightly 4-metric log, smart spoilage eating order, 48–72 hour red-line trigger, and calm resupply/relocation. Conceptual, not to scale.
+verify: Confirm nightly 5-minute paper log tracks water, food, fuel, batteries, and prescriptions against the household's own action floor. @D18,ED
+stop: Reaching your household reserve floor with no confirmed resupply triggers immediate relocation or county emergency-management assistance. @D18,D30,ED
+diagram: Log 4 numbers nightly: H2O, food, fuel, meds | Eat order: fridge -> freezer -> cellar -> pantry | Trigger resupply/move days before stocks run out
+visual: Four-step daily reserve-pacing plate covering nightly 4-metric log, smart spoilage eating order, a household red-line trigger set days before stocks run out, and calm resupply/relocation. Conceptual, not to scale.
 reviewer: Emergency management and logistics
 
 Z15-P59 | Sustain household hygiene, laundry, waste, and illness isolation across 30 days | CDC Emergency Sanitation and USDA Food Safety; new manuscript
@@ -805,9 +805,9 @@ action: Manage laundry conservatively when machines are offline (wearing clean d
 action: If ANY household member develops vomiting, diarrhea, fever, or contagious cough during a prolonged disruption, isolate them in a separate ventilated room if possible, dedicate separate cups/towels/waste liners, and enforce strict caregiver handwashing while monitoring for medical evacuation red flags. @U13,M17,F01
 failure: Letting dirty dishes, unwashed hands, and unsealed garbage accumulate in Week 2 of an outage until gastrointestinal illness sweeps the whole house. @U13,F01
 verify: Confirm daily assigned hygiene/waste chores, isolated clean drinking-water jugs, and sick-room separation readiness. @U13,D18
-stop: Uncontrolled household vomiting/diarrhea, failed sanitation containment, or worsening fever/dehydration requires medical care and relocation to functioning facilities. @M17,U13,U17
-diagram: Assign daily hygiene & sealed waste chores | Separate sick rooms, cups & towels early | Keep potable jugs isolated from wash tubs
-visual: System boundary 30-day home hygiene layout separating clean potable/food zones from laundry/greywater tubs, sealed waste, and sick-room isolation. Conceptual, not to scale.
+stop: Uncontrolled household vomiting/diarrhea, failed sanitation containment, or worsening fever/dehydration requires medical care and relocation to functioning facilities. @M17,U13,ED
+diagram: Store drinking water capped | Keep wash and waste away | Wash hands after waste handling
+visual: A capped narrow-mouth drinking-water jug sits on a clean shelf. A separate wash station holds a basin and soap. A closed waste container is clear of the drinking-water area. Labels and separate placement reduce accidental mixing. Conceptual, not to scale.
 reviewer: Environmental health and infectious-disease prevention
 
 Z15-P60 | Protect household morale, children's routines, and steady decision-making over 30 days | FEMA Ready.gov Make a Plan and Coping; new manuscript
@@ -828,42 +828,42 @@ Z15-P61 | Coordinate neighborhood mutual aid and county relief hubs responsibly 
 objective: Multiply household safety and endurance by pairing private readiness with structured neighborhood sharing and official municipal relief.
 applies: Multi-week storms, regional blackouts, floods, or community-wide recovery events.
 equipment: Neighborhood skill/contact roster, local 211/county emergency-management broadcasts, and clear safety boundaries.
-action: Recognize that true 30-day resilience is **COMMUNITY-INTEGRATED**, not hostile isolation: share non-critical surpluses (spare batteries, charging slots on a safe outdoor generator, shoveled sidewalks, shared hot water/meals, childcare swaps) cleanly with trusted neighbors while protecting core family medical/water floors. @D18,U14
-action: Use official county, Red Cross, National Guard, and municipal distribution hubs (PODs — Points of Distribution for water, MREs/groceries, ice, tarps, charging, and medical triage) proactively as soon as opened rather than waiting until home supplies are completely empty. @D18,D14
-action: Volunteer safely within your real physical limits and training—checking on elderly neighbors, clearing shared curb fire hydrants, and coordinating through established local faith/civic/emergency channels rather than freelancing into active rescue scenes. @D18,T01
+action: Arrange check-ins and discuss what your household and trusted neighbors can safely share while retaining essential personal supplies. @D18,U14
+action: Check official local announcements for the location, hours and supplies offered at an open distribution site. Services vary by event and location. @D18,D14
+action: Coordinate volunteering through an established organization that can match assignments to training and local needs. Keep clear of active rescue scenes. @D18,T01
 failure: Refusing community water/charging support out of pride while a household's medical batteries run dry, OR freelancing untrained into an active flood-rescue street. @D18,T01
 verify: Confirm local 211/county POD announcements monitored, neighbor check-in roster active, and personal medical/water floors protected. @D18,U14
 stop: Never self-deploy into active fire, flood, downed-wire, or hazmat scenes—leave technical rescue strictly to trained emergency responders. @T01,D05
-diagram: Pair home reserves + trusted neighbor aid | Use county water/charging POD hubs early | Help safely; NEVER self-deploy to rescue scenes
-visual: Three-tier community resilience ladder linking household reserves, structured neighborhood mutual aid, and official county/Red Cross distribution hubs. Conceptual, not to scale.
+diagram: Verify official location and hours | Check available supplies | Volunteer through an organization
+visual: A posted local notice lists a site, its operating hours and available supplies. A staffed table holds sealed boxes and water containers. Confirm the announcement before traveling; use organized channels to volunteer. Conceptual, not to scale.
 reviewer: Community emergency management specialist
 
 Z15-P62 | Recognize firm thresholds when 30-day home resilience must yield to aid or exit | FEMA Ready.gov Evacuation and Power Outages; new manuscript
 objective: Eliminate dangerous "bunker mentality" by defining objective medical, utility, and environmental red lines that trigger orderly evacuation or 911.
 applies: Extended multi-week disruptions across winter, summer, flood, or infrastructure crises.
 equipment: Pre-agreed written household red-line card signed/reviewed before disasters.
-action: Recognize immediate exit or emergency triggers: serious illness, fire, a suspected internal gas leak, a CO alarm, or an official evacuation order. Contact 911 from safety. For dwindling medication or medical power, use a reserve margin set with the clinician or equipment provider and seek help early. @D14,U17,U11,C07,T02
-action: Treat evacuating to a powered hotel, relative's town, or county shelter as a **SUCCESSFUL EXECUTION OF THE PLAN**—never as a failure of self-reliance. @U17,D18
-action: Leave while roads, daylight, fuel, and physical energy remain comfortably intact rather than waiting for all five red lines to converge simultaneously. @U17,D14
-failure: Stubbornly staying in a freezing dark house until prescriptions run out, pipes burst, and roads glaze over solid. @U17,D18
-verify: Confirm all five written household exit red lines are posted in the outage binder and agreed upon by every adult beforehand. @U17,D18
-stop: Crossing ANY single objective red line activates orderly relocation or emergency-service assistance immediately. @U17,D14
+action: Recognize immediate exit or emergency triggers: serious illness, fire, a suspected internal gas leak, a CO alarm, or an official evacuation order. Contact 911 from safety. For dwindling medication or medical power, use a reserve margin set with the clinician or equipment provider and seek help early. @D14,U35,C07,T02,D30
+action: Treat evacuating to a powered hotel, relative's town, or county shelter as a **SUCCESSFUL EXECUTION OF THE PLAN**—never as a failure of self-reliance. @D18,U39,ED
+action: Leave while roads, daylight, fuel, and physical energy remain comfortably intact rather than waiting for all five red lines to converge simultaneously. @D31,D14
+failure: Stubbornly staying in a freezing dark house until prescriptions run out, pipes burst, and roads glaze over solid. @D31,D18
+verify: Confirm all five written household exit red lines are posted in the outage binder and agreed upon by every adult beforehand. @D18,ED
+stop: Crossing ANY single objective red line activates orderly relocation or emergency-service assistance immediately. @D31,D14,ED
 diagram: 5 hard red lines: Meds/Temp/CO/H2O/Order | Relocation is plan SUCCESS, not failure | Exit with daylight, fuel & energy intact
-visual: Decision tree testing the five hard household red lines (medical, indoor temp, CO/gas/structure, 48-h water, mandatory order) to trigger early safe relocation. Conceptual, not to scale.
+visual: Decision tree testing the five hard household red lines (medical, indoor temp, CO/gas/structure, water reserve floor, mandatory order) to trigger early safe relocation. Conceptual, not to scale.
 reviewer: Emergency management and wilderness/disaster medicine
 
-Z15-P63 | Conduct twice-yearly household disaster drills, kit refreshes, and route checks | FEMA Ready.gov Make a Plan and Build a Kit; new manuscript
+Z15-P63 | Practice the household plan and refresh emergency supplies | FEMA Ready.gov Make a Plan and Build a Kit; new manuscript
 objective: Turn paper disaster plans into calm muscle memory while keeping batteries, water, food, and contact cards fresh year-round.
 applies: Every household, apartment, family with children, and rural property.
-equipment: Semi-annual spring/autumn calendar reminder, 30-minute drill checklist, and kit rotation log.
-action: Anchor a simple **30-minute household preparedness check** twice every year (spring severe-weather/flood prep and autumn winter/heating prep): test every smoke and CO alarm, swap expired batteries/water/food (FIFO), update children's clothing sizes and prescription lists, and verify NOAA radio reception. @T12,U12,D02
-action: Practice ONE realistic low-stress drill each season—walking to the tornado basement safe spot in two minutes with shoes/helmets, pointing out the main water/breaker shutoffs, reviewing the two neighborhood/out-of-town rally points, and testing a brief text check-in with your out-of-area relay contact. @D01,T11,D03
-action: Update wallet contact cards and school/workplace authorized pick-up forms immediately whenever phone numbers, addresses, or household medical needs change. @T11,T10
+equipment: Household calendar, supply kit, contact cards and a place to record changes.
+action: Schedule a recurring kit and plan review. Spring and autumn are possible household reminders. Follow the specific alarm and equipment test schedules separately. @T12,U12,D02
+action: Practice a meeting location and out-of-area check-in that fit your household plan. Gather the kit as part of the rehearsal and note any access or supply problems. @D01,T11,D03
+action: Review and update the contact plan at least annually and when details change. Give household members current copies and update relevant school or workplace contacts. @T11,T10
 failure: Writing an elaborate emergency binder five years ago and never updating disconnected phone numbers, expired CO alarms, or dead flashlight batteries. @T12,U12
-verify: Confirm spring and autumn 30-minute refreshes completed, one physical drill walked cleanly, and contact cards updated. @T12,D01
-stop: Any missing critical equipment (expired CO alarm, dead radio, missing pet carrier, expired infant formula) discovered during a drill gets fixed that same week. @T12,U12,P15
-diagram: Spring & Fall 30-min check (clocks/seasons) | Test alarms, NOAA, water, FIFO & Rx lists | Walk 1 simple drill: tornado spot / rally / shutoffs
-visual: Seasonal twice-yearly drill and refresh cycle linking spring tornado/flood checks with autumn winter/heating/water-rotation drills. Conceptual, not to scale.
+verify: Confirm the contact information, meeting arrangements and kit contents. Record the practice date and follow-up changes. @T12,D01
+stop: Correct any missing essential supply before relying on the kit. Follow specific alarm or medical-equipment instructions when a fault is discovered. @T12,U12,P15
+diagram: Review contact card | Gather the kit | Practice and record changes
+visual: A contact card names a meeting place and an out-of-area contact. A household kit sits beside it. A practice record has spaces for the date and a change the household needs to make. Conceptual, not to scale.
 reviewer: Emergency management and family preparedness
 
 Z15-P64 | Document disaster losses accurately and guard against post-disaster scams | FEMA Financial Preparedness and Recovery; new manuscript

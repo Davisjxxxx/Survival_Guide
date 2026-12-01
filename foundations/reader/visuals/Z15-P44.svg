@@ -1,13 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Navigate municipal water-system interruptions and multi-tier advisories</title>
-  <desc id="desc">CARE / ESCALATION LADDER: Read EXACT utility tier: Boil / No Drink / No Use | Kill icemaker; safe H2O for teeth &amp; formula | Wait for formal utility lab clearance — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z15-P44 · CARE / ESCALATION LADDER (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="escalation-ladder-artwork"><rect x="30" y="58" width="206" height="76" rx="7" fill="#e1ece3" stroke="#184438" stroke-width="2.6"/><rect x="30" y="58" width="206" height="22" rx="5" fill="#184438"/><text x="133" y="73" font-size="11" font-weight="650" fill="#fffdf7" text-anchor="middle">1 · BOIL WATER</text><text x="133" y="94" font-size="10.6" font-weight="650" fill="#183c31" text-anchor="middle">Microbial notice</text><text x="133" y="110" font-size="10.5" font-weight="650" fill="#183c31" text-anchor="middle">Clear rolling boil 1 m (3 m</text><text x="133" y="123" font-size="10.5" font-weight="650" fill="#183c31" text-anchor="middle">&gt;6500 ft); no ice</text><path d="M238 86l12-8" stroke="#7c6928" stroke-width="3" marker-end="url(#arrow)"/><rect x="254" y="49" width="206" height="85" rx="7" fill="#f4efd8" stroke="#7c6928" stroke-width="2.6"/><rect x="254" y="49" width="206" height="22" rx="5" fill="#7c6928"/><text x="357" y="64" font-size="11" font-weight="650" fill="#fffdf7" text-anchor="middle">2 · DO NOT DRINK</text><text x="357" y="85" font-size="10.6" font-weight="650" fill="#3d3312" text-anchor="middle">Chemical/algal</text><text x="357" y="101" font-size="10.5" font-weight="650" fill="#3d3312" text-anchor="middle">NEVER boil!</text><text x="357" y="114" font-size="10.5" font-weight="650" fill="#3d3312" text-anchor="middle">Bottled/supplied safe H2O</text><path d="M462 77l12-8" stroke="#8f381c" stroke-width="3" marker-end="url(#arrow)"/><rect x="478" y="40" width="206" height="94" rx="7" fill="#f6e1d7" stroke="#8f381c" stroke-width="2.6"/><rect x="478" y="40" width="206" height="22" rx="5" fill="#8f381c"/><text x="581" y="55" font-size="11" font-weight="650" fill="#fffdf7" text-anchor="middle">3 · DO NOT USE</text><text x="581" y="76" font-size="10.6" font-weight="650" fill="#642e1e" text-anchor="middle">Severe hazard</text><text x="581" y="92" font-size="10.5" font-weight="650" fill="#642e1e" text-anchor="middle">Zero tap contact til formal</text><text x="581" y="105" font-size="10.5" font-weight="650" fill="#642e1e" text-anchor="middle">utility lab clear</text><rect x="30" y="139" width="660" height="18" rx="4" fill="#faeee5" stroke="#a05332"/><text x="360" y="152" font-size="10.8" font-weight="650" fill="#642e1e" text-anchor="middle">Returning tap pressure &amp; clear water do NOT end an advisory — wait for notice</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Read EXACT utility tier:</text><text x="32" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Boil / No Drink / No Use</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Kill icemaker; safe H2O</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">for teeth &amp; formula</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Wait for formal utility</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">lab clearance</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Match household actions to exact municipal water advisory tier</title>
+<desc id="desc">Three-tier municipal water advisory ladder following CDC guidance. Tier 1 (Boil Water — microbial risk only): boil tap water as directed or use bottled safe water for drinking, brushing teeth, produce, and formula; shut off automatic icemakers. Tier 2 (Do Not Drink — chemical or non-microbial hazard): NEVER boil tap water because boiling can volatilize or concentrate contaminants; use an alternate safe supply. Tier 3 (Do Not Use — severe hazard): do not use tap water for any purpose unless authorities direct otherwise. Wait for formal utility lab clearance and flushing directions even if tap water runs clear. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z15-P44 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z15-p44-artwork">
+<rect x="24" y="46" width="270" height="290" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="72" class="head">1. BOIL WATER</text>
+<rect x="308" y="46" width="274" height="290" rx="10" fill="#fbeee7" stroke="#c08a72" stroke-width="1.6"/>
+<text x="324" y="72" class="head warn">2. DO NOT DRINK</text>
+<rect x="596" y="46" width="280" height="290" rx="10" fill="#fbeee7" stroke="#c08a72" stroke-width="1.6"/>
+<text x="612" y="72" class="head warn">3. DO NOT USE</text>
+<rect x="42" y="88" width="234" height="36" rx="5" fill="#e7f0ea" stroke="#205b68" stroke-width="1.6"/><text x="159" y="111" class="tiny ok" text-anchor="middle" font-size="13">MICROBIAL ONLY</text>
+<text x="42" y="152" class="tiny">• boil tap water as directed</text>
+<text x="42" y="176" class="tiny">  or use bottled safe water</text>
+<text x="42" y="200" class="tiny">• safe water for drinking,</text>
+<text x="42" y="224" class="tiny">  teeth, produce &amp; formula</text>
+<text x="42" y="248" class="tiny">• shut OFF icemakers</text>
+<text x="42" y="272" class="tiny">• follow local notice rules</text>
+<rect x="326" y="88" width="238" height="36" rx="5" fill="#ffffff" stroke="#8b3825" stroke-width="1.8"/><text x="445" y="111" class="tiny warn" text-anchor="middle" font-size="13">CHEMICAL / NON-MICROBIAL</text>
+<text x="326" y="152" class="tiny warn">• NEVER BOIL tap water:</text>
+<text x="326" y="176" class="tiny warn">  boiling can volatilize or</text>
+<text x="326" y="200" class="tiny warn">  concentrate chemicals</text>
+<text x="326" y="224" class="tiny warn">• use alternate safe supply</text>
+<text x="326" y="248" class="tiny warn">• shut OFF icemakers</text>
+<text x="326" y="272" class="tiny warn">• follow exact local limits</text>
+<rect x="614" y="88" width="244" height="36" rx="5" fill="#ffffff" stroke="#8b3825" stroke-width="2.2"/><text x="736" y="111" class="tiny warn" text-anchor="middle" font-size="13">NO TAP USE AT ALL</text>
+<text x="614" y="152" class="tiny warn">• DO NOT use tap water for</text>
+<text x="614" y="176" class="tiny warn">  ANY purpose (no bathing</text>
+<text x="614" y="200" class="tiny warn">  or dishwashing unless told)</text>
+<text x="614" y="224" class="tiny warn">• alternate safe supply only</text>
+<text x="614" y="248" class="tiny warn">• clear flow ≠ safe water</text>
+<text x="614" y="272" class="tiny warn">• wait for official clearance</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Read EXACT tier: never boil chemical Do-Not-Drink water; wait for formal utility lab clearance</text>
+</g>
 </svg>

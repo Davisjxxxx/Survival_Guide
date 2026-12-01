@@ -1,13 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Integrate map, compass, weather and rescue limits into one field checklist</title>
-  <desc id="desc">DECISION TREE: Pre-trip: map, forecast &amp; plan | En route: checkpoints &amp; sky | Uncertainty: STOP, shelter &amp; signal — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z11-P68 · DECISION TREE (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="decision-tree-artwork"><polygon points="125,44 215,82 125,120 35,82" fill="#e6eee6" stroke="#184438" stroke-width="2.8"/><text x="125" y="79" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">Forecast, map</text><text x="125" y="93" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">&amp; plan set?</text><path d="M215 82h60" stroke="#285345" stroke-width="3" marker-end="url(#arrow)"/><text x="244" y="75" font-size="10" font-weight="650" fill="#184438" text-anchor="middle">YES</text><polygon points="365,44 455,82 365,120 275,82" fill="#e6eee6" stroke="#184438" stroke-width="2.8"/><text x="365" y="79" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">Checkpoints &amp;</text><text x="365" y="93" font-size="11" font-weight="700" fill="#183c31" text-anchor="middle">sky clear?</text><path d="M455 82h55" stroke="#285345" stroke-width="3" marker-end="url(#arrow)"/><text x="482" y="75" font-size="10" font-weight="650" fill="#184438" text-anchor="middle">YES</text><rect x="516" y="54" width="166" height="56" rx="8" fill="#d3e6d6" stroke="#184438" stroke-width="3"/><text x="599" y="79" font-size="11.5" font-weight="700" fill="#183c31" text-anchor="middle">Proceed w/ group</text><text x="599" y="93" font-size="11.5" font-weight="700" fill="#183c31" text-anchor="middle">count</text><path d="M125 120v14h240v-14" fill="none" stroke="#a05332" stroke-width="2.5"/><text x="142" y="131" font-size="9.5" font-weight="650" fill="#8b3e1f" text-anchor="middle">NO</text><text x="382" y="131" font-size="9.5" font-weight="650" fill="#8b3e1f" text-anchor="middle">NO</text><rect x="115" y="132" width="490" height="22" rx="5" fill="#faeee5" stroke="#a05332" stroke-width="2"/><text x="360" y="147" font-size="11" font-weight="650" fill="#7a2f15" text-anchor="middle">UNCERTAINTY / WARNING: STOP, stabilize shelter &amp; signal/call early</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Pre-trip: map, forecast</text><text x="32" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">&amp; plan</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">En route: checkpoints &amp;</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">sky</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Uncertainty: STOP,</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">shelter &amp; signal</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Connect route checks to a trip plan and an observed hazard</title>
+<desc id="desc">A folded trip plan shows an intended path and a copy retained by the trusted contact. In the second panel an observed stream crosses the route at the planned checkpoint, where the route mark stops at the near bank. The drawing provides no flood crossing or rescue timing. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z11-P68 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z11-p68-artwork">
+<rect x="24" y="50" width="414" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="76" class="head">Before departure</text>
+<rect x="451" y="50" width="425" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="467" y="76" class="head">At the checkpoint</text>
+<path d="M50 157l53 -22 49 13 51 -16v102l-54 16 -49 -16 -50 19Z" fill="#d5d9bc" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 209q16 -40 42 -23t76 -16" fill="none" stroke="#976c48" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M249 128h134v123H249Z" fill="#efe4cb" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="260" y="154" class="tiny">Trip copy</text>
+<text x="260" y="178" class="tiny">Route</text>
+<text x="260" y="202" class="tiny">Return time</text>
+<text x="260" y="226" class="tiny">Contact</text>
+<path d="M483 157q74 -18 163 10t181 -4v33q-94 23 -180 2t-164 -9Z" fill="#abcdd1" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M550 274q38 -42 93 -43l26 -18" fill="none" stroke="#977655" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="667" cy="213" r="6" fill="#e0ba8d" stroke="#385547" stroke-width="2"/>
+<text x="500" y="301" class="tiny">Stop at hazard and reassess.</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">A planned route does not clear changed conditions. Stay together and seek help if needed.</text>
+</g>
 </svg>

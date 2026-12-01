@@ -58,11 +58,11 @@ Z08-P05 | Public-Land Rock and Mineral Collecting Restrictions | New manuscript 
 objective: Verify land ownership and collecting statutes before removing any rock, mineral, soil, or fossil specimen from a site.
 applies: Federal parks, Minnesota State Parks, Scientific and Natural Areas, public forests, and private land.
 equipment: Land-ownership map, posted boundary notices, current agency rules.
-diagram: Confirm governing land authority | Check statutory collecting exclusions | Leave protected features untouched
-visual: Conceptual regulatory verification gate contrasting prohibited federal/state preserves with permission-gated public or private sites.
-action: Confirm exact land jurisdiction before picking up specimens because National Parks under 36 CFR 2.1, Minnesota State Parks, and SNAs prohibit removing rocks, soil, or fossils. @R08,R09,R10
-action: Obtain explicit landowner permission before collecting on private property and stay clear of active quarries, steep roadcuts, and highway traffic zones. @R11
-action: Record the governing agency, rule source, and check date whenever limited public-land rock collecting is permitted under local guidelines. @R08,R11
+diagram: Verify the parcel and authority | Check rule and permission | Leave material when uncertain
+visual: A fictional parcel map places an observation point beside a boundary between a park unit and a private parcel. A separate note lists the exact location, land manager and applicable rule or permission to verify. The boundary is not an actual cadastral map and gives no access permission. Conceptual, not to scale.
+action: Determine the actual parcel and land manager. Check the rule for that location and material before disturbing any specimen. @R08,R09,R10
+action: On private land, obtain the owner’s permission and respect access restrictions. Stay clear of hazardous excavations and road shoulders. @R11
+action: Record the source, date and scope of any specific authorization. Permission for one activity or site does not transfer to another. @R08,R11
 failure: Assuming shoreline cobbles or roadside gravel are free to take results in unlawful resource removal, trespass, or severe traffic and quarry hazards. @R08,R09,R11
 verify: Jurisdiction, collecting permission, and physical site safety are documented before any specimen leaves the ground. @R08,R11
 stop: Stop immediately and leave every stone in place when land boundaries are uncertain or signs indicate a park, monument, SNA, or tribal preserve. @R08,R09,R10
@@ -128,11 +128,11 @@ Z08-P10 | Glacial Till, Outwash Plains and Erratic Cobble Provenance | New manus
 objective: Interpret mixed glacial sediments so cobble composition, drainage behavior, and excavation instability are not misread.
 applies: Moraines, eskers, outwash gravel plains, and glacial lake basins across the Upper Midwest.
 equipment: Surficial geology map, hand lens, metric scale.
-diagram: Note unsorted till vs sorted sand | Recognize transported erratics | Avoid undercut gravel banks
-visual: Conceptual contrast between unsorted clay-boulder glacial till and layered well-drained glacial outwash sands.
-action: Distinguish unsorted clay-to-boulder glacial till from sorted stratified sand and gravel outwash deposited by meltwater streams. @R02
-action: Expect Canadian Shield granite, iron-formation cobbles, and chert nodules far south of their source bedrock due to ice-sheet transport. @R02,R05
-action: Keep clear of steep gravel-pit walls and undercut stream banks because unconsolidated glacial drift slumps rapidly without warning. @R02,R11,R16
+diagram: Compare clasts in matrix | Observe separate sediment beds | Keep provenance provisional
+visual: A cutaway of till contains large and small clasts together in a fine matrix. In the adjacent outwash cutaway, gravel and sand occur in separate beds. The examples describe deposition, not the exact origin of any single stone. Conceptual, not to scale.
+action: Till is an unsorted mix deposited directly from ice. Outwash can form beds of sand and gravel deposited by meltwater streams. @R25,R02
+action: Glacial transport can leave stones far from their source. A loose cobble alone does not identify its place of origin. @R02,R25
+action: Observe from stable ground. Keep away from steep gravel cuts, overhangs and undercut banks. @R11,R16
 failure: Digging into steep glacial sand banks or assuming sorted cobbles reflect uniform local bedrock causes bank collapse and misidentification. @R02,R11,R16
 verify: Field notes distinguish sorted outwash from unsorted till and maintain safe setback from vertical drift faces. @R02,R16
 stop: Stop approaching overhanging gravel cuts, active borrow pits, or slumping riverbanks. @R11,R16
@@ -167,16 +167,16 @@ stop: Stop hammering friable sandstone or climbing layered shale banks where loo
 reviewer: Sedimentary geologist
 
 Z08-P13 | Metamorphic Rock Class Screening: Quartzite, Slate and Gneiss | New manuscript (Z08 P16 rock classes)
-objective: Distinguish foliated and non-foliated metamorphic rocks by banding, sheen, and recrystallized quartz grains.
+objective: Compare reference textures found in metamorphic rocks and recognize the limits of a visual comparison.
 applies: Northern Shield terrain, southwestern Minnesota Sioux Quartzite, and glacial cobbles.
-equipment: 10x hand lens, steel scratch tool, metric scale.
-diagram: Look for aligned mineral banding | Distinguish fused quartzite fracture | Check fibrous mineral cautions
-visual: Conceptual visual comparison of banded gneiss, platy slate, and tightly fused non-foliated quartzite.
-action: Identify foliated metamorphic rocks such as slate, schist, and gneiss by aligned platy micas, wavy mineral bands, or flat splitting planes. @R03,R04
-action: Separate recrystallized quartzite from sandstone by observing fractures cutting directly through fused quartz grains rather than around loose sand. @R03,R05
-action: Inspect metamorphic veins carefully for silky or splintery fibrous mineral bands and leave any suspect fibrous rock strictly untouched. @R07
-failure: Mistaking flaky mica schist for durable stone or disturbing asbestiform metamorphic veins causes tool breakage and respiratory fiber risk. @R03,R07
-verify: Foliation presence, grain fusion, and fibrous-vein absence are documented before any close handling. @R03,R07
+equipment: Reference images and a notebook for observation from a safe location.
+diagram: Compare aligned planes | Compare bands and grains | Keep specimen identity unresolved
+visual: Three enlarged teaching windows show aligned fine cleavage traces, alternating mineral bands, and interlocking grains without a preferred alignment. They illustrate slate, gneiss and quartzite textures respectively and are not identifications of field samples. Conceptual, not to scale.
+action: In the reference examples, slate has a fine aligned cleavage texture; gneiss has contrasting bands of minerals. @R31
+action: Quartzite is shown as interlocking grains without the foliation of the other examples. Do not break or scratch a specimen to reproduce a diagram. @R31,R06,ED
+action: Leave fibrous, friable or otherwise suspect material undisturbed. Appearance does not clear it for handling. @R07,R06
+failure: A striped rock is not necessarily gneiss. Texture alone cannot identify a specimen or demonstrate its strength or composition. @R31,ED
+verify: Record the observed texture, its limits and any uncertainties without collecting or breaking the material. @R31,R07,ED
 stop: Stop handling any metamorphic sample showing silky fibers, crumbling metallic veins, or dust generation. @R06,R07,R14
 reviewer: Metamorphic petrologist
 
@@ -184,11 +184,11 @@ Z08-P14 | Weathered Rinds, Patinas and Limits of Field Identification | New manu
 objective: Prevent false rock identification caused by rust staining, lichen cover, desert/river varnish, and fine-grained dark textures.
 applies: All field geology screening where laboratory petrography and chemical assay are unavailable.
 equipment: 10x hand lens, water drop for dust-free observation, notebook.
-diagram: Separate surface rind from interior | Recognize fine-grained overlap | Record uncertainty honestly
-visual: Conceptual side-by-side showing weathered orange iron rind hiding a dark fine-grained rock core.
-action: Recognize that oxidation rinds, moss, lichen, and stream algae routinely mask true rock color, grain texture, and mineral cleavage. @R03,R04
-action: Treat fine-grained dark rocks—including basalt, dark chert, diabase, and argillite—as provisional field calls unless natural unweathered fractures confirm diagnostic traits. @R03,R05,R19
-action: Document uncertain specimens as unidentified rather than guessing composition, chemical safety, or tool suitability. @R04,R14,R19
+diagram: Observe the exterior | Compare with a natural exposure | Record unresolved identity
+visual: A rounded cobble has a mottled exterior. A drawn section of the same example reveals a thin differently colored outer rind around a darker core. Layer thickness is enlarged. Color is an observation, not a mineral or chemical identification. Conceptual, not to scale.
+action: Record the visible surface, including coatings, lichen or a weathered rind that may obscure the underlying rock. @R26,R19
+action: Compare with a naturally exposed interior if one is already visible. A color difference alone cannot establish composition. @R26,R19
+action: Document uncertainty rather than inferring chemical safety, identity or tool suitability from the surface. @R04,R14,R19
 failure: Smashing protected outcrops to see fresh rock or assuming rusty surface patina proves iron ore damages resources and misleads identification. @R03,R08,R14
 verify: Field records explicitly note weathered-surface limits and flag fine-grained matches as provisional pending curator review. @R03,R19
 stop: Stop field identification and withhold material use whenever diagnostic grain or fracture cues remain obscured. @R03,R14,R19
@@ -237,17 +237,17 @@ stop: Stop streak testing on soft crumbly metallic minerals, bright yellow/green
 reviewer: Mineralogist and geochemist
 
 Z08-P18 | Calcite, Dolomite and Soft Carbonate Material Limits | New manuscript (Z08 P16 mineral properties)
-objective: Recognize soft carbonate minerals and rocks by rhombohedral cleavage and low hardness while avoiding field acid misuse and thermal failure.
+objective: Read reference hardness values and recognize how a calcite cleavage fragment can look, without assigning an unknown rock an identity or heat rating.
 applies: Southeastern Minnesota limestone beds, glacial pebbles, and mineralized veins.
-equipment: Copper coin, steel nail, hand lens.
-diagram: Check low hardness below steel | Spot rhombohedral cleavage flashes | Exclude carbonates from high heat
-visual: Conceptual mineral comparison contrasting Mohs 3 calcite cleavage with Mohs 7 quartz hardness.
-action: Separate soft calcite (Mohs 3, scratched by copper coin) and dolostone (Mohs 3.5–4, scratched by steel) from hard quartz veins that scratch steel. @R04,R16
-action: Inspect crystal veins for slanted three-direction rhombohedral cleavage flashes without carrying hazardous strong laboratory acids into the field. @R04
-action: Exclude carbonate stone from high-heat fire linings or heated cookware contact because intense heat calcines lime and causes cracking and caustic dust. @R13,R16
-failure: Confusing white calcite veins with quartz leads to rapid tool failure, while overheating damp limestone creates exploding chips and caustic quicklime ash. @R04,R13,R16
-verify: Hardness check against steel and copper cleanly separates soft carbonate minerals from hard silica. @R04
-stop: Stop heating carbonate stones or using unverified acid tests without protective eye gear and controlled laboratory protocols. @R04,R13
+equipment: Mineral reference chart, hand lens and observation notes.
+diagram: Compare reference ranks | Observe cleavage in a reference fragment | Withhold use of an unverified stone
+visual: An ordinal Mohs scale locates calcite at rank three and quartz at rank seven. Numbered position shows scratch-hardness order; the spaces do not represent equal differences in hardness. A separate rhombohedral calcite cleavage fragment is illustrative and cannot identify a field rock. Conceptual, not to scale.
+action: On the Mohs reference scale calcite is 3 and quartz is 7. The numbers order scratch resistance and are not equal intervals of hardness. @R27,R04
+action: Cleavage can form a rhombohedral fragment in calcite. Dolomite is a mineral; dolostone is a rock. A single face or color does not establish the identity of a mixed rock. @R27,R04
+action: Do not heat or use an unidentified stone for cooking. Hardness does not establish thermal behavior or food-contact suitability. @R13,R16
+failure: A fragment with flat faces can be misidentified, and a scratch rank cannot establish suitability for heating or food contact. @R27,R04,R13
+verify: The comparison names the mineral, the observed property and the limits of the observation. It makes no field identification or heat-safety claim. @R27,R04
+stop: Do not heat a suspect stone or perform field acid tests. Leave uncertain identification to a qualified geologist. @R04,R13
 reviewer: Mineralogist
 
 Z08-P19 | Feldspar and Mica Identification in Northern Crystalline Rock | New manuscript (Z08 P16 mineral properties)
@@ -279,16 +279,16 @@ stop: Stop navigating solely by magnetic needle whenever needle behavior shifts 
 reviewer: Geophysicist and navigation specialist
 
 Z08-P21 | Sulfide Ores, Heavy-Metal Crusts and Mineral Toxicity | New manuscript (Z08 P16 toxicity hazards)
-objective: Avoid skin absorption, dust inhalation, and hand-to-mouth ingestion from unidentified metallic ores, sulfides, and mine tailings.
+objective: Recognize why mine waste, mineral coatings and drainage require non-contact observation.
 applies: Mineralized veins, brassy metallic rocks, colorful green/blue/yellow mineral crusts, and historic mining districts.
 equipment: Notebook, camera, wash water and soap.
-diagram: Flag metallic or brightly crusted rock | Never taste, burn, or powder ore | Wash hands after any contact
-visual: Conceptual hazard boundary separating non-contact photographic observation from toxic sulfide/heavy-metal mineral contact.
-action: Treat brassy, silvery-gray heavy metallic crystals (such as galena, arsenopyrite, or pyrite) and bright yellow, green, or blue oxidized crusts as potentially toxic heavy-metal minerals. @R14
-action: Never lick, taste, heat in a fire, or grind unidentified metallic minerals because lead, arsenic, mercury, and sulfur fumes cause acute or cumulative poisoning. @R14
-action: Keep unidentified ores completely out of water vessels, cooking setups, and children reach, and wash hands thoroughly with soap after rock handling. @R12,R14
-failure: Heating sulfide-bearing rock in a campfire or handling lead-rich galena before eating introduces toxic fumes or heavy metals. @R14
-verify: Unidentified metallic or oxidized specimens are photographed in place without breaking, heating, or hand-to-mouth contact. @R14,R19
+diagram: Recognize a possible drainage pathway | Leave material in place | Use independent safe water
+visual: A section shows runoff leaving a pile of mine waste and reaching a channel with a surface deposit. A directional arrow follows the downhill path. The deposit is a constructed example, and its appearance gives no metal identification, concentration or safe-water finding. Conceptual, not to scale.
+action: Oxidation of sulfide-bearing mine waste can produce drainage containing dissolved metals. Some constituents can later deposit as coatings or sediments. @R32
+action: A rusty, bright or metallic appearance cannot identify which substances are present or at what concentration. Leave suspect material in place. @R32,R14,ED
+action: Do not use suspect mine drainage or unknown mineral material in food or drinking water. Choose an independent safe supply. @W01,R32,ED
+failure: Interpreting the color of a coating as proof of lead, arsenic or safe water can lead to the wrong decision. @R32,W01,ED
+verify: Document the setting from a safe location. Keep substance identity and exposure level unresolved unless qualified testing establishes them. @R32,R19,ED
 stop: Stop immediately and leave metallic veins, smelter slag, and brightly colored mineral crusts untouched; call Poison Control if accidental ingestion occurs. @R14,B09
 reviewer: Geochemist and medical toxicologist
 
@@ -307,15 +307,15 @@ stop: Stop immediately and step back if any heated stone pops, hisses, or cracks
 reviewer: Geologist and fire safety reviewer
 
 Z08-P23 | Sandstone and Siliceous Stone Abrasion Limits | New manuscript (Z08 P16 material properties)
-objective: Understand grain-hardness and dust boundaries when assessing natural gritty stone versus manufactured sharpening tools.
+objective: Understand why a sandstone texture cannot establish abrasive grade or suitability as a tool.
 applies: Comparing natural sandstone/quartzite surfaces with maintained manufactured sharpeners.
-equipment: Manufactured sharpening stone, hand lens, water for wet dust suppression if authorized.
-diagram: Compare binder strength and grit | Prevent dry quartz dust generation | Prefer maintained manufactured hones
-visual: Conceptual comparison between uniform manufactured sharpening stones and irregular friable natural sandstone.
-action: Recognize that natural sandstone varies widely in quartz grain size and cement durability, often crumbling unevenly or gouging steel edges. @R05,R16
-action: Avoid dry rubbing or shaping quartz-rich stones because airborne silica dust harms lungs even during small manual abrasion tasks. @R06
-action: Rely on a maintained manufactured sharpener for routine tool maintenance rather than improvising unverified wild stone hones. @R06,K08
-failure: Dry-grinding sandstone or trusting friable grit rounds tool bevels and creates breathing-zone crystalline silica dust. @R06,R16
+equipment: Reference images and the manufacturer instructions for any actual abrasive product.
+diagram: Observe grain and cement | Recognize missing product grade | Avoid dust-producing tests
+visual: A magnified sandstone window shows rounded grains separated by cement. Beside it is a flat manufactured abrasive block with an identifying product label. The natural rock has no assigned tool grit or performance rating. No abrasion is demonstrated. Conceptual, not to scale.
+action: Sandstone contains sand-sized grains with spaces that may be occupied by cement. An enlarged diagram illustrates that arrangement. @R33
+action: A glance at grain size or cement does not assign a commercial grit or tool application. Consult the product instructions for purpose-made abrasives. @R33,K08,ED
+action: Observe natural rock without dry rubbing, cutting or breaking it. Dust-producing work on silica-bearing material creates an inhalation hazard. @R06
+failure: Rubbing a rock to test its grit can create dust without establishing a standardized abrasive grade. @R06,R33,ED
 verify: Routine edge care uses maintained manufactured tools; natural sandstone is observed without dry abrasion. @R06,K08
 stop: Stop abrading any stone if powdery silica dust appears, cracks form, or lawful land-collection rules prohibit use. @R06,R08
 reviewer: Materials specialist and industrial hygienist
@@ -324,11 +324,11 @@ Z08-P24 | Mineral Hardness vs Toughness and Edge-Failure Mechanics | New manuscr
 objective: Distinguish scratch hardness from impact toughness so brittle high-hardness minerals are not expected to survive bending or shock loads.
 applies: Evaluating rocks, minerals, and manufactured steel tools conceptually.
 equipment: Reference chart, hand lens.
-diagram: Separate hardness from toughness | Expect brittle fracture under shock | Never imply load certification
-visual: Conceptual comparison showing high-hardness brittle quartz cracking under bending versus tough fibrous wood or tempered steel.
-action: Distinguish hardness (resistance to scratching) from toughness (resistance to shattering under impact or bending); quartz is hard yet brittle. @R04,R05
-action: Recognize that hidden micro-cracks, inclusions, and cleavage planes cause sudden catastrophic brittle failure under leverage or prying. @R04,R05,R16
-action: Separate conceptual material-property comparisons from engineering ratings or permission to improvise load-bearing stone components. @R05,R16
+diagram: Distinguish groove and fracture | Separate hardness from toughness | Withhold load ratings
+visual: In one section a shallow groove interrupts only the surface and stops above the bottom. In another a branched fracture runs through the depth and separates two pieces. These are different damage modes. No applied force, hardness value or structural capacity is inferred. Conceptual, not to scale.
+action: Hardness describes resistance to scratching. Toughness describes resistance to breaking or chipping. A high scratch rank does not establish impact resistance. @R28,R04
+action: A surface groove and a through-fracture are different forms of damage. Hidden flaws can affect failure, and the drawing cannot predict it. @R28,R05,R16
+action: Do not use a visual or hardness comparison to assign a structural load or approve prying with a rock. @R28,R05,R16
 failure: Assuming high scratch hardness equals shock resistance leads to sudden shattering and sharp splinter injuries. @R04,R05,R06
 verify: Material comparisons explicitly distinguish scratch hardness, impact toughness, and absence of load certification. @R04,R05
 stop: Stop applying prying, hammering, or structural loads to any brittle mineral or unverified natural stone. @R05,R06
@@ -366,27 +366,27 @@ Z08-P27 | Soil Contamination, Lead and Tailings Exclusion Screening | New manusc
 objective: Exclude contaminated urban, roadside, and mining-impacted soils and clays from handling, shelter daubing, and food-related uses.
 applies: Sites near pre-1978 structures, highways, railways, orchards, landfills, or northern mine tailings.
 equipment: Site history notes, gloves, soap and clean water.
-diagram: Map nearby historical pollutant sources | Reject suspect soil and clay | Wash hands and tools thoroughly
-visual: Conceptual spatial exclusion map isolating roadway runoff, old painted structures, and mine tailings from clean-soil zones.
-action: Recognize that soils near pre-1978 painted structures, busy roads, railways, smelters, and mine tailings frequently contain elevated lead or arsenic. @R12,R14
-action: Accept that sight, smell, and texture cannot detect dissolved metals, petroleum residues, pesticides, or industrial contaminants in clay or soil. @R12
-action: Keep unverified wild soil and clay strictly out of cookware, water vessels, food pits, and bare-hand contact; wash hands after soil fieldwork. @R12,R14
+diagram: Check possible source areas | Treat unsampled ground as unknown | Use testing and local guidance
+visual: A plan view marks an older painted wall and its adjacent soil, a road edge and a separate area of unknown soil quality. Paint-chip and road symbols indicate places to investigate, not measured contamination. No part of the map is cleared by color, distance or lack of visible debris. Conceptual, not to scale.
+action: Older lead-based paint and historical vehicle emissions can contribute lead to nearby soil. Industrial and mining history also warrant investigation. @R12,R14
+action: Lead content cannot be established by ordinary appearance or smell. Use appropriate testing and follow local health guidance for the actual site. @R12
+action: Keep suspect soil away from food, mouths and drinking vessels. Wash hands after soil contact and avoid carrying contaminated dust indoors. @R12,R14
 failure: Assuming rural or riverbank clay is chemically pure exposes users to lead, arsenic, or upstream agricultural and industrial runoff. @R12,R14
-verify: Historical pollutant screening excludes suspect corridors and keeps wild soil separate from food and drinking water. @R12
+verify: Document the suspected source, any relevant test or advisory, and what remains unknown. No untested area is labeled clean. @R12,R14
 stop: Stop soil handling immediately if oily sheen, chemical odor, slag, paint chips, or tailings proximity appear. @R12,R14
 reviewer: Environmental health and soil toxicologist
 
 Z08-P28 | Wild Clay Cookware, Firing Limits and Thermal Failure | New manuscript (Z08 P16 clay limits)
-objective: Explain why unverified wild clay vessels fail under open-fire thermal shock and cannot replace tested metal cookware or chemical-safe containers.
+objective: Check food-contact suitability and heat-source compatibility separately. Keep unverified clay vessels out of cooking and drinking-water service.
 applies: Evaluating improvised pottery claims versus safe field water-boiling and food containers.
-equipment: Tested stainless-steel or anodized metal vessel for real boiling.
-diagram: Note shrinkage and steam-burst failure | Separate texture from chemical safety | Use tested metal cookware
-visual: Conceptual failure analysis showing steam pockets and unverified mineral impurities cracking raw wild clay over heat.
+equipment: A manufactured vessel documented for food and for the intended heat source.
+diagram: Check intended food use | Verify heat compatibility | Set unverified vessels aside
+visual: An unverified clay bowl stands beside a labeled manufactured cooking vessel with a handle. The bowl has no documented food-contact or heat suitability; the second vessel requires instructions covering both the food use and heat source. Neither vessel is being heated. Conceptual, not to scale.
 action: Treat unidentified clay and vessels made from it as unqualified for open-fire use. Observed texture, drying and color do not establish heat performance. @R17,ED
 action: Keep untested or decorative pottery out of food and drinking-water service. A finished surface or an assurance about the clay alone does not establish food-contact safety. @R21,R17
-action: Rely on tested, food-grade metal vessels for boiling water and cooking rather than depending on unverified improvised pottery. @R12,R17,W11
-failure: Attempting to boil emergency water in untested field clay wastes scarce fuel and risks scalding bursts or heavy-metal leaching. @R12,R13,R17
-verify: Wild clay is treated strictly as a geological/educational subject while water boiling uses verified heat-safe vessels. @R12,W11
+action: Use a vessel documented for the intended food and heat source. Check its manufacturer instructions before use. @R17,R21,ED
+failure: A decorative finish cannot show whether a glaze releases lead or whether the vessel can tolerate a particular heat source. @R21,R17,ED
+verify: Confirm both intended food use and heat-source compatibility. The example supplies no test result for an unknown vessel. @R21,R17,ED
 stop: Stop heating raw or field-dried clay vessels near people and never store drinking water or acidic foods in untested wild clay. @R12,R13,R17
 reviewer: Materials specialist and environmental health reviewer
 
@@ -408,14 +408,14 @@ Z08-P30 | Wood Ash, Charcoal and Mineral Grits: Non-Food Safety Boundaries | New
 objective: Recognize the caustic alkali properties of wet wood ash and the non-sterilizing limits of crude campfire charcoal.
 applies: Managing campfire ash residues, hand hygiene, and water-clarification misconceptions.
 equipment: Gloves, metal ash container if lawful, clean rinse water.
-diagram: Treat wet ash as caustic alkali | Reject raw ash as water treatment | Cool and dispose lawfully
-visual: Conceptual system boundary separating caustic wood ash and crude charcoal from tested NSF activated carbon filters.
-action: Recognize that wood ash combined with water forms alkaline potassium-hydroxide lye capable of irritating skin and severely injuring eyes. @R14,C09
-action: Separate crude campfire charcoal from engineered NSF-certified activated carbon; homemade charcoal cannot reliably remove chemical toxins or pathogens from water. @R12,W17
-action: Avoid mixing unknown burned trash or treated-wood ash with soil or water because treated lumber leaves copper, chromium, or arsenic residues. @R12,R14
-failure: Scrubbing skin aggressively with wet ash or assuming campfire charcoal purifies polluted water causes alkali burns and waterborne illness. @R12,R14,W17
-verify: Wet ash is kept away from eyes and skin, treated-wood ash is avoided, and water treatment relies on validated methods. @R14,W17
-stop: Stop contact immediately and flush with copious clean water if wet ash enters eyes; seek medical care for persistent burning. @R14,M18
+diagram: Keep residues away from food | Read the cartridge label | Check the contaminant-specific claim
+visual: Loose charcoal pieces and ash lie in a shallow tray. Across a gap a manufactured filter cartridge stands beside a label listing rated contaminants and replacement conditions. No arrow leads from the residue tray to drinking water. Conceptual, not to scale.
+action: Ash and fire debris can irritate eyes, skin and airways. Their composition depends on what burned. Keep them away from food and water. @R34,ED
+action: A manufactured carbon filter has specific intended uses. Read the contaminant claims and replacement instructions for that exact product. Camp charcoal has no such verified performance. @W21,W04,ED
+action: When fuel or toxic chemicals may contaminate a supply, choose another safe water source. Do not add ash, grit or charcoal as a field remedy. @W01,R34,ED
+failure: Improving the appearance or taste of water does not demonstrate removal of microbes or toxic chemicals. @W21,W01
+verify: Keep ash and charcoal out of drinking water and identify a validated source or appropriate treatment. @W01,W21
+stop: Avoid exposure to ash. For an eye exposure seek prompt poison-center or medical guidance and follow the applicable first-aid directions. @M18,B09,R34,ED
 reviewer: Environmental health and water specialist
 
 Z08-P31 | Peat, Organic Muck and Unstable Wetland Substrates | New manuscript (Z08 P16 soil and substrates)
@@ -436,13 +436,13 @@ Z08-P32 | Karst Sinkholes, Undercut Riverbanks and Slope Failure Cues | New manu
 objective: Recognize unstable earth and rock slopes across bluffs, river cuts, and karst terrain before entering hazardous fall or slump zones.
 applies: Southeastern Minnesota karst valleys, North Shore cliffs, and thawing spring stream banks.
 equipment: Route map, visual slope scan from stable ground.
-diagram: Scan for tension cracks and talus | Respect undercut banks and karst | Route wide on stable terrain
-visual: Conceptual slope-failure diagram highlighting top-edge tension cracks, leaning trees, and active basal talus.
-action: Watch for top-of-bank tension cracks, freshly tilted trees, seeping mud faces, and angular fresh rock debris at cliff bases signaling active slope failure. @R16
-action: Stay well back from overhanging soil banks and karst sinkhole rims because root mats often bridge hollow cavities that collapse underfoot. @R16
-action: Increase setback distances after heavy rainstorms, rapid snowmelt, and freeze-thaw cycles when pore water destabilizes bluffs and drift walls. @R13,R16
-failure: Standing on grassy undercut rims for a view or camping beside fresh talus exposes groups to fatal bank collapse and rockfall. @R13,R16
-verify: Travel and camp zones maintain clear setback from cracked rims, undercut banks, and active talus aprons. @R16
+diagram: Recognize concealed voids | Stay away from unstable edges | Report signs of movement
+visual: A section beneath a karst surface shows a cavity below overlying soil. A separate stream bank projects above an eroded recess at its edge. Both can conceal a lack of support from a surface observer. No failure time or safe setback can be inferred. Conceptual, not to scale.
+action: Ground can overlie a cavity in karst terrain. Its visible surface does not show whether it can support a person. @R35
+action: An eroded stream bank can project above a recess. Stay away from uncertain rims and overhangs without stepping closer to investigate. @W42,R35,ED
+action: New cracks, deformation or unusual flowing water can signal slope movement. Some landslides give no warning. Follow closures and report signs from a safe place. @R36
+failure: A grassy surface can conceal a void or projecting edge. Lack of cracks cannot establish stability. @R35,W42,R36
+verify: Identify a verified route away from unstable terrain; the figure supplies no safe distance or prediction. @R36,W42,ED
 stop: Stop and reroute onto solid upland terrain whenever fresh cracks, slumping mud, or falling pebbles are noticed. @R16
 reviewer: Engineering geologist
 
@@ -461,42 +461,42 @@ stop: Stop cutting live trees or using cracked, hollow, insect-riddled, or punky
 reviewer: Forestry and wood-science specialist
 
 Z08-P34 | Hardwoods vs Softwoods: Resin, Splitting and Combustion Traits | New manuscript (Z08 P16 wood materials)
-objective: Contrast dense ring-porous hardwoods with resinous conifers to match lawful fuel or craft expectations accurately.
+objective: Distinguish hardwood and softwood anatomy without treating a botanical name as a fuel or strength rating.
 applies: Upper Midwest mixed boreal-hardwood forests (oak, maple, birch, pine, spruce, cedar).
 equipment: Tree guide, dead downed material only.
-diagram: Compare dense hardwood vs softwood | Note conifer pitch and spark pop | Obey local firewood and harvest laws
-visual: Conceptual comparison contrasting dense slow-burning hardwoods, softer low-resin basswood/aspen, and resinous popping conifers.
-action: Distinguish dense hardwoods (oak, hickory, hard maple) from softer low-resin hardwoods (basswood, aspen) and resinous conifers (pine, spruce, balsam fir). @R15,B16
-action: Expect resinous softwoods to ignite faster but throw popping embers and build sticky creosote/soot faster than seasoned dry hardwoods. @R15,C02
-action: Check local firewood transport and state-park gathering rules to prevent spreading invasive forest pests such as emerald ash borer. @R09,R15
-failure: Assuming all dead wood burns or works identically leads to resin-glazed friction boards, showered sparks on tarps, or illegal firewood movement. @R09,R15,C02
-verify: Wood category, resin behavior, spark clearance, and local gathering rules are confirmed before lawful use. @R09,R15
+diagram: Compare vessel and tracheid openings | Separate botanical category from hardness | Check local fuel rules
+visual: An enlarged schematic of oak end grain shows large earlywood vessels in arcs along growth rings. A second enlarged window shows small closely packed conifer tracheids in rows. These are example tissues, not a field species key. Wood hardness and burning behavior cannot be predicted from the hardwood or softwood name alone. Conceptual, not to scale.
+action: Compare these two enlarged tissue examples. Oak has large earlywood vessels. A typical conifer conducts water primarily through tracheids. @R22,R15
+action: The category does not tell you the hardness, resin content or burning behavior of an individual piece. Consider the species, moisture and condition separately. @R22,R15,C02
+action: Check the local rules on collecting and moving firewood before using any material. @R09,R15
+failure: A botanical category alone cannot establish resin content, ignition behavior or permission to gather a sample. @R22,R09,R15
+verify: The reader can identify what the schematic illustrates and check whether the local site permits the intended activity. @R22,R09
 stop: Stop gathering firewood inside prohibited preserves or transporting uncertified wood across invasive-pest quarantine lines. @R09,R15
 reviewer: Forester and fire safety reviewer
 
 Z08-P35 | Standing Dead vs Ground-Contact Wood Decay Screening | New manuscript (Z08 P16 wood degradation)
-objective: Assess hidden fungal rot, insect galleries, and moisture gradients in dead wood while staying clear of hazardous overhead snags.
+objective: Recognize visible warning signs of possible decay while staying clear of dead trees and hanging branches.
 applies: Evaluating fallen branches and deadfall while avoiding widowmaker snags.
 equipment: Visual overhead canopy scan before approaching deadfall.
-diagram: Scan overhead snags first | Check bark slip and fungal conks | Reject spongy punky heartwood
-visual: Conceptual wood failure profile showing fungal shelf conks, hollowed core decay, and overhead snag fall danger.
-action: Scan overhead canopies for leaning dead trees and hung-up widowmaker limbs before inspecting any downed wood below. @R15,E05
-action: Recognize advanced fungal decay by bracket conks, black zone lines, soft spongy texture, hollow sound, or wood crumbling into fibrous powder. @R15
-action: Verify internal dryness rather than assuming standing dead branches are dry, because wind-driven rain and snowmelt wick deep into cracked wood. @R15
+diagram: Look for dead or hanging limbs | Internal decay can be hidden | Move away from hazards
+visual: A standing snag has a broken top and dead branch. A separate schematic trunk section shows an example internal decay pocket. The section is illustrative. The shape and extent of internal decay cannot be read from the outside. Keep away from hazardous trees and hanging branches. Conceptual, not to scale.
+action: Look for dead tops, leaning snags and broken or hanging limbs from a safe position. Move away from a hazardous tree. @E13,R15
+action: Cavities, conks or crumbling wood can indicate decay. The exterior alone cannot establish how much sound wood remains. @E13,R15
+action: Do not pull on a dead tree or approach beneath a hanging branch to inspect it. @E13
 failure: Pulling on standing dead snags or relying on punky ground-contact logs causes fatal overhead limb falls and collapsed supports. @R15,E05
-verify: Overhead hazard scan is clear and inspected deadfall shows solid uncrumbled dry fibers. @R15,E05
-stop: Stop immediately and move clear of leaning snags, hung branches, and wind-swaying dead trees. @R15,E05
+verify: Choose a site away from suspect trees. A surface inspection gives no structural rating. @E13,R15
+stop: Move away from leaning snags, hanging limbs or trees made unsafe by wind. @E13,R15
 reviewer: Certified arborist and forestry specialist
 
 Z08-P36 | Bark Layers, Inner Bast Fibers and Conservation Ethics | New manuscript (Z08 P16 natural fibers)
 objective: Understand bark anatomy and natural bast fibers without girdling live trees or violating public-land plant protections.
 applies: Educational study of birch outer bark and basswood/cedar/nettle inner bast fibers.
 equipment: Downed fallen branches only on lawful sites; never strip live trees.
-diagram: Separate outer bark from inner bast | Prohibit stripping live tree trunks | Respect protected native communities
-visual: Conceptual bark cross-section labeling outer corky bark, fibrous inner phloem/bast, vital cambium, and sapwood.
-action: Understand that stripping bark around a living tree severs the cambium and phloem, killing the tree and violating public-land conservation law. @R09,R15,R18
-action: Limit any educational study of outer papery bark or fibrous inner bast strictly to naturally fallen dead branches or lawfully permitted private windfall. @R09,R15,R18
-action: Inspect fallen bark fibers for mold, brittleness, and short staple length, noting that natural cordage strength is highly variable and never life-safety rated. @R18,K04
+diagram: Recognize outer and inner bark | Locate cambium outside sapwood | Leave live bark intact
+visual: A transverse stem section shows a dark outer bark, inner bark containing phloem, a thin vascular cambium between bark and wood, and pale sapwood. Leader endpoints identify each layer in anatomical order. Layer widths are enlarged. Leave the bark on living trees. Conceptual, not to scale.
+action: From outside toward the wood, locate outer bark, inner bark containing phloem, the thin vascular cambium, then sapwood. Damage around the circumference can interrupt transport and kill a tree. @R22,R15
+action: Study bark in place. Handle already fallen material only where the land manager or owner permits it. @R09,R18
+action: Natural bark fibers vary in length and condition. Do not use a visually identified fiber for life-safety loads. @R18,K04
 failure: Peeling live birch or cedar trees causes permanent ecological damage and legal penalties, while brittle rotted bast snaps under tension. @R09,R15,R18
 verify: Zero live bark is cut or peeled, and any studied fiber is verified lawful downed material with non-load-rated limits. @R09,R18
 stop: Stop collecting bark or plant fibers in parks, SNAs, or anywhere landowner permission is absent. @R08,R09,R10,R18
@@ -517,29 +517,29 @@ stop: Stop handling any unidentified stem, milky sap plant, hollow-stemmed umbel
 reviewer: Botanist and materials specialist
 
 Z08-P38 | Retting, Moisture Cycling and Natural Fiber Degradation | New manuscript (Z08 P16 material degradation)
-objective: Recognize how moisture, rot bacteria, sunlight UV, and abrasion degrade plant fibers and manufactured cordage over time.
+objective: Distinguish controlled fiber processing from deterioration of stored cord.
 applies: Inspecting stored natural fibers and field cordage before light utility tasks.
-equipment: Visual and gentle hand-tension check.
-diagram: Track damp rot and mildew odor | Inspect UV bleaching and fuzzing | Retire frayed or brittle cordage
-visual: Conceptual timeline illustrating fiber degradation from fresh dry strand through damp mildew weakening to brittle failure.
-action: Recognize that wet storage accelerates microbial rot in natural bast and cotton fibers, cutting strength drastically before visible breakage. @R18
-action: Inspect both natural fibers and synthetic cords for UV sun-bleaching, stiff chalky texture, fuzzing abrasion, and knot-pinch flattening. @R18,K04
-action: Dry wet cordage thoroughly in shade with airflow and retire any frayed, mildewed, or sun-brittle cord before use. @R18,K04
-failure: Packing damp natural twine in sealed bags breeds rot rapidly and causes unexpected snaps during camp utility tasks. @R18
-verify: Cordage is dry, flexible, unfrayed, and restricted strictly within non-life-safety limits. @R18,K04
-stop: Stop using any cordage that smells musty, sheds powdery dust, snaps under light hand pull, or shows melted/cut strands. @R18,K04
+equipment: Unloaded, identified natural-fiber sample, dry work surface and storage record.
+diagram: Distinguish processing from deterioration | Inspect unloaded twine | Keep suspect material aside
+visual: A loosely looped sample is separated from a magnified view of a deteriorated strand. Frayed ends and a locally thinned profile show observable defects. The drawing supplies no timeline, microbial diagnosis or estimate of remaining strength. Conceptual, not to scale.
+action: Retting is a processing step that separates bast fibers from stem tissues. Findings from processed kenaf samples do not establish the strength of stored twine. @R30
+action: Look at the unloaded strand. Broken fibers or an uneven profile indicate possible deterioration; appearance alone does not identify its cause or remaining strength. @K22,R30,ED
+action: Keep suspect material separate. Store products according to their maker’s instructions and keep educational samples unloaded. @K22,R30,ED
+failure: A musty or visibly degraded sample may look dry after storage; drying alone cannot restore a known rating. @K22,R30,ED
+verify: Record the source, condition and unresolved limits of the sample. @R30,K22,ED
+stop: Set degraded or untraceable cord aside. Do not hand-pull it to qualify it for a load. @K22,ED
 reviewer: Materials and cordage specialist
 
 Z08-P39 | Green-Wood Shrinkage, Checking and Seasoning Failures | New manuscript (Z08 P16 wood degradation)
 objective: Understand how tangential and radial drying shrinkage causes cracks, warped joints, and loose tool handles.
 applies: Evaluating green versus seasoned dead wood in camp craft and tool maintenance.
 equipment: Visual end-grain inspection.
-diagram: Observe radial end-grain checks | Expect loosening as green wood dries | Use seasoned sound wood for handles
-visual: Conceptual wood cross-section showing V-shaped radial drying checks radiating from pith as moisture leaves cell walls.
-action: Recognize that green wood shrinks substantially across the grain as it dries, causing V-shaped radial checks, warping, and loosened friction joints. @R15
-action: Avoid relying on freshly fallen damp wood for tight tool-eye wedges or handles because drying shrinks the wood away from the steel head. @R15,K09
-action: Inspect dry seasoned wood for deep splits extending across handle necks or tool eyes before any use. @R15,K09
-failure: Fitting a damp green handle into an axe or hammer eye causes rapid loosening and dangerous head detachment once dry. @R15,K09
+diagram: Distinguish radial and tangential directions | Trace a check inward from the surface | Withdraw a loose or cracked handle
+visual: The left end-grain section identifies a radius from the pith outward and a tangent along a growth ring. The right section shows a drying check opening at the perimeter and narrowing inward across several rings. The wedge is enlarged for visibility. A crack does not establish moisture content. Conceptual, not to scale.
+action: As cell walls lose moisture, wood usually shrinks more tangentially than radially and much less along the grain. Uneven shrinkage can cause checks. @R23,R15
+action: A drying wood handle can lose its fit in the tool head. Do not depend on an unverified green-wood fit. @R23,R15,K09
+action: Inspect the handle for splits and check the fit according to the tool maker’s directions before use. @R15,K09
+failure: Drying and damage can loosen a handle. Continued use can let a tool head detach. @R23,R15,K09
 verify: Wood parts are seasoned dry and free of deep radial checks across high-stress zones. @R15,K09
 stop: Stop using any wooden handle showing widening cracks, loose eye fit, or insect tunnels. @R15,K09
 reviewer: Woodworking and forestry tool specialist
@@ -548,13 +548,13 @@ Z08-P40 | Knots, Grain Runout and Timber Failure Recognition | New manuscript (Z
 objective: Identify weak grain runout, dead knots, and insect damage in poles and handles before applying bending force.
 applies: Inspecting walking staves, tarp poles, and wooden tool handles.
 equipment: Visual side-by-side grain check in good light.
-diagram: Trace continuous grain along shaft | Flag diagonal runout and dead knots | Reject split or bored poles
-visual: Conceptual comparison of straight continuous grain running full length versus hazardous diagonal grain runout and knot pockets.
-action: Trace wood grain lines along the entire length of a shaft or pole; grain exiting the side diagonally (runout) snaps suddenly under bending. @R15,K09
-action: Check for loose dark dead knots, spiral twist, beetle exit holes, and longitudinal splits that concentrate bending stress. @R15
-action: Never extrapolate a clear visual grain check into an engineered load rating for shelter ridges or elevated supports. @R15,E07
-failure: Trusting a knotted or cross-grained pole for a shelter ridge or axe handle causes sudden splintering failure under load. @R15,K09
-verify: Inspected wooden poles and handles show continuous lengthwise grain with zero deep knots or splits at load points. @R15,K09
+diagram: Trace lengthwise grain | Observe grain exiting the side | Distinguish a knot from a rating
+visual: Two side views of wood have the same outer size. Lengthwise grain stays within the first piece. The second shows runout where oblique grain intersects a long edge, and local grain distortion around a knot. Neither piece has a rated capacity. Conceptual, not to scale.
+action: Trace the grain along the side of the piece. Grain crossing a long edge is runout. Its effect depends on direction, severity and loading. @R24,R15
+action: Look for knots, holes and splits. Grain can curve around a knot and alter local mechanical properties. @R24,R15
+action: Do not infer a load rating for poles or elevated supports from this visual check. @R24,K09
+failure: A visual check can miss defects. A knot or cross grain can reduce strength without predicting a specific failure load. @R24,K09
+verify: The observation describes the visible grain and the defect. It provides no structural approval. @R24,K09
 stop: Stop using any wooden pole or handle with diagonal grain runout, cracking sounds, or loosened dead knots. @R15,K09
 reviewer: Forestry tool and woodworking specialist
 
@@ -573,17 +573,17 @@ stop: Stop immediately if cold, wet, injured, or exhausted—prioritize shelter 
 reviewer: Botanist and firecraft safety instructor
 
 Z08-P42 | Northern White Cedar and Eastern Cottonwood Moisture Limits | Adapted historical material (B007 wood selection)
-objective: Assess dead dry northern white cedar and floodplain cottonwood while screening out resin glaze, rot, and wet-ground decay.
+objective: Separate the names northern white cedar and eastern cottonwood from evidence about an individual piece of wood.
 applies: Upper Midwest wetland-edge and river-valley educational wood study.
-equipment: Dead downed branches on lawful sites; visual moisture check.
-diagram: Separate dry wood from resin glaze | Watch wet-ground decay in cedar | Obey shoreline and park rules
-visual: Conceptual wood comparison highlighting cedar resin-pocket exclusion and floodplain cottonwood bark/moisture screening.
-action: Distinguish northern white cedar (Thuja occidentalis, flat scale-leaf sprays and shredding fibrous bark) and eastern cottonwood (Populus deltoides, furrowed bark and triangular leaves) using verified multi-trait keys. @R15,B16
-action: Reject resin-soaked cedar knots or ground-soaked floodplain cottonwood because sticky resin glazes surfaces and damp heartwood resists drying. @R15,C04
-action: Respect wetland, shoreline, and park prohibitions; never peel living cedar bark or disturb protected cedar swamp communities. @R09,R10,R18
-failure: Using pitch-glazed cedar or wet riverside cottonwood causes persistent glazing, wasted effort, and ecological harm if live trees are stripped. @R09,R15
-verify: Evaluated sample is lawfully gathered dead wood free of sticky resin streaks and spongy waterlogged decay. @R09,R15
-stop: Stop collecting in cedar swamps, SNAs, or state parks, and abandon damp wood rather than forcing exhausted trials. @R09,R10,R15
+equipment: A reference diagram, an attributed wood record and the applicable land-manager rules.
+diagram: Distinguish sapwood and heartwood | Read moisture data as measurements | Verify species and collection rights separately
+visual: An enlarged trunk section distinguishes an outer sapwood band from inner heartwood. Beside it, a measurement record has separate entries for sample identity, initial mass and oven-dry mass. No measurements or species identification are asserted. A published species average cannot clear a field sample. Conceptual, not to scale.
+action: Northern white cedar and eastern cottonwood are different taxa. Obtain an attributed identification for a real specimen. The section here is generic. @R15,B03,ED
+action: A piece may include heartwood and sapwood. The handbook defines moisture relative to oven-dry mass, and published species averages are not measurements of a field sample. @R38
+action: Do not cut or collect wood without permission. Bark, sheen and floodplain setting alone cannot establish moisture, decay, load capacity or suitability for a fire. @R09,R10,R38,ED
+failure: Assigning a moisture value or clearance for use from the tree name, appearance or habitat alone. @R38,ED
+verify: Check specimen identity and the origin of any measurement separately. Leave unmeasured material unqualified. @R38,R15,ED
+stop: Leave uncertain material and protected sites undisturbed. Do not treat a generic section as a tree identification. @R09,R10,R38,ED
 reviewer: Forestry botanist and materials specialist
 
 Z08-P43 | Willow and Dried Mullein Stalk Condition Checks | Adapted historical material (B007 wood selection)
@@ -604,12 +604,12 @@ Z08-P44 | Natural Bast Cordage Preparation and Unrated Load Boundaries | Adapted
 objective: Reconcile historical B007A natural cordage material notes with strict conservation laws and zero-load-rating safety boundaries.
 applies: Supervised educational study of natural fiber cordage limitations.
 equipment: Lawfully collected dead-plant fiber only; maintained commercial cord for real loads.
-diagram: Confirm lawful non-toxic fiber | Inspect splice & abrasion wear | Never rate natural cord for loads
-visual: Conceptual system boundary separating unrated educational natural bast twine from tested commercial cordage.
-action: Preserve B007A cordage concepts strictly as non-rated educational material demonstrations using lawfully obtained dead-plant fibers. @R18,K04
-action: Inspect twisted natural fibers closely for dry brittleness, uneven thickness, and sharp abrasion points where strands shear rapidly under friction. @R18,K04
-action: Use maintained manufactured cordage for any shelter ridgeline, pack lashing, or critical field tie-down rather than improvised bast twine. @R18,K04
-failure: Trusting hand-twisted plant fibers for heavy loads or overhead tie-downs results in abrupt unannounced parting. @R18,K04
+diagram: Retain source and permission | Observe loose fibers and twine | Assign no load rating
+visual: A magnified fan of plant fibers lies next to a short irregular twine sample. An attached specimen tag records known source, collection permission and educational use. No anchorage, hanging object or load test is shown. Conceptual, not to scale.
+action: Use only identified, lawfully obtained material for unloaded study. Keep its source and collection permission with the sample. @R18,R30,ED
+action: Compare loose bast fibers with an assembled sample. Changes in thickness or surface condition are observations; they cannot establish strength. @R30,K22,ED
+action: Keep this sample out of equipment inventories for towing, overhead loads and human support. Use product-specific instructions and qualified equipment when consequences are significant. @K22,R18,ED
+failure: Assigning an undocumented plant-fiber sample a safe load from its appearance could expose people to failure. @K22,R30,ED
 verify: Natural fiber samples remain strictly educational and non-load-bearing, with commercial cord carried for field tasks. @R18,K04
 stop: Stop any attempt to use improvised plant cordage for human weight, climbing, towing, or heavy overhead suspension. @R18,K04,K06
 reviewer: Cordage and materials specialist
@@ -660,13 +660,13 @@ Z08-P48 | Freeze-Thaw Weathering and Rock Joint Progression | New manuscript (Z0
 objective: Recognize frost-wedging expansion in Upper Midwest bedrock and boulders that destabilizes cliffs, talus slopes, and stone stacks.
 applies: Late autumn, winter thaw, and spring runoff across bluffs and rocky shorelines.
 equipment: Visual inspection from safe setback.
-diagram: Spot water-filled rock fractures | Anticipate spring thaw rockfall | Keep camp clear of fractured cliffs
-visual: Conceptual cross-section illustrating water freezing and expanding inside bedrock joints to wedge loose rock slabs.
-action: Understand that water expanding roughly nine percent upon freezing drives progressive frost wedging along rock joints and sedimentary bedding planes. @R13,R16
-action: Expect peak rockfall and bluff slumping during spring melt and mid-winter thaw-refreeze swings even on calm sunny days. @R13,R16
-action: Inspect stacked trail cairns, stone fire rings, and bluff ledges for freshly cracked or spalled fragments before approaching. @R13,R16
+diagram: Water enters a joint | Ice can act against its faces | No failure time is predicted
+visual: Two enlarged sections show the same example joint. Water occupies part of the opening. In the later section ice is shown between the faces with opposing arrows toward the rock, illustrating one possible weathering process. The drawing predicts neither failure time nor safe approach. Conceptual, not to scale.
+action: Water entering an existing rock joint can freeze and contribute to its widening. Frost wedging is one of several weathering processes. @R29,R13
+action: Rockfall can occur without warning. A thaw or visible crack does not establish when a particular piece will fall. @R29,R16
+action: Observe from a safe location outside the fall area. Follow posted closures and do not approach unstable blocks or ledges for inspection. @R29,R16
 failure: Assuming cold frozen rock is permanently locked in place exposes travelers to sudden afternoon thaw rockfall. @R13,R16
-verify: Camps and rest stops stay clear of fractured bluff walls and active talus aprons during freeze-thaw seasons. @R16
+verify: The observation identifies a possible process. It gives no prediction of failure time and no assurance of safe access. @R29,R16
 stop: Stop lingering beneath cliff overhangs or thawing roadcuts whenever meltwater drips from rock joints. @R13,R16
 reviewer: Engineering geologist
 
@@ -699,28 +699,28 @@ stop: Keep people away from damaged or unstable hearth material and follow curre
 reviewer: Geologist and fire safety reviewer
 
 Z08-P51 | Sharp Flake and Edge-Failure Hazards in Siliceous Stone | New manuscript (Z08 P16 failure recognition)
-objective: Recognize razor-sharp flake laceration and eye-projectile risks associated with naturally fractured chert, quartz, and volcanic glass.
-applies: Observing fractured gravel, chert outcrops, and educational flint-and-steel demonstrations.
-equipment: ANSI Z87.1 eye protection, heavy leather gloves where handling sharp edges.
-diagram: Expect razor-sharp glassy edges | Guard eyes and hands around flakes | Keep first-aid bleeding kit nearby
-visual: Conceptual hazard plate illustrating sharp feathered silica flake edges, flying micro-splinters, and laceration/eye PPE zones.
-action: Treat freshly fractured chert, flint, quartz, and obsidian edges as razor-sharp surgical hazards capable of severing tendons on bare hands. @R05,R06
-action: Require wrap-around eye protection, bystander setback, and leather gloves during any supervised lawful historical demonstration involving struck stone. @R05,R06,C03
-action: Never leave sharp stone debitage or shattered glass fragments on trails, beaches, or campsites where barefoot people or pets walk. @R06,R08
-failure: Handling broken chert barehanded or striking stone without eye protection causes deep lacerations and permanent corneal injury. @R05,R06
-verify: Bystanders remain clear, eye and hand protection are worn during supervised demonstrations, and zero sharp debris is left behind. @R06
-stop: Stop striking stone immediately if glasses fog, chips fly toward bystanders, or skin is nicked; control bleeding promptly. @R06,M01
+objective: Recognize possible sharp edges on an existing fracture without handling or creating fragments.
+applies: Observation of existing broken rock or volcanic glass at a lawful and safe location.
+equipment: Notebook or camera for non-contact observation.
+diagram: Observe an existing break | Recognize the thin edge | Leave it undisturbed
+visual: A pre-existing angular glassy fragment has a curved fracture surface. A side view shows its thin projecting edge. The detached fragment is observed in place; the plate gives no impact point, striking direction or handling procedure. Conceptual, not to scale.
+action: Volcanic glass can break along curved surfaces and leave sharp edges. A side view can explain the geometry without touching the fragment. @R37
+action: Do not break, strike, grind or rub a specimen to check its identity or sharpness. Keep people and pets away from exposed edges. @R37,R06,ED
+action: At a managed site follow posted rules and report a fragment that poses a hazard where people walk. Leave removal to site staff. @R08,ED
+failure: Testing a thin edge with bare skin can cause a cut and still does not establish the rock identity. @R37,ED
+verify: Observation occurred without touching, moving or creating sharp fragments. @R37,R08,ED
+stop: Leave the area if observation requires contact with sharp edges, disturbed material or an unsafe surface. @R37,R06,ED
 reviewer: Industrial hygienist and outdoor safety instructor
 
 Z08-P52 | Separating Visual Material Recognition from Structural Certification | New manuscript (Z08 P16 governance boundary)
 objective: Prevent field observation of rock, wood, or fiber from being misrepresented as an engineering load capacity or anchor rating.
 applies: All Z08 material profiles linked to Z02 shelter, Z09 tools, and Z12 environments.
 equipment: Tested rated commercial hardware when structural loads exist.
-diagram: Observe material class only | Prohibit invented load numbers | Use tested rated hardware for loads
-visual: Conceptual boundary plate separating visual geological/wood recognition from laboratory structural engineering certification.
-action: Keep visual field identification of rock outcrops, timber poles, and plant fibers strictly distinct from engineering load ratings or safe working loads. @R03,R15,R18
-action: Never publish or estimate unverified pound, kilogram, or kilonewton capacities for wild wood spans, rock anchors, or hand-twisted cordage. @R15,R18,K06
-action: Use manufacturer-rated, inspected equipment installed per qualified instructions whenever human safety or heavy loads depend on a support. @R15,K06
+diagram: Record visible features | Verify grade and product documentation | Keep ungraded material out of life-safety use
+visual: A log end shows visible growth rings and a check. Beside it, an editorial record lists the items to verify for a graded lumber product: product, grade, agency and applicable design information. The record contains no certification mark or load value and assigns no rating to the log. Conceptual, not to scale.
+action: Describe visible rings, grain and defects as observations. These observations cannot assign design values to wild wood. @R24,R15
+action: Do not estimate working loads for timber spans, stone anchors or natural fiber cord from field appearance. @R24,R18,K06
+action: When loads affect human safety, use a qualified design and the specified, rated and inspected equipment. Verify its instructions and limits. @R24,K06
 failure: Equating a sound-looking log or rock ledge with a certified anchor leads to catastrophic collapse under dynamic or wet loads. @R15,R16,K06
 verify: Every material description states observable limits without inventing structural capacity figures. @R15,R18
 stop: Stop any construction or rigging plan that relies on unverified wild stone, timber, or natural fiber for life safety. @R15,R18,K06
@@ -730,13 +730,13 @@ Z08-P53 | Separating Visual Material Recognition from Food-Contact Safety | New 
 objective: Prevent unverified stones, clays, metals, and woods from being used in cooking, water boiling, or food storage.
 applies: Evaluating natural materials near drinking water, cooking fires, and food preparation.
 equipment: Food-grade stainless steel, silicone, or tested NSF/FDA-compliant containers.
-diagram: Recognize invisible chemical hazards | Exclude wild clay and unknown metal | Use verified food-grade gear
-visual: Conceptual separation barrier keeping unverified rocks, soils, salvaged scrap, and wild wood out of food and water contact.
-action: Accept that visual cleanliness of wild stone, riverbed clay, driftwood, or salvaged metal cannot rule out lead, arsenic, copper, pesticides, or toxic wood sap. @R12,R14,R15
-action: Never use unidentified stone slabs as cooking griddles, wild clay as boiling pots, or salvaged painted/galvanized metal for food or drinking water. @R12,R13,R14
-action: Use dedicated, clean, food-grade containers and utensils, and verify wood species before any incidental utensil contact. @R12,R15,W11
-failure: Cooking on salvaged galvanized steel, painted scrap, or unverified sulfide stone releases toxic metal fumes and leaches contaminants into food. @R12,R14
-verify: All water heating and food preparation stays confined to verified food-grade equipment. @R12,W11
+diagram: Read the intended use | Exclude decorative or unverified ware | Keep known food-contact items separate
+visual: A smooth decorative ceramic bowl is shown beside its ornamental-use label. A second, similar-looking bowl has manufacturer information verifying food use. Both surfaces look clean. The label and intended use distinguish the two examples; neither drawing is a chemical test. Conceptual, not to scale.
+action: Visual cleanliness does not establish whether a material is suitable for contact with food or drinking water. Certain pottery can leach lead. @R21,R12
+action: Keep unidentified minerals, wild clay, ornamental ceramicware and unknown coated scrap away from food and drinking water. @R21,R14,W06
+action: Use dedicated equipment intended by the manufacturer for that food-contact use. Seek manufacturer or health-authority advice about uncertain ceramicware. @R21,W06
+failure: Food or drinks can pick up lead from unsuitable ceramicware even when the surface appears clean. @R21
+verify: Verify the item’s intended use and known history. Keep decorative, suspect and unknown materials out of contact with food or water. @R21,W06
 stop: Stop immediately and discard food or water that contacts unidentified metallic ore, treated lumber, galvanized/painted scrap, or suspect soil. @R12,R14
 reviewer: Environmental health specialist and toxicologist
 
@@ -758,13 +758,13 @@ Z08-P55 | Federal 36 CFR 2.1 National Park Resource Protection | New manuscript 
 objective: Comply with strict federal regulations prohibiting removal or disturbance of rocks, minerals, fossils, soil, and wood in National Park System units.
 applies: Voyageurs National Park, Grand Portage, Pipestone, Mississippi National River, and all NPS units.
 equipment: Park boundary map, NPS superintendent compendium.
-diagram: Verify NPS unit boundary lines | Leave all rocks and wood intact | Photograph without disturbing site
-visual: Conceptual federal regulation gate anchoring 36 CFR 2.1 zero-collection boundaries on National Park System lands.
-action: Confirm before fieldwork whether land lies inside a National Park, Monument, Scenic Riverway, or Lakeshore where 36 CFR 2.1 prohibits possessing or removing rocks, minerals, fossils, or plants. @R08
-action: Check the park-specific Superintendent Compendium because even downed firewood gathering is tightly restricted or prohibited in many NPS units. @R08
-action: Practice observation-only geology inside federal parks using photographs and field sketches without hammering outcrops or moving cairns. @R08,R19
+diagram: Observe the feature in place | Record location and visible features | Check the park-specific rule
+visual: An outcrop remains in the ground while a field notebook records its visible outline and location. The book is labeled observation only. The notebook is not a collection permit. Specific authorizations and park rules must be checked separately. Conceptual, not to scale.
+action: For ordinary visitor use on applicable National Park System lands, leave fossils and mineral resources undisturbed. Verify the unit and any specific legal authorization with park staff. @R08
+action: Check applicable park rules and the superintendent’s compendium for the actual activity. An allowance for a different resource is not authority to remove rock. @R08
+action: Observe and document from an authorized location. Leave specimens in place and avoid damaging outcrops. @R08,R19
 failure: Pocketing beach agates, fossils, or pipestone fragments inside federal park units violates federal law and damages irreplaceable heritage sites. @R08
-verify: Zero natural or cultural specimens are disturbed or removed within NPS boundaries. @R08
+verify: The record documents the feature in place and the source of the applicable rule. It makes no claim to a permit. @R08
 stop: Stop collecting immediately if NPS signage, park maps, or federal riverway boundaries appear. @R08
 reviewer: Federal public-lands resource manager
 
@@ -772,11 +772,11 @@ Z08-P56 | Minnesota State Parks and Scientific and Natural Areas Rules | New man
 objective: Follow Minnesota DNR rules prohibiting rock, mineral, soil, fossil, and plant collection inside State Parks and SNAs.
 applies: All Minnesota State Parks, State Recreation Areas, and Scientific and Natural Areas.
 equipment: Minnesota DNR park/SNA map and boundary signage.
-diagram: Check State Park vs SNA status | Keep rocks, soil and wood in place | Stay on designated trails in SNAs
-visual: Conceptual state-land regulatory gate contrasting strict SNA zero-disturbance boundaries with State Park rules.
-action: Verify DNR land designations before fieldwork because Minnesota State Parks prohibit removing rocks, minerals, fossils, soil, or live vegetation. @R09
-action: Observe even stricter rules in Minnesota Scientific and Natural Areas (SNAs), which forbid all collecting, fires, camping, and habitat disturbance. @R10
-action: Keep rockhounding and geological collection strictly outside State Park and SNA boundaries even along popular Lake Superior or river shorelines. @R09,R10,R11
+diagram: Identify park or SNA designation | Check the exact site rules | Leave rock in place
+visual: Two separately signed locations show a rock remaining on the ground in each. The signs identify different land designations. Minnesota state park rules and Scientific and Natural Area rules must be consulted for the exact site and activity. The drawings give no permit or harvesting approval. Conceptual, not to scale.
+action: Verify that the location is a Minnesota state park or forest recreation area. Minnesota Rule 6100.0900 protects natural resources including minerals unless otherwise provided by law. @R09
+action: In an SNA, leave rocks and fossils in place. Check the DNR rules for that particular site. Any permit or exception must cover the actual activity. @R10
+action: Apply the rule at the actual shoreline or trail location. Do not assume water access changes the land designation or gives collection permission. @R09,R10,R11
 failure: Assuming Lake Superior beaches inside state parks allow agate picking violates state resource rules and degrades protected shorelines. @R09,R10
 verify: Park and SNA boundaries are confirmed before entry and all geological features remain untouched. @R09,R10
 stop: Stop picking up any stone, driftwood, or soil the moment State Park or SNA boundary signs appear. @R09,R10
@@ -786,11 +786,11 @@ Z08-P57 | Private Land Permission, Gravel Pits and Quarry Hazards | New manuscri
 objective: Manage lawful rock-collecting permission and lethal mechanical/collapse hazards around gravel pits, roadcuts, and private property.
 applies: Lawful non-park rockhounding in public gravel areas or permission-granted private land.
 equipment: Written landowner permission, high-visibility vest near lawful roadsides, hard hat/eye protection where authorized.
-diagram: Secure explicit landowner permission | Exclude active quarries and traffic | Stay clear of vertical pit walls
-visual: Conceptual spatial exclusion map isolating active quarry highwalls, haul roads, and highway shoulders from lawful safe observation.
-action: Obtain explicit prior permission from private landowners before entering fields, creek beds, or gravel pits, and honor all access conditions. @R11
-action: Never enter active or abandoned commercial quarries, mine pits, or steep highway roadcuts where blasting, heavy haul traffic, flooded drop-offs, and rockfall kill trespassers. @R11,R16
-action: Keep clear of high-speed highway shoulders when inspecting roadcut geology; park only in lawful pullouts completely off the traveled lane. @R11
+diagram: Verify ownership and access | Stay outside the working pit | Avoid highwalls and traffic
+visual: An overview shows a public road, a gated private entry, a haul road and an excavation with a highwall. The observer remains outside the gate and clear of traffic. Property permission and safe access are separate questions. No route into the quarry is provided. Conceptual, not to scale.
+action: Respect private property and access controls. Obtain explicit prior permission for any lawful private-land visit. @R11
+action: Keep out of restricted pits and quarries. Rock and entire highwall sections can fall without a visitor being able to judge stability. @R11,R16
+action: Do not use active haul roads or unsafe highway shoulders as observation sites. Remain in lawful areas clear of vehicles and unstable ground. @R11
 failure: Trespassing into active gravel pits or stopping on narrow highway shoulders exposes rockhounds to wall slumps, machinery blind spots, and traffic strikes. @R11,R16
 verify: Written or verified landowner permission, safe parking, and exclusion of active pits and vertical walls are confirmed. @R11
 stop: Stop and leave immediately if no-trespassing signs, active machinery, vertical overhangs, or unsafe traffic shoulders are present. @R11,R16

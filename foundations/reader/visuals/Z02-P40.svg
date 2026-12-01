@@ -1,13 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Understand lean-to airflow and unvalidated fire-separation boundaries</title>
-  <desc id="desc">CUTAWAY VIEW: Open windbreak shelter | Unvalidated clearance zone | Separate attended lawful fire — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z02-P40 · CUTAWAY VIEW (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="cutaway-artwork"><path d="M40 142h640" stroke="#7d8a68" stroke-width="6"/><path d="M135 140L360 44l225 96" fill="#d9e4d7" stroke="#285345" stroke-width="5"/><path d="M185 140L360 64l175 76" fill="#f7f4ea" stroke="#5c7c6d" stroke-width="2.5" stroke-dasharray="6 4"/><rect x="242" y="114" width="236" height="22" rx="6" fill="#c87b42" stroke="#285345" stroke-width="2"/><path d="M62 82h66m470 0h66" stroke="#507f92" stroke-width="4" marker-end="url(#arrow)"/><text x="360" y="58" font-size="11" font-weight="650" fill="#183c31" text-anchor="middle">Open directional windbreak</text><text x="360" y="96" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">NO universal safe fire gap</text><text x="360" y="130" font-size="11" font-weight="650" fill="#183c31" text-anchor="middle">Separate attended fire only</text><text x="605" y="68" font-size="11" font-weight="650" fill="#8b3e1f" text-anchor="middle">Wind carries sparks/smoke</text><rect x="492" y="130" width="204" height="20" rx="4" fill="#faeee5" stroke="#a05332"/><text x="594" y="144" font-size="10.5" font-weight="650" fill="#7a2f15" text-anchor="middle">Never burn inside enclosure</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Open windbreak shelter</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Unvalidated clearance</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">zone</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Separate attended lawful</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">fire</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Keep ignition sources away from the shelter</title>
+<desc id="desc">An open-sided windbreak covers an insulated ground pad. In a separate detail, a moving spark reaches the surface of a fabric swatch and a small hole interrupts the fabric. The two drawings have independent scales and show no campfire-to-shelter setback. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z02-P40 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z02-p40-artwork">
+<rect x="24" y="50" width="415" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="76" class="head">Windbreak • open approach</text>
+<rect x="451" y="50" width="425" height="278" rx="10" fill="#fbeee7" stroke="#c08a72" stroke-width="1.6"/>
+<text x="467" y="76" class="head warn">Spark reaching fabric • detail</text>
+<path d="M64 231l156 -109 153 38 -136 108Z" fill="#a6baa8" stroke="#53695b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220 122v112m153 -74v109" fill="none" stroke="#846f58" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M219 266l62 -36 104 8 -62 38Z" fill="#d1b783" stroke="#53695b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="63" y="301" class="tiny">Dry pad • no flame at the shelter</text>
+<path d="M621 141l157 -23 55 110 -168 20Z" fill="#acbba3" stroke="#53695b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M673 190l11 -12 8 9 13 3 -13 10 -13 -3Z" fill="#f9eee6" stroke="#795b46" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M498 201q67 -57 164 -17" fill="none" stroke="#6b7f8c" stroke-width="3" marker-end="url(#m-air)"/>
+<path d="M568 176l5 -7 3 7 -5 4Z" fill="#b5844f" stroke="#795b46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M603 170l5 -7 3 7 -5 4Z" fill="#b5844f" stroke="#795b46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M649 177l5 -7 3 7 -5 4Z" fill="#b5844f" stroke="#795b46" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="487" y="297" class="tiny">An ember can damage a fly.</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">No universal fire clearance follows from this diagram. Choose the no-fire plan when in doubt.</text>
+</g>
 </svg>

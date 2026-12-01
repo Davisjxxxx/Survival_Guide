@@ -1,13 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Respond safely to extreme wind-chill warnings and sub-zero cold emergencies</title>
-  <desc id="desc">CARE / ESCALATION LADDER: Extreme cold freezes skin in minutes | Cover 100% skin; mittens + face/eye shield | Bring pets in; check pipes &amp; solo neighbors — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z15-P11 · CARE / ESCALATION LADDER (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="escalation-ladder-artwork"><rect x="30" y="58" width="206" height="76" rx="7" fill="#e1ece3" stroke="#184438" stroke-width="2.6"/><rect x="30" y="58" width="206" height="22" rx="5" fill="#184438"/><text x="133" y="73" font-size="11" font-weight="650" fill="#fffdf7" text-anchor="middle">1 · COLD ADVISORY</text><text x="133" y="94" font-size="10.6" font-weight="650" fill="#183c31" text-anchor="middle">Brisk sub-zero</text><text x="133" y="110" font-size="10.5" font-weight="650" fill="#183c31" text-anchor="middle">Layer windproof dry wool;</text><text x="133" y="123" font-size="10.5" font-weight="650" fill="#183c31" text-anchor="middle">check pipes</text><path d="M238 86l12-8" stroke="#7c6928" stroke-width="3" marker-end="url(#arrow)"/><rect x="254" y="49" width="206" height="85" rx="7" fill="#f4efd8" stroke="#7c6928" stroke-width="2.6"/><rect x="254" y="49" width="206" height="22" rx="5" fill="#7c6928"/><text x="357" y="64" font-size="11" font-weight="650" fill="#fffdf7" text-anchor="middle">2 · EXTREME COLD</text><text x="357" y="85" font-size="10.6" font-weight="650" fill="#3d3312" text-anchor="middle">-25°F to -50°F WC</text><text x="357" y="101" font-size="10.5" font-weight="650" fill="#3d3312" text-anchor="middle">Cover 100% skin; brief</text><text x="357" y="114" font-size="10.5" font-weight="650" fill="#3d3312" text-anchor="middle">essential tasks only</text><path d="M462 77l12-8" stroke="#8f381c" stroke-width="3" marker-end="url(#arrow)"/><rect x="478" y="40" width="206" height="94" rx="7" fill="#f6e1d7" stroke="#8f381c" stroke-width="2.6"/><rect x="478" y="40" width="206" height="22" rx="5" fill="#8f381c"/><text x="581" y="55" font-size="11" font-weight="650" fill="#fffdf7" text-anchor="middle">3 · FROSTBITE / LOSS</text><text x="581" y="76" font-size="10.6" font-weight="650" fill="#642e1e" text-anchor="middle">Numb skin / no heat</text><text x="581" y="92" font-size="10.5" font-weight="650" fill="#642e1e" text-anchor="middle">Stop exposure NOW; pets in;</text><text x="581" y="105" font-size="10.5" font-weight="650" fill="#642e1e" text-anchor="middle">check elders</text><rect x="30" y="139" width="660" height="18" rx="4" fill="#faeee5" stroke="#a05332"/><text x="360" y="152" font-size="10.8" font-weight="650" fill="#642e1e" text-anchor="middle">Exposed skin &amp; bare metal contact freeze in minutes during polar outbreaks</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Extreme cold freezes</text><text x="32" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">skin in minutes</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Cover 100% skin; mittens</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">+ face/eye shield</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Bring pets in; check</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">pipes &amp; solo neighbors</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Wind chill from the NWS formula and the 30-minute example</title>
+<desc id="desc">Wind chill computed with the NWS formula, 35.74 + 0.6215T minus 35.75 times V to the 0.16 plus 0.4275T times V to the 0.16, for air temperatures of 10, 0 and minus 10 degrees F and wind speeds from 5 to 40 mph. The NWS example is marked: air at 0 F with a 15 mph wind gives a wind chill of minus 19 F, at which exposed skin can freeze in 30 minutes. Wind chill assumes no sun; bright sun can raise it by 10 to 18 F. Right: during extreme cold, every patch of skin is covered and outdoor time is limited to brief essential tasks. Conceptual, not to scale apart from the wind chill curves.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z15-P11 · TECHNICAL REVIEW · NOT TO SCALE EXCEPT CURVES</text>
+<g id="z15-p11-artwork">
+<rect x="24" y="46" width="580" height="290" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="72" class="head">WIND CHILL (NWS FORMULA)</text>
+<rect x="618" y="46" width="258" height="290" rx="10" fill="#e7f0ea" stroke="#7ea08d" stroke-width="1.6"/>
+<text x="634" y="72" class="head ok">✓ EXTREME COLD</text>
+<path d="M110 84V286H500" fill="none" stroke="#183a30" stroke-width="1.8"/>
+<path d="M110.0 286v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="110" y="304" class="tiny" text-anchor="middle">5</text>
+<path d="M165.7 286v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="165.7" y="304" class="tiny" text-anchor="middle">10</text>
+<path d="M221.4 286v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="221.4" y="304" class="tiny" text-anchor="middle">15</text>
+<path d="M277.1 286v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="277.1" y="304" class="tiny" text-anchor="middle">20</text>
+<path d="M332.9 286v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="332.9" y="304" class="tiny" text-anchor="middle">25</text>
+<path d="M388.6 286v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="388.6" y="304" class="tiny" text-anchor="middle">30</text>
+<path d="M444.3 286v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="444.3" y="304" class="tiny" text-anchor="middle">35</text>
+<path d="M500.0 286v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="500" y="304" class="tiny" text-anchor="middle">40</text>
+<text x="305" y="326" class="tiny" text-anchor="middle">wind speed, mph</text>
+<path d="M105 104.2H500" stroke="#d5dbd3" stroke-width="1"/>
+<text x="101" y="109.2" class="tiny" text-anchor="end">0</text>
+<path d="M105 144.6H500" stroke="#d5dbd3" stroke-width="1"/>
+<text x="101" y="149.6" class="tiny" text-anchor="end">-10</text>
+<path d="M105 185.0H500" stroke="#d5dbd3" stroke-width="1"/>
+<text x="101" y="190" class="tiny" text-anchor="end">-20</text>
+<path d="M105 225.4H500" stroke="#d5dbd3" stroke-width="1"/>
+<text x="101" y="230.4" class="tiny" text-anchor="end">-30</text>
+<path d="M105 265.8H500" stroke="#d5dbd3" stroke-width="1"/>
+<text x="101" y="270.8" class="tiny" text-anchor="end">-40</text>
+<text x="44" y="100" class="tiny">°F</text>
+<path data-air="10" d="M110.00 99.21L165.71 118.50L221.43 130.82L277.14 140.06L332.86 147.52L388.57 153.82L444.29 159.30L500.00 164.15" fill="none" stroke="#7ea08d" stroke-width="3"/>
+<circle data-air="10" data-wind="5" data-wc="1.24" cx="110.00" cy="99.21" r="2.6" fill="#7ea08d"/>
+<circle data-air="10" data-wind="10" data-wc="-3.54" cx="165.71" cy="118.50" r="2.6" fill="#7ea08d"/>
+<circle data-air="10" data-wind="15" data-wc="-6.59" cx="221.43" cy="130.82" r="2.6" fill="#7ea08d"/>
+<circle data-air="10" data-wind="20" data-wc="-8.88" cx="277.14" cy="140.06" r="2.6" fill="#7ea08d"/>
+<circle data-air="10" data-wind="25" data-wc="-10.72" cx="332.86" cy="147.52" r="2.6" fill="#7ea08d"/>
+<circle data-air="10" data-wind="30" data-wc="-12.28" cx="388.57" cy="153.82" r="2.6" fill="#7ea08d"/>
+<circle data-air="10" data-wind="35" data-wc="-13.64" cx="444.29" cy="159.30" r="2.6" fill="#7ea08d"/>
+<circle data-air="10" data-wind="40" data-wc="-14.84" cx="500.00" cy="164.15" r="2.6" fill="#7ea08d"/>
+<text x="506" y="169.1" class="tiny">10 °F air</text>
+<path data-air="0" d="M110.00 146.66L165.71 168.58L221.43 182.57L277.14 193.06L332.86 201.54L388.57 208.69L444.29 214.91L500.00 220.42" fill="none" stroke="#205b68" stroke-width="3"/>
+<circle data-air="0" data-wind="5" data-wc="-10.51" cx="110.00" cy="146.66" r="2.6" fill="#205b68"/>
+<circle data-air="0" data-wind="10" data-wc="-15.93" cx="165.71" cy="168.58" r="2.6" fill="#205b68"/>
+<circle data-air="0" data-wind="15" data-wc="-19.40" cx="221.43" cy="182.57" r="2.6" fill="#205b68"/>
+<circle data-air="0" data-wind="20" data-wc="-22.00" cx="277.14" cy="193.06" r="2.6" fill="#205b68"/>
+<circle data-air="0" data-wind="25" data-wc="-24.09" cx="332.86" cy="201.54" r="2.6" fill="#205b68"/>
+<circle data-air="0" data-wind="30" data-wc="-25.86" cx="388.57" cy="208.69" r="2.6" fill="#205b68"/>
+<circle data-air="0" data-wind="35" data-wc="-27.40" cx="444.29" cy="214.91" r="2.6" fill="#205b68"/>
+<circle data-air="0" data-wind="40" data-wc="-28.77" cx="500.00" cy="220.42" r="2.6" fill="#205b68"/>
+<text x="506" y="225.4" class="tiny">0 °F air</text>
+<path data-air="-10" d="M110.00 194.11L165.71 218.65L221.43 234.31L277.14 246.06L332.86 255.55L388.57 263.56L444.29 270.52L500.00 276.69" fill="none" stroke="#183a30" stroke-width="3"/>
+<circle data-air="-10" data-wind="5" data-wc="-22.26" cx="110.00" cy="194.11" r="2.6" fill="#183a30"/>
+<circle data-air="-10" data-wind="10" data-wc="-28.33" cx="165.71" cy="218.65" r="2.6" fill="#183a30"/>
+<circle data-air="-10" data-wind="15" data-wc="-32.21" cx="221.43" cy="234.31" r="2.6" fill="#183a30"/>
+<circle data-air="-10" data-wind="20" data-wc="-35.11" cx="277.14" cy="246.06" r="2.6" fill="#183a30"/>
+<circle data-air="-10" data-wind="25" data-wc="-37.46" cx="332.86" cy="255.55" r="2.6" fill="#183a30"/>
+<circle data-air="-10" data-wind="30" data-wc="-39.45" cx="388.57" cy="263.56" r="2.6" fill="#183a30"/>
+<circle data-air="-10" data-wind="35" data-wc="-41.17" cx="444.29" cy="270.52" r="2.6" fill="#183a30"/>
+<circle data-air="-10" data-wind="40" data-wc="-42.70" cx="500.00" cy="276.69" r="2.6" fill="#183a30"/>
+<text x="506" y="281.7" class="tiny">-10 °F air</text>
+<circle id="nws-example" cx="221.43" cy="182.57" r="8" fill="none" stroke="#8b3825" stroke-width="2.6"/>
+<path class="lead" d="M227.4 176.6L300 112"/>
+<text x="306" y="104" class="tiny warn">0 °F, 15 mph: -19 °F;</text>
+<text x="306" y="125" class="tiny warn">skin can freeze in 30 min</text>
+<text x="634" y="96" class="tiny">cover every patch of</text>
+<text x="634" y="117" class="tiny">skin: mask, goggles,</text>
+<text x="634" y="138" class="tiny">mittens, hood</text>
+<text x="634" y="178" class="tiny">brief essential tasks</text>
+<text x="634" y="199" class="tiny">only; buddy face checks</text>
+<text x="634" y="248" class="tiny">sun can raise wind chill</text>
+<text x="634" y="269" class="tiny">by 10 to 18 °F; the</text>
+<text x="634" y="290" class="tiny">chart assumes none</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Tingling or numb white skin, or shivering and clumsiness: stop the exposure and get warm.</text>
+</g>
 </svg>

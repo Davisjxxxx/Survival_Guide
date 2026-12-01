@@ -1,13 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Understand charred-material spark reception and ember transfer</title>
-  <desc id="desc">MATERIAL CROSS-SECTION: Spark catches porous char | Ember glows in loose fibers | Gentle airflow -&gt; open flame — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z03-P26 · MATERIAL CROSS-SECTION (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="cross-section-artwork"><rect x="70" y="42" width="450" height="26" fill="#c5d8de" stroke="#315245" stroke-width="1.8"/><text x="295" y="59" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Incoming low-energy steel spark</text><rect x="70" y="68" width="450" height="26" fill="#e5d4a1" stroke="#315245" stroke-width="1.8"/><text x="295" y="85" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Porous dry charred cloth / punkwood (ember)</text><rect x="70" y="94" width="450" height="26" fill="#cadbc6" stroke="#315245" stroke-width="1.8"/><text x="295" y="111" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Aerated loose dry fibrous tinder bundle</text><rect x="70" y="120" width="450" height="26" fill="#b7a98d" stroke="#315245" stroke-width="1.8"/><text x="295" y="137" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Gentle steady airflow -&gt; open flame</text><path d="M555 48v88" stroke="#a05332" stroke-width="3.5" marker-end="url(#arrow)"/><path d="M585 138V52" stroke="#366c7d" stroke-width="3.5" marker-end="url(#arrow)"/><text x="605" y="80" font-size="11.5" font-weight="650" fill="#183c31" text-anchor="start">Cool &amp; seal char</text><text x="605" y="95" font-size="11.5" font-weight="650" fill="#183c31" text-anchor="start">tins completely</text><text x="605" y="110" font-size="11.5" font-weight="650" fill="#183c31" text-anchor="start">so embers cannot</text><text x="605" y="125" font-size="11.5" font-weight="650" fill="#183c31" text-anchor="start">reignite</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Spark catches porous</text><text x="32" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">char</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Ember glows in loose</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">fibers</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Gentle airflow -&gt; open</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">flame</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Interpret char cloth in the historical flint-and-steel kit</title>
+<desc id="desc">An enlarged unlit charred fabric scrap shows a weave. A second view contrasts an isolated glowing spot on a historical specimen with the absence of an open flame. It illustrates the ember described by the park, with no preparation, transfer, airflow or ignition sequence. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z03-P26 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z03-p26-artwork">
+<rect x="24" y="50" width="415" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="76" class="head">Charred cloth • enlarged</text>
+<rect x="451" y="50" width="425" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="467" y="76" class="head">Historical ember • detail</text>
+<path d="M59 147l257 -13 36 87 -260 25Z" fill="#717a6e" stroke="#59675d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M143 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M176 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M242 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M275 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78 163l232 -16" fill="none" stroke="#98a08d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M83 181l232 -16" fill="none" stroke="#98a08d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88 199l232 -16" fill="none" stroke="#98a08d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M93 217l232 -16" fill="none" stroke="#98a08d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M497 147l257 -13 36 87 -260 25Z" fill="#717a6e" stroke="#59675d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M515 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M548 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M581 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M614 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M647 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M680 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M713 152l22 70" fill="none" stroke="#919a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M516 163l232 -16" fill="none" stroke="#98a08d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M521 181l232 -16" fill="none" stroke="#98a08d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M526 199l232 -16" fill="none" stroke="#98a08d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M531 217l232 -16" fill="none" stroke="#98a08d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M626 185l17 -12 13 4 2 13 -17 7Z" fill="#c99967" stroke="#b58355" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="675" y="113" class="tiny">Ember</text>
+<path class="lead" d="M688 123L654 169L645 179"/>
+<text x="516" y="281" class="tiny">A glowing spot can persist in cloth.</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Treat glowing material as live. Follow the site’s extinguishment rules and leave it cold.</text>
+</g>
 </svg>

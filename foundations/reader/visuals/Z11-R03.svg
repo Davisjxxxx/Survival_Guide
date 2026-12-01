@@ -1,13 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Read map legend, scale, publication date and north reference</title>
-  <desc id="desc">EXPLODED COMPONENTS: Check date &amp; scale bar | Read legend &amp; contour interval | Verify current declination — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z11-R03 · EXPLODED COMPONENTS (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="exploded-artwork"><path d="M55 96h610" stroke="#7c8f83" stroke-width="2" stroke-dasharray="7 5"/><rect x="50" y="58" width="129" height="74" rx="8" fill="#d5e2d8" stroke="#285345" stroke-width="2.5"/><rect x="60" y="48" width="36" height="10" rx="3" fill="#6b8577"/><circle cx="165" cy="72" r="5" fill="#285345"/><text x="114.5" y="92" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Publication Date</text><path d="M182 95h18" stroke="#285345" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="205" y="58" width="129" height="74" rx="8" fill="#e8dfbe" stroke="#285345" stroke-width="2.5"/><rect x="215" y="48" width="36" height="10" rx="3" fill="#6b8577"/><circle cx="320" cy="72" r="5" fill="#285345"/><text x="269.5" y="85" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Graphic Scale</text><text x="269.5" y="100" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Bar</text><path d="M337 95h18" stroke="#285345" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="360" y="58" width="129" height="74" rx="8" fill="#cde0e8" stroke="#285345" stroke-width="2.5"/><rect x="370" y="48" width="36" height="10" rx="3" fill="#6b8577"/><circle cx="475" cy="72" r="5" fill="#285345"/><text x="424.5" y="92" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">Contour Interval</text><path d="M492 95h18" stroke="#285345" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="515" y="58" width="129" height="74" rx="8" fill="#dfd4c7" stroke="#285345" stroke-width="2.5"/><rect x="525" y="48" width="36" height="10" rx="3" fill="#6b8577"/><circle cx="630" cy="72" r="5" fill="#285345"/><text x="579.5" y="85" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">True/Grid/Mag</text><text x="579.5" y="100" font-size="12" font-weight="650" fill="#183c31" text-anchor="middle">North</text><text x="360" y="149" font-size="11" font-weight="650" fill="#4c5f55" text-anchor="middle">Reconstructed B014-P03 — look up current-year declination</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Check date &amp; scale bar</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Read legend &amp; contour</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">interval</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Verify current</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">declination</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Read a map collar before using the sheet</title>
+<desc id="desc">A specimen map margin places a bar scale and its unit beside an edition date and legend entry. On the right three labeled rays share an origin and distinguish grid, true and magnetic north. All rays and the specimen date are illustrative; the local dated declination must be checked separately. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z11-R03 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z11-r03-artwork">
+<rect x="24" y="50" width="480" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="76" class="head">Example sheet margin • teaching sample</text>
+<rect x="516" y="50" width="360" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="532" y="76" class="head">North references • example</text>
+<path d="M53 108h416v179H53Z" fill="#eee8d1" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="137" class="tiny">Edition 2000 • historical example</text>
+<path d="M72 158q28 9 56 0t55 0" fill="none" stroke="#6b9fac" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="201" y="163" class="tiny">Stream symbol</text>
+<text x="72" y="207" class="tiny">Bar scale (km)</text>
+<path d="M73 222h96v10H73Z" fill="#65715f" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M169 222h96v10h-96Z" fill="#f7f2df" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="73" y="257" class="tiny" text-anchor="middle">0</text>
+<text x="169" y="257" class="tiny" text-anchor="middle">1</text>
+<text x="265" y="257" class="tiny" text-anchor="middle">2</text>
+<path d="M702 253L632 147" fill="none" stroke="#183a30" stroke-width="2" marker-end="url(#m-ink)"/>
+<text x="632" y="136" class="tiny" text-anchor="middle">Grid</text>
+<path d="M702 253L702 117" fill="none" stroke="#183a30" stroke-width="2" marker-end="url(#m-ink)"/>
+<text x="702" y="106" class="tiny" text-anchor="middle">True</text>
+<path d="M702 253L767 152" fill="none" stroke="#183a30" stroke-width="2" marker-end="url(#m-ink)"/>
+<text x="767" y="141" class="tiny" text-anchor="middle">Magnetic</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Read the actual map date, units and reference. Check local declination for the trip date.</text>
+</g>
 </svg>

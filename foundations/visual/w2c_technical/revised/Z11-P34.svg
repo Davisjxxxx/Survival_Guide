@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Intersect a back bearing with a known trail</title>
+<desc id="desc">The example map has north at the top. A straight sight line from a known trail toward an identified landmark points northeast. Its reciprocal from the landmark points southwest across the same trail. A ring marks the candidate position, and an adjacent note names the independent terrain check. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z11-P34 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z11-p34-artwork">
+<rect x="24" y="50" width="852" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="76" class="head">Known trail and landmark • map view</text>
+<path d="M70 270q56 -71 117 -58t111 5q75 -7 116 25t97 8" fill="none" stroke="#947752" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M301 216l118 -59" fill="none" stroke="#205b68" stroke-width="3" marker-end="url(#m-flow)"/>
+<path d="M511 111l-73 36" fill="none" stroke="#8b3825" stroke-width="3" marker-end="url(#m-reverse)"/>
+<path d="M424 154l13 -7" fill="none" stroke="#656f62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M291 221l-32 16" fill="none" stroke="#656f62" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="298" cy="218" r="8" fill="#ffedb5" stroke="#385547" stroke-width="2"/>
+<path d="M507 116l15 -26 15 26Z" fill="#a9b99c" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="556" y="119" class="small">Identified landmark</text>
+<text x="543" y="178" class="tiny">Sight to landmark ↗</text>
+<text x="543" y="204" class="tiny">Plot back along line ↙</text>
+<text x="66" y="300" class="tiny">Known trail</text>
+<text x="326" y="288" class="tiny">Candidate crossing</text>
+<path class="lead" d="M363 268L309 231"/>
+<path d="M80 164v-47" fill="none" stroke="#183a30" stroke-width="3" marker-end="url(#m-ink)"/>
+<text x="74" y="106" class="tiny">N</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">A second terrain check is essential. Stop if the trail or landmark identity is uncertain.</text>
+</g>
+</svg>

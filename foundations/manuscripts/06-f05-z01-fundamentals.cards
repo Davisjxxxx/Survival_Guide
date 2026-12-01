@@ -16,14 +16,14 @@ Z01-P14 | Inspect critical gear before failure occurs | NPS Ten Essentials and R
 objective: Detect degraded batteries, leaks, tears and expired supplies before entering the field.
 applies: Routine pre-trip readiness check for backcountry packs and household emergency go-bags. Does not replace manufacturer servicing.
 equipment: Packed kit, spare batteries, water containers, light, shelter, navigation tools and maintenance checklist.
-action: Test lighting, communication devices and weather radio under battery power alone, and confirm offline maps open with airplane mode enabled. @E02,T12,ED
-action: Inspect shelter seams, poles, zippers, water containers, filter seals and first-aid expiration dates for wear, brittleness or missing parts. @E20,W06,T12
-action: Confirm cold-sensitive items such as batteries, fuel canisters and wet filters have thermal protection suited to forecast lows. @E02,W28,ED
+action: Test the light and radio on battery power. Confirm the saved map opens with the network disconnected, then restore normal reception. @E02,T12,ED
+action: Check shelter components, water-container seals and first-aid expiry dates. Replace damaged or expired items. @E20,W06,T12
+action: Follow the manufacturer’s storage and temperature instructions for each product. If a wetted Sawyer hollow-fiber filter may have frozen, replace it. @W28,E02,ED
 failure: Discovering dead batteries, cracked water lids, missing tent poles or dried-out bandages only after stopping in poor weather. @E20,T12,ED
 verify: Every life-safety subsystem passes a live hands-on function test at home and is repacked in an accessible order. @E02,ED
 stop: Replace or repair damaged shelter, navigation, light or water gear before departure, or cancel the outing until functional gear is ready. @E02,E20,T12
-diagram: Test power and offline tools | Inspect seals, poles and fabric | Verify cold-weather protection
-visual: Exploded pre-trip readiness inspection showing four independent life-safety kit subsystems. Conceptual, not to scale.
+diagram: Test the light under battery power | Read expiry dates | Inspect water-container closures
+visual: A lit flashlight shows the result of a power test. An open first-aid pouch holds a wrapped item with an expiry field. A water bottle is shown with its cap removed for inspection. These checks illustrate separate items in a pre-trip inspection. Conceptual, not to scale.
 reviewer: Field equipment safety and search and rescue
 
 Z01-P15 | Assign group roles and pacing boundaries | NPS Hike Smart and Ready.gov planning; new manuscript
@@ -36,50 +36,50 @@ action: Rotate check-ins for hydration, warmth, foot comfort and morale so quiet
 failure: Unassigned leadership, fast walkers outpacing slower members past forks, or hidden fatigue going unreported until collapse. @E11,E06,ED
 verify: Every member knows who is lead, who is sweep, what whistle signal means stop and where the next regroup point lies. @E11,ED
 stop: If the group loses visual or voice accountability or someone cannot sustain the pace safely, halt immediately, regroup and revise the objective. @E11,T06,ED
-diagram: Assign lead, sweep and backup | Regroup at every junction | Check fatigue and morale openly
-visual: Comparative configuration contrasting coordinated lead-and-sweep accountability against uncoordinated group separation. Conceptual, not to scale.
+diagram: Hold the lead before the junction | Keep the group between lead and sweep | Account for everyone
+visual: A side view shows a sweep behind the group and a lead stopped before a trail junction sign. Everyone has yet to pass the junction. A direction arrow shows the intended direction of travel. Use a pace everyone can sustain and account for everyone before proceeding. Conceptual, not to scale.
 reviewer: Outdoor group leadership and search and rescue
 
 Z01-P16 | Layer alert receivers and emergency messages | Ready.gov alerts, plan and NOAA Weather Radio; new manuscript
 objective: Keep emergency warnings and outbound family coordination working when one communication network fails.
 applies: Home preparedness and outdoor travel across areas with patchy cellular service or power outages.
 equipment: Mobile phone with alerts enabled, battery or hand-crank NOAA Weather Radio, paper contact card and optional satellite communicator.
-action: Enable Wireless Emergency Alerts and local agency notifications, and carry a battery or hand-crank NOAA Weather Radio tested for local VHF reception. @T14,T15
-action: Record an out-of-area contact, local meeting points and critical medical notes on waterproof paper so communication survives a dead phone. @T11,T12
-action: Prefer short text messages over voice calls during network congestion, and conserve device battery by using low-power or airplane mode between checks. @T11,ED
+action: Enable available emergency alerts and local notifications. Test your weather radio for reception of the local broadcast. @T14,T15
+action: Record an out-of-area contact, meeting places and essential information on paper so the plan is accessible if the phone fails. @T11,T12
+action: Use short texts for routine family check-ins during congestion. Conserve power while keeping the channels you depend on for warnings enabled. @T11,T14,ED
 failure: Relying solely on a single smartphone battery or live data connection in a valley, storm or regional tower outage. @T14,T15,ED
 verify: Confirm NOAA Weather Radio receives the local broadcast and that every group member carries the written contact and meeting-point card. @T15,T11,ED
 stop: Never assume an unsent or unacknowledged message has triggered rescue; shift to stay-put visibility and physical signaling if contact fails. @T06,T11,ED
-diagram: Official alerts and NWR | Written plan and out-of-area contact | Battery-smart messaging
-visual: Mechanism diagram illustrating parallel inbound alert channels and outbound confirmation paths with terrain-shadow limits. Conceptual, not to scale.
+diagram: Weather radio receives broadcasts | Carry the written plan | Verify contact separately
+visual: A radio mast transmits a one-way broadcast toward a weather radio. A separate phone and contact card show the equipment for a family check-in. The weather radio receives warnings and cannot send a request for help. A sent text alone does not confirm receipt. Conceptual, not to scale.
 reviewer: Emergency communications and search and rescue
 
 Z01-P17 | Act on weather watches, warnings and abort triggers | NWS flood, thunderstorm and Ready.gov evacuation guidance; new manuscript
 objective: Translate forecast alert tiers and field observations into timely stop, shelter or retreat actions.
 applies: Outdoor travel and household emergency monitoring under changing storm, flood, wind, cold or wildfire conditions.
 equipment: Weather alert receiver, local map showing exits and shelters, watch and written group turnaround limits.
-action: Treat a Weather Watch as a trigger to review exits, shorten exposed routes and verify shelter options while conditions are still favorable. @T16,E18,ED
-action: Treat a Weather Warning, approaching thunder, rising runoff or rapid visibility loss as an immediate action threshold to seek proper shelter or evacuate. @T16,E07,T13
-action: Combine official alerts with on-site red flags—sudden wind shifts, darkening outflow clouds, dropping temperatures or declining group judgment—to abort early. @E18,E06,ED
+action: When a watch covers your area, check the named hazard, review your options and stay ready to act. @T16,E18,ED
+action: Follow the specific protective action in the warning. For a severe thunderstorm warning, shelter in a substantial building. For flooding, keep out of flooded routes and follow directions to higher ground. @T16,E07,T13
+action: Act on dangerous local conditions even if no watch or warning has reached you. Do not wait for the next alert when thunder or rising water already threatens your route. @E07,T16,E18
 failure: Waiting for rain or debris to strike before leaving a ridge, creek bed or exposed trail, or confusing a Watch with routine weather. @T16,E18,ED
 verify: The group can state the exact threshold that shifts the plan from continue to shorten, shelter or evacuate. @T16,T13,ED
 stop: When an active Warning or deteriorating field condition outpaces your return route, stop advancing and commit immediately to the safest reachable refuge. @T16,E07,T13
-diagram: Watch: adjust and stage | Warning: shelter or evacuate | Local cues override schedule
-visual: Decision tree mapping Watch, Warning and local field red flags to concrete route abort and sheltering actions. Conceptual, not to scale.
+diagram: Read the hazard type | Check the affected area | Follow the specified protective action
+visual: Two schematic alert maps show an example severe thunderstorm watch covering several counties and a smaller warning polygon intersecting the marked town. The maps illustrate alert types independently. A warning can arrive without a prior watch. For a severe thunderstorm warning, take shelter in a substantial building. Conceptual, not to scale.
 reviewer: Emergency management and meteorology
 
 Z01-P18 | Build an accessible emergency and evacuation plan | Ready.gov People with Disabilities; new manuscript
 objective: Account for mobility, sensory, medical, power and service-animal needs before an emergency disrupts daily support.
 applies: Individuals and groups with disabilities, chronic medical conditions, older adults or temporary mobility limits in home or travel settings.
 equipment: Personal support network list, medication and dosage card, backup power or spare batteries, accessible transport contacts and service-animal supplies.
-action: Build a personal support network of at least three trusted contacts who know your plan, supply locations, mobility aids and communication preferences. @T10,T11
-action: Arrange accessible evacuation transportation ahead of time and check whether local emergency management offers voluntary registries or utility priority-restoration lists. @T10,T13
-action: Pack a go-bag and shelter-in-place kit with written prescriptions, device specs, backup power, spare eyewear or hearing batteries and service-animal food and water. @T10,T12
+action: Build a support network of people who know your plan, supply locations, mobility aids and communication preferences. @T10,T11
+action: Arrange accessible transportation in advance. Ask local emergency management about services available to you and confirm what they provide. @T10,T13
+action: Pack written prescriptions, device information, backup power and other supplies matched to your needs, including service-animal supplies where applicable. @T10,T12
 failure: Assuming standard evacuation shelters, public buses or unassisted foot routes can accommodate wheelchairs, oxygen concentrators, deaf/blind alerting or service animals. @T10,ED
-verify: Review and rehearse the plan with your support network, confirming backup power duration and two accessible exit routes from home or camp. @T10,T11,ED
+verify: Rehearse the plan with your support network. Check device backup power and confirm accessible exits, transport and alternatives for your location. @T10,T11
 stop: If power-dependent medical equipment approaches reserve limits or accessible evacuation routes are threatened, activate emergency medical or local assistance early. @T10,T02,T13
-diagram: Support network and registry | Medical power and device kit | Accessible exits and transport
-visual: Exploded component diagram detailing the four interdependent subsystems of an accessible emergency plan. Conceptual, not to scale.
+diagram: Record individual needs | Confirm accessible transport | Include a backup contact
+visual: A folded personal plan is paired with an accessible vehicle whose lift platform is shown at its side doorway. The plan records a trusted contact, device needs and a confirmed transport provider. The drawing illustrates coordination only and supplies no dimensions or loading procedure. Conceptual, not to scale.
 reviewer: Accessible emergency management and public health
 
 Z01-P19 | Stabilize an unexpected overnight or multi-day delay | NWS winter, NPS Ten Essentials and Ready.gov kit; new manuscript
@@ -90,10 +90,10 @@ action: Stop travel well before dark while energy and judgment remain intact, se
 action: Establish immediate exposure control—wind barrier, dry ground insulation and dry rest layers—before spending effort on secondary tasks. @E05,E09,E10
 action: Inventory safe water, food, battery charge and medication across expected delay hours, assigning scheduled check-ins and conserving energy and heat. @T12,W09,ED
 failure: Pushing into darkness until exhausted, neglecting ground insulation until shivering begins, or draining phone batteries on futile searches for signal. @E05,E06,ED
-verify: Every occupant has wind/ground protection, reachable exit lighting, a rationed water plan and a scheduled communication or signaling window. @E05,T12,ED
+verify: Confirm ground and wind protection, reachable lighting and safe drinking water for everyone. Agree when to check communications or signal. @E05,T12,W09,ED
 stop: Worsening confusion, hypothermia, heat stroke, severe dehydration or an unsafe shelter site requires immediate escalation to emergency services. @T03,T05,T02
-diagram: Stop early before dark | Lock in shelter and insulation | Manage water, power and checks
-visual: Cutaway view of an overnight stabilization setup showing wind protection, ground insulation, exit clearance and conserved supply staging. Conceptual, not to scale.
+diagram: Protect from wind | Put insulation below the sleeping bag | Keep the exit clear
+visual: A cutaway shows a sleeping bag on an insulating pad under a tent roof. The opening and ground immediately outside are clear. Water and a light sit on the storage side, away from the exit. This is a placement diagram, not shelter construction or a guarantee of protection. Conceptual, not to scale.
 reviewer: Search and rescue and wilderness medicine
 
 Z01-P20 | Decide early when storm or wildfire threatens the route | NWS wildfire, thunderstorm and Ready.gov evacuation; new manuscript
@@ -134,6 +134,6 @@ action: Recalculate your safety margin once a primary system fails; a trip relyi
 failure: Continuing deeper into remote terrain after losing primary light, offline navigation, shelter integrity or water treatment without a working backup. @E02,W28,ED
 verify: Confirm the backup system functions cleanly right now and that the revised route matches your remaining safety margin. @E02,ED
 stop: When both primary and backup systems for warmth, shelter, navigation or water fail, halt onward travel, protect the group and seek assistance. @E02,T06,W09
-diagram: Spot early failure cue | Switch to independent backup | Shorten route or stabilize
-visual: Failure-mode illustration linking silent or sudden gear breakdown to observable warning cues and immediate backup/abort recovery. Conceptual, not to scale.
+diagram: Identify which system failed | Test the independent backup | Reassess continued travel
+visual: A dark phone and an unlit lamp represent two possible failures. A physical map with compass and a separately powered working flashlight illustrate independent backups. Reassess the trip after a critical system fails. Conceptual, not to scale.
 reviewer: Field equipment safety and search and rescue

@@ -1,13 +1,13 @@
 Z06-P01 | Fishing Is Never the First Survival Priority | Adapted historical material (B013-P15 fishing decisions)
 objective: Keep warmth, shelter, water, and rescue signaling strictly ahead of risky angling or unverified ice access.
 applies: Winter and open-water emergencies where fishing competes with life-safety decisions.
-equipment: Appropriate flotation/cold gear, current license, lawful shore access only.
-diagram: Prioritize shelter and signaling first | Reject risky ice or swift banks | Fish only when safe and lawful
-visual: Conceptual decision boundary adapted from B013-P15 separating safe land refuge from unverified ice-fishing exposure.
-action: Keep shelter, dry insulation, water, and rescue signaling ahead of food gathering because no fish harvest offsets cold-water immersion or hypothermia. @H01,H18,T01
-action: Choose lawful open-water shore access only when weather, footing, and current Minnesota DNR rules permit rather than venturing onto unverified ice. @H01,H18,X03
-action: Check lake-specific fishing regulations, license requirements, and waterbody consumption advisories before planning any angling activity. @H01,H04
-failure: Treating tracks on ice or visible fish as permission to cross thin ice leads to rapid fatal cold-water immersion. @H18,X03
+equipment: Usable land shelter, dry insulation, verified potable water and signaling equipment.
+diagram: Secure warmth and safe water | Keep signaling available | Leave fishing gear put away when uncertain
+visual: A folded insulating layer, a sealed water container and a whistle are on the land side of a shore plan. A rod lies unused beside the supplies. No route onto the water is shown and no fish harvest is assumed. Conceptual, not to scale.
+action: Attend first to immediate danger, shelter, warmth, safe water and emergency signaling. Fishing equipment does not address those needs. @T01,T06,H18,ED
+action: Remain on stable land. Tracks and fishing activity elsewhere do not prove the ice or access is safe for this party. @E12,H18,X03
+action: Before any separate recreational plan, verify lawful access, current waterbody rules and applicable health advisories. @H01,H04
+failure: Following tracks onto unknown ice to search for food can expose a party to cold-water immersion. @H18,X03,E12
 verify: Party remains on stable ground, emergency priorities are secured, and angling proceeds only with verified lawful access and gear. @H01,H18
 stop: Stop angling plans immediately whenever ice is unverified, wind or lightning builds, or cold stress begins. @H18,X03
 reviewer: Ice-safety, wilderness rescue, and DNR fisheries reviewer
@@ -15,15 +15,15 @@ reviewer: Ice-safety, wilderness rescue, and DNR fisheries reviewer
 Z06-P02 | Zero-Tool Ice-Hole Prohibition and Shore Fallback | Adapted historical material (B013-P16 zero-equipment ice limits)
 objective: Reject improvised ice-hole chipping, burning, or stomping when proper augers and ice-safety gear are absent.
 applies: Frozen-lake environments without verified ice thickness, flotation, and proper cutting tools.
-equipment: Shoreline shelter and signaling gear; lawful ice auger and rescue picks only on verified recreational trips.
-diagram: Recognize zero-tool stop condition | Reject chipping or melting holes | Stay ashore and signal help
-visual: Conceptual failure analysis adapted from B013-P16 showing why breaking or melting natural lake ice creates immediate fall hazards.
-action: Stay completely off frozen water when lacking ice-assessment tools, personal flotation, rescue picks, and a verified route. @H18,X03
-action: Never stomp, strike with rocks, chop haphazardly, or build fires to melt a fishing hole through natural ice because localized fractures trigger sudden breakthrough. @H18,X03
-action: Limit angling strictly to lawful open-water shore sites when physically safe, recognizing that conserving calories and warmth beats speculative winter fishing. @H01,H18
+equipment: Land-based shelter, insulation and signaling gear.
+diagram: Observe from stable land | Avoid ice access and hole cutting | Protect warmth and signaling
+visual: A shore cross-section shows an observer standing on solid land, with open water below an uneven sheet of lake ice. Snow partly covers the ice surface and conceals changes in thickness. No hole, test route or approved thickness is marked. Conceptual, not to scale.
+action: Remain on firm land in this emergency scenario. Tracks, snow cover or a shore view cannot establish ice strength. @E12,H18,X03
+action: Do not try to make an improvised hole or venture onto the ice for food. Having tools or flotation does not establish safe access. @E12,E38,E39,ED
+action: Prioritize warmth, shelter and signaling. Check current rules before considering any separate lawful, safely accessible shore activity. @H01,H18
 failure: Attempting to smash or burn a hole in lake ice compromises surrounding ice strength and creates an unguarded immersion trap. @H18,X03
 verify: No improvised ice-hole cutting occurs and all group members stay on stable land when proper ice gear is absent. @H18,X03
-stop: Stop immediately at the shoreline if proper ice tools, flotation, verified rules, or safe ice conditions are absent. @H01,H18,X03
+stop: Stay ashore when ice conditions or access are uncertain. Never treat possession of gear as permission to travel on ice. @H01,E12,E38,ED
 reviewer: Ice-rescue and DNR fisheries reviewer
 
 Z06-P03 | No Automatic Emergency Legal Exemption for Wildlife Harvest | New manuscript (Z06 P17 legal boundary)
@@ -72,11 +72,11 @@ Z06-P06 | Border Waters, Tribal Jurisdictions and Private-Land Permission | New 
 objective: Respect overlapping state-border, federal, tribal, and private-property jurisdictions governing hunting and fishing access.
 applies: Boundary waters, Lake Superior, Mississippi/St. Croix/Red River borders, tribal reservations, and private farmland/forests.
 equipment: Current parcel/public-land map, written landowner permission where applicable, border-water rules.
-diagram: Confirm exact water or parcel jurisdiction | Respect tribal and border treaties | Secure private landowner permission
-visual: Conceptual spatial boundary diagram distinguishing state public lands, tribal jurisdictions, border waters, and private property.
-action: Verify special reciprocal or separate border-water regulations on Minnesota boundary waters with Wisconsin, Iowa, North Dakota, South Dakota, and Ontario. @H01,H02
-action: Recognize that tribal reservation lands and ceded-territory treaty frameworks carry distinct sovereign wildlife and fisheries authorities; check applicable tribal and DNR notices. @H01,H02
-action: Obtain explicit permission before entering posted or agricultural private land, obeying Minnesota trespass statutes and leaving gates and crops undisturbed. @H02
+diagram: Verify the exact water | Identify applicable authorities | Use a lawful access route
+visual: A schematic shoreline has public access on one parcel and private land on another. A dashed jurisdiction boundary crosses the water away from the parcel edge. A separate map-key panel names the authorities to check, including the relevant tribal authority. No actual treaty line or entitlement is mapped. Conceptual, not to scale.
+action: Identify the precise water and proposed route. Border waters can have separate entries. Check the current rule for both the water and activity. @H20,H01
+action: Consult the relevant tribal authority for tribal or treaty jurisdiction. Reservation boundaries and ceded territories are distinct and cannot be inferred from a generic state map. @H21,H20
+action: Use a lawful public entry point or obtain permission to cross private land. Public water does not itself grant access over private property. @H20
 failure: Assuming a Minnesota state license authorizes entry onto private agricultural fields, reservation waters, or opposite-state shorelines causes trespass and poaching violations. @H01,H02
 verify: Parcel ownership, border-water agreement, or tribal jurisdiction rules are verified before launching or walking afield. @H01,H02
 stop: Stop immediately at posted boundaries, unverified reservation borders, or uncertain property lines. @H01,H02
@@ -139,16 +139,16 @@ stop: Stop keeping panfish or bass if special waterbody rules have not been chec
 reviewer: Fisheries conservation biologist
 
 Z06-P11 | Cold-Water Trout, Lake Trout and Designated Stream Rules | New manuscript (Z06 P17 regulations and ecology)
-objective: Verify trout-stamp requirements, designated trout-stream boundaries, and cold-water conservation rules.
+objective: Determine which reach and current rules apply, and recognize when uncertainty or warm-water stress should stop fishing.
 applies: Southeastern spring creeks, North Shore tributaries, and deep northern lake-trout lakes.
 equipment: Minnesota trout/salmon stamp, DNR designated trout-stream map, thermometer for stream-temp checks.
-diagram: Verify designated stream boundaries | Confirm trout stamp & gear rules | Halt fishing in warm summer water
-visual: Conceptual regulatory boundary highlighting designated trout waters, trout-stamp mandate, and summer thermal-stress cutoff.
-action: Confirm whether a stream or lake is a Minnesota DNR Designated Trout Water requiring a valid trout stamp, specific open seasons, and artificial-only or barbless gear rules. @H01
-action: Distinguish native brook trout (light worm-like vermiculations on dark back, white-edged lower fins) from brown and rainbow trout, obeying strict North Shore steelhead and brook-trout regulations. @H01,H06
-action: Keep hands wet when unhooking trout and stop catch-and-release fishing when stream temperatures climb into thermal-stress levels during hot summer afternoons. @H06
+diagram: Verify named reach and date | Check stamp rules and exceptions | Stop for uncertainty or heat stress
+visual: A schematic stream passes two labeled reference crossings. A dark patterned segment marks only the example reach between them. A separate lookup record has fields for the water, reach, date, license or stamp exception and special rules. The map is fictitious and cannot determine legal access or fish identity. Conceptual, not to scale.
+action: Read the waterbody or reach listing and effective dates. Check trout stamp, license, season and gear requirements, including applicable exceptions. @H20,H01
+action: Use official identification resources and water-specific retention rules. The map does not identify any fish; if identification is uncertain, do not retain it. @H06,H20
+action: Warm water can stress fish. Follow current DNR and local guidance and stop when conditions threaten fish welfare. @H24
 failure: Using prohibited live bait on an artificial-only trout stream or handling trout with dry hands strips protective slime and causes delayed mortality. @H01,H06
-verify: Trout stamp, stream-specific gear rules, species identity, and cool water conditions are verified before fishing. @H01,H06
+verify: Check the current reach, season, rule exceptions and identification requirements before acting. @H20,H06
 stop: Stop fishing designated trout waters if gear restrictions are unclear or summer water temperatures stress cold-water fish. @H01,H06
 reviewer: Cold-water fisheries biologist
 
@@ -198,14 +198,14 @@ Z06-P15 | Checking Minnesota Department of Health Waterbody Fish Advisories | Ne
 objective: Verify current MDH species-, size-, and waterbody-specific consumption guidelines before eating any wild-caught freshwater fish.
 applies: All Minnesota lakes, rivers, and Lake Superior angling.
 equipment: Current MDH waterbody fish-consumption lookup record and check date.
-diagram: Look up exact lake or river reach | Match fish species and length | Follow strictest meal-frequency cap
-visual: Conceptual decision boundary pairing exact waterbody lookup, fish size/species, and sensitive-population limits.
-action: Check the Minnesota Department of Health (MDH) waterbody-specific fish consumption lookup for the exact lake or river stretch, species, and fish length before eating caught fish. @H04
-action: Understand that visually healthy fish from clear pristine-looking northern lakes can still carry elevated mercury, while urban or industrial waters may add PFAS or PCB restrictions. @H04
-action: Apply statewide safe-eating guidelines when a waterbody is untested rather than assuming an unlisted lake is contaminant-free. @H04,H05
+diagram: Find the exact waterbody or reach | Match the applicable population guide | Record the current advice and date
+visual: A schematic lake and river inlet sit beside a blank advisory lookup sheet. Its fields are waterbody or river segment, species and size if listed, population group and current guidance. No actual lake, species identification, serving rate or consumption approval is given. Conceptual, not to scale.
+action: Use the current Minnesota Department of Health guidance. Find the exact lake or river reach and the appropriate population group, species and size when the table lists size. @H04,H05
+action: Fish appearance and water clarity do not establish contaminant levels or override a current advisory. @H04
+action: If the waterbody has no specific entry, follow MDH’s directions for the applicable Northeast or statewide guidelines. Check special listings such as Lake Superior separately. @H04,H05
 failure: Judging fish safety by water clarity or healthy appearance ignores invisible mercury, PFAS, and PCB contamination. @H04
-verify: Exact waterbody name, species, size bracket, check date, and MDH meal-frequency limit are verified prior to consumption. @H04
-stop: Stop and do not eat any fish from a waterbody carrying a Do Not Eat advisory or unknown chemical spill warning. @H04
+verify: Record the exact waterbody, applicable population guide, table entry and check date. Leave any uncertain species, location or advice unresolved. @H04
+stop: Follow any do-not-eat advisory or incident-specific public-health instruction. Withhold consumption when the applicable guidance cannot be verified. @H04
 reviewer: Public-health toxicologist and MDH reviewer
 
 Z06-P16 | Mercury Bioaccumulation in Predatory vs Panfish Species | New manuscript (Z06 P17 fish advisories)
@@ -268,27 +268,27 @@ Z06-P20 | Open-Water Shore, Wading and Cold-Water Angling Safety | New manuscrip
 objective: Prevent drowning, cold-water shock, and lightning strikes while shore-angling, wading rivers, or fishing from small watercraft.
 applies: Rivers, rocky North Shore ledges, reservoirs, and small fishing boats/kayaks.
 equipment: USCG-approved PFD worn buckled, wading belt/staff where appropriate, weather radio.
-diagram: Wear buckled PFD on boats/kayaks | Check river current and drop-offs | Exit water early for lightning
-visual: Conceptual hazard zone map highlighting slippery undercut banks, swift river drop-offs, and cold-water PFD requirements.
-action: Wear a buckled USCG-approved personal flotation device whenever fishing from kayaks, canoes, or small boats—especially in spring and autumn cold water when immersion rapidly disables swimming. @H18,X17
-action: Assess river current, submerged drop-offs, and slick algae boulders before wading; wear a snug wading belt over chest waders and never wade fast flood-swollen streams. @H18
-action: Move off open lakes, rocky points, and metal boats immediately when thunder is heard or storm fronts build because graphite rods and open water heighten lightning danger. @H18,N05
-failure: Sitting on a stowed life jacket in cold spring water or wading above waist-deep swift currents leads to rapid drowning. @H18,X17
-verify: PFDs are worn buckled afloat, wading stays shallow and stable, and weather is monitored continuously. @H18
-stop: Stop angling and move to safe shore shelter immediately if wind builds whitecaps, river flow rises, or lightning approaches. @H18,N05
+diagram: Wear correctly fitted flotation | Avoid dangerous water access | Seek enclosed lightning shelter
+visual: A life jacket has two front panels, a neck opening and two fastened straps. A separate shoreline view shows a substantial enclosed building set inland. Wearing flotation addresses immersion; it does not shelter an angler from lightning. Conceptual, not to scale.
+action: Wear a correctly sized and properly secured USCG-approved life jacket suitable for the activity when afloat. Check its condition and manufacturer instructions. @X04,X24,H18
+action: Stay out of swift or flood-swollen water and away from unstable banks. Shallow-looking water can hide drop-offs, current and poor footing. @H18,N10,ED
+action: Plan to be off the water before storms. At thunder, seek a substantial enclosed building or enclosed hard-topped vehicle. A shoreline or open shelter alone is insufficient. @E07
+failure: A stowed life jacket cannot provide flotation when worn gear is needed. A tree or open-sided pavilion provides no reliable lightning shelter. @X04,E07
+verify: Confirm properly fitted flotation, a safe access decision and an identified enclosed lightning refuge. @X04,E07,H18
+stop: Stop angling for unsafe wind, rising water or thunder. Move to an appropriate enclosed lightning shelter when thunder threatens. @H18,N10,E07
 reviewer: Water-safety and USCG/boating reviewer
 
 Z06-P21 | White-Tailed Deer Ecology, Seasonal Movement and Habitat Sign | New manuscript (Z06 P17 wildlife ecology)
 objective: Interpret white-tailed deer habitat use, seasonal rut and winter yarding, and browse sign without misreading or harassing wildlife.
 applies: Upper Midwest hardwood-conifer edges, agricultural margins, and winter cedar yards.
 equipment: Binoculars, metric scale ruler, notebook.
-diagram: Read edge habitat and food cover | Recognize autumn rut and winter yards | Avoid disturbing winter-stressed deer
-visual: Conceptual seasonal timeline tracking white-tailed deer spring fawning, summer browse, autumn rut, and winter energy conservation.
-action: Understand that white-tailed deer thrive along forest-opening edges, shifting from herbaceous summer forage to woody browse and sheltered conifer yards during deep northern winters. @H16,H17
-action: Recognize heart-shaped cloven hoof prints, woody twig browse with ragged torn ends (deer lack upper incisors), autumn antler rubs, and matted snow beds in context. @H16
-action: Avoid pushing or chasing deer out of winter yarding cover because forced flight in deep snow rapidly depletes critical fat reserves. @H16,H17
+diagram: Compare seasonal habitat | Recognize winter cover | Observe without disturbance
+visual: Two side views contrast leafy plants along an opening with a group of conifers above snow. Winter snow is shown shallower under the crowns in this example. The panels describe habitat use by white-tailed deer, without marking an occupied bed or identifying an animal from sign. Conceptual, not to scale.
+action: Compare the leafy forage available in the growing season with winter browse and cover. Conditions vary locally. @H16,H17
+action: In Minnesota winters, stands of conifers can provide shallower snow and reduce the energy deer need to move. @H22
+action: Observe habitat and possible sign from a distance. Do not enter occupied winter cover to confirm a track or bedding site. @H22,H17,ED
 failure: Confusing domestic sheep/goat tracks or clean rabbit-clipped twigs with deer sign—or harassing winter-yarded herds—misreads ecology and harms wildlife. @H16,H17
-verify: Multiple signs (cloven track dimensions, ragged browse, and habitat cover) corroborate observation without disturbing resting animals. @H16
+verify: Record habitat and season as observations. Leave species identity or occupancy unconfirmed when the evidence is limited. @H16,H22,ED
 stop: Stop following wildlife trails during severe deep-snow cold snaps or onto posted private or refuge lands. @H02,H16
 reviewer: Wildlife ecologist
 
@@ -365,14 +365,14 @@ reviewer: Wildlife ecologist
 Z06-P27 | Scat, Browse and Bedding Sign Interpretation and Hygiene | New manuscript (Z06 P17 sign recognition)
 objective: Interpret wildlife feeding and scat sign visually from safe distance without bare-hand contact or aerosolized parasite risk.
 applies: Forests, shorelines, and campsites with animal sign.
-equipment: Metric scale placed nearby without touching scat, camera, hand sanitizer/soap.
-diagram: Observe scat visually without touch | Check browse cuts and bedding cover | Guard against raccoon roundworm
-visual: Conceptual sign hygiene plate separating visual measurement of scat and browse from hazardous bare-hand contact.
-action: Inspect animal scat visually with a nearby ruler for approximate diameter, segmented shape, and visible hair, seeds, or bone without poking or breaking it dry. @H16
-action: Never touch wild carnivore or raccoon scat barehanded—and avoid sweeping dry raccoon latrines—because Baylisascaris roundworm eggs and Echinococcus tapeworm eggs cause severe human disease if ingested or inhaled. @H16,M22
-action: Cross-check scat observations with clipped twigs (clean diagonal rabbit cut vs ragged deer tear), bark gnawing (beaver/porcupine), and habitat. @H16
+equipment: A notebook or camera used from the established path; soap and water for hand hygiene.
+diagram: Observe from the path | Leave suspected feces undisturbed | Wash hands
+visual: A plan view keeps the observer’s camera on a path while a separate patch of ground contains an unidentified dropping and a bent twig. The sight line crosses open space. No ruler or hand touches the material, and the drawing supplies no species or parasite diagnosis. Conceptual, not to scale.
+action: Observe possible feeding, tracks or bedding sign from an established path. Note uncertainty without approaching suspected feces. @H16,H23,ED
+action: Do not handle or disturb suspected raccoon feces. Keep food, children and pets away, and wash hands after outdoor activity. @H23
+action: A browsed twig or dropping cannot establish the species, time of use or pathogen status by itself. Record the observation from a distance. @H16,H23,ED
 failure: Breaking open dry scat with bare fingers or camping beside active raccoon latrines risks catastrophic parasitic infection. @H16
-verify: All scat observations remain strictly no-contact, and hands are washed before eating. @H16
+verify: Keep equipment and hands away from suspect material. Record uncertain signs without manipulating them. @H23,H16,ED
 stop: Stop inspecting enclosed barns, tree cavities, or latrine piles emitting dry dust; move away and wash hands. @H16
 reviewer: Wildlife veterinarian and parasitologist
 
@@ -492,14 +492,14 @@ Z06-P36 | Cold-Water Waterfowl Boating and Overloading Limits | New manuscript (
 objective: Prevent cold-water capsizing in small hunting skiffs, canoes, and johnboats carrying heavy seasonal gear.
 applies: Late-autumn lakes, marshes, and rivers with near-freezing water.
 equipment: USCG-approved PFD worn buckled, capacity plate check, dry emergency thermal kit, VHF/whistle.
-diagram: Obey boat capacity plate strictly | Wear buckled PFD over layers | Stay ashore in high autumn winds
-visual: Conceptual cutaway showing low freeboard overloading risk, centered gear trim, and mandatory PFD flotation in cold water.
-action: Never exceed the boat capacity plate for combined weight of people, dogs, decoys, motor, and gear, keeping loads low and centered to preserve freeboard in chop. @H18,X17
-action: Wear a buckled USCG-approved PFD or flotation coat at all times afloat because cold-water shock causes involuntary gasping and rapid swim failure within minutes. @H18,X17
-action: Carry waterproof communication and thermal recovery gear on shore or in a clipped dry bag, and cancel open-water crossings whenever autumn gusts build steep waves. @H18,X17
-failure: Overloading a flat-bottom skiff with wet gear and standing up to shoot in cold wind causes instantaneous capsizing and hypothermia. @H18,X17
-verify: Load stays well below rated capacity, all occupants wear buckled PFDs, and wind/wave forecast supports safe return. @H18,X17
-stop: Stop launching or immediately head for the nearest lee shore if waves splash over the bow or gusts intensify. @H18,X17
+diagram: Compare freeboard | Check actual boat limits | Wear flotation and check weather
+visual: Two cutaway side views show the same small-boat hull on level water. The more heavily loaded hull sits lower so the vertical distance from the waterline to the gunwale is smaller. No load mass, rated capacity or approved sea state is given. Conceptual, not to scale.
+action: Check the applicable limits for people, weight and power on the actual boat and its instructions. Account for all occupants and gear; heavy loading reduces freeboard. @H19,H18,ED
+action: Wear a correctly fitted and fastened USCG-approved life jacket appropriate to the activity and conditions. @X04,X24,H18
+action: Check forecast, communications and a safe return plan. Keep essential signaling equipment accessible and stay ashore if conditions exceed the boat or party. @H18,H19,T06,ED
+failure: A heavily loaded small boat has less freeboard. Waves can enter more readily, and unnecessary movement can increase instability. @H19,H18,ED
+verify: Check the actual vessel limits, worn flotation and a weather-appropriate plan independently. The sketch gives no approved load. @H19,X24,H18
+stop: Do not launch if loading or weather is unsafe or uncertain. If conditions deteriorate afloat, seek safe assistance and follow the emergency plan. @H19,H18,T06,ED
 reviewer: Boating-safety and cold-water rescue reviewer
 
 Z06-P37 | Field-Dressing Hygiene and Contamination Prevention | New manuscript (Z06 P17 field hygiene)
@@ -604,11 +604,11 @@ Z06-P44 | Black Bear Encounter Avoidance and Attractant Control | New manuscript
 objective: Prevent black bear conflicts around fishing shores, camps, and game-processing sites through strict attractant discipline and calm response.
 applies: Northern and central Minnesota forests, Boundary Waters, and bear-range shorelines.
 equipment: Bear-resistant food canister/locker, clean fish-disposal plan, bear spray where lawful and trained.
-diagram: Secure all food and fish waste | Make calm noise in dense brush | Back away slowly; never run
-visual: Conceptual three-tier bear-safety ladder moving from attractant prevention to calm stand-ground/back-away deterrence and reporting.
-action: Store all food, fish bait, coolers, cooking grease, and scented toiletries in bear-resistant containers or approved elevated hangs away from sleeping tents, and clean fish well away from camp. @H12
-action: Make periodic calm voice noise along noisy streams or thick berry brush so bears hear you early, and never approach a bear or come between a sow and cubs. @H12
-action: If a black bear approaches, remain calm, stand tall, speak firmly, keep children/dogs close, back away slowly without running, and fight back vigorously if a rare predatory black-bear contact attack occurs. @H12
+diagram: Keep the sleeping area clear | Secure food and trash | Give a bear space to leave
+visual: A tent and a closed bear-resistant food locker occupy separate areas of camp. A food bag and a tied trash bag are grouped by the locker for storage. They do not belong inside the tent. Use the storage method required by the land manager. Conceptual, not to scale.
+action: Store food, fish bait, trash and scented items outside the sleeping area according to the land manager’s rules. Use an approved bear-resistant container where required. @H12
+action: Stay together and avoid surprising bears on trails. Never approach a bear, corner it or pass between an adult and cubs. @H12
+action: If you see a bear before it notices you, stay calm, give it an escape route and move away quietly. Follow local, species-specific guidance for other encounters. @H12
 failure: Keeping fish guts near camp, running from a bear, or feeding wildlife habituates bears and causes dangerous camp raids and attacks. @H12
 verify: Camp is strictly scent-clean, fish offal is properly managed far from sleeping areas, and party members know calm encounter steps. @H12
 stop: Stop camping at a site showing persistent bold bear visits; relocate safely and report aggressive habituated bears to MN DNR. @H12,H15
@@ -618,8 +618,8 @@ Z06-P45 | Gray Wolf Legal Protection and Safe Encounter Boundaries | New manuscr
 objective: Respect federal/state legal protections for gray wolves while protecting pets and responding calmly to rare close encounters.
 applies: Northern Minnesota forests, trails, and rural edges within wolf range.
 equipment: Short sturdy dog leash, flashlight/noise maker, DNR contact info.
-diagram: Keep dogs leashed near wolf sign | Stand tall and assert presence | Respect strict legal protection
-visual: Conceptual boundary plate pairing gray wolf legal protection status with pet-leashing prevention and calm hazing guidance.
+diagram: Keep dogs leashed | Secure pet food and waste | Avoid contact and follow agency guidance
+visual: A handler holds a leash connected to the dog beside the trail. Nearby, a closed food bin represents securing pet food between feedings. These measures reduce invitations for contact. Neither tracks nor a distant silhouette qualifies a species identification. Conceptual, not to scale.
 action: Consult current state and federal wolf protection rules for the location before any interaction. Maintain distance and do not feed or approach wolves. @H13
 action: Keep dogs on short leashes on trails and under close visual supervision near active wolf sign or hunting/baiting areas because domestic dogs can trigger territorial wolf aggression. @H13
 action: If a wolf approaches closely and does not retreat, stand tall, wave arms, shout firmly, keep pets close, back slowly toward shelter, and report bold or food-conditioned wolves to MN DNR. @H13,H15
@@ -628,18 +628,18 @@ verify: Pets stay leashed in active wolf range, attractants are secured, and bol
 stop: Stop advancing along a trail showing fresh wolf kills or territorial howling; leash pets tightly and retreat calmly. @H13
 reviewer: Large-carnivore biologist and legal reviewer
 
-Z06-P46 | Moose, Rutting Deer and Protective Parent Wildlife Boundaries | New manuscript (Z06 P17 wildlife avoidance)
-objective: Avoid severe blunt trauma from defensive moose, rutting bucks, and protective mothers by giving large ungulates wide space.
+Z06-P46 | Give moose and calves room on shared trails | New manuscript (Z06 P17 wildlife avoidance)
+objective: Recognize when your presence changes a moose’s behavior and leave room for a cow and calf to move together.
 applies: Northern Minnesota moose bogs, trails, and autumn hardwood forests.
 equipment: Binoculars for distant viewing, solid tree cover awareness.
-diagram: Give moose wide buffer always | Watch ears-back charge warning | Put solid trees between you and moose
-visual: Conceptual warning plate highlighting moose defensive posture (laid-back ears, raised hackles) and rapid retreat behind solid cover.
-action: Give moose—especially cows with calves in spring/summer and bulls during autumn rut—extremely wide distance because moose charge rapidly and stomp threats with lethal force. @H16,L04
-action: Recognize warning signs immediately: pinned-back ears, raised neck hackles, lip licking, head lowering, or stomping hooves mean you are far too close. @H16
-action: Back away calmly and put large solid tree trunks, boulders, or a vehicle between yourself and an agitated moose or rutting buck; keep dogs tightly leashed because dogs provoke moose charges back toward owners. @H16
+diagram: Give the animals room | Stay out from between cow and calf | Use solid cover when needed
+visual: A cow moose and a calf stand together beyond a tree. A person on the other side moves farther away; the retreat arrow stays outside the space between the animals. The tree represents solid cover if an encounter escalates. No fixed safe distance is implied. Conceptual, not to scale.
+action: Give moose plenty of space. Avoid walking between a cow and her calf. Be especially alert near calves or a bull during the rut. @H16,L04
+action: A moose that changes behavior, puts its ears back or raises neck hair may be stressed by your presence. Move away before the encounter escalates. @H16
+action: Keep dogs under control. If a moose approaches aggressively, get behind a solid object such as a large tree or vehicle when possible. Use species-specific agency guidance for other animals. @H16
 failure: Crowding a moose for a photograph or letting an unleashed dog bark at a cow with calf triggers immediate high-speed defensive charges. @H16
 verify: Observers maintain distant binocular viewing, leash dogs strictly, and yield trails immediately to large ungulates. @H16
-stop: Stop and move behind solid cover at the very first sign of pinned ears, staring, or approach by any moose or rutting deer. @H16
+stop: If a moose moves toward you or shows stress, move away and use solid cover when needed. Do not pass between a cow and calf. @H16
 reviewer: Large-mammal wildlife safety specialist
 
 Z06-P47 | Turn In Poachers (TIP) and Non-Confrontational Violation Reporting | New manuscript (Z06 P17 incident reporting)

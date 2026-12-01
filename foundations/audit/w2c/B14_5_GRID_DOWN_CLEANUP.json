@@ -1,0 +1,2531 @@
+{
+  "batch": "W2C-B14.5",
+  "checkpoint_base": "34c75e89f29dc1e4cbae61cd8b962777d06e5140",
+  "publication": "HOLD",
+  "pages_count": 29,
+  "atlas_entries_updated": [
+    "Z16-P03",
+    "Z16-P04",
+    "Z16-P05",
+    "Z16-P06",
+    "Z16-P08",
+    "Z16-P10",
+    "Z16-P12",
+    "Z16-P14",
+    "Z16-P19",
+    "Z16-P26",
+    "Z16-P35"
+  ],
+  "evidence_decision": "W2C-E078",
+  "pages": [
+    {
+      "page_id": "Z04-P51",
+      "title": "Enforce potable-water boundaries for hygiene, wounds and infant formula",
+      "claims": [
+        "ED",
+        "P26",
+        "P36",
+        "T01",
+        "T02",
+        "W07",
+        "W15",
+        "W29"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Enforce potable-water boundaries for hygiene, wounds and infant formula",
+        "actions": [
+          "Use only bottled or properly boiled-and-cooled water for drinking, brushing teeth, washing ready-to-eat produce, making ice and washing food-contact dishes.",
+          "Treat infant formula as its own task (see Z14-P74): ready-to-feed is safest, especially under 2 months, premature or with a weakened immune system. Powder is not sterile, so safe water alone is not enough; follow current CDC and local directions. Under a chemical advisory, boiling does not help: use bottled water or ready-to-feed.",
+          "Rinse open wounds only with confirmed clean potable water (or sterile saline if available); never irrigate wounds with untreated stream, flood or bloom-affected water.",
+          "Under a Do Not Use advisory, obey official prohibitions on bathing, dishwashing and skin contact completely until authorities lift the order."
+        ],
+        "stop": "If safe water cannot be secured for infant formula or wound care, prioritize ready-to-feed liquid formula and request immediate public-health or medical assistance.",
+        "diagram": "Drinking, teeth, food & ice: potable water | Infant formula: separate rules; ready-to-feed safest | Do-Not-Use: zero tap contact",
+        "visual": "Task routing: drinking, teeth, food and dish tasks use verified potable water; infant formula follows its own CDC rules; wounds get potable water or saline; a Do Not Use notice stops all tap contact. Conceptual, not to scale.",
+        "svg_desc": "Left: water that is bottled or boiled and cooled feeds drinking, tooth brushing, washing produce, making ice and washing dishes; wounds are rinsed only with clean potable water or sterile saline. Upper right: infant formula follows its own rules. Ready-to-feed formula is safest, especially for infants under 2 months, born prematurely or with a weakened immune system. Powdered formula is not sterile, so safe water alone does not make it safe; follow current CDC directions for the infant. Under a chemical advisory, boiling does not help: use bottled water or ready-to-feed. Lower right: a Do Not Use notice means no tap contact at all. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z04-P51 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 POTABLE WATER ONLY",
+          "INFANT FORMULA: ITS OWN RULES",
+          "\u2715 DO NOT USE NOTICE",
+          "SAFE",
+          "bottled, or",
+          "boiled and",
+          "cooled",
+          "drinking",
+          "teeth",
+          "produce",
+          "ice",
+          "dishes",
+          "wounds: clean potable",
+          "water or sterile saline",
+          "never stream, flood or advisory tap water",
+          "for any of these tasks",
+          "ready-to-feed: safest, especially",
+          "under 2 months, premature or weak immunity",
+          "powder is not sterile: safe water alone is",
+          "not enough; follow CDC steps (Z14-P74)",
+          "chemical advisory: boiling does not",
+          "help; use bottled or ready-to-feed",
+          "no tap contact: no drinking, bathing,",
+          "dishwashing or skin contact",
+          "No safe water for formula or wounds: use ready-to-feed and get public-health or medical help."
+        ]
+      },
+      "after": {
+        "title": "Enforce potable-water boundaries for hygiene, wounds and infant formula",
+        "actions": [
+          "Use only bottled or properly boiled-and-cooled water for drinking, brushing teeth, washing ready-to-eat produce, making ice and washing food-contact dishes.",
+          "Treat infant formula as its own task (see Z14-P74): ready-to-feed is safest, especially under 2 months, premature or with a weakened immune system. Powder is not sterile, so safe water alone is not enough; follow current CDC and local directions. Under a chemical advisory, boiling does not help: use bottled water or ready-to-feed.",
+          "Rinse open wounds only with confirmed clean potable water (or sterile saline if available); never irrigate wounds with untreated stream, flood or bloom-affected water.",
+          "Under a Do Not Use advisory, obey official prohibitions on bathing, dishwashing and skin contact completely until authorities lift the order."
+        ],
+        "stop": "Without safe water for formula or wounds, stay on ready-to-feed or bottled water (never raw, flood or advisory tap), call for help if able, or seek in-person care offline.",
+        "diagram": "Drinking, teeth, food & ice: potable water | Infant formula: separate rules; ready-to-feed safest | Do-Not-Use: zero tap contact",
+        "visual": "Task routing: drinking, teeth, food and dish tasks use verified potable water; infant formula follows its own CDC rules; wounds get potable water or saline; a Do Not Use notice stops all tap contact. Conceptual, not to scale.",
+        "svg_desc": "Left: water that is bottled or boiled and cooled feeds drinking, tooth brushing, washing produce, making ice and washing dishes; wounds are rinsed only with clean potable water or sterile saline. Upper right: infant formula follows its own rules. Ready-to-feed formula is safest, especially for infants under 2 months, born prematurely or with a weakened immune system. Powdered formula is not sterile, so safe water alone does not make it safe; follow current CDC directions for the infant. Under a chemical advisory, boiling does not help: use bottled water or ready-to-feed. Lower right: a Do Not Use notice means no tap contact at all. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z04-P51 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 POTABLE WATER ONLY",
+          "INFANT FORMULA: ITS OWN RULES",
+          "\u2715 DO NOT USE NOTICE",
+          "SAFE",
+          "bottled, or",
+          "boiled and",
+          "cooled",
+          "drinking",
+          "teeth",
+          "produce",
+          "ice",
+          "dishes",
+          "wounds: clean potable",
+          "water or sterile saline",
+          "never stream, flood or advisory tap water",
+          "for any of these tasks",
+          "ready-to-feed: safest, especially",
+          "under 2 months, premature or weak immunity",
+          "powder is not sterile: safe water alone is",
+          "not enough; follow CDC steps (Z14-P74)",
+          "chemical advisory: boiling does not",
+          "help; use bottled or ready-to-feed",
+          "no tap contact: no drinking, bathing,",
+          "dishwashing or skin contact",
+          "No safe water: use ready-to-feed/bottled; call if able or seek in-person care offline."
+        ]
+      }
+    },
+    {
+      "page_id": "Z10-P26",
+      "title": "Handle chemical and electrical burns with scene isolation before care",
+      "claims": [
+        "M07",
+        "M15",
+        "M16",
+        "M18",
+        "M32",
+        "T01",
+        "T02"
+      ],
+      "changed_fields": [
+        "actions",
+        "stop"
+      ],
+      "before": {
+        "title": "Handle chemical and electrical burns with scene isolation before care",
+        "actions": [
+          "Stay back from energized equipment, floodwater or downed lines. Call 911 and approach only after qualified personnel or the dispatcher confirm the area is safe.",
+          "For chemical skin exposure, keep yourself clear of contamination, start decontamination as directed by the product label, Safety Data Sheet or Poison Control, and remove contaminated clothing if safe. For many liquid splashes, start rinsing promptly with running water unless that guidance says otherwise. Identify dry or water-reactive material to dispatch rather than improvising its treatment.",
+          "Call 911 for serious electrical injury, breathing difficulty or collapse. Contact Poison Control promptly for substance-specific skin or eye instructions. Read the label from a safe location."
+        ],
+        "stop": "Any electrical contact, loss of consciousness, chest pain, or chemical eye/airway exposure requires immediate emergency medical evaluation.",
+        "diagram": "Electrical: stay back until confirmed safe | Chemical: label, SDS or Poison Control first | 911: electrical injury, eye or airway",
+        "visual": "System boundary diagram: no approach to an energized victim until qualified personnel or the dispatcher confirm safety; chemical care follows the label, Safety Data Sheet or Poison Control, with prompt rinsing for many liquids and dry or water-reactive material reported rather than wetted; 911 for electrical injury and eye or airway exposure. Conceptual, not to scale.",
+        "svg_desc": "SYSTEM SEPARATION & BOUNDARY: Electrical: stay back until confirmed safe | Chemical: label, SDS or Poison Control first | 911: electrical injury, eye or airway \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z10-P26 \u00b7 SYSTEM SEPARATION & BOUNDARY (CONCEPTUAL, NOT TO SCALE)",
+          "ELECTRICAL HAZARD Stay",
+          "back until confirmed",
+          "safe",
+          "CHEMICAL CARE Label,",
+          "SDS or Poison Control",
+          "EMERGENCY CARE 911:",
+          "electrical, eye,",
+          "airway",
+          "Never touch an energized victim; ask before wetting dry or water-reactive chemicals",
+          "Electrical: stay back",
+          "until confirmed safe",
+          "Chemical: label, SDS or",
+          "Poison Control first",
+          "911: electrical injury,",
+          "eye or airway"
+        ]
+      },
+      "after": {
+        "title": "Handle chemical and electrical burns with scene isolation before care",
+        "actions": [
+          "Stay back from energized equipment, floodwater or downed lines. Call 911 when able and approach only after qualified personnel or dispatch confirm safety; if offline, never touch an energized victim or wade into floodwater.",
+          "For chemical skin exposure, avoid contamination, follow the product label, Safety Data Sheet or Poison Control, and remove contaminated clothing if safe. Rinse many liquid splashes promptly with water unless guided otherwise. Report dry or water-reactive material rather than improvising wetting (if offline, follow label/SDS only).",
+          "Call 911 for serious electrical injury, breathing trouble or collapse, and contact Poison Control promptly when able; if offline, read the label safely, stay clear of hazards and arrange safe emergency transport."
+        ],
+        "stop": "Electrical contact, collapse, chest pain or chemical eye/airway exposure requires urgent medical care; offline, stay clear of live current and fumes and seek care safely.",
+        "diagram": "Electrical: stay back until confirmed safe | Chemical: label, SDS or Poison Control first | 911: electrical injury, eye or airway",
+        "visual": "System boundary diagram: no approach to an energized victim until qualified personnel or the dispatcher confirm safety; chemical care follows the label, Safety Data Sheet or Poison Control, with prompt rinsing for many liquids and dry or water-reactive material reported rather than wetted; 911 for electrical injury and eye or airway exposure. Conceptual, not to scale.",
+        "svg_desc": "SYSTEM SEPARATION & BOUNDARY: Electrical: stay back until confirmed safe | Chemical: label, SDS or Poison Control first | 911: electrical injury, eye or airway \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z10-P26 \u00b7 SYSTEM SEPARATION & BOUNDARY (CONCEPTUAL, NOT TO SCALE)",
+          "ELECTRICAL HAZARD Stay",
+          "back until confirmed",
+          "safe",
+          "CHEMICAL CARE Label,",
+          "SDS or Poison Control",
+          "EMERGENCY CARE 911:",
+          "electrical, eye,",
+          "airway",
+          "Never touch an energized victim; ask before wetting dry or water-reactive chemicals",
+          "Electrical: stay back",
+          "until confirmed safe",
+          "Chemical: label, SDS or",
+          "Poison Control first",
+          "911: electrical injury,",
+          "eye or airway"
+        ]
+      }
+    },
+    {
+      "page_id": "Z11-P63",
+      "title": "Call at once with your location first and keep a structured rescue report ready",
+      "claims": [
+        "ED",
+        "N09",
+        "T02",
+        "T06",
+        "T11",
+        "T17"
+      ],
+      "changed_fields": [
+        "stop",
+        "diagram",
+        "visual",
+        "svg_desc",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Call at once with your location first and keep a structured rescue report ready",
+        "actions": [
+          "For unresponsiveness, abnormal breathing, severe bleeding or any doubt, call, text or press SOS now; do not stop to write notes first. With a phone, keep giving care while you talk to the dispatcher and follow the dispatcher's instructions.",
+          "Lead with LOCATION FIRST when speaking or texting (place name, trail or road, coordinates with their format, or your last known point) so that if the call drops, dispatch still knows where to send help.",
+          "Keep a six-item report ready as an aid, not a precondition: (1) location format and last known point, (2) people and injuries, (3) red flags (responsiveness, breathing, bleeding, cold or heat), (4) access hazards, (5) shelter, water and battery, (6) stay-put plan and callback number. Fill it in before the trip and complete it while help is on the way or when the dispatcher asks."
+        ],
+        "stop": "Never hang up on 911 until the dispatcher instructs you to, and follow all dispatcher safety and medical instructions strictly within your training.",
+        "diagram": "Life threat: call now, location first | Report card: six items prepared ahead | Add details while help is on the way",
+        "visual": "Call-first sequence: an immediate call that leads with location for any life threat, beside a six-item report card prepared before the trip and completed while help is on the way. Conceptual, not to scale.",
+        "svg_desc": "Left: a caller kneels beside a person who is unresponsive, breathing abnormally or bleeding severely, calls at once on a phone and keeps giving care while talking, saying the location first: trail, landmark or coordinates with their format. Centre: if the call drops, dispatch already has the location. Right: a six-item report card filled in before the trip (location and last known point, people and injuries, breathing, bleeding and warmth, access hazards, shelter, water and battery, stay-put plan and callback number) and completed while help is on the way; it is never a reason to delay the call. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z11-P63 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 LIFE THREAT: CALL NOW",
+          "IF THE CALL DROPS",
+          "\u2713 REPORT CARD READY",
+          "Location first:",
+          "trail, landmark or",
+          "coordinates + format",
+          "unresponsive,",
+          "abnormal breathing",
+          "or severe bleeding",
+          "keep giving care while you talk",
+          "dispatch",
+          "location given first",
+          "is already received:",
+          "dispatch still knows",
+          "where to send help",
+          "1",
+          "location, last known point",
+          "2",
+          "people and injuries",
+          "3",
+          "breathing, bleeding, warmth",
+          "4",
+          "access hazards",
+          "5",
+          "shelter, water, battery",
+          "6",
+          "stay-put plan, callback no.",
+          "filled in before the trip,",
+          "finished while help comes",
+          "Never hang up until the dispatcher says so; follow their instructions within your training."
+        ]
+      },
+      "after": {
+        "title": "Call at once with your location first and keep a structured rescue report ready",
+        "actions": [
+          "For unresponsiveness, abnormal breathing, severe bleeding or any doubt, call, text or press SOS now; do not stop to write notes first. With a phone, keep giving care while you talk to the dispatcher and follow the dispatcher's instructions.",
+          "Lead with LOCATION FIRST when speaking or texting (place name, trail or road, coordinates with their format, or your last known point) so that if the call drops, dispatch still knows where to send help.",
+          "Keep a six-item report ready as an aid, not a precondition: (1) location format and last known point, (2) people and injuries, (3) red flags (responsiveness, breathing, bleeding, cold or heat), (4) access hazards, (5) shelter, water and battery, (6) stay-put plan and callback number. Fill it in before the trip and complete it while help is on the way or when the dispatcher asks."
+        ],
+        "stop": "Never hang up until dispatch says so; follow instructions within your training. If no signal works, stay with an unstable casualty, give safe care within your training, send a runner only when safe and never attempt unverified care.",
+        "diagram": "Life threat: call now, location first | Report card: six items prepared ahead | Dropped/no signal: care in training",
+        "visual": "Call-first sequence: immediate call with location first, dropped-call and no-signal fallback (safe care in training), and six-item report card prepared ahead. Conceptual, not to scale.",
+        "svg_desc": "Left: a caller kneels beside a person who is unresponsive, breathing abnormally or bleeding severely, calls at once on a phone and keeps giving care while talking, saying the location first: trail, landmark or coordinates with their format. Centre: if the call drops, dispatch already has the location; if no signal works at all, keep giving safe care within training, protect warmth and send a runner only when safe without abandoning an unstable person. Right: a six-item report card filled in before the trip (location and last known point, people and injuries, breathing, bleeding and warmth, access hazards, shelter, water and battery, stay-put plan and callback number) and completed while help is on the way; it is never a reason to delay the call. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z11-P63 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 LIFE THREAT: CALL NOW",
+          "DROPPED / NO SIGNAL",
+          "\u2713 REPORT CARD READY",
+          "Location first:",
+          "trail, landmark or",
+          "coordinates + format",
+          "unresponsive,",
+          "abnormal breathing",
+          "or severe bleeding",
+          "keep giving care while you talk",
+          "dispatch",
+          "location given first",
+          "stays with dispatch;",
+          "no signal: stay with",
+          "unstable casualty, care",
+          "within training",
+          "1",
+          "location, last known point",
+          "2",
+          "people and injuries",
+          "3",
+          "breathing, bleeding, warmth",
+          "4",
+          "access hazards",
+          "5",
+          "shelter, water, battery",
+          "6",
+          "stay-put plan, callback no.",
+          "filled in before the trip,",
+          "finished while help comes",
+          "Never hang up until dispatch says so; no signal: protect/care in training, send runner if safe."
+        ]
+      }
+    },
+    {
+      "page_id": "Z12-P09",
+      "title": "Stage a winter vehicle emergency kit and stranded-blizzard response",
+      "claims": [
+        "C07",
+        "C16",
+        "E14",
+        "E25",
+        "E28",
+        "ED",
+        "T01",
+        "T06",
+        "T12"
+      ],
+      "changed_fields": [
+        "actions",
+        "stop",
+        "diagram",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Stage a winter vehicle emergency kit and stranded-blizzard response",
+        "actions": [
+          "Pack winter survival layers INSIDE the passenger cabin (not locked in an unreachable iced trunk) before winter travel, keeping fuel tanks at least half full during cold snaps.",
+          "If stranded in a blizzard with no immediately visible safe building, STAY WITH THE VEHICLE, call 911/contact with mile marker or road name, tie a bright cloth to the antenna or door when wind permits and rely on dry layers first.",
+          "Run the engine only about 10 minutes each hour for heat, after clearing snow from the exhaust pipe and with a window open a little; never run a vehicle in a garage or with a blocked tailpipe, and shut it off immediately if exhaust odor or dizziness occurs."
+        ],
+        "stop": "If the vehicle sits in an active traffic lane, floodwater, fire risk or suspected CO buildup, exit immediately to the safest off-road clear refuge and call 911.",
+        "diagram": "Cabin blankets, shovel & light | Stay w/ safe vehicle & call 911 | Keep tailpipe clear; zero CO sleep",
+        "visual": "A car stranded in snow: occupants stay inside with the kit in the cabin, a bright cloth on the antenna, the exhaust pipe dug clear, a window open a little and the engine run about 10 minutes each hour; a snow-blocked tailpipe sending exhaust into the cabin is crossed out. Conceptual, not to scale.",
+        "svg_desc": "Left: a car stranded in a snowdrift. Occupants stay inside with the winter kit in the cabin; a bright cloth on the antenna makes the car visible; the exhaust pipe is dug clear before the engine runs, a window is open a little and the engine runs about 10 minutes each hour for heat. Right: a snow-blocked tailpipe sends exhaust and carbon monoxide into the cabin; this is crossed out. Leaving the car in blowing snow quickly disorients people. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z12-P09 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 STAY, CLEAR, VENTILATE",
+          "\u2715 BLOCKED TAILPIPE",
+          "exhaust pipe dug clear",
+          "before the engine runs",
+          "bright cloth on",
+          "the antenna",
+          "window open a little",
+          "engine about",
+          "10 min each hour",
+          "stay inside: blowing snow disorients;",
+          "kit, blankets and light in the cabin",
+          "snow-blocked tailpipe:",
+          "exhaust and CO enter",
+          "Car in a traffic lane, floodwater or fire, or exhaust smell or dizziness: get out to safety; call 911."
+        ]
+      },
+      "after": {
+        "title": "Stage a winter vehicle emergency kit and stranded-blizzard response",
+        "actions": [
+          "Pack winter survival layers INSIDE the passenger cabin (not locked in an unreachable iced trunk) before winter travel, keeping fuel tanks at least half full during cold snaps.",
+          "If stranded in a blizzard with no immediately visible safe building, STAY WITH THE VEHICLE, call 911 or an emergency contact with mile marker or road name when signal works, tie a bright cloth to the antenna or door when wind permits and rely on dry layers first; if no signal works, stay inside with visible markers until the storm clears or responders arrive rather than walking into whiteout blindness.",
+          "Run the engine only about 10 minutes each hour for heat, after clearing snow from the exhaust pipe and with a window open a little; never run a vehicle in a garage or with a blocked tailpipe, and shut it off immediately if exhaust odor or dizziness occurs."
+        ],
+        "stop": "If the vehicle sits in an active traffic lane, floodwater, fire risk or suspected CO buildup, exit immediately to the safest off-road clear refuge, call 911 when signal works and stay out of the hazard even if offline.",
+        "diagram": "Cabin blankets, shovel & light | Stay w/ safe vehicle; 911 if signal | Keep tailpipe clear; zero CO sleep",
+        "visual": "A car stranded in snow: occupants stay inside with the kit in the cabin, a bright cloth on the antenna, the exhaust pipe dug clear, a window open a little and the engine run about 10 minutes each hour; a snow-blocked tailpipe sending exhaust into the cabin is crossed out. Conceptual, not to scale.",
+        "svg_desc": "Left: a car stranded in a snowdrift. Occupants stay inside with the winter kit in the cabin; a bright cloth on the antenna makes the car visible; the exhaust pipe is dug clear before the engine runs, a window is open a little and the engine runs about 10 minutes each hour for heat. Right: a snow-blocked tailpipe sends exhaust and carbon monoxide into the cabin; this is crossed out. Leaving the car in blowing snow quickly disorients people. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z12-P09 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 STAY, CLEAR, VENTILATE",
+          "\u2715 BLOCKED TAILPIPE",
+          "exhaust pipe dug clear",
+          "before the engine runs",
+          "bright cloth on",
+          "the antenna",
+          "window open a little",
+          "engine about",
+          "10 min each hour",
+          "stay inside: blowing snow disorients;",
+          "kit, blankets and light in the cabin",
+          "snow-blocked tailpipe:",
+          "exhaust and CO enter",
+          "Traffic, flood, fire or CO smell: exit to off-road refuge; call 911 if signal; never walk blind."
+        ]
+      }
+    },
+    {
+      "page_id": "Z12-P10",
+      "title": "Manage freezing rain, sleet and glare-ice glaze storms safely",
+      "claims": [
+        "C16",
+        "E06",
+        "E10",
+        "E13",
+        "E25",
+        "E30",
+        "E31",
+        "ED",
+        "T01"
+      ],
+      "changed_fields": [
+        "actions",
+        "stop",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Manage freezing rain, sleet and glare-ice glaze storms safely",
+        "actions": [
+          "Delay travel and stay inside substantial shelter during freezing rain\u2014heavy glaze ice coats roads, steps and tree canopies rapidly, snapping thick live branches and power lines without warning.",
+          "Stay out of timbered woods and away from ice-loaded trees and lines; never go near a downed power line, and report it to the police or 911.",
+          "Recognize that freezing rain wets clothing fast at 31\u00b0F\u201333\u00b0F\u2014prime rapid hypothermia conditions\u2014requiring waterproof outer protection and traction cleats if short essential movement cannot wait."
+        ],
+        "stop": "Snapping ice-loaded branches, downed power lines, unwalkable glare ice or wet shivering chills require staying inside substantial shelter immediately.",
+        "diagram": "Glaze loads limbs & wires | Wet 32\u00b0F rain speeds hypothermia | Stay indoors; zero downed-wire touch",
+        "visual": "Glaze coating a tree and a power line until a limb breaks and the line comes down; nobody goes near the downed line, icy steps are avoided and people wait indoors through an outage that can last days. Conceptual, not to scale.",
+        "svg_desc": "Glaze from freezing rain coats a tree and a power line until a limb breaks and the line comes down; heavy ice can bring down trees and topple utility poles. Nobody goes near the downed line, which is reported to the police or 911. Even small amounts of ice make steps and roads dangerous. People wait indoors, where the outage can last days. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z12-P10 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2715 GLAZE LOAD AND DOWNED LINE",
+          "\u2713 WAIT INDOORS",
+          "heavy ice brings down",
+          "trees, poles and lines",
+          "never go near a downed",
+          "line; report it to",
+          "police or 911",
+          "stay indoors; the",
+          "outage can last days",
+          "even small amounts of",
+          "ice: icy steps, roads",
+          "Snapping limbs, downed lines, glare ice or wet shivering: stay inside substantial shelter."
+        ]
+      },
+      "after": {
+        "title": "Manage freezing rain, sleet and glare-ice glaze storms safely",
+        "actions": [
+          "Delay travel and stay inside substantial shelter during freezing rain\u2014heavy glaze ice coats roads, steps and tree canopies rapidly, snapping thick live branches and power lines without warning.",
+          "Stay out of timbered woods and away from ice-loaded trees and lines; never go near a downed power line, report it to police, 911 or the utility when phones work, and if phones are down warn others back and never touch, move or drive over a downed wire.",
+          "Recognize that freezing rain wets clothing fast at 31\u00b0F\u201333\u00b0F\u2014prime rapid hypothermia conditions\u2014requiring waterproof outer protection and traction cleats if short essential movement cannot wait."
+        ],
+        "stop": "Snapping ice-loaded branches, downed power lines, unwalkable glare ice or wet shivering chills require staying inside substantial shelter immediately and never attempting to clear or move downed wires even when utilities cannot be reached.",
+        "diagram": "Glaze loads limbs & wires | Wet 32\u00b0F rain speeds hypothermia | Stay indoors; zero downed-wire touch",
+        "visual": "Glaze coating a tree and a power line until a limb breaks and the line comes down; nobody goes near the downed line, icy steps are avoided and people wait indoors through an outage that can last days. Conceptual, not to scale.",
+        "svg_desc": "Glaze from freezing rain coats a tree and a power line until a limb breaks and the line comes down; heavy ice can bring down trees and topple utility poles. Nobody goes near the downed line, which is reported to the police or 911. Even small amounts of ice make steps and roads dangerous. People wait indoors, where the outage can last days. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z12-P10 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2715 GLAZE LOAD AND DOWNED LINE",
+          "\u2713 WAIT INDOORS",
+          "heavy ice brings down",
+          "trees, poles and lines",
+          "never go near a downed",
+          "line; warn others, call",
+          "911/police if phones work",
+          "stay indoors; the",
+          "outage can last days",
+          "even small amounts of",
+          "ice: icy steps, roads",
+          "Snapping limbs, downed lines or glare ice: stay indoors; never touch or clear downed wires."
+        ]
+      }
+    },
+    {
+      "page_id": "Z12-P19",
+      "title": "Keep children, pets and unequipped walking parties strictly on shore",
+      "claims": [
+        "E11",
+        "E12",
+        "E37",
+        "ED",
+        "T01",
+        "X01"
+      ],
+      "changed_fields": [
+        "actions",
+        "diagram",
+        "visual",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Keep children, pets and unequipped walking parties strictly on shore",
+        "actions": [
+          "Keep dogs leashed securely whenever walking near frozen ponds, storm retention basins, creeks or lakes so a dog chasing waterfowl cannot run onto thin ice and draw you out after it.",
+          "Establish bright visible land boundaries for children well back from ice edges, snow-covered docks and steep slippery banks, maintaining direct adult supervision.",
+          "If a pet breaks through ice, NEVER walk or crawl out onto weak ice after it\u2014call 911, call the dog calmly from solid shore and protect human lives first."
+        ],
+        "stop": "Any unverified shoreline ice edge, melted bank moat or open water pocket demands turning back onto solid land immediately.",
+        "diagram": "Leash pets & set child bounds | Zero walking on unverified ice | If pet falls in: stay on shore, call 911",
+        "visual": "Left, a family on land behind a marked boundary well back from a frozen pond, dog on a short leash; right, if a pet falls through: stay on shore, call 911 and call the dog, never walk out after it. Conceptual, not to scale.",
+        "svg_desc": "Left: a family walking beside a frozen pond stays on land behind a marked boundary well back from the ice edge, with the dog on a short leash and an adult close to the child. Right: if a pet falls through, stay on shore, call 911 and call the dog from shore; never walk or crawl onto the ice after it, because the Minnesota DNR warns not to risk your life to save a pet or other animal. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z12-P19 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 LEASH AND A SHORE LINE",
+          "frozen pond",
+          "boundary well back",
+          "from the edge",
+          "short leash; an adult within reach of the child",
+          "IF A PET FALLS THROUGH",
+          "stay on shore",
+          "call 911",
+          "call the dog from shore",
+          "never walk or",
+          "crawl out after it",
+          "MN DNR: do not risk your life",
+          "to save a pet or other animal",
+          "Never walk onto ice after a pet: stay on shore and call 911."
+        ]
+      },
+      "after": {
+        "title": "Keep children, pets and unequipped walking parties strictly on shore",
+        "actions": [
+          "Keep dogs leashed securely whenever walking near frozen ponds, storm retention basins, creeks or lakes so a dog chasing waterfowl cannot run onto thin ice and draw you out after it.",
+          "Establish bright visible land boundaries for children well back from ice edges, snow-covered docks and steep slippery banks, maintaining direct adult supervision.",
+          "If a pet breaks through ice, NEVER walk or crawl out onto weak ice after it\u2014stay on solid shore, call 911 when communication is available, call the dog calmly from shore and protect human lives first even if no phone or signal works."
+        ],
+        "stop": "Any unverified shoreline ice edge, melted bank moat or open water pocket demands turning back onto solid land immediately.",
+        "diagram": "Leash pets & set child bounds | Zero walking on unverified ice | Pet falls in: stay on shore; 911 if able",
+        "visual": "Left, a family on land behind a marked boundary well back from a frozen pond, dog on a short leash; right, if a pet falls through: stay on shore, call 911 if able and call the dog from shore, never walk out after it even without signal. Conceptual, not to scale.",
+        "svg_desc": "Left: a family walking beside a frozen pond stays on land behind a marked boundary well back from the ice edge, with the dog on a short leash and an adult close to the child. Right: if a pet falls through, stay on shore, call 911 and call the dog from shore; never walk or crawl onto the ice after it, because the Minnesota DNR warns not to risk your life to save a pet or other animal. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z12-P19 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 LEASH AND A SHORE LINE",
+          "frozen pond",
+          "boundary well back",
+          "from the edge",
+          "short leash; an adult within reach of the child",
+          "IF A PET FALLS THROUGH",
+          "stay on shore",
+          "call 911 if able",
+          "call the dog from shore",
+          "never walk or",
+          "crawl out after it",
+          "MN DNR: do not risk your life",
+          "to save a pet or other animal",
+          "Never walk onto ice after a pet even without signal: stay on shore; call 911 if able."
+        ]
+      }
+    },
+    {
+      "page_id": "Z12-P22",
+      "title": "Execute shore-based witness Reach-Throw-Don't-Go ice rescue safely",
+      "claims": [
+        "E37",
+        "ED",
+        "T01",
+        "T02",
+        "X18",
+        "X20"
+      ],
+      "changed_fields": [
+        "actions",
+        "stop",
+        "diagram",
+        "visual",
+        "svg_desc",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Execute shore-based witness Reach-Throw-Don't-Go ice rescue safely",
+        "actions": [
+          "**STOP ON SOLID SHORE AND CALL 911 FIRST:** Never run or walk out onto broken ice toward a struggling victim\u2014running to the edge of the hole would most likely put two people in the water.",
+          "From stable shore, shout encouragement that help is coming, then reach with a rope, ladder or jumper cables or throw a rope or something that floats (have them tie the rope around themselves), only if it can be done without entering the hazard.",
+          "Let go of a reach aid if you are being pulled in. If safe help is out of reach, remain on shore and report the person\u2019s position to responders."
+        ],
+        "stop": "Stay on land. Do not enter the water or go onto ice to perform an improvised rescue.",
+        "diagram": "Call 911 & stay on solid shore | Shout, then reach or throw from shore | Let go if pulled; NEVER walk out on ice",
+        "visual": "Four steps from shore (call 911, shout, reach, throw) above a scene with the rescuer on solid shore throwing a line to the person in the hole and a crossed-out figure running out across the ice. Conceptual, not to scale.",
+        "svg_desc": "Four steps for a witness when someone falls through ice: call 911 first; shout encouragement that help is on the way; reach from shore with a rope, ladder or jumper cables, letting go if it starts to pull you in; throw a rope or something that floats and have them tie the rope around themselves. Below, the rescuer stays on solid shore and throws a line to the person in the hole; a figure running out across the ice is crossed out, because running to the edge of the hole would most likely put two people in the water. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z12-P22 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "1 CALL 911",
+          "call 911 first;",
+          "someone nearby may",
+          "have a phone",
+          "2 SHOUT",
+          "encourage them;",
+          "help is on the way",
+          "3 REACH",
+          "from shore: a rope,",
+          "ladder or jumper",
+          "cables; let go if it",
+          "pulls you in",
+          "4 THROW",
+          "a rope or something",
+          "that floats; have",
+          "them tie the rope",
+          "around themselves",
+          "\u2713 stay on solid shore",
+          "\u2715 running out to the edge: most likely",
+          "two people in the water",
+          "Stay on shore; let go of any reach aid that pulls you toward the hole."
+        ]
+      },
+      "after": {
+        "title": "Execute shore-based witness Reach-Throw-Don't-Go ice rescue safely",
+        "actions": [
+          "**STOP ON SOLID SHORE AND CALL 911 FIRST (when any phone works):** Never run or walk out onto broken ice toward a struggling victim\u2014running to the edge of the hole would most likely put two people in the water. If a second bystander is present, have them call 911 concurrently while shore assistance begins; if no phone or signal works, stay on solid shore and proceed immediately with Shout, Reach and Throw.",
+          "From stable shore, shout encouragement that help is coming, then reach with a rope, ladder or jumper cables or throw a rope or something that floats (have them tie the rope around themselves), only if it can be done without entering the hazard.",
+          "Let go of a reach aid if you are being pulled in. If safe help is out of reach, remain on shore, send another bystander for help if available, and report the person\u2019s position to responders when communication is available."
+        ],
+        "stop": "Stay on land even when no phone or responders can be reached. Do not enter the water or go onto ice to perform an improvised rescue.",
+        "diagram": "Call 911 if able & stay on solid shore | Shout, reach or throw from shore | Let go if pulled; NEVER walk out on ice",
+        "visual": "Four steps from shore (call 911 first if any phone works, shout, reach, throw) above a scene with the rescuer on solid shore throwing a line to the person in the hole and a crossed-out figure running out across the ice; shore-only rule holds even without a phone. Conceptual, not to scale.",
+        "svg_desc": "Four steps for a witness when someone falls through ice: call 911 first when any phone works (or have a bystander call concurrently), and if no phone or signal is available keep executing shore steps without going onto the ice; shout encouragement that help is on the way; reach from shore with a rope, ladder or jumper cables, letting go if it starts to pull you in; throw a rope or something that floats and have them tie the rope around themselves. Below, the rescuer stays on solid shore and throws a line to the person in the hole; a figure running out across the ice is crossed out, because running to the edge of the hole would most likely put two people in the water. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z12-P22 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "1 CALL 911",
+          "call 911 first if any",
+          "phone works; if none,",
+          "keep shore steps going",
+          "2 SHOUT",
+          "encourage them;",
+          "help is on the way",
+          "3 REACH",
+          "from shore: a rope,",
+          "ladder or jumper",
+          "cables; let go if it",
+          "pulls you in",
+          "4 THROW",
+          "a rope or something",
+          "that floats; have",
+          "them tie the rope",
+          "around themselves",
+          "\u2713 stay on solid shore",
+          "\u2715 running out to the edge: most likely",
+          "two people in the water",
+          "Stay on shore even without a phone; let go of any reach aid that pulls you toward the hole."
+        ]
+      }
+    },
+    {
+      "page_id": "Z12-P28",
+      "title": "Manage desert hydration, salt/electrolyte balance and water-rationing myths",
+      "claims": [
+        "E08",
+        "E40",
+        "E41",
+        "E42",
+        "ED",
+        "T02",
+        "T05",
+        "T09",
+        "W01",
+        "X07"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Manage desert hydration, salt/electrolyte balance and water-rationing myths",
+        "actions": [
+          "Drink before you feel thirsty, about 1 cup (8 oz) every 15 to 20 minutes in the heat, in small amounts often, rather than hoarding water in your pack until faint; dehydration is a primary contributor to heat exhaustion (\"drink your water, don't carry it into collapse\").",
+          "Eat regular meals and salty snacks to replace salt lost in sweat, adding balanced electrolyte drinks when sweating lasts several hours (NIOSH does not recommend salt tablets), and never drink more than 48 oz (1\u00bd quarts) an hour: too much water or other fluid can cause a medical emergency from low blood salt.",
+          "Cut water loss dramatically by stopping midday exertion, resting in shade and keeping mouth closed/breathing calmly rather than trying to find questionable desert plant juices (most cacti/desert plants cause vomiting and worse dehydration)."
+        ],
+        "stop": "Persistent vomiting, inability to keep fluids down, confusion, staggering or fainting requires stopping immediately in shade, cooling and calling 911.",
+        "diagram": "Drink before thirst: 1 cup per 15\u201320 min | Salt from food; never over 48 oz an hour | Never hoard water into collapse",
+        "visual": "An hourly drinking scale in ounces with NIOSH's 1 cup every 15 to 20 minutes (24 to 32 oz), the NPS quart an hour while hiking and the 48 oz ceiling, above hoarding versus drinking early and salt from food. Conceptual, not to scale apart from the ounce scale.",
+        "svg_desc": "An hourly drinking scale in ounces from 0 to 56. NIOSH advises 1 cup (8 ounces) of water every 15 to 20 minutes in the heat, 24 to 32 ounces an hour, starting before thirst; the National Park Service at Saguaro advises about 1 quart (32 ounces) per hour of hiking on hot, dry days. Above 48 ounces (1.5 quarts) an hour is marked as danger, because too much water or other fluid can drop blood salt to an emergency. Below: carrying water without drinking it invites dehydration, a primary contributor to heat exhaustion; small drinks often work better than large ones rarely; meals and salty snacks replace salt, with balanced electrolyte drinks when sweating lasts hours and no salt tablets. Conceptual, not to scale apart from the ounce scale.",
+        "svg_labels": [
+          "Z12-P28 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE EXCEPT OUNCE SCALE",
+          "HOW MUCH TO DRINK IN THE HEAT",
+          "0",
+          "8",
+          "16",
+          "24",
+          "32",
+          "40",
+          "48",
+          "56",
+          "oz per hour",
+          "1 cup every 15-20 min: 24-32 oz an hour (NIOSH)",
+          "never over 48 oz an hour",
+          "NPS: about 1 quart (32 oz) an hour hiking",
+          "over 48 oz: too much fluid can drop blood salt to an emergency",
+          "\u2715 HOARDING WATER",
+          "water carried, not drunk:",
+          "dehydration is a primary",
+          "cause of heat exhaustion",
+          "\u2713 BEFORE THIRST, OFTEN",
+          "by thirst you are already",
+          "behind; small drinks often",
+          "beat big ones rarely",
+          "\u2713 SALT FROM FOOD",
+          "meals and salty snacks replace",
+          "salt; electrolyte drinks if",
+          "sweating for hours; no tablets",
+          "Dizzy, sick or headachy: get out of the sun and drink; confusion: call 911."
+        ]
+      },
+      "after": {
+        "title": "Manage desert hydration, salt/electrolyte balance and water-rationing myths",
+        "actions": [
+          "Drink before you feel thirsty, about 1 cup (8 oz) every 15 to 20 minutes in the heat, in small amounts often, rather than hoarding water in your pack until faint; dehydration is a primary contributor to heat exhaustion (\"drink your water, don't carry it into collapse\").",
+          "Eat regular meals and salty snacks to replace salt lost in sweat, adding balanced electrolyte drinks when sweating lasts several hours (NIOSH does not recommend salt tablets), and never drink more than 48 oz (1\u00bd quarts) an hour: too much water or other fluid can cause a medical emergency from low blood salt.",
+          "Cut water loss dramatically by stopping midday exertion, resting in shade and keeping mouth closed/breathing calmly rather than trying to find questionable desert plant juices (most cacti/desert plants cause vomiting and worse dehydration)."
+        ],
+        "stop": "Persistent vomiting, inability to keep fluids down, confusion, staggering or fainting requires stopping immediately in shade, beginning rapid cooling and calling 911/SOS when communication is available; if offline, keep cooling continuously in shade, never force fluids into a confused or vomiting person and arrange safe transport without walking into peak heat.",
+        "diagram": "Drink before thirst: 1 cup per 15\u201320 min | Salt from food; never over 48 oz an hour | Never hoard water into collapse",
+        "visual": "An hourly drinking scale in ounces with NIOSH's 1 cup every 15 to 20 minutes (24 to 32 oz), the NPS quart an hour while hiking and the 48 oz ceiling, above hoarding versus drinking early and salt from food. Conceptual, not to scale apart from the ounce scale.",
+        "svg_desc": "An hourly drinking scale in ounces from 0 to 56. NIOSH advises 1 cup (8 ounces) of water every 15 to 20 minutes in the heat, 24 to 32 ounces an hour, starting before thirst; the National Park Service at Saguaro advises about 1 quart (32 ounces) per hour of hiking on hot, dry days. Above 48 ounces (1.5 quarts) an hour is marked as danger, because too much water or other fluid can drop blood salt to an emergency. Below: carrying water without drinking it invites dehydration, a primary contributor to heat exhaustion; small drinks often work better than large ones rarely; meals and salty snacks replace salt, with balanced electrolyte drinks when sweating lasts hours and no salt tablets. Conceptual, not to scale apart from the ounce scale.",
+        "svg_labels": [
+          "Z12-P28 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE EXCEPT OUNCE SCALE",
+          "HOW MUCH TO DRINK IN THE HEAT",
+          "0",
+          "8",
+          "16",
+          "24",
+          "32",
+          "40",
+          "48",
+          "56",
+          "oz per hour",
+          "1 cup every 15-20 min: 24-32 oz an hour (NIOSH)",
+          "never over 48 oz an hour",
+          "NPS: about 1 quart (32 oz) an hour hiking",
+          "over 48 oz: too much fluid can drop blood salt to an emergency",
+          "\u2715 HOARDING WATER",
+          "water carried, not drunk:",
+          "dehydration is a primary",
+          "cause of heat exhaustion",
+          "\u2713 BEFORE THIRST, OFTEN",
+          "by thirst you are already",
+          "behind; small drinks often",
+          "beat big ones rarely",
+          "\u2713 SALT FROM FOOD",
+          "meals and salty snacks replace",
+          "salt; electrolyte drinks if",
+          "sweating for hours; no tablets",
+          "Dizzy or sick: shade and drink; confusion: cool now, call 911 if signal; no fluids if vomiting."
+        ]
+      }
+    },
+    {
+      "page_id": "Z12-P32",
+      "title": "Stay with a disabled desert road vehicle and avoid lethal closed-cabin heat",
+      "claims": [
+        "E08",
+        "E19",
+        "E32",
+        "ED",
+        "N09",
+        "T06",
+        "T09",
+        "X07"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Stay with a disabled desert road vehicle and avoid lethal closed-cabin heat",
+        "actions": [
+          "Stay with the disabled vehicle on established roads\u2014cars are vastly easier for searchers and passing motorists to spot than a lone hiker, and walking miles in 110\u00b0F+ heat rapidly proves fatal.",
+          "Never sit inside a closed parked car in the sun: the interior climbs about 40\u00b0F within an hour, most of it in the first 30 minutes, and cracked windows do not slow it; rest in shade outside, such as a tarp on the vehicle's shaded side off hot asphalt.",
+          "Signal visibility clearly (raise the hood, display bright cloth, check cell/satellite signal from safe open ground) and conserve safe water by resting completely motionless in shade during peak heat."
+        ],
+        "stop": "Never leave a disabled vehicle on a traveled road unless a verified occupied building is plainly visible within a short safe walk; call 911/SOS immediately if heat illness appears.",
+        "diagram": "Closed car: about +40\u00b0F in an hour | Rig ventilated shade beside car | Stay visible; do NOT walk into heat",
+        "visual": "Left, a parked car's interior heating curve through the study values (about 40 F in an hour, 80 percent of it in the first 30 minutes; cracked windows no help); right, people resting in shade beside a visible disabled car instead of inside it or walking away. Conceptual, not to scale apart from the curve.",
+        "svg_desc": "Left: the rise in a parked car's interior temperature over 60 minutes on clear days, drawn as a schematic curve through the values a study of a dark sedan reports: about 40 degrees F hotter after an hour, 80 percent of that within the first 30 minutes, at outside temperatures of 72 to 96 F; windows cracked open did not slow it. Right: in a breakdown, people rest in shade beside the car, off hot asphalt, with the hood raised so searchers can see it, instead of sitting inside or walking away into the heat. Conceptual, not to scale apart from the curve.",
+        "svg_labels": [
+          "Z12-P32 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE EXCEPT CURVE",
+          "\u2715 INSIDE A PARKED CAR",
+          "\u2713 SHADE BESIDE THE CAR",
+          "0",
+          "10",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60",
+          "minutes parked",
+          "+0",
+          "+10",
+          "+20",
+          "+30",
+          "+40",
+          "+32 \u00b0F by 30 min (80%)",
+          "+40 \u00b0F by 60 min",
+          "cracked windows: no slower",
+          "\u00b0F",
+          "shade tarp on the shaded side, off asphalt",
+          "hood up, bright cloth: stay visible",
+          "Never walk away from a disabled car into the heat; call 911 or SOS if heat illness appears."
+        ]
+      },
+      "after": {
+        "title": "Stay with a disabled desert road vehicle and avoid lethal closed-cabin heat",
+        "actions": [
+          "Stay with the disabled vehicle on established roads\u2014cars are vastly easier for searchers and passing motorists to spot than a lone hiker, and walking miles in 110\u00b0F+ heat rapidly proves fatal.",
+          "Never sit inside a closed parked car in the sun: the interior climbs about 40\u00b0F within an hour, most of it in the first 30 minutes, and cracked windows do not slow it; rest in shade outside, such as a tarp on the vehicle's shaded side off hot asphalt.",
+          "Signal visibility clearly (raise the hood, display bright cloth, check cell/satellite signal from safe open ground) and conserve safe water by resting completely motionless in shade during peak heat."
+        ],
+        "stop": "Never leave a disabled vehicle on a traveled road unless a verified occupied building is plainly visible within a short safe walk; begin immediate shade and cooling if heat illness appears, call 911/SOS when signal works, and if no signal works stay visible beside the shaded vehicle rather than walking into midday heat.",
+        "diagram": "Closed car: about +40\u00b0F in an hour | Rig ventilated shade beside car | Stay visible; do NOT walk into heat",
+        "visual": "Left, a parked car's interior heating curve through the study values (about 40 F in an hour, 80 percent of it in the first 30 minutes; cracked windows no help); right, people resting in shade beside a visible disabled car instead of inside it or walking away. Conceptual, not to scale apart from the curve.",
+        "svg_desc": "Left: the rise in a parked car's interior temperature over 60 minutes on clear days, drawn as a schematic curve through the values a study of a dark sedan reports: about 40 degrees F hotter after an hour, 80 percent of that within the first 30 minutes, at outside temperatures of 72 to 96 F; windows cracked open did not slow it. Right: in a breakdown, people rest in shade beside the car, off hot asphalt, with the hood raised so searchers can see it, instead of sitting inside or walking away into the heat. Conceptual, not to scale apart from the curve.",
+        "svg_labels": [
+          "Z12-P32 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE EXCEPT CURVE",
+          "\u2715 INSIDE A PARKED CAR",
+          "\u2713 SHADE BESIDE THE CAR",
+          "0",
+          "10",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60",
+          "minutes parked",
+          "+0",
+          "+10",
+          "+20",
+          "+30",
+          "+40",
+          "+32 \u00b0F by 30 min (80%)",
+          "+40 \u00b0F by 60 min",
+          "cracked windows: no slower",
+          "\u00b0F",
+          "shade tarp on the shaded side, off asphalt",
+          "hood up, bright cloth: stay visible",
+          "Stay in shade beside car, never walk into heat; cool heat illness; call 911/SOS if signal."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P04",
+      "title": "Execute safe first-hour stabilization when residential power fails",
+      "claims": [
+        "D04",
+        "F04",
+        "U01",
+        "U04",
+        "U11",
+        "U12",
+        "U16"
+      ],
+      "changed_fields": [
+        "actions",
+        "stop"
+      ],
+      "before": {
+        "title": "Execute safe first-hour stabilization when residential power fails",
+        "actions": [
+          "Switch immediately to battery LED flashlights or lanterns\u2014never candles\u2014check whether neighbors also lost power, and report the outage to your utility via phone or outage line.",
+          "Record the exact power-loss clock time on paper, keep refrigerator and freezer doors closed to preserve cold air, and verify battery-backed CO and smoke alarms are operating.",
+          "Turn off or unplug sensitive electronics and high-draw heating/cooling appliances (leaving one single interior lamp switched on as a restoration indicator) to prevent overload or voltage-spike damage when power returns."
+        ],
+        "stop": "Smell of burning wiring, sizzling electrical panels, gas odors, or downed lines outside requires immediate evacuation and calling 911/utility from outside.",
+        "diagram": "Use LED lights (zero candles) | Log outage time; keep cold doors shut | Unplug surge-sensitive loads; leave 1 lamp",
+        "visual": "Four-step first-hour blackout stabilization plate mapping LED lighting, utility reporting/time logging, cold-door closure, and surge unplugging. Conceptual, not to scale.",
+        "svg_desc": "SEQUENTIAL INSTRUCTIONAL PLATE: Use LED lights (zero candles) | Log outage time; keep cold doors shut | Unplug surge-sensitive loads; leave 1 lamp \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P04 \u00b7 SEQUENTIAL INSTRUCTIONAL PLATE (CONCEPTUAL, NOT TO SCALE)",
+          "1",
+          "LED lights",
+          "Zero candles; check",
+          "neighbor power",
+          "2",
+          "Log & report",
+          "Write outage time;",
+          "call utility",
+          "3",
+          "Shut cold doors",
+          "Keep fridge &",
+          "freezer sealed tight",
+          "4",
+          "Unplug surges",
+          "Unplug",
+          "sensitive/heat",
+          "loads; 1 lamp",
+          "Burning wiring smell, gas odor or downed lines -> evacuate & call 911 outside",
+          "Use LED lights (zero",
+          "candles)",
+          "Log outage time; keep",
+          "cold doors shut",
+          "Unplug surge-sensitive",
+          "loads; leave 1 lamp"
+        ]
+      },
+      "after": {
+        "title": "Execute safe first-hour stabilization when residential power fails",
+        "actions": [
+          "Switch immediately to battery LED flashlights or lanterns\u2014never candles\u2014check whether neighbors also lost power, and report the outage to your utility when phone or outage lines work.",
+          "Record the exact power-loss clock time on paper, keep refrigerator and freezer doors closed to preserve cold air, and verify battery-backed CO and smoke alarms are operating.",
+          "Turn off or unplug sensitive electronics and high-draw heating/cooling appliances (leaving one single interior lamp switched on as a restoration indicator) to prevent overload or voltage-spike damage when power returns."
+        ],
+        "stop": "Smell of burning wiring, sizzling electrical panels, gas odors, or downed lines outside requires immediate evacuation to a safe distance, calling 911/utility from outside when phones work, and staying out without touching damaged equipment if phones are down.",
+        "diagram": "Use LED lights (zero candles) | Log outage time; keep cold doors shut | Unplug surge-sensitive loads; leave 1 lamp",
+        "visual": "Four-step first-hour blackout stabilization plate mapping LED lighting, utility reporting/time logging, cold-door closure, and surge unplugging. Conceptual, not to scale.",
+        "svg_desc": "SEQUENTIAL INSTRUCTIONAL PLATE: Use LED lights (zero candles) | Log outage time; keep cold doors shut | Unplug surge-sensitive loads; leave 1 lamp \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P04 \u00b7 SEQUENTIAL INSTRUCTIONAL PLATE (CONCEPTUAL, NOT TO SCALE)",
+          "1",
+          "LED lights",
+          "Zero candles; check",
+          "neighbor power",
+          "2",
+          "Log & report",
+          "Write outage time;",
+          "call utility",
+          "3",
+          "Shut cold doors",
+          "Keep fridge &",
+          "freezer sealed tight",
+          "4",
+          "Unplug surges",
+          "Unplug",
+          "sensitive/heat",
+          "loads; 1 lamp",
+          "Burning wiring smell, gas odor or downed lines -> evacuate & call 911 outside",
+          "Use LED lights (zero",
+          "candles)",
+          "Log outage time; keep",
+          "cold doors shut",
+          "Unplug surge-sensitive",
+          "loads; leave 1 lamp"
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P05",
+      "title": "Protect appliances and wiring from power-restoration voltage surges",
+      "claims": [
+        "ED",
+        "U01",
+        "U02",
+        "U03",
+        "U04"
+      ],
+      "changed_fields": [
+        "actions",
+        "stop"
+      ],
+      "before": {
+        "title": "Protect appliances and wiring from power-restoration voltage surges",
+        "actions": [
+          "Unplug computers, medical chargers, televisions, refrigerators/freezers (if unstable flickering brownouts persist), and space heaters that could turn on unattended when power suddenly returns.",
+          "Leave one low-wattage interior LED lamp switched on so you notice immediately when utility service returns, then wait several minutes for voltage to stabilize before reconnecting appliances one at a time.",
+          "Treat dim glowing lights, rhythmic flickering, humming motors, or hot outlets during partial restoration as hazardous brownout/open-neutral electrical faults\u2014shut off affected breakers or main switch if safe and report to your utility/electrician immediately."
+        ],
+        "stop": "Burning electrical odor, sparking outlets, or persistent half-voltage flickering requires switching off power if safe, exiting, and calling the utility or fire service.",
+        "diagram": "Unplug unattended heat & electronics | Keep 1 LED lamp as power-return cue | Wait for steady power; reconnect in steps",
+        "visual": "Correct versus incorrect surge-protection workflow contrasting unplugged heaters and staggered restoration against unattended appliances and brownout operation. Conceptual, not to scale.",
+        "svg_desc": "CORRECT VS INCORRECT CONFIGURATION: Unplug unattended heat & electronics | Keep 1 LED lamp as power-return cue | Wait for steady power; reconnect in steps \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P05 \u00b7 CORRECT VS INCORRECT CONFIGURATION (CONCEPTUAL, NOT TO SCALE)",
+          "STAGGERED SAFE RESTART",
+          "Unplug space heaters & electronics",
+          "early",
+          "Leave 1 LED lamp; wait steady power",
+          "SURGE & BROWNOUT HAZARD",
+          "Unattended heaters auto-start on",
+          "return",
+          "Running motors on flickering half-",
+          "power",
+          "Flickering dim power or hot outlets signal open-neutral faults \u2014 shut off & call pro",
+          "Unplug unattended heat &",
+          "electronics",
+          "Keep 1 LED lamp as",
+          "power-return cue",
+          "Wait for steady power;",
+          "reconnect in steps"
+        ]
+      },
+      "after": {
+        "title": "Protect appliances and wiring from power-restoration voltage surges",
+        "actions": [
+          "Unplug computers, medical chargers, televisions, refrigerators/freezers (if unstable flickering brownouts persist), and space heaters that could turn on unattended when power suddenly returns.",
+          "Leave one low-wattage interior LED lamp switched on so you notice immediately when utility service returns, then wait several minutes for voltage to stabilize before reconnecting appliances one at a time.",
+          "Treat dim glowing lights, rhythmic flickering, humming motors, or hot outlets during partial restoration as hazardous brownout/open-neutral electrical faults\u2014shut off affected breakers or the main switch ONLY if the panel is dry, clear and undamaged; if wet, hot, buzzing or sparking, do NOT touch the panel, evacuate and report to your utility or licensed electrician when phones work (if offline, keep circuits off and stay clear until inspected)."
+        ],
+        "stop": "Burning electrical odor, sparking outlets, hot/buzzing panels, or persistent half-voltage flickering requires leaving the panel untouched if wet or arcing, evacuating immediately, calling the utility or fire service when phones work, and staying out without DIY wiring repairs if phones are down.",
+        "diagram": "Unplug unattended heat & electronics | Keep 1 LED lamp as power-return cue | Wait for steady power; reconnect in steps",
+        "visual": "Correct versus incorrect surge-protection workflow contrasting unplugged heaters and staggered restoration against unattended appliances and brownout operation. Conceptual, not to scale.",
+        "svg_desc": "CORRECT VS INCORRECT CONFIGURATION: Unplug unattended heat & electronics | Keep 1 LED lamp as power-return cue | Wait for steady power; reconnect in steps \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P05 \u00b7 CORRECT VS INCORRECT CONFIGURATION (CONCEPTUAL, NOT TO SCALE)",
+          "STAGGERED SAFE RESTART",
+          "Unplug space heaters & electronics",
+          "early",
+          "Leave 1 LED lamp; wait steady power",
+          "SURGE & BROWNOUT HAZARD",
+          "Unattended heaters auto-start on",
+          "return",
+          "Running motors on flickering half-",
+          "power",
+          "Flickering dim power or hot outlets signal open-neutral faults \u2014 shut off & call pro",
+          "Unplug unattended heat &",
+          "electronics",
+          "Keep 1 LED lamp as",
+          "power-return cue",
+          "Wait for steady power;",
+          "reconnect in steps"
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P06",
+      "title": "Position portable generators strictly outdoors at least 20 feet from buildings",
+      "claims": [
+        "C06",
+        "C07",
+        "C09",
+        "C16",
+        "U02",
+        "U12",
+        "U15"
+      ],
+      "changed_fields": [
+        "stop"
+      ],
+      "before": {
+        "title": "Position portable generators strictly outdoors at least 20 feet from buildings",
+        "actions": [
+          "Place a portable generator STRICTLY outdoors in completely open air at least 20 feet away from any home, door, window, crawlspace, or air intake, with the exhaust pipe pointed directly AWAY from occupied structures.",
+          "NEVER operate a generator inside a basement, attached or detached garage, screened porch, carport, breezeway, or shed\u2014even with garage doors wide open and fans running, lethal CO builds silently inside the house within minutes.",
+          "Verify working battery-backed carbon monoxide alarms on every level and outside all sleeping areas BEFORE starting any outdoor generator, and recheck wind direction so exhaust never drifts back toward vents or neighbors' windows."
+        ],
+        "stop": "If a CO alarm sounds or poisoning is suspected, get everyone to fresh outdoor air immediately and call 911 from outside. Do not delay to switch off the generator or investigate.",
+        "diagram": "Open outdoor air \u226520 ft from home | Exhaust aimed away from doors/vents | NEVER inside garages, porches or sheds",
+        "visual": "System separation boundary contrasting an open outdoor \u226520 ft generator zone against lethal CO infiltration from garages, carports, and window vents. Conceptual, not to scale.",
+        "svg_desc": "Plan view of a house and generator outdoors. An indicated setback separates building from equipment and the exhaust plume points away from all openings.",
+        "svg_labels": [
+          "Z13-P06 \u00b7 V01 TECHNICAL ILLUSTRATION \u00b7 NOT TO SCALE",
+          "20 ft minimum",
+          "Building",
+          "Open-air unit",
+          "Exhaust",
+          "A CO alarm or suspected exposure means exit first and call from outdoors."
+        ]
+      },
+      "after": {
+        "title": "Position portable generators strictly outdoors at least 20 feet from buildings",
+        "actions": [
+          "Place a portable generator STRICTLY outdoors in completely open air at least 20 feet away from any home, door, window, crawlspace, or air intake, with the exhaust pipe pointed directly AWAY from occupied structures.",
+          "NEVER operate a generator inside a basement, attached or detached garage, screened porch, carport, breezeway, or shed\u2014even with garage doors wide open and fans running, lethal CO builds silently inside the house within minutes.",
+          "Verify working battery-backed carbon monoxide alarms on every level and outside all sleeping areas BEFORE starting any outdoor generator, and recheck wind direction so exhaust never drifts back toward vents or neighbors' windows."
+        ],
+        "stop": "If a CO alarm sounds or poisoning is suspected, get everyone to fresh outdoor air immediately and call 911 from outside when phones work; if phones are down, stay outside in fresh air and do not re-enter or delay to switch off the generator or investigate.",
+        "diagram": "Open outdoor air \u226520 ft from home | Exhaust aimed away from doors/vents | NEVER inside garages, porches or sheds",
+        "visual": "System separation boundary contrasting an open outdoor \u226520 ft generator zone against lethal CO infiltration from garages, carports, and window vents. Conceptual, not to scale.",
+        "svg_desc": "Plan view of a house and generator outdoors. An indicated setback separates building from equipment and the exhaust plume points away from all openings.",
+        "svg_labels": [
+          "Z13-P06 \u00b7 V01 TECHNICAL ILLUSTRATION \u00b7 NOT TO SCALE",
+          "20 ft minimum",
+          "Building",
+          "Open-air unit",
+          "Exhaust",
+          "A CO alarm or suspected exposure means exit first and call from outdoors."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P07",
+      "title": "Isolate generator circuits properly and never backfeed a wall outlet",
+      "claims": [
+        "ED",
+        "U02",
+        "U15"
+      ],
+      "changed_fields": [
+        "stop"
+      ],
+      "before": {
+        "title": "Isolate generator circuits properly and never backfeed a wall outlet",
+        "actions": [
+          "Use appliance connections permitted by the specific generator manual and rated outdoor cords. Any connection to building wiring requires code-compliant transfer equipment installed by a licensed electrician.",
+          "Never connect a portable generator to a wall, dryer or range outlet. Backfeeding can energize utility lines and endanger utility workers and neighbors.",
+          "Treat conceptual generator diagrams in this encyclopedia strictly as safety-boundary references\u2014NEVER as wiring installation instructions; all panel transfer switches and interlocks require licensed electricians and local electrical permits."
+        ],
+        "stop": "Do not touch exposed live parts or enter a hazardous area to stop equipment. Move away and contact emergency services or a licensed electrician as appropriate.",
+        "diagram": "Direct outdoor cord OR licensed transfer | NEVER backfeed wall or dryer outlets | Conceptual guide \u2260 wiring certification",
+        "visual": "Correct versus incorrect electrical connection contrasting isolated licensed transfer switch / direct cords against deadly wall-outlet backfeeding into grid lines. Conceptual, not to scale.",
+        "svg_desc": "CORRECT VS INCORRECT CONFIGURATION: Direct outdoor cord OR licensed transfer | NEVER backfeed wall or dryer outlets | Conceptual guide \u2260 wiring certification \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P07 \u00b7 CORRECT VS INCORRECT CONFIGURATION (CONCEPTUAL, NOT TO SCALE)",
+          "ISOLATED SAFE CONNECTION",
+          "Manual-approved cords for",
+          "individual appliances",
+          "Building transfer equipment:",
+          "licensed electrician",
+          "DEADLY OUTLET BACKFEED",
+          "Do not connect a generator to wall",
+          "or dryer outlets",
+          "Backfeed can energize utility lines",
+          "Connection boundaries only. Licensed review is required for building wiring.",
+          "Direct outdoor cord OR",
+          "licensed transfer",
+          "NEVER backfeed wall or",
+          "dryer outlets",
+          "Conceptual guide \u2260",
+          "wiring certification"
+        ]
+      },
+      "after": {
+        "title": "Isolate generator circuits properly and never backfeed a wall outlet",
+        "actions": [
+          "Use appliance connections permitted by the specific generator manual and rated outdoor cords. Any connection to building wiring requires code-compliant transfer equipment installed by a licensed electrician.",
+          "Never connect a portable generator to a wall, dryer or range outlet. Backfeeding can energize utility lines and endanger utility workers and neighbors.",
+          "Treat conceptual generator diagrams in this encyclopedia strictly as safety-boundary references\u2014NEVER as wiring installation instructions; all panel transfer switches and interlocks require licensed electricians and local electrical permits."
+        ],
+        "stop": "Do not touch exposed live parts, wet/damaged cords, or enter a hazardous area to stop equipment. Move everyone clear, contact emergency services or a licensed electrician when phones work, and if offline leave the generator disconnected rather than improvising wiring or attempting electrical repair.",
+        "diagram": "Direct outdoor cord OR licensed transfer | NEVER backfeed wall or dryer outlets | Conceptual guide \u2260 wiring certification",
+        "visual": "Correct versus incorrect electrical connection contrasting isolated licensed transfer switch / direct cords against deadly wall-outlet backfeeding into grid lines. Conceptual, not to scale.",
+        "svg_desc": "CORRECT VS INCORRECT CONFIGURATION: Direct outdoor cord OR licensed transfer | NEVER backfeed wall or dryer outlets | Conceptual guide \u2260 wiring certification \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P07 \u00b7 CORRECT VS INCORRECT CONFIGURATION (CONCEPTUAL, NOT TO SCALE)",
+          "ISOLATED SAFE CONNECTION",
+          "Manual-approved cords for",
+          "individual appliances",
+          "Building transfer equipment:",
+          "licensed electrician",
+          "DEADLY OUTLET BACKFEED",
+          "Do not connect a generator to wall",
+          "or dryer outlets",
+          "Backfeed can energize utility lines",
+          "Connection boundaries only. Licensed review is required for building wiring.",
+          "Direct outdoor cord OR",
+          "licensed transfer",
+          "NEVER backfeed wall or",
+          "dryer outlets",
+          "Conceptual guide \u2260",
+          "wiring certification"
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P08",
+      "title": "Protect outdoor generators from wet weather and refuel only when cool",
+      "claims": [
+        "C07",
+        "C15",
+        "U02",
+        "U15"
+      ],
+      "changed_fields": [
+        "stop"
+      ],
+      "before": {
+        "title": "Protect outdoor generators from wet weather and refuel only when cool",
+        "actions": [
+          "Keep a portable generator outdoors at the prescribed clearances, with exhaust pointed away from buildings. Use only equipment and weather protection the manufacturer permits in those conditions. Leave it off if it cannot stay dry without enclosing it.",
+          "Keep hands dry, maintain active GFCI protection on outdoor cords, keep cords out of standing puddles/snowmelt, and inspect cords for cuts before plugging in.",
+          "Turn the generator completely OFF and allow the engine and muffler to COOL completely before opening the fuel cap or refueling\u2014gasoline spilled onto a hot exhaust ignites explosively in seconds."
+        ],
+        "stop": "Keep away from wet or sparking equipment and leaking fuel. If exhaust enters a building or a CO alarm sounds, evacuate and call 911 before any equipment action.",
+        "diagram": "Open-sided dry canopy (never garage) | Keep GFCI cords clear of puddles | Shut OFF & cool fully before refueling",
+        "visual": "Four-step safe storm generator operation plate covering dry open-air canopy setup, GFCI cord routing, shutdown cooldown, and outdoor fuel safety. Conceptual, not to scale.",
+        "svg_desc": "SEQUENTIAL INSTRUCTIONAL PLATE: Open-sided dry canopy (never garage) | Keep GFCI cords clear of puddles | Shut OFF & cool fully before refueling \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P08 \u00b7 SEQUENTIAL INSTRUCTIONAL PLATE (CONCEPTUAL, NOT TO SCALE)",
+          "1",
+          "Open air",
+          "Keep exhaust away",
+          "from buildings",
+          "2",
+          "Stay dry",
+          "Use only manual-",
+          "approved protection",
+          "3",
+          "Keep clear",
+          "Avoid wet or",
+          "sparking equipment",
+          "4",
+          "Refuel cold",
+          "Engine off and",
+          "cooled before",
+          "refueling",
+          "Do not enclose the generator to shelter it from weather.",
+          "Open-sided dry canopy",
+          "(never garage)",
+          "Keep GFCI cords clear of",
+          "puddles",
+          "Shut OFF & cool fully",
+          "before refueling"
+        ]
+      },
+      "after": {
+        "title": "Protect outdoor generators from wet weather and refuel only when cool",
+        "actions": [
+          "Keep a portable generator outdoors at the prescribed clearances, with exhaust pointed away from buildings. Use only equipment and weather protection the manufacturer permits in those conditions. Leave it off if it cannot stay dry without enclosing it.",
+          "Keep hands dry, maintain active GFCI protection on outdoor cords, keep cords out of standing puddles/snowmelt, and inspect cords for cuts before plugging in.",
+          "Turn the generator completely OFF and allow the engine and muffler to COOL completely before opening the fuel cap or refueling\u2014gasoline spilled onto a hot exhaust ignites explosively in seconds."
+        ],
+        "stop": "Keep away from wet or sparking equipment and leaking fuel. If exhaust enters a building or a CO alarm sounds, evacuate everyone to fresh air immediately, call 911 from outside when phones work before any equipment action, and if phones are down stay outside without re-entering.",
+        "diagram": "Open-sided dry canopy (never garage) | Keep GFCI cords clear of puddles | Shut OFF & cool fully before refueling",
+        "visual": "Four-step safe storm generator operation plate covering dry open-air canopy setup, GFCI cord routing, shutdown cooldown, and outdoor fuel safety. Conceptual, not to scale.",
+        "svg_desc": "SEQUENTIAL INSTRUCTIONAL PLATE: Open-sided dry canopy (never garage) | Keep GFCI cords clear of puddles | Shut OFF & cool fully before refueling \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P08 \u00b7 SEQUENTIAL INSTRUCTIONAL PLATE (CONCEPTUAL, NOT TO SCALE)",
+          "1",
+          "Open air",
+          "Keep exhaust away",
+          "from buildings",
+          "2",
+          "Stay dry",
+          "Use only manual-",
+          "approved protection",
+          "3",
+          "Keep clear",
+          "Avoid wet or",
+          "sparking equipment",
+          "4",
+          "Refuel cold",
+          "Engine off and",
+          "cooled before",
+          "refueling",
+          "Do not enclose the generator to shelter it from weather.",
+          "Open-sided dry canopy",
+          "(never garage)",
+          "Keep GFCI cords clear of",
+          "puddles",
+          "Shut OFF & cool fully",
+          "before refueling"
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P20",
+      "title": "Never heat a home with kitchen ovens, charcoal grills, or camp stoves",
+      "claims": [
+        "C05",
+        "C07",
+        "C16",
+        "C22",
+        "U03",
+        "U10",
+        "U17",
+        "U25"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_desc",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Never heat a home with kitchen ovens, charcoal grills, or camp stoves",
+        "actions": [
+          "NEVER turn on a gas or electric kitchen oven or stovetop burners to heat a living space\u2014gas ovens generate silent lethal carbon monoxide and burn hazards, while open oven doors cause severe fire and child-scald injuries.",
+          "NEVER bring charcoal grills, hibachis, camp stoves, propane turkey fryers, or patio heaters indoors, into attached garages, or onto enclosed porches\u2014glowing charcoal produces massive lethal carbon monoxide even without visible smoke.",
+          "When home heating fails and indoor insulation cannot maintain safe temperatures, relocate early to a public warming center, hotel, or powered friend/relative rather than improvising indoor combustion."
+        ],
+        "stop": "Any headache, dizziness, nausea, or CO alarm activation near an indoor fuel source demands instant outdoor evacuation and 911 activation.",
+        "diagram": "NEVER use ovens, grills or camp stoves | Charcoal emits massive odorless CO | Relocate to warming center instead",
+        "visual": "Room section showing carbon monoxide from an open oven, a charcoal grill and a camp stove reaching a sleeper despite a cracked window, beside warm layers in one interior room and early relocation to a warming centre. Conceptual, not to scale.",
+        "svg_desc": "Left: a closed room heated with an open gas oven, a charcoal grill and a camp stove. Carbon monoxide spreads through the room and reaches a person asleep on a couch; it is colourless and odourless and a cracked window does not clear it. Right: when home heat fails, people stay in warm layers in one interior room and go early to a warming centre or another place with power. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P20 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2715 IMPROVISED INDOOR HEAT",
+          "\u2713 WHEN HOME HEAT FAILS",
+          "CO",
+          "carbon monoxide: no colour,",
+          "no smell; fills a closed room",
+          "a cracked window",
+          "does not clear it",
+          "warm layers in one",
+          "interior room",
+          "go early to a",
+          "warming centre or",
+          "a place with power",
+          "Headache, dizziness, nausea or a CO alarm: get everyone outside now, then call 911."
+        ]
+      },
+      "after": {
+        "title": "Never heat a home with kitchen ovens, charcoal grills, or camp stoves",
+        "actions": [
+          "NEVER turn on a gas or electric kitchen oven or stovetop burners to heat a living space\u2014gas ovens generate silent lethal carbon monoxide and burn hazards, while open oven doors cause severe fire and child-scald injuries.",
+          "NEVER bring charcoal grills, hibachis, camp stoves, propane turkey fryers, or patio heaters indoors, into attached garages, or onto enclosed porches\u2014glowing charcoal produces massive lethal carbon monoxide even without visible smoke.",
+          "When home heating fails and indoor insulation cannot maintain safe temperatures, relocate early to a public warming center, hotel, or powered friend/relative rather than improvising indoor combustion."
+        ],
+        "stop": "Any headache, dizziness, nausea, or CO alarm activation near an indoor fuel source demands instant outdoor evacuation to fresh air, calling 911 from outside when phones work, and staying outside without re-entering to shut off equipment if phones are down.",
+        "diagram": "NEVER use ovens, grills or camp stoves | Charcoal emits massive odorless CO | Relocate to warming center instead",
+        "visual": "Room section showing carbon monoxide from an open oven, a charcoal grill and a camp stove reaching a sleeper despite a cracked window, beside warm layers in one interior room and early relocation to a warming centre. Conceptual, not to scale.",
+        "svg_desc": "Left: a closed room heated with an open gas oven, a charcoal grill and a camp stove. Carbon monoxide spreads through the room and reaches a person asleep on a couch; it is colourless and odourless and a cracked window does not clear it. Right: when home heat fails, people stay in warm layers in one interior room and go early to a warming centre or another place with power. On CO symptoms or alarm, get everyone outside immediately, call 911 if phones work, and if offline never re-enter. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P20 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2715 IMPROVISED INDOOR HEAT",
+          "\u2713 WHEN HOME HEAT FAILS",
+          "CO",
+          "carbon monoxide: no colour,",
+          "no smell; fills a closed room",
+          "a cracked window",
+          "does not clear it",
+          "warm layers in one",
+          "interior room",
+          "go early to a",
+          "warming centre or",
+          "a place with power",
+          "CO alarm or symptoms: get outside now; call 911 if phones work; if offline, never re-enter."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P25",
+      "title": "Evacuate immediately on suspected natural gas or propane leaks",
+      "claims": [
+        "U11"
+      ],
+      "changed_fields": [
+        "actions",
+        "stop"
+      ],
+      "before": {
+        "title": "Evacuate immediately on suspected natural gas or propane leaks",
+        "actions": [
+          "Recognize gas-leak warning signs immediately: distinctive rotten-egg/sulfur odor (mercaptan), hissing or whistling sound near pipes/appliances, blowing dirt/bubbling water outside, or dead vegetation over a buried gas line.",
+          "Leave immediately with everyone who can exit safely. Do not operate lights, appliances, vehicles, garage controls or phones in the suspected leak area. Call 911 and the gas utility from a safe location.",
+          "Walk well away from the structure (upwind if outdoors) and call 911 AND your gas/propane utility emergency line from a safe distance; NEVER re-enter until fire/utility responders clear the building with gas meters."
+        ],
+        "stop": "Any persistent sulfur odor, pipe hissing, or dizziness near gas appliances mandates instant zero-spark evacuation.",
+        "diagram": "Rotten-egg odor or pipe hiss -> EXIT | Zero switches, flames or phones inside | Call 911 & utility from well outside",
+        "visual": "Four-step gas-leak evacuation plate mapping odor/hiss detection, zero-spark immediate exit, distant 911/utility call, and responder meter clearance. Conceptual, not to scale.",
+        "svg_desc": "SEQUENTIAL INSTRUCTIONAL PLATE: Rotten-egg odor or pipe hiss -> EXIT | Zero switches, flames or phones inside | Call 911 & utility from well outside \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P25 \u00b7 SEQUENTIAL INSTRUCTIONAL PLATE (CONCEPTUAL, NOT TO SCALE)",
+          "1",
+          "Spot cues",
+          "Possible gas odor or",
+          "hissing",
+          "2",
+          "Exit now",
+          "Get everyone away by",
+          "a safe route",
+          "3",
+          "Avoid sparks",
+          "No switches, engines",
+          "or phones in leak",
+          "area",
+          "4",
+          "Call outside",
+          "911 and gas provider",
+          "from a safe place",
+          "Never re-enter a suspected gas-leak home until responders clear with meters",
+          "Rotten-egg odor or pipe",
+          "hiss -> EXIT",
+          "Zero switches, flames or",
+          "phones inside",
+          "Call 911 & utility from",
+          "well outside"
+        ]
+      },
+      "after": {
+        "title": "Evacuate immediately on suspected natural gas or propane leaks",
+        "actions": [
+          "Recognize gas-leak warning signs immediately: distinctive rotten-egg/sulfur odor (mercaptan), hissing or whistling sound near pipes/appliances, blowing dirt/bubbling water outside, or dead vegetation over a buried gas line.",
+          "Leave immediately with everyone who can exit safely. Do not operate lights, appliances, vehicles, garage controls or phones in the suspected leak area. Call 911 and the gas utility from a safe upwind location when communication is available.",
+          "Walk well away from the structure (upwind if outdoors), call 911 AND your gas/propane utility emergency line from a safe distance when phones work, and if phones are down stay well away upwind, warn others clear, and NEVER re-enter, search for the leak, or manipulate gas valves yourself until fire/utility responders clear the building with gas meters."
+        ],
+        "stop": "Any persistent sulfur odor, pipe hissing, or dizziness near gas appliances mandates instant zero-spark evacuation and staying well outside even when utilities cannot be contacted.",
+        "diagram": "Rotten-egg odor or pipe hiss -> EXIT | Zero switches, flames or phones inside | Call 911 & utility from well outside",
+        "visual": "Four-step gas-leak evacuation plate mapping odor/hiss detection, zero-spark immediate exit, distant 911/utility call, and responder meter clearance. Conceptual, not to scale.",
+        "svg_desc": "SEQUENTIAL INSTRUCTIONAL PLATE: Rotten-egg odor or pipe hiss -> EXIT | Zero switches, flames or phones inside | Call 911 & utility from well outside \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P25 \u00b7 SEQUENTIAL INSTRUCTIONAL PLATE (CONCEPTUAL, NOT TO SCALE)",
+          "1",
+          "Spot cues",
+          "Possible gas odor or",
+          "hissing",
+          "2",
+          "Exit now",
+          "Get everyone away by",
+          "a safe route",
+          "3",
+          "Avoid sparks",
+          "No switches, engines",
+          "or phones in leak",
+          "area",
+          "4",
+          "Call outside",
+          "911 and gas provider",
+          "from a safe place",
+          "Never re-enter a suspected gas-leak home until responders clear with meters",
+          "Rotten-egg odor or pipe",
+          "hiss -> EXIT",
+          "Zero switches, flames or",
+          "phones inside",
+          "Call 911 & utility from",
+          "well outside"
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P26",
+      "title": "Respect natural-gas and propane shutoff boundaries and utility restoration rules",
+      "claims": [
+        "U11",
+        "U14"
+      ],
+      "changed_fields": [
+        "actions",
+        "stop"
+      ],
+      "before": {
+        "title": "Respect natural-gas and propane shutoff boundaries and utility restoration rules",
+        "actions": [
+          "Do NOT shut off your main home gas meter casually \"just in case\" during a routine electrical outage\u2014unnecessary shutoffs leave homes unheated for days waiting for utility technicians to pressure-test lines and relight every pilot safely.",
+          "If you smell leaking gas, hear hissing or suspect damaged gas piping, leave immediately. Call 911 and the gas utility from a safe location. Leave valve manipulation and restoration to authorized responders.",
+          "Once a main natural-gas or propane tank valve has been turned off, NEVER turn it back on yourself\u2014only the gas utility or a licensed gas technician may inspect appliances, purge air safely, and restore service."
+        ],
+        "stop": "Any doubt about gas piping integrity, flood-submerged gas appliances, or odor requires evacuating and waiting strictly for utility/licensed technicians.",
+        "diagram": "Skip unnecessary routine gas shutoffs | Evacuate first if leak or hissing | ONLY utility/licensed pro restores gas",
+        "visual": "Escalation ladder separating routine outage leave-alone status from exterior emergency safety and mandatory utility-only restoration. Conceptual, not to scale.",
+        "svg_desc": "CARE / ESCALATION LADDER: Skip unnecessary routine gas shutoffs | Evacuate first if leak or hissing | ONLY utility/licensed pro restores gas \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P26 \u00b7 CARE / ESCALATION LADDER (CONCEPTUAL, NOT TO SCALE)",
+          "1 \u00b7 NORMAL OUTAGE",
+          "No gas odor/leak",
+          "Leave gas meter ON (avoid",
+          "long relight wait)",
+          "2 \u00b7 LEAK / HISS",
+          "Active hazard",
+          "Evacuate immediately; call",
+          "911 & utility",
+          "3 \u00b7 RESTORATION",
+          "After any shutoff",
+          "ONLY licensed utility",
+          "restores & relights",
+          "NEVER turn a shut-off main gas or propane valve back on yourself",
+          "Skip unnecessary routine",
+          "gas shutoffs",
+          "Evacuate first if leak",
+          "or hissing",
+          "ONLY utility/licensed",
+          "pro restores gas"
+        ]
+      },
+      "after": {
+        "title": "Respect natural-gas and propane shutoff boundaries and utility restoration rules",
+        "actions": [
+          "Do NOT shut off your main home gas meter casually \"just in case\" during a routine electrical outage\u2014unnecessary shutoffs leave homes unheated for days waiting for utility technicians to pressure-test lines and relight every pilot safely.",
+          "If you smell leaking gas, hear hissing or suspect damaged gas piping, leave immediately without touching switches or valves. Call 911 and the gas utility from a safe location when phones work; if phones are down, stay well away upwind and leave all valve manipulation and restoration to authorized responders.",
+          "Once a main natural-gas or propane tank valve has been turned off, NEVER turn it back on yourself\u2014only the gas utility or a licensed gas technician may inspect appliances, purge air safely, and restore service, even during an extended grid-down outage."
+        ],
+        "stop": "Any doubt about gas piping integrity, flood-submerged gas appliances, or odor requires evacuating immediately and staying out until utility/licensed technicians inspect\u2014never improvise gas-system work when offline.",
+        "diagram": "Skip unnecessary routine gas shutoffs | Evacuate first if leak or hissing | ONLY utility/licensed pro restores gas",
+        "visual": "Escalation ladder separating routine outage leave-alone status from exterior emergency safety and mandatory utility-only restoration. Conceptual, not to scale.",
+        "svg_desc": "CARE / ESCALATION LADDER: Skip unnecessary routine gas shutoffs | Evacuate first if leak or hissing | ONLY utility/licensed pro restores gas \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P26 \u00b7 CARE / ESCALATION LADDER (CONCEPTUAL, NOT TO SCALE)",
+          "1 \u00b7 NORMAL OUTAGE",
+          "No gas odor/leak",
+          "Leave gas meter ON (avoid",
+          "long relight wait)",
+          "2 \u00b7 LEAK / HISS",
+          "Active hazard",
+          "Evacuate immediately; call",
+          "911 & utility",
+          "3 \u00b7 RESTORATION",
+          "After any shutoff",
+          "ONLY licensed utility",
+          "restores & relights",
+          "NEVER turn a shut-off main gas or propane valve back on yourself",
+          "Skip unnecessary routine",
+          "gas shutoffs",
+          "Evacuate first if leak",
+          "or hissing",
+          "ONLY utility/licensed",
+          "pro restores gas"
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P36",
+      "title": "Comply accurately with Boil Water, Do Not Drink, and Do Not Use notices",
+      "claims": [
+        "D12",
+        "W01",
+        "W07"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Comply accurately with Boil Water, Do Not Drink, and Do Not Use notices",
+        "actions": [
+          "Read the active utility order. For a Boil Water advisory, use bottled water or follow the order\u2019s exact boiling directions. Check the local instructions for infant feeding and every other use.",
+          "For a Do Not Drink advisory, use an approved alternate supply for ingestion and food preparation. Boiling does not remove hazardous chemicals. Use tap water for other tasks only if the advisory allows it.",
+          "Under a **Do Not Use** advisory (severe chemical/biological/radiological hazard), do NOT use tap water for drinking, cooking, bathing, dishwashing, or laundry until authorities lift the order."
+        ],
+        "stop": "Never guess when an advisory ends\u2014maintain full precautions until the water utility announces formal laboratory-tested clearance.",
+        "diagram": "Boil Water = microbes (1 min / 3 min >6500 ft) | Do Not Drink = chemicals (NEVER boil) | Do Not Use = zero contact until cleared",
+        "visual": "Three advisory tiers: Boil Water (germs; boil 1 minute, 3 above 6,500 ft), Do Not Drink (chemicals or toxins; bottled water for drinking, cooking, teeth, food, formula, ice and pets; boiling does not help) and Do Not Use (bottled water for every purpose). Conceptual, not to scale.",
+        "svg_desc": "Three advisory tiers. Boil Water: germs; bring tap water to a full rolling boil for 1 minute (3 minutes above 6,500 feet), even if it was filtered, and use bottled or boiled water for drinking, food and brushing teeth; use ready-made infant formula when available. Do Not Drink: chemicals or toxins; use bottled water for drinking, cooking, brushing teeth, washing produce, formula, ice and pets; boiling does not make the water safe. Do Not Use: any contact may be dangerous; use bottled water for every purpose. During any advisory, no water or ice from refrigerator dispensers. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P36 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "BOIL WATER",
+          "DO NOT DRINK",
+          "DO NOT USE",
+          "1 min",
+          "(3 min above",
+          "6,500 ft)",
+          "germs: boil even if filtered;",
+          "bottled or boiled for food",
+          "and teeth",
+          "boiling",
+          "does not help",
+          "chemicals or toxins: bottled",
+          "water to drink, cook, teeth,",
+          "formula, ice, pets",
+          "any contact may harm:",
+          "bottled water for",
+          "every purpose",
+          "Any advisory: no water or ice from refrigerator dispensers.",
+          "Keep every precaution until the utility or health officials say the advisory has ended."
+        ]
+      },
+      "after": {
+        "title": "Comply accurately with Boil Water, Do Not Drink, and Do Not Use notices",
+        "actions": [
+          "Read the active utility order. For a Boil Water advisory, use bottled water or follow the order\u2019s exact boiling directions. Check the local instructions for infant feeding and every other use.",
+          "For a Do Not Drink advisory, use an approved alternate supply for ingestion and food preparation. Boiling does not remove hazardous chemicals. Use tap water for other tasks only if the advisory allows it.",
+          "Under a **Do Not Use** advisory (severe chemical/biological/radiological hazard), do NOT use tap water for drinking, cooking, bathing, dishwashing, or laundry until authorities lift the order."
+        ],
+        "stop": "Never guess when an advisory ends\u2014if utility notices are offline or unreachable, maintain full precautions (stored/bottled water or boiled water for Boil Water only; alternate safe supply for Do Not Drink/Do Not Use) until formal laboratory-tested clearance is confirmed.",
+        "diagram": "Boil Water = microbes (1 min / 3 min >6500 ft) | Do Not Drink = chemicals (NEVER boil) | Do Not Use = zero contact until cleared",
+        "visual": "Three advisory tiers: Boil Water (germs; boil 1 minute, 3 above 6,500 ft), Do Not Drink (chemicals or toxins; bottled water for drinking, cooking, teeth, food, formula, ice and pets; boiling does not help) and Do Not Use (bottled water for every purpose). Conceptual, not to scale.",
+        "svg_desc": "Three advisory tiers. Boil Water: germs; bring tap water to a full rolling boil for 1 minute (3 minutes above 6,500 feet), even if it was filtered, and use bottled or boiled water for drinking, food and brushing teeth; use ready-made infant formula when available. Do Not Drink: chemicals or toxins; use bottled water for drinking, cooking, brushing teeth, washing produce, formula, ice and pets; boiling does not make the water safe. Do Not Use: any contact may be dangerous; use bottled water for every purpose. During any advisory, no water or ice from refrigerator dispensers. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P36 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "BOIL WATER",
+          "DO NOT DRINK",
+          "DO NOT USE",
+          "1 min",
+          "(3 min above",
+          "6,500 ft)",
+          "germs: boil even if filtered;",
+          "bottled or boiled for food",
+          "and teeth",
+          "boiling",
+          "does not help",
+          "chemicals or toxins: bottled",
+          "water to drink, cook, teeth,",
+          "formula, ice, pets",
+          "any contact may harm:",
+          "bottled water for",
+          "every purpose",
+          "Any advisory: no water or ice from refrigerator dispensers.",
+          "Keep every precaution until clearance is confirmed; if notices are offline, never guess."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P37",
+      "title": "Isolate icemakers, humidifiers, and point-of-use filters during water advisories",
+      "claims": [
+        "D12",
+        "P12",
+        "W07",
+        "W21",
+        "W29"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_desc",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Isolate icemakers, humidifiers, and point-of-use filters during water advisories",
+        "actions": [
+          "Turn OFF automatic refrigerator icemakers and water dispensers immediately when an advisory begins, and discard all ice made during or potentially just before the water-system incident\u2014freezing does NOT kill waterborne pathogens.",
+          "Empty, clean, and leave room humidifiers, CPAP reservoirs, and neti pots filled ONLY with confirmed distilled or properly boiled-and-cooled safe water (never raw advisory tap water).",
+          "Recognize that standard refrigerator carbon pitch/inline filters do NOT sterilize Boil Water pathogens and may trap microbes inside filter media\u2014follow manufacturer/utility replacement and flushing rules once the advisory lifts."
+        ],
+        "stop": "Do not reconnect icemakers or drink filtered fridge water until utility clearance AND post-advisory pipe flushing are complete.",
+        "diagram": "Switch icemaker OFF & dump all ice | Use only safe/distilled water in CPAP/mist | Standard fridge carbon filters \u2260 sterile",
+        "visual": "Refrigerator cutaway tracing advisory tap water through the filter to the icemaker and dispenser, with humidifier and CPAP reservoirs filled only from safe water. Conceptual, not to scale.",
+        "svg_desc": "Left: a refrigerator cutaway. Advisory tap water enters from the house supply line, passes through the filter cartridge and feeds both the icemaker and the door dispenser. The icemaker is switched off, ice made from advisory water is discarded, and the filter is marked as not making advisory water safe. Right: a humidifier or CPAP water chamber is filled from a jug of safe water, not from the advisory tap. Conceptual drawing, not to scale.",
+        "svg_labels": [
+          "Z13-P37 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "WATER-LINE APPLIANCES DURING ANY ADVISORY",
+          "OFF",
+          "filter does not make",
+          "advisory water safe",
+          "icemaker off; discard",
+          "ice made from advisory",
+          "water (freezing does",
+          "not kill all germs)",
+          "no dispenser water or",
+          "ice until the advisory",
+          "is lifted",
+          "RESERVOIRS: SAFE WATER ONLY",
+          "SAFE",
+          "bottled, distilled or as",
+          "directed by the utility",
+          "humidifier or CPAP",
+          "not advisory",
+          "tap water",
+          "Reconnect the icemaker and dispenser only after the utility lifts the advisory."
+        ]
+      },
+      "after": {
+        "title": "Isolate icemakers, humidifiers, and point-of-use filters during water advisories",
+        "actions": [
+          "Turn OFF automatic refrigerator icemakers and water dispensers immediately when an advisory begins, and discard all ice made during or potentially just before the water-system incident\u2014freezing does NOT kill waterborne pathogens.",
+          "Empty, clean, and leave room humidifiers, CPAP reservoirs, and neti pots filled ONLY with confirmed distilled or properly boiled-and-cooled safe water (never raw advisory tap water).",
+          "Recognize that standard refrigerator carbon pitch/inline filters do NOT sterilize Boil Water pathogens and may trap microbes inside filter media\u2014follow manufacturer/utility replacement and flushing rules once the advisory lifts."
+        ],
+        "stop": "Do not reconnect icemakers or drink filtered fridge water until utility clearance AND post-advisory pipe flushing are confirmed; if utility communications are down, keep the icemaker and dispenser off and stay on stored or treated safe water rather than guessing.",
+        "diagram": "Switch icemaker OFF & dump all ice | Use only safe/distilled water in CPAP/mist | Standard fridge carbon filters \u2260 sterile",
+        "visual": "Refrigerator cutaway tracing advisory tap water through the filter to the icemaker and dispenser, with humidifier and CPAP reservoirs filled only from safe water. Conceptual, not to scale.",
+        "svg_desc": "Left: a refrigerator cutaway. Advisory tap water enters from the house supply line, passes through the filter cartridge and feeds both the icemaker and the door dispenser. The icemaker is switched off, ice made from advisory water is discarded, and the filter is marked as not making advisory water safe. Right: a humidifier or CPAP water chamber is filled from a jug of safe water, not from the advisory tap. If utility communications are down and clearance cannot be confirmed, keep the icemaker and dispenser off rather than guessing. Conceptual drawing, not to scale.",
+        "svg_labels": [
+          "Z13-P37 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "WATER-LINE APPLIANCES DURING ANY ADVISORY",
+          "OFF",
+          "filter does not make",
+          "advisory water safe",
+          "icemaker off; discard",
+          "ice made from advisory",
+          "water (freezing does",
+          "not kill all germs)",
+          "no dispenser water or",
+          "ice until the advisory",
+          "is lifted",
+          "RESERVOIRS: SAFE WATER ONLY",
+          "SAFE",
+          "bottled, distilled or as",
+          "directed by the utility",
+          "humidifier or CPAP",
+          "not advisory",
+          "tap water",
+          "Keep icemaker and dispenser off until clearance is confirmed; if offline, never guess."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P41",
+      "title": "Plan for private well electrical pump outages and depressurization risks",
+      "claims": [
+        "U02",
+        "U05",
+        "U06",
+        "U08",
+        "U14",
+        "U22"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_desc",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Plan for private well electrical pump outages and depressurization risks",
+        "actions": [
+          "A well may lose pressure or stop supplying water in an outage. Reserve capacity depends on the pressure system and settings. Follow the well contractor\u2019s guidance on backup supply and tested operation.",
+          "Use stored potable water during a prolonged outage. Leave selection of a backup circuit and inspection after unstable power to licensed electrical and well professionals.",
+          "Never open well caps or attempt DIY electrical splicing on submersible well wiring\u2014240-volt wet wellheads pose lethal electrocution and aquifer-contamination hazards requiring licensed well and electrical contractors."
+        ],
+        "stop": "Loss of well pressure paired with muddy water, air sputtering, or electrical breaker tripping requires shutting off the well breaker and calling a licensed well contractor.",
+        "diagram": "Grid loss = well pump cannot run | Pressure tank gives only a small reserve | Store water first; licensed pros for wiring",
+        "visual": "Outage cross-section: no power to the well pump, the pressure tank pushing out its small stored reserve to a sputtering tap, and a plan of stored water, a labelled breaker and licensed contractors. Conceptual, not to scale.",
+        "svg_desc": "Cross-section of a house and private well with the power out. The breaker for the submersible pump has no power, so the pump in the well cannot run or refill the basement pressure tank. The tank pushes out only its small stored reserve, then the kitchen tap sputters and stops; common tanks deliver about 5 to 16 gallons between pump starts. A side panel shows the plan: stored drinking water, a labelled pump breaker, and well cap and pump wiring left to licensed contractors. Conceptual drawing, not to scale.",
+        "svg_labels": [
+          "Z13-P41 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "pump idle:",
+          "no power",
+          "well cap",
+          "tank pushes out a small",
+          "stored reserve, then the",
+          "tap sputters and stops",
+          "common tanks: about",
+          "5 to 16 gal between",
+          "pump starts (MDH)",
+          "breaker: no power",
+          "PLAN BEFORE AN OUTAGE",
+          "stored drinking water,",
+          "at least 1 gal per",
+          "person per day",
+          "pump breaker",
+          "labelled",
+          "cap and wiring: licensed",
+          "contractors only",
+          "Muddy water, sputtering or a tripping breaker: switch the well off; call a licensed contractor."
+        ]
+      },
+      "after": {
+        "title": "Plan for private well electrical pump outages and depressurization risks",
+        "actions": [
+          "A well may lose pressure or stop supplying water in an outage. Reserve capacity depends on the pressure system and settings. Follow the well contractor\u2019s guidance on backup supply and tested operation.",
+          "Use stored potable water during a prolonged outage. Leave selection of a backup circuit and inspection after unstable power to licensed electrical and well professionals.",
+          "Never open well caps or attempt DIY electrical splicing on submersible well wiring\u2014240-volt wet wellheads pose lethal electrocution and aquifer-contamination hazards requiring licensed well and electrical contractors."
+        ],
+        "stop": "Loss of well pressure paired with muddy water, air sputtering, or electrical breaker tripping requires switching off the well breaker ONLY if the panel is dry and undamaged (never touch a wet or arcing panel), staying on stored potable water, never opening the well cap or splicing wiring, and contacting a licensed well contractor when phones work.",
+        "diagram": "Grid loss = well pump cannot run | Pressure tank gives only a small reserve | Store water first; licensed pros for wiring",
+        "visual": "Outage cross-section: no power to the well pump, the pressure tank pushing out its small stored reserve to a sputtering tap, and a plan of stored water, a labelled breaker and licensed contractors. Conceptual, not to scale.",
+        "svg_desc": "Cross-section of a house and private well with the power out. The breaker for the submersible pump has no power, so the pump in the well cannot run or refill the basement pressure tank. The tank pushes out only its small stored reserve, then the kitchen tap sputters and stops; common tanks deliver about 5 to 16 gallons between pump starts. A side panel shows the plan: stored drinking water, a labelled pump breaker, and well cap and pump wiring left to licensed contractors. Switch the well breaker off only if the panel is dry and undamaged; if phones are down, stay on stored water and leave the well off. Conceptual drawing, not to scale.",
+        "svg_labels": [
+          "Z13-P41 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "pump idle:",
+          "no power",
+          "well cap",
+          "tank pushes out a small",
+          "stored reserve, then the",
+          "tap sputters and stops",
+          "common tanks: about",
+          "5 to 16 gal between",
+          "pump starts (MDH)",
+          "breaker: no power",
+          "PLAN BEFORE AN OUTAGE",
+          "stored drinking water,",
+          "at least 1 gal per",
+          "person per day",
+          "pump breaker",
+          "labelled",
+          "cap and wiring: licensed",
+          "contractors only",
+          "Muddy/tripping well: shut breaker only if panel is dry; use stored water; call pro if able."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P43",
+      "title": "Schedule annual certified-lab testing for private drinking wells",
+      "claims": [
+        "U05",
+        "W21",
+        "W23",
+        "W36",
+        "W37"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Schedule annual certified-lab testing for private drinking wells",
+        "actions": [
+          "Test private well water EVERY YEAR through a state-accredited/certified laboratory for total coliform bacteria, nitrates, total dissolved solids, and pH\u2014and test additionally for arsenic (common naturally in Minnesota glacial aquifers), lead/copper (especially in older plumbing), and local agricultural/industrial contaminants per county health advice.",
+          "Retest immediately after ANY flooding, new well/pump work, household gastrointestinal illness, nearby chemical spill, or pregnant woman/infant moving into the home (high nitrates cause dangerous methemoglobinemia/\"blue baby\" risk and are NOT removed by boiling\u2014boiling concentrates nitrates!).",
+          "Follow exact certified-lab bottle sampling and cold-shipping time limits so sample results remain valid."
+        ],
+        "stop": "Any positive E. coli/coliform test or chemical exceedance (nitrate/arsenic/lead) triggers immediate safe-water substitution and health-department/contractor action.",
+        "diagram": "Test yearly via state-certified lab | Screen coliform, nitrate, arsenic & lead | NEVER boil high-nitrate water (concentrates!)",
+        "visual": "An annual certified-lab test cycle (coliform, nitrate, dissolved solids, pH) with flood, repair, water-change and new-baby triggers, beside a pot showing boiling leave the same nitrate in less water. Conceptual, not to scale.",
+        "svg_desc": "Left: every year a laboratory certified for drinking-water testing checks the well for total coliform bacteria, nitrate, total dissolved solids and pH. Centre: test again after flooding, well repair or a change in taste, odour or colour, and before bringing a new baby home; test more often where small children, elderly adults, or pregnant or nursing people live. Right: boiling evaporates water but leaves the nitrate, so the same nitrate ends up in less water; above 10 mg/L nitrate use bottled water, especially for formula for babies under six months. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P43 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 EVERY YEAR",
+          "TEST AGAIN AFTER",
+          "\u2715 BOILING CONCENTRATES",
+          "certified",
+          "drinking-water lab",
+          "total coliform",
+          "nitrate",
+          "dissolved solids",
+          "pH",
+          "flooding",
+          "well repair",
+          "taste, odour or colour",
+          "a new baby coming home",
+          "test more often with",
+          "small children, elderly,",
+          "pregnant or nursing",
+          "before",
+          "after boiling",
+          "same nitrate, less water;",
+          "above 10 mg/L use bottled",
+          "water, above all for formula",
+          "for babies under 6 months",
+          "Coliform, or nitrate, arsenic or lead above the limit: switch to safe water; call health officials."
+        ]
+      },
+      "after": {
+        "title": "Schedule annual certified-lab testing for private drinking wells",
+        "actions": [
+          "Test private well water EVERY YEAR through a state-accredited/certified laboratory for total coliform bacteria, nitrates, total dissolved solids, and pH\u2014and test additionally for arsenic (common naturally in Minnesota glacial aquifers), lead/copper (especially in older plumbing), and local agricultural/industrial contaminants per county health advice.",
+          "Retest immediately after ANY flooding, new well/pump work, household gastrointestinal illness, nearby chemical spill, or pregnant woman/infant moving into the home (high nitrates cause dangerous methemoglobinemia/\"blue baby\" risk and are NOT removed by boiling\u2014boiling concentrates nitrates!).",
+          "Follow exact certified-lab bottle sampling and cold-shipping time limits so sample results remain valid."
+        ],
+        "stop": "Any positive E. coli/coliform test, chemical exceedance (nitrate/arsenic/lead), or flood-submerged well triggers immediate switch to stored or bottled safe water (never boil high-nitrate or chemical-suspect water) and keeping the well off-limits until certified lab clearance; contact health officials or a licensed contractor when phones work (if offline, keep the well off-limits).",
+        "diagram": "Test yearly via state-certified lab | Screen coliform, nitrate, arsenic & lead | NEVER boil high-nitrate water (concentrates!)",
+        "visual": "An annual certified-lab test cycle (coliform, nitrate, dissolved solids, pH) with flood, repair, water-change and new-baby triggers, beside a pot showing boiling leave the same nitrate in less water. Conceptual, not to scale.",
+        "svg_desc": "Left: every year a laboratory certified for drinking-water testing checks the well for total coliform bacteria, nitrate, total dissolved solids and pH. Centre: test again after flooding, well repair or a change in taste, odour or colour, and before bringing a new baby home; test more often where small children, elderly adults, or pregnant or nursing people live. Right: boiling evaporates water but leaves the nitrate, so the same nitrate ends up in less water; above 10 mg/L nitrate use bottled water, especially for formula for babies under six months. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P43 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 EVERY YEAR",
+          "TEST AGAIN AFTER",
+          "\u2715 BOILING CONCENTRATES",
+          "certified",
+          "drinking-water lab",
+          "total coliform",
+          "nitrate",
+          "dissolved solids",
+          "pH",
+          "flooding",
+          "well repair",
+          "taste, odour or colour",
+          "a new baby coming home",
+          "test more often with",
+          "small children, elderly,",
+          "pregnant or nursing",
+          "before",
+          "after boiling",
+          "same nitrate, less water;",
+          "above 10 mg/L use bottled",
+          "water, above all for formula",
+          "for babies under 6 months",
+          "High coliform, nitrate, arsenic, lead or flood: use safe water; call health officials if able."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P44",
+      "title": "Prevent residential hose backflow and plumbing cross-connections",
+      "claims": [
+        "U05",
+        "U06",
+        "U08",
+        "U21",
+        "W01",
+        "W03",
+        "W06"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_desc",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Prevent residential hose backflow and plumbing cross-connections",
+        "actions": [
+          "Install inexpensive threaded hose-bibb vacuum breakers on every exterior faucet and NEVER leave a garden hose end submerged inside a bucket of detergent, animal trough, puddle, or chemical sprayer\u2014a sudden municipal main break or well shutoff creates negative vacuum suction (\"backsiphonage\") that pulls dirty liquid straight into house pipes.",
+          "Maintain a physical **air gap** (clear vertical air space above the rim) whenever filling buckets, rain barrels, or emergency tanks from a tap.",
+          "NEVER connect a rainwater cistern, sump pump, or auxiliary untreated pump directly into household potable plumbing\u2014physical isolation and licensed backflow assemblies are mandatory under plumbing codes."
+        ],
+        "stop": "Suspected chemical or sewage backsiphonage into home pipes requires immediate Do Not Drink isolation, flushing guidance, and licensed plumbing/health review.",
+        "diagram": "Vacuum breakers on all outdoor spigots | Never submerge hose end in buckets/troughs | Zero cross-connection to cisterns/sumps",
+        "visual": "Two panels: a submerged hose end back-siphoned into house pipes when supply pressure drops, and the barriers that stop it: a hose-bibb vacuum breaker, an air gap above the rim and no hard connection to rain barrels, sumps or untreated pumps. Conceptual, not to scale.",
+        "svg_desc": "Left: an outdoor faucet feeds a garden hose whose end sits under soapy or chemical liquid in a bucket. A main break or shutoff drops supply pressure, so the liquid is pulled back up the hose and into the house pipes. Right: a hose-bibb vacuum breaker on the faucet vents to air when pressure drops, the hose end is held above the bucket rim to keep an air gap, and a rain barrel or sump has no hard connection to house plumbing. Conceptual drawing, not to scale.",
+        "svg_labels": [
+          "Z13-P44 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2715 HOW BACKSIPHONAGE HAPPENS",
+          "\u2713 BARRIERS THAT STOP IT",
+          "hose end",
+          "under soapy",
+          "liquid",
+          "liquid pulled back",
+          "into house pipes",
+          "main break:",
+          "pressure drop",
+          "air gap:",
+          "end above rim",
+          "vacuum breaker",
+          "vents to air if",
+          "pressure drops",
+          "rain barrel, sump or",
+          "untreated pump: no",
+          "hard connection to",
+          "house plumbing",
+          "Suspected backsiphonage: stop drinking tap water; call the utility and a licensed plumber."
+        ]
+      },
+      "after": {
+        "title": "Prevent residential hose backflow and plumbing cross-connections",
+        "actions": [
+          "Install inexpensive threaded hose-bibb vacuum breakers on every exterior faucet and NEVER leave a garden hose end submerged inside a bucket of detergent, animal trough, puddle, or chemical sprayer\u2014a sudden municipal main break or well shutoff creates negative vacuum suction (\"backsiphonage\") that pulls dirty liquid straight into house pipes.",
+          "Maintain a physical **air gap** (clear vertical air space above the rim) whenever filling buckets, rain barrels, or emergency tanks from a tap.",
+          "NEVER connect a rainwater cistern, sump pump, or auxiliary untreated pump directly into household potable plumbing\u2014physical isolation and licensed backflow assemblies are mandatory under plumbing codes."
+        ],
+        "stop": "Suspected chemical or sewage backsiphonage into home pipes requires stopping tap-water use immediately, switching to stored/bottled potable water (do not assume boiling removes chemicals), isolating the hose if safe, and contacting the utility and a licensed plumber when phones work\u2014if offline, keep taps off-limits until cleared.",
+        "diagram": "Vacuum breakers on all outdoor spigots | Never submerge hose end in buckets/troughs | Zero cross-connection to cisterns/sumps",
+        "visual": "Two panels: a submerged hose end back-siphoned into house pipes when supply pressure drops, and the barriers that stop it: a hose-bibb vacuum breaker, an air gap above the rim and no hard connection to rain barrels, sumps or untreated pumps. Conceptual, not to scale.",
+        "svg_desc": "Left: an outdoor faucet feeds a garden hose whose end sits under soapy or chemical liquid in a bucket. A main break or shutoff drops supply pressure, so the liquid is pulled back up the hose and into the house pipes. Right: a hose-bibb vacuum breaker on the faucet vents to air when pressure drops, the hose end is held above the bucket rim to keep an air gap, and a rain barrel or sump has no hard connection to house plumbing. If backsiphonage is suspected, stop drinking tap water, switch to stored water and keep taps isolated if phones are down until utility and plumbing clearance. Conceptual drawing, not to scale.",
+        "svg_labels": [
+          "Z13-P44 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2715 HOW BACKSIPHONAGE HAPPENS",
+          "\u2713 BARRIERS THAT STOP IT",
+          "hose end",
+          "under soapy",
+          "liquid",
+          "liquid pulled back",
+          "into house pipes",
+          "main break:",
+          "pressure drop",
+          "air gap:",
+          "end above rim",
+          "vacuum breaker",
+          "vents to air if",
+          "pressure drops",
+          "rain barrel, sump or",
+          "untreated pump: no",
+          "hard connection to",
+          "house plumbing",
+          "Suspected backsiphonage: stop tap water, stay on stored water; call utility/plumber if able."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P48",
+      "title": "Avoid premature tank pumping and drainfield damage after septic flooding",
+      "claims": [
+        "U07",
+        "U13"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_desc",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Avoid premature tank pumping and drainfield damage after septic flooding",
+        "actions": [
+          "Stop or severely reduce indoor water use while floodwaters stand over the septic drainfield\u2014saturated soil cannot absorb effluent, forcing wastewater back into home plumbing or onto the yard.",
+          "NEVER pump out a septic tank while surrounding ground is still flooded or waterlogged\u2014an emptied underground tank acts like a hollow boat and can buoyantly pop straight up out of wet earth, snapping inlet/outlet pipes permanently.",
+          "Wait until floodwaters recede and ground dries before having a licensed septic professional inspect electrical pumps, remove flood silt/debris from the tank, and clear the system for normal use."
+        ],
+        "stop": "Sewage surfacing in the yard or backing into basement tubs requires halting plumbing use, isolating contaminated areas, and using temporary containment or relocating.",
+        "diagram": "Saturated drainfield cannot absorb flow | NEVER pump tank while ground is flooded | Wait for dry ground + licensed inspection",
+        "visual": "Two ground sections: an emptied tank lifting from its seat in saturated soil with broken inlet and outlet joints, beside a full, unopened tank with plugged basement drains, reduced water use and equipment kept off the wet drainfield. Conceptual, not to scale.",
+        "svg_desc": "Two ground cross-sections with floodwater over saturated soil. Left: a septic tank pumped empty while the soil is saturated; groundwater presses up on its base, the tank lifts from its original seat and the inlet and outlet pipes break at the joints. Right: the tank is left full and unopened, basement drains are plugged, indoor water use is cut sharply, and equipment stays off the wet drainfield until the water recedes and a professional inspects the system. Conceptual drawing, not to scale.",
+        "svg_labels": [
+          "Z13-P48 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2715 PUMPED EMPTY IN SATURATED SOIL",
+          "\u2713 WHILE THE YARD IS FLOODED",
+          "groundwater",
+          "pushes up on",
+          "empty tank",
+          "pipes break",
+          "at joints",
+          "original",
+          "seat",
+          "plug basement drains;",
+          "cut water use sharply",
+          "leave full; do not",
+          "pump or open it",
+          "keep equipment",
+          "off the wet",
+          "drainfield",
+          "Sewage backing up or surfacing: stop using plumbing, keep away, call a septic professional."
+        ]
+      },
+      "after": {
+        "title": "Avoid premature tank pumping and drainfield damage after septic flooding",
+        "actions": [
+          "Stop or severely reduce indoor water use while floodwaters stand over the septic drainfield\u2014saturated soil cannot absorb effluent, forcing wastewater back into home plumbing or onto the yard.",
+          "NEVER pump out a septic tank while surrounding ground is still flooded or waterlogged\u2014an emptied underground tank acts like a hollow boat and can buoyantly pop straight up out of wet earth, snapping inlet/outlet pipes permanently.",
+          "Wait until floodwaters recede and ground dries before having a licensed septic professional inspect electrical pumps, remove flood silt/debris from the tank, and clear the system for normal use."
+        ],
+        "stop": "Sewage surfacing in the yard or backing into basement tubs requires halting all indoor plumbing use immediately, keeping people and pets clear, leaving the tank full and unopened (never pumping in saturated soil), using two-bucket sanitation (see Z13-P49) or relocating if offline, and contacting a licensed septic professional when phones work.",
+        "diagram": "Saturated drainfield cannot absorb flow | NEVER pump tank while ground is flooded | Wait for dry ground + licensed inspection",
+        "visual": "Two ground sections: an emptied tank lifting from its seat in saturated soil with broken inlet and outlet joints, beside a full, unopened tank with plugged basement drains, reduced water use and equipment kept off the wet drainfield. Conceptual, not to scale.",
+        "svg_desc": "Two ground cross-sections with floodwater over saturated soil. Left: a septic tank pumped empty while the soil is saturated; groundwater presses up on its base, the tank lifts from its original seat and the inlet and outlet pipes break at the joints. Right: the tank is left full and unopened, basement drains are plugged, indoor water use is cut sharply, and equipment stays off the wet drainfield until the water recedes and a professional inspects the system. If phones are down during backup, stop all plumbing use, stay clear and use bucket sanitation or relocate. Conceptual drawing, not to scale.",
+        "svg_labels": [
+          "Z13-P48 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2715 PUMPED EMPTY IN SATURATED SOIL",
+          "\u2713 WHILE THE YARD IS FLOODED",
+          "groundwater",
+          "pushes up on",
+          "empty tank",
+          "pipes break",
+          "at joints",
+          "original",
+          "seat",
+          "plug basement drains;",
+          "cut water use sharply",
+          "leave full; do not",
+          "pump or open it",
+          "keep equipment",
+          "off the wet",
+          "drainfield",
+          "Sewage backup: stop plumbing, stay clear, never pump wet tank; call septic pro if able."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P54",
+      "title": "Isolate basement sewage backups and floodwater hazards before any cleanup",
+      "claims": [
+        "C16",
+        "D05",
+        "U11",
+        "U13",
+        "U20"
+      ],
+      "changed_fields": [
+        "actions"
+      ],
+      "before": {
+        "title": "Isolate basement sewage backups and floodwater hazards before any cleanup",
+        "actions": [
+          "Do not enter a flooded basement or touch switches in or near standing water. Call the utility or a licensed electrician to confirm isolation from a safe location. Leave immediately if you suspect a gas leak.",
+          "Treat ALL floodwater and basement backup water as potentially contaminated with raw sewage, fuel oil, and sharp hidden debris\u2014keep children and pets completely out, wear waterproof boots, heavy gloves, eye protection, and N95 masks during any safe shallow inspection, and document damage with photos before discarding ruined porous items.",
+          "Begin controlled drying within 24 to 48 hours once safe power/ventilation returns, discarding soaked carpet padding, drywall, and porous furnishings that cannot be cleaned and dried thoroughly\u2014never run a fuel-powered dewatering pump inside an enclosed basement (lethal CO)."
+        ],
+        "stop": "Re-enter only after applicable electrical, gas and structural clearance. Use professional cleanup for sewage or chemical contamination when safe control cannot be established.",
+        "diagram": "Confirm power & gas OFF before entry | Treat floodwater as sewage; wear PPE | NEVER run fuel dewatering pumps indoors",
+        "visual": "Four-step basement flood-response plate covering electrical/gas clearance, sewage PPE boundary, photo documentation/porous removal, and outdoor-only pump rules. Conceptual, not to scale.",
+        "svg_desc": "SEQUENTIAL INSTRUCTIONAL PLATE: Confirm power & gas OFF before entry | Treat floodwater as sewage; wear PPE | NEVER run fuel dewatering pumps indoors \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P54 \u00b7 SEQUENTIAL INSTRUCTIONAL PLATE (CONCEPTUAL, NOT TO SCALE)",
+          "1",
+          "Stay out",
+          "Do not enter",
+          "standing water",
+          "2",
+          "Clear hazards",
+          "Utility, electrician",
+          "and building",
+          "clearance",
+          "3",
+          "Report sewage",
+          "Ask public health or",
+          "qualified cleanup",
+          "4",
+          "No combustion",
+          "No fuel pumps or",
+          "generators indoors",
+          "A dry-looking route does not prove the electrical supply is isolated.",
+          "Confirm power & gas OFF",
+          "before entry",
+          "Treat floodwater as",
+          "sewage; wear PPE",
+          "NEVER run fuel",
+          "dewatering pumps indoors"
+        ]
+      },
+      "after": {
+        "title": "Isolate basement sewage backups and floodwater hazards before any cleanup",
+        "actions": [
+          "Do not enter a flooded basement or touch switches or breakers in or near standing water. Call the utility or a licensed electrician to confirm isolation from a safe dry location when phones work; if phones are down, stay completely out of the flooded basement and leave immediately if you suspect a gas leak.",
+          "Treat ALL floodwater and basement backup water as potentially contaminated with raw sewage, fuel oil, and sharp hidden debris\u2014keep children and pets completely out, wear waterproof boots, heavy gloves, eye protection, and N95 masks during any safe shallow inspection, and document damage with photos before discarding ruined porous items.",
+          "Begin controlled drying within 24 to 48 hours once safe power/ventilation returns, discarding soaked carpet padding, drywall, and porous furnishings that cannot be cleaned and dried thoroughly\u2014never run a fuel-powered dewatering pump inside an enclosed basement (lethal CO)."
+        ],
+        "stop": "Re-enter only after applicable electrical, gas and structural clearance. Use professional cleanup for sewage or chemical contamination when safe control cannot be established.",
+        "diagram": "Confirm power & gas OFF before entry | Treat floodwater as sewage; wear PPE | NEVER run fuel dewatering pumps indoors",
+        "visual": "Four-step basement flood-response plate covering electrical/gas clearance, sewage PPE boundary, photo documentation/porous removal, and outdoor-only pump rules. Conceptual, not to scale.",
+        "svg_desc": "SEQUENTIAL INSTRUCTIONAL PLATE: Confirm power & gas OFF before entry | Treat floodwater as sewage; wear PPE | NEVER run fuel dewatering pumps indoors \u2014 Conceptual illustration, not to scale.",
+        "svg_labels": [
+          "Z13-P54 \u00b7 SEQUENTIAL INSTRUCTIONAL PLATE (CONCEPTUAL, NOT TO SCALE)",
+          "1",
+          "Stay out",
+          "Do not enter",
+          "standing water",
+          "2",
+          "Clear hazards",
+          "Utility, electrician",
+          "and building",
+          "clearance",
+          "3",
+          "Report sewage",
+          "Ask public health or",
+          "qualified cleanup",
+          "4",
+          "No combustion",
+          "No fuel pumps or",
+          "generators indoors",
+          "A dry-looking route does not prove the electrical supply is isolated.",
+          "Confirm power & gas OFF",
+          "before entry",
+          "Treat floodwater as",
+          "sewage; wear PPE",
+          "NEVER run fuel",
+          "dewatering pumps indoors"
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P56",
+      "title": "Test smoke and carbon monoxide alarms monthly and replace expired sensors",
+      "claims": [
+        "C07",
+        "C09",
+        "C22",
+        "U04",
+        "U12"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_desc",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Test smoke and carbon monoxide alarms monthly and replace expired sensors",
+        "actions": [
+          "Install working smoke alarms inside every bedroom, outside each sleeping area, and on every floor (including basements), AND working carbon monoxide alarms on every level and outside all sleeping areas strictly per manufacturer placement instructions.",
+          "Press the TEST button on every smoke and CO alarm monthly, replace removable backup batteries at least annually (or use sealed 10-year lithium-battery units), and vacuum dust gently from sensor vents.",
+          "Check the manufacture/expiration date printed on the back of EVERY unit\u2014CO sensors typically expire after 5 to 7 years (up to 10 on newer sealed units) and smoke alarms expire after 10 years, losing sensing accuracy even if the test beep still chirps."
+        ],
+        "stop": "Any steady CO alarm (exit to fresh air + 911 immediately), smoke alarm with fire, or end-of-life chirp requires immediate safety action or same-day unit replacement.",
+        "diagram": "Smoke and CO alarms on every level | CO outside sleeping areas, not in kitchens | Replace at maker\u2019s age; smoke at 10 yr",
+        "visual": "Three-level cutaway with smoke and CO alarms on every level and a CO alarm outside the bedrooms, none in the kitchen or above the furnace, and the replacement rules. Conceptual, not to scale.",
+        "svg_desc": "Cutaway of a three-level home. A smoke alarm and a carbon monoxide alarm are on every level, including the basement, and a carbon monoxide alarm sits in the hallway outside the bedrooms. No carbon monoxide alarm is placed in the kitchen or directly above the furnace. A side panel notes that the test button checks circuitry rather than sensor accuracy, smoke alarms are replaced every ten years or as the maker directs, and carbon monoxide alarms at the replacement age the maker gives. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P56 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "upper",
+          "main",
+          "basement",
+          "hall",
+          "bedroom",
+          "bedroom",
+          "CO",
+          "CO",
+          "kitchen",
+          "CO",
+          "CO",
+          "furnace",
+          "CO",
+          "PLACEMENT AND REPLACEMENT",
+          "CO",
+          "smoke alarm on every level,",
+          "including the basement",
+          "CO alarm on every level and",
+          "outside sleeping areas",
+          "no CO alarm in the kitchen or",
+          "right above fuel-burning gear",
+          "test button checks circuitry,",
+          "not CO sensor accuracy",
+          "replace: smoke 10 yr or per",
+          "maker; CO at maker's age",
+          "Steady CO alarm: get everyone outside to fresh air, then call 911 from outside."
+        ]
+      },
+      "after": {
+        "title": "Test smoke and carbon monoxide alarms monthly and replace expired sensors",
+        "actions": [
+          "Install working smoke alarms inside every bedroom, outside each sleeping area, and on every floor (including basements), AND working carbon monoxide alarms on every level and outside all sleeping areas strictly per manufacturer placement instructions.",
+          "Press the TEST button on every smoke and CO alarm monthly, replace removable backup batteries at least annually (or use sealed 10-year lithium-battery units), and vacuum dust gently from sensor vents.",
+          "Check the manufacture/expiration date printed on the back of EVERY unit\u2014CO sensors typically expire after 5 to 7 years (up to 10 on newer sealed units) and smoke alarms expire after 10 years, losing sensing accuracy even if the test beep still chirps."
+        ],
+        "stop": "Any steady CO alarm requires getting everyone outside to fresh air immediately, calling 911 from outside when phones work, and staying outside without re-entering to silence the alarm or inspect appliances if phones are down; any smoke alarm with fire or end-of-life chirp requires immediate evacuation or same-day unit replacement.",
+        "diagram": "Smoke and CO alarms on every level | CO outside sleeping areas, not in kitchens | Replace at maker\u2019s age; smoke at 10 yr",
+        "visual": "Three-level cutaway with smoke and CO alarms on every level and a CO alarm outside the bedrooms, none in the kitchen or above the furnace, and the replacement rules. Conceptual, not to scale.",
+        "svg_desc": "Cutaway of a three-level home. A smoke alarm and a carbon monoxide alarm are on every level, including the basement, and a carbon monoxide alarm sits in the hallway outside the bedrooms. No carbon monoxide alarm is placed in the kitchen or directly above the furnace. A side panel notes that the test button checks circuitry rather than sensor accuracy, smoke alarms are replaced every ten years or as the maker directs, and carbon monoxide alarms at the replacement age the maker gives. On a steady CO alarm, get everyone outside immediately, call 911 from outside if phones work, and if offline never re-enter. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P56 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "upper",
+          "main",
+          "basement",
+          "hall",
+          "bedroom",
+          "bedroom",
+          "CO",
+          "CO",
+          "kitchen",
+          "CO",
+          "CO",
+          "furnace",
+          "CO",
+          "PLACEMENT AND REPLACEMENT",
+          "CO",
+          "smoke alarm on every level,",
+          "including the basement",
+          "CO alarm on every level and",
+          "outside sleeping areas",
+          "no CO alarm in the kitchen or",
+          "right above fuel-burning gear",
+          "test button checks circuitry,",
+          "not CO sensor accuracy",
+          "replace: smoke 10 yr or per",
+          "maker; CO at maker's age",
+          "Steady CO alarm: get outside to fresh air; call 911 if phones work; if offline, stay out."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P57",
+      "title": "Match ABC fire extinguishers to incipient fires and evacuate without delay",
+      "claims": [
+        "U04",
+        "U23"
+      ],
+      "changed_fields": [
+        "actions",
+        "stop",
+        "diagram",
+        "svg_desc",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Match ABC fire extinguishers to incipient fires and evacuate without delay",
+        "actions": [
+          "Keep a UL-listed Class ABC extinguisher mounted near the kitchen exit and heating/utility zones (checking monthly that the gauge needle sits cleanly in the green zone and the pin/nozzle are intact)\u2014NEVER throw water onto a burning kitchen grease pan or energized electrical fire (water explodes burning grease upward!).",
+          "Evacuate everyone FIRST and call 911; consider using an extinguisher ONLY if the fire is tiny and confined (wastebasket size), your back is squarely toward an unobstructed exit door, smoke is NOT filling the room, and you know PASS (Pull pin, Aim at base, Squeeze handle, Sweep side to side).",
+          "If the fire does NOT go out immediately with one extinguisher, grows past waist height, or emits thick dark smoke, DROP the extinguisher, close doors behind you if safe to slow spread, get outside, and stay outside."
+        ],
+        "stop": "Smoke banking down from the ceiling, spreading flames, blocked exit, or empty extinguisher mandates instant evacuation and 911 from outside.",
+        "diagram": "Evacuate & call 911 FIRST; back to exit | Tiny fire only: Pull, Aim base, Squeeze, Sweep | Smoke, spread or no way out: leave",
+        "visual": "Room elevation of a user with a clear exit behind them spraying the base of a fire confined to one pan, the four PASS steps, and the smoke, spread and escape conditions that mean leaving. Conceptual, not to scale.",
+        "svg_desc": "Left: a small fire confined to one pan or wastebasket. The user has alerted others, the fire department has been called, the user stands with a clear escape route behind them and sprays at the base of the fire. Below, the four PASS steps: pull the pin, aim low at the base, squeeze slowly and evenly, sweep side to side. Right: smoke filling the room, fire spreading beyond one object, or no clear escape route means leaving and calling 911. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P57 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 ONLY IF ALL ARE TRUE",
+          "\u2715 LEAVE, THEN CALL 911",
+          "clear escape route",
+          "behind you",
+          "small fire in one",
+          "pan or wastebasket",
+          "P",
+          "pull the pin",
+          "A",
+          "aim at the base",
+          "S",
+          "squeeze slowly",
+          "S",
+          "sweep side to side",
+          "also: others alerted, 911 called, able, safe from smoke",
+          "smoke filling the room",
+          "fire beyond",
+          "one object",
+          "no clear way out",
+          "extinguisher empty or fire",
+          "not out at once",
+          "If unsure, or the fire is not small and contained: alert others, get out, call 911."
+        ]
+      },
+      "after": {
+        "title": "Match ABC fire extinguishers to incipient fires and evacuate without delay",
+        "actions": [
+          "Keep a UL-listed Class ABC extinguisher mounted near the kitchen exit and heating/utility zones (checking monthly that the gauge needle sits cleanly in the green zone and the pin/nozzle are intact)\u2014NEVER throw water onto a burning kitchen grease pan or energized electrical fire (water explodes burning grease upward!).",
+          "Alert others and evacuate FIRST, calling 911 from safety when phones work; use an extinguisher ONLY if the fire is tiny (wastebasket size), your exit is clear behind you, smoke is not filling the room and you know PASS (Pull, Aim at base, Squeeze, Sweep). If phones are down, evacuation still comes first\u2014never stay inside fighting a growing fire.",
+          "If the fire does NOT go out immediately with one extinguisher, grows past waist height, or emits thick dark smoke, DROP the extinguisher, close doors behind you if safe to slow spread, get outside, and stay outside."
+        ],
+        "stop": "Smoke banking down, spreading flames, blocked exit, or empty extinguisher mandates instant exit, closing doors if safe, staying out if offline, and calling 911 when able.",
+        "diagram": "Evacuate FIRST & call 911 if able | Tiny fire only: Pull, Aim base, Squeeze, Sweep | Smoke, spread or no way out: leave",
+        "visual": "Room elevation of a user with a clear exit behind them spraying the base of a fire confined to one pan, the four PASS steps, and the smoke, spread and escape conditions that mean leaving. Conceptual, not to scale.",
+        "svg_desc": "Left: a small fire confined to one pan or wastebasket. The user has alerted others, the fire department is called if phones work, the user stands with a clear escape route behind them and sprays at the base of the fire. Below, the four PASS steps: pull the pin, aim low at the base, squeeze slowly and evenly, sweep side to side. Right: smoke filling the room, fire spreading beyond one object, or no clear escape route means leaving, closing doors behind you, staying out even if phones are down, and calling 911 if able. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P57 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2713 ONLY IF ALL ARE TRUE",
+          "\u2715 LEAVE FIRST; CALL 911 IF ABLE",
+          "clear escape route",
+          "behind you",
+          "small fire in one",
+          "pan or wastebasket",
+          "P",
+          "pull the pin",
+          "A",
+          "aim at the base",
+          "S",
+          "squeeze slowly",
+          "S",
+          "sweep side to side",
+          "also: others alerted, 911 called if able, safe from smoke",
+          "smoke filling the room",
+          "fire beyond",
+          "one object",
+          "no clear way out",
+          "extinguisher empty or fire",
+          "not out at once",
+          "Unsure or fire not tiny: alert others, get out, close doors; call 911 if phones work."
+        ]
+      }
+    },
+    {
+      "page_id": "Z13-P60",
+      "title": "Store gasoline, propane cylinders, and kerosene strictly outside living quarters",
+      "claims": [
+        "C15",
+        "T12",
+        "U03",
+        "U04",
+        "U11",
+        "U24"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Store gasoline, propane cylinders, and kerosene strictly outside living quarters",
+        "actions": [
+          "Store gasoline, kerosene, and ALL pressurized propane cylinders (both 20-lb tanks and 1-lb green cylinders) STRICTLY OUTSIDE living spaces\u2014NEVER inside basements, bedrooms, closets, or near water-heater/furnace pilot flames (heavier-than-air fuel vapors creep along floors and explode upon reaching ignition sparks).",
+          "Use ONLY approved, tightly sealed, properly color-coded safety fuel containers within local residential fire-code volume limits, kept upright in a cool shaded ventilated outdoor shed or exterior storage cabinet out of children's reach.",
+          "Date fuel cans clearly, add fuel stabilizer per label if storing gasoline seasonally, rotate old fuel into vehicles every 6 to 12 months, and discard rusted, dented, or leaking propane cylinders safely via certified exchange/hazmat facilities."
+        ],
+        "stop": "For a strong fuel odor, active leak or hissing cylinder, leave the area. Avoid switches, engines and flames. Call the fire service or supplier from a safe location. Do not move a leaking cylinder yourself.",
+        "diagram": "ALL gas, kerosene & propane OUTDOORS | Heavy vapors creep to pilot flames/sparks | Sealed approved cans in a vented shed",
+        "visual": "Basement section with gasoline vapour creeping across the floor to a water-heater pilot flame, beside sealed approved cans and an upright cylinder in a ventilated outdoor shed away from the home. Conceptual, not to scale.",
+        "svg_desc": "Left: gasoline cans stored in a basement. Their vapour is heavier than air, collects low and travels across the floor to the pilot flame of a water heater or furnace, where it can ignite. Right: sealed, approved fuel containers and a propane cylinder stored upright outdoors in a ventilated shed away from living quarters and ignition sources. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P60 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2715 FUEL STORED INDOORS",
+          "\u2713 OUTDOORS, VENTILATED, AWAY",
+          "gasoline vapour is heavier",
+          "than air and stays low",
+          "travels to pilot",
+          "lights and sparks",
+          "water heater",
+          "or furnace",
+          "home",
+          "away from living",
+          "quarters and sparks",
+          "vented; sealed,",
+          "approved cans",
+          "cylinder upright",
+          "Strong fuel odour or a hissing cylinder: leave, avoid switches and flames, call from outside."
+        ]
+      },
+      "after": {
+        "title": "Store gasoline, propane cylinders, and kerosene strictly outside living quarters",
+        "actions": [
+          "Store gasoline, kerosene, and ALL pressurized propane cylinders (both 20-lb tanks and 1-lb green cylinders) STRICTLY OUTSIDE living spaces\u2014NEVER inside basements, bedrooms, closets, or near water-heater/furnace pilot flames (heavier-than-air fuel vapors creep along floors and explode upon reaching ignition sparks).",
+          "Use ONLY approved, tightly sealed, properly color-coded safety fuel containers within local residential fire-code volume limits, kept upright in a cool shaded ventilated outdoor shed or exterior storage cabinet out of children's reach.",
+          "Date fuel cans clearly, add fuel stabilizer per label if storing gasoline seasonally, rotate old fuel into vehicles every 6 to 12 months, and discard rusted, dented, or leaking propane cylinders safely via certified exchange/hazmat facilities."
+        ],
+        "stop": "Strong fuel odor, active leak or hissing cylinder: leave upwind immediately, avoid switches/engines/flames, never move a leaking cylinder, call fire/supplier if able, or stay clear offline.",
+        "diagram": "ALL gas, kerosene & propane OUTDOORS | Heavy vapors creep to pilot flames/sparks | Sealed approved cans in a vented shed",
+        "visual": "Basement section with gasoline vapour creeping across the floor to a water-heater pilot flame, beside sealed approved cans and an upright cylinder in a ventilated outdoor shed away from the home. Conceptual, not to scale.",
+        "svg_desc": "Left: gasoline cans stored in a basement. Their vapour is heavier than air, collects low and travels across the floor to the pilot flame of a water heater or furnace, where it can ignite. Right: sealed, approved fuel containers and a propane cylinder stored upright outdoors in a ventilated shed away from living quarters and ignition sources. Conceptual, not to scale.",
+        "svg_labels": [
+          "Z13-P60 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE",
+          "\u2715 FUEL STORED INDOORS",
+          "\u2713 OUTDOORS, VENTILATED, AWAY",
+          "gasoline vapour is heavier",
+          "than air and stays low",
+          "travels to pilot",
+          "lights and sparks",
+          "water heater",
+          "or furnace",
+          "home",
+          "away from living",
+          "quarters and sparks",
+          "vented; sealed,",
+          "approved cans",
+          "cylinder upright",
+          "Fuel odour or hissing cylinder: leave upwind, no switches/flames, never move; call if able."
+        ]
+      }
+    },
+    {
+      "page_id": "Z15-P32",
+      "title": "Use live AirNow AQI categories to protect lungs from regional wildfire smoke",
+      "claims": [
+        "D06",
+        "D07",
+        "D27",
+        "D28",
+        "M08",
+        "T02"
+      ],
+      "changed_fields": [
+        "actions",
+        "stop",
+        "diagram",
+        "visual",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Use live AirNow AQI categories to protect lungs from regional wildfire smoke",
+        "actions": [
+          "Check live official **AirNow AQI** (PM2.5) readings, not haze appearance, and follow EPA's activity guide (figure): sensitive groups (heart or lung disease, older adults, children and teens, outdoor workers) shorten and ease outdoor activity from **101**, avoid long or intense activity from **151** and avoid all outdoor activity from **201**; everyone else reduces long or intense activity from **151**, avoids it from **201** and avoids all outdoor activity from **301**.",
+          "Cut heavy outdoor running, yard work, and sports immediately as AQI climbs\u2014strenuous breathing pulls deep fine PM2.5 particles far deeper into lung alveoli and bloodstream than quiet indoor rest.",
+          "Keep windows, doors and fresh-air HVAC intakes closed during high-AQI plumes, run indoor clean-room filtration and keep prescribed rescue inhalers at hand; without air conditioning in extreme heat a closed house can itself be dangerous, so go to a cooled space."
+        ],
+        "stop": "Wheezing, persistent cough, chest tightness, shortness of breath, or dizziness during smoke events requires clean indoor air immediately and 911/clinical evaluation.",
+        "diagram": "AQI 101\u2013150: sensitive groups ease off | 151+: everyone cuts long or intense effort; 301+: no outdoor exertion | Close windows; clean room unless too hot",
+        "visual": "The six AirNow AQI categories on a proportional 0 to 500 scale with EPA's actions for sensitive groups and for everyone else, plus the closed-house heat caution. Conceptual, not to scale apart from the AQI bar.",
+        "svg_desc": "Top: the six AirNow Air Quality Index categories drawn to scale from 0 to 500: Good 0 to 50, Moderate 51 to 100, Unhealthy for Sensitive Groups 101 to 150, Unhealthy 151 to 200, Very Unhealthy 201 to 300 and Hazardous 301 to 500. Below, for each category, EPA's action for sensitive groups (heart or lung disease, older adults, children and teens, outdoor workers) and for everyone else, from being active outside up to avoiding all outdoor activity. Without air conditioning in extreme heat, a closed house can itself be dangerous. Conceptual, not to scale apart from the AQI bar.",
+        "svg_labels": [
+          "Z15-P32 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE EXCEPT AQI BAR",
+          "0",
+          "50",
+          "100",
+          "150",
+          "200",
+          "300",
+          "500",
+          "AQI category",
+          "sensitive groups",
+          "everyone else",
+          "Good 0-50",
+          "be active outside",
+          "be active outside",
+          "Moderate 51-100",
+          "unusually sensitive: shorter, easier",
+          "good day to be active",
+          "Sensitive groups 101-150",
+          "shorter, less intense, more breaks",
+          "less likely to be affected",
+          "Unhealthy 151-200",
+          "avoid long or intense activity",
+          "reduce long or intense activity",
+          "Very unhealthy 201-300",
+          "avoid all outdoor activity",
+          "avoid long or intense activity",
+          "Hazardous 301-500",
+          "remain indoors, keep activity low",
+          "avoid all outdoor activity",
+          "No air conditioning in extreme heat: a closed house can be dangerous; go to a cooled space.",
+          "Wheezing, chest tightness or shortness of breath in smoke: get to clean air; call 911 if severe."
+        ]
+      },
+      "after": {
+        "title": "Use live AirNow AQI categories to protect lungs from regional wildfire smoke",
+        "actions": [
+          "Check live **AirNow AQI** (PM2.5) when online and follow EPA's guide (figure): sensitive groups ease off at **101**, avoid long/intense effort at **151**, avoid all outdoor activity at **201**; everyone else reduces long/intense effort at **151**, avoids it at **201**, avoids all outdoor activity at **301**. Offline, treat heavy visible smoke, ashfall or airway irritation as severe smoke and move to a clean room or cooled clean-air space.",
+          "Cut heavy outdoor running, yard work, and sports immediately as AQI climbs\u2014strenuous breathing pulls deep fine PM2.5 particles far deeper into lung alveoli and bloodstream than quiet indoor rest.",
+          "Keep windows, doors and fresh-air HVAC intakes closed during high-AQI plumes, run indoor clean-room filtration and keep prescribed rescue inhalers at hand; without air conditioning in extreme heat a closed house can itself be dangerous, so go to a cooled space."
+        ],
+        "stop": "Wheezing, chest tightness, shortness of breath or dizziness requires clean air immediately, prescribed rescue inhaler, calling 911 when severe and phones work, or moving safely to care offline.",
+        "diagram": "AQI 101\u2013150: sensitive groups ease off | Offline/heavy smoke: treat as severe | Close windows; clean room unless too hot",
+        "visual": "Six AirNow AQI categories (0\u2013500) with EPA actions, offline heavy-smoke fallback and closed-house heat caution. Conceptual, not to scale apart from AQI bar.",
+        "svg_desc": "Top: the six AirNow Air Quality Index categories drawn to scale from 0 to 500: Good 0 to 50, Moderate 51 to 100, Unhealthy for Sensitive Groups 101 to 150, Unhealthy 151 to 200, Very Unhealthy 201 to 300 and Hazardous 301 to 500. Below, for each category, EPA's action for sensitive groups (heart or lung disease, older adults, children and teens, outdoor workers) and for everyone else, from being active outside up to avoiding all outdoor activity. Without air conditioning in extreme heat, a closed house can itself be dangerous. Conceptual, not to scale apart from the AQI bar.",
+        "svg_labels": [
+          "Z15-P32 \u00b7 TECHNICAL REVIEW \u00b7 NOT TO SCALE EXCEPT AQI BAR",
+          "0",
+          "50",
+          "100",
+          "150",
+          "200",
+          "300",
+          "500",
+          "AQI category",
+          "sensitive groups",
+          "everyone else",
+          "Good 0-50",
+          "be active outside",
+          "be active outside",
+          "Moderate 51-100",
+          "unusually sensitive: shorter, easier",
+          "good day to be active",
+          "Sensitive groups 101-150",
+          "shorter, less intense, more breaks",
+          "less likely to be affected",
+          "Unhealthy 151-200",
+          "avoid long or intense activity",
+          "reduce long or intense activity",
+          "Very unhealthy 201-300",
+          "avoid all outdoor activity",
+          "avoid long or intense activity",
+          "Hazardous 301-500",
+          "remain indoors, keep activity low",
+          "avoid all outdoor activity",
+          "Offline without AirNow: treat heavy smoke or irritation as severe; no A/C in extreme heat: seek cooled space.",
+          "Wheezing or chest tightness: clean air now, rescue inhaler; call 911 if severe or seek care."
+        ]
+      }
+    },
+    {
+      "page_id": "Z15-P43",
+      "title": "Manage multi-day electrical outages safely without indoor combustion or fires",
+      "claims": [
+        "C06",
+        "C07",
+        "C16",
+        "D18",
+        "F04",
+        "U01",
+        "U02",
+        "U04",
+        "U12",
+        "U16",
+        "U17",
+        "U25"
+      ],
+      "changed_fields": [
+        "stop",
+        "svg_labels"
+      ],
+      "before": {
+        "title": "Manage multi-day electrical outages safely without indoor combustion or fires",
+        "actions": [
+          "Establish a calm daily blackout rhythm right away: switch to low-mode LED lighting (zero candles), log power-off times and guard refrigerator/freezer doors, unplug surge-sensitive electronics/heaters, and conserve smartphone power strictly for brief SMS check-ins and 911.",
+          "Enforce ZERO indoor combustion compromises across every day of the outage\u2014keep portable generators \u226520 feet outdoors with exhaust away from structures, cook strictly outdoors on grills/camp stoves (or eat no-cook pantry meals), and never heat homes with gas ovens or charcoal.",
+          "Track household health, indoor room temperature, water supply, and fuel/battery burn rate daily so you relocate cleanly to powered shelter or community hubs BEFORE reserves hit zero."
+        ],
+        "stop": "Any indoor CO alarm, unsafe cold/heat indoors, or exhausted medical power ends home sheltering immediately in favor of relocation or 911.",
+        "diagram": "LED low-mode, shut cold doors & unplug surges | Zero indoor gens/stoves/ovens EVERY day | Track daily temp & reserves; move early",
+        "visual": "Scaled plan of a home in an outage: generator outside at least 20 ft from windows, doors and the attached garage with exhaust pointed away, LED lanterns, closed refrigerator and freezer, unplugged electronics and a CO alarm, with cold-holding times and exit triggers. Conceptual plan.",
+        "svg_desc": "Plan view drawn to an indicated scale. A generator runs outside with its exhaust pointed away, at least 20 feet from the nearest window and door and from the attached garage. Inside, LED lanterns replace flame, the refrigerator and freezer stay closed, electronics are unplugged against surges, and a carbon monoxide alarm is on the level. A side panel gives the cold-holding times, the rule that generators, camp stoves and charcoal grills stay outdoors, and the exit triggers. Clearances are drawn to the indicated scale; symbols are not to scale.",
+        "svg_labels": [
+          "Z15-P43 \u00b7 TECHNICAL REVIEW \u00b7 CLEARANCES TO SCALE \u00b7 SYMBOLS NOT TO SCALE",
+          "attached garage",
+          "at least 20 ft from",
+          "windows, doors and",
+          "attached garage",
+          "generator,",
+          "exhaust away",
+          "window",
+          "fridge and",
+          "freezer closed",
+          "LED lanterns",
+          "CO",
+          "CO alarm",
+          "unplugged",
+          "0 to 20 ft at plan scale",
+          "KEEP COLD, KEEP CLEAR AIR",
+          "closed refrigerator: about 4 h",
+          "full closed freezer: about 48 h",
+          "no gas stove or oven for heat",
+          "generators, camp stoves and",
+          "charcoal grills stay outdoors,",
+          "20 ft from windows",
+          "leave for a place with power if",
+          "heat or cold becomes extreme",
+          "CO alarm, unsafe indoor cold or heat, or medical power running out: relocate or call 911."
+        ]
+      },
+      "after": {
+        "title": "Manage multi-day electrical outages safely without indoor combustion or fires",
+        "actions": [
+          "Establish a calm daily blackout rhythm right away: switch to low-mode LED lighting (zero candles), log power-off times and guard refrigerator/freezer doors, unplug surge-sensitive electronics/heaters, and conserve smartphone power strictly for brief SMS check-ins and 911.",
+          "Enforce ZERO indoor combustion compromises across every day of the outage\u2014keep portable generators \u226520 feet outdoors with exhaust away from structures, cook strictly outdoors on grills/camp stoves (or eat no-cook pantry meals), and never heat homes with gas ovens or charcoal.",
+          "Track household health, indoor room temperature, water supply, and fuel/battery burn rate daily so you relocate cleanly to powered shelter or community hubs BEFORE reserves hit zero."
+        ],
+        "stop": "Any indoor CO alarm, unsafe cold/heat indoors, or exhausted medical power ends home sheltering immediately\u2014get everyone to fresh air or relocate early in daylight, call 911 when phones work, and if phones are down never re-enter after a CO alarm or improvise indoor heat.",
+        "diagram": "LED low-mode, shut cold doors & unplug surges | Zero indoor gens/stoves/ovens EVERY day | Track daily temp & reserves; move early",
+        "visual": "Scaled plan of a home in an outage: generator outside at least 20 ft from windows, doors and the attached garage with exhaust pointed away, LED lanterns, closed refrigerator and freezer, unplugged electronics and a CO alarm, with cold-holding times and exit triggers. Conceptual plan.",
+        "svg_desc": "Plan view drawn to an indicated scale. A generator runs outside with its exhaust pointed away, at least 20 feet from the nearest window and door and from the attached garage. Inside, LED lanterns replace flame, the refrigerator and freezer stay closed, electronics are unplugged against surges, and a carbon monoxide alarm is on the level. A side panel gives the cold-holding times, the rule that generators, camp stoves and charcoal grills stay outdoors, and the exit triggers. Clearances are drawn to the indicated scale; symbols are not to scale.",
+        "svg_labels": [
+          "Z15-P43 \u00b7 TECHNICAL REVIEW \u00b7 CLEARANCES TO SCALE \u00b7 SYMBOLS NOT TO SCALE",
+          "attached garage",
+          "at least 20 ft from",
+          "windows, doors and",
+          "attached garage",
+          "generator,",
+          "exhaust away",
+          "window",
+          "fridge and",
+          "freezer closed",
+          "LED lanterns",
+          "CO",
+          "CO alarm",
+          "unplugged",
+          "0 to 20 ft at plan scale",
+          "KEEP COLD, KEEP CLEAR AIR",
+          "closed refrigerator: about 4 h",
+          "full closed freezer: about 48 h",
+          "no gas stove or oven for heat",
+          "generators, camp stoves and",
+          "charcoal grills stay outdoors,",
+          "20 ft from windows",
+          "leave for a place with power if",
+          "heat or cold becomes extreme",
+          "CO alarm, unsafe cold/heat or low medical battery: exit or relocate early; call 911 if able."
+        ]
+      }
+    }
+  ]
+}

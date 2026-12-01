@@ -25,6 +25,10 @@ VISUAL_COMPANION_DIRS = (
     ('v03-authentic-photos.zip', FOUND / 'visual/v03_authentic_photos', 'Authentic V03 acquired photographs, display derivatives and full provenance manifests'),
     ('v02-atlas-comparison.zip', FOUND / 'visual/v02_atlas_comparison', 'Z16 atlas before-and-after optimization comparison package pending owner acceptance'),
     ('a04-review.zip', FOUND / 'visual/a04_comparison', 'A04 actual reader comparison captures, incoming plate custody, and linked atlas owner comparison'),
+    ('w2c-technical.zip', FOUND / 'visual/w2c_technical', 'Wave 2C technical plates: preserved predecessors, revised editable SVGs, geometry and topology receipts and visual QA receipts'),
+    ('w2c-authentic-photos.zip', FOUND / 'visual/w2c_authentic_photos', 'Wave 2C open-licence provider originals, EXIF-corrected display copies, acquisition records and rights register'),
+    ('w2c-context.zip', FOUND / 'visual/w2c_context', 'Wave 2C actual reader captures at 390 and 1280 px, predecessor comparisons in colour and grayscale, and tagged Letter/A4 batch proofs'),
+    ('w2c-atlas-compact.zip', FOUND / 'visual/w2c_atlas_compact', 'Wave 2C compact atlas candidates for all 75 Z16 entries with bundled source cards and Letter/A4 proofs; unpromoted, owner decision pending'),
 )
 MAX_GITHUB_SAFE_BYTES = 45 * 1024 * 1024  # Strictly under GitHub's 50 MB warning and 100 MB hard limit
 
@@ -77,6 +81,38 @@ def verify_retained_pdfs():
     for pdf in sorted(proofs.glob('*.pdf')):
         head = pdf.read_bytes()[:5]
         require(head == b'%PDF-' and pdf.stat().st_size > 10_000, f'Invalid PDF proof: {pdf.name}')
+    verify_proof_currency(proofs)
+
+
+def verify_proof_currency(proofs):
+    """RT01-06: a receipted proof must have been printed from the current manuscripts, figures and
+    print styles. A stale proof fails unless PROOF-CURRENCY.json withholds it with exactly the
+    changed pages, and packaged proofs (zone editions, reconstructions) can never be withheld."""
+    from proof_inputs import PACKAGED_PROOF_NAMES, edition_of, editions, fingerprint, stale_pages
+    receipt = json.loads((proofs / 'tagged-print-qa.json').read_text())
+    reader = FOUND / 'reader'
+    cards = json.loads((reader / 'page-manifest.json').read_text(encoding='utf-8'))
+    by_name = editions(cards)
+    cache, stale = {}, {}
+    for filename, record in receipt.items():
+        name = edition_of(filename)
+        require(name in by_name, f'Receipted proof for an unknown edition: {filename}')
+        require('page_inputs' in record and 'style_inputs' in record,
+                f'{filename}: receipt records no source-input fingerprint; reprint it')
+        changed = stale_pages(record, fingerprint(reader, by_name[name], cache))
+        if changed:
+            stale[filename] = changed
+    currency_path = proofs / 'PROOF-CURRENCY.json'
+    currency = json.loads(currency_path.read_text()) if currency_path.is_file() else {'withheld': {}}
+    withheld = currency.get('withheld', {})
+    for filename, pages in stale.items():
+        require(edition_of(filename) not in PACKAGED_PROOF_NAMES,
+                f'Packaged proof {filename} is stale ({len(pages)} pages changed, e.g. {pages[:3]}); '
+                f'reprint it with print_foundations_tagged.py --editions {edition_of(filename)}')
+        require(filename in withheld and sorted(withheld[filename].get('pages', [])) == pages,
+                f'Stale proof {filename} ({len(pages)} pages changed, e.g. {pages[:3]}) is neither reprinted '
+                'nor withheld with exactly those pages in PROOF-CURRENCY.json')
+    require(set(withheld) <= set(stale), f'PROOF-CURRENCY.json withholds current proofs: {sorted(set(withheld) - set(stale))}')
 
 
 def package_members(include_consolidated_pdfs=False):
@@ -96,9 +132,10 @@ def package_members(include_consolidated_pdfs=False):
         pdf = FOUND / 'proofs' / pdf_name
         if pdf.exists():
             files.append(pdf)
-    receipt = FOUND / 'proofs/tagged-print-qa.json'
-    if receipt.is_file():
-        files.append(receipt)
+    for name in ('tagged-print-qa.json', 'PROOF-CURRENCY.json'):
+        receipt = FOUND / 'proofs' / name
+        if receipt.is_file():
+            files.append(receipt)
     entries = {path.relative_to(FOUND).as_posix(): path.read_bytes() for path in sorted(set(files))}
     if PILOT_DIR.is_dir() and not include_consolidated_pdfs:
         pilot_notice = ('<!doctype html><html lang="en"><meta charset="utf-8"><title>V01 companion archive</title>'
@@ -229,6 +266,23 @@ def verify_zip_entries(zip_path, entries, enforce_size_limit=True):
         )
 
 
+def companion_volumes(zip_name, directory):
+    volumes = {}
+    for path in sorted(directory.rglob('*')):
+        if not path.is_file():
+            continue
+        relative = path.relative_to(directory)
+        volume = zip_name
+        if zip_name == 'w2c-context.zip':
+            # The historical proof volume is near the repository size ceiling.
+            batch = re.fullmatch(r'W2C-B(\d+)', relative.parts[0])
+            if batch and int(batch[1]) >= 28:
+                first = 28 + (int(batch[1]) - 28) // 8 * 8
+                volume = f'w2c-context-b{first}-b{first + 7}.zip'
+        volumes.setdefault(volume, {})[relative.as_posix()] = path.read_bytes()
+    return volumes
+
+
 def write_or_verify_zone_packages(write=False):
     cards = json.loads((FOUND / 'reader/page-manifest.json').read_text(encoding='utf-8'))
     zones = sorted({c['zone'] for c in cards if c['id'][4] == 'P'})
@@ -272,17 +326,15 @@ def write_or_verify_zone_packages(write=False):
         }
     for zip_name, comp_dir, comp_scope in VISUAL_COMPANION_DIRS:
         if comp_dir.is_dir():
-            cpath = PACKAGES_DIR / zip_name
-            centries = {p.relative_to(comp_dir).as_posix(): p.read_bytes()
-                        for p in sorted(comp_dir.rglob('*')) if p.is_file()}
-            if centries:
+            for volume, centries in companion_volumes(zip_name, comp_dir).items():
+                cpath = PACKAGES_DIR / volume
                 centries['PACKAGE-SHA256.txt'] = ''.join(
                     f'{hash_bytes(data)}  {name}\n' for name, data in centries.items()
                 ).encode('utf-8')
                 if write:
                     write_deterministic_zip(cpath, centries)
                 verify_zip_entries(cpath, centries)
-                manifest[f'packages/{zip_name}'] = {
+                manifest[f'packages/{volume}'] = {
                     'scope': comp_scope,
                     'members': len(centries) - 1,
                     'bytes': cpath.stat().st_size,
@@ -318,6 +370,8 @@ def main():
     verify_zip_entries(BUNDLE, entries, enforce_size_limit=True)
     manifest = write_or_verify_zone_packages(write=args.write_package)
     if args.assemble_complete:
+        withheld = json.loads((FOUND / 'proofs/PROOF-CURRENCY.json').read_text())['withheld']
+        require(not withheld, f'Complete archive requires current consolidated proofs: {sorted(withheld)}')
         full_entries = package_payload(include_consolidated_pdfs=True)
         for pdf in sorted((FOUND / 'proofs').glob('Z*-*.pdf')):
             full_entries[f'proofs/{pdf.name}'] = pdf.read_bytes()

@@ -1,13 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" role="img" aria-labelledby="title desc">
-  <title id="title">Use live AirNow AQI categories to protect lungs from regional wildfire smoke</title>
-  <desc id="desc">CARE / ESCALATION LADDER: AQI 101–150: protect sensitive groups | AQI 151+: ALL move indoors &amp; halt exertion | Close windows; activate HEPA clean room — Conceptual illustration, not to scale.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" markerWidth="3" markerHeight="3" refX="8" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#285345"/></marker>
-  </defs>
-  <rect width="720" height="242" rx="12" fill="#edf1e9"/>
-  <g font-family="system-ui,sans-serif" font-size="14.5" font-weight="650" fill="#183c31">
-    <text x="20" y="23" font-size="14" font-weight="700" fill="#183c31" text-anchor="start">Z15-P32 · CARE / ESCALATION LADDER (CONCEPTUAL, NOT TO SCALE)</text>
-    <g id="escalation-ladder-artwork"><rect x="30" y="58" width="206" height="76" rx="7" fill="#e1ece3" stroke="#184438" stroke-width="2.6"/><rect x="30" y="58" width="206" height="22" rx="5" fill="#184438"/><text x="133" y="73" font-size="11" font-weight="650" fill="#fffdf7" text-anchor="middle">1 · AQI 101–150</text><text x="133" y="94" font-size="10.6" font-weight="650" fill="#183c31" text-anchor="middle">Sensitive groups</text><text x="133" y="110" font-size="10.5" font-weight="650" fill="#183c31" text-anchor="middle">Kids, elders, asthma/heart</text><text x="133" y="123" font-size="10.5" font-weight="650" fill="#183c31" text-anchor="middle">move indoors</text><path d="M238 86l12-8" stroke="#7c6928" stroke-width="3" marker-end="url(#arrow)"/><rect x="254" y="49" width="206" height="85" rx="7" fill="#f4efd8" stroke="#7c6928" stroke-width="2.6"/><rect x="254" y="49" width="206" height="22" rx="5" fill="#7c6928"/><text x="357" y="64" font-size="11" font-weight="650" fill="#fffdf7" text-anchor="middle">2 · AQI 151–200</text><text x="357" y="85" font-size="10.6" font-weight="650" fill="#3d3312" text-anchor="middle">Unhealthy (ALL)</text><text x="357" y="101" font-size="10.5" font-weight="650" fill="#3d3312" text-anchor="middle">Everyone indoors; cut heavy</text><text x="357" y="114" font-size="10.5" font-weight="650" fill="#3d3312" text-anchor="middle">outdoor effort</text><path d="M462 77l12-8" stroke="#8f381c" stroke-width="3" marker-end="url(#arrow)"/><rect x="478" y="40" width="206" height="94" rx="7" fill="#f6e1d7" stroke="#8f381c" stroke-width="2.6"/><rect x="478" y="40" width="206" height="22" rx="5" fill="#8f381c"/><text x="581" y="55" font-size="11" font-weight="650" fill="#fffdf7" text-anchor="middle">3 · AQI 201+</text><text x="581" y="76" font-size="10.6" font-weight="650" fill="#642e1e" text-anchor="middle">Very Unhealthy+</text><text x="581" y="92" font-size="10.5" font-weight="650" fill="#642e1e" text-anchor="middle">Close house; HEPA clean</text><text x="581" y="105" font-size="10.5" font-weight="650" fill="#642e1e" text-anchor="middle">room; watch breath</text><rect x="30" y="139" width="660" height="18" rx="4" fill="#faeee5" stroke="#a05332"/><text x="360" y="152" font-size="10.8" font-weight="650" fill="#642e1e" text-anchor="middle">Long-range smoke plumes 500+ miles away still drive dangerous PM2.5 lungs</text></g>
-    <g id="stage-panels"><rect x="20" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="32" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">AQI 101–150: protect</text><text x="32" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">sensitive groups</text><rect x="253" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="265" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">AQI 151+: ALL move</text><text x="265" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">indoors &amp; halt exertion</text><rect x="486" y="162" width="212" height="62" rx="7" fill="#f9faef" stroke="#90a595"/><text x="498" y="182" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">Close windows; activate</text><text x="498" y="200" font-size="14.5" font-weight="650" fill="#183c31" text-anchor="start">HEPA clean room</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">AirNow AQI categories and what sensitive groups and everyone else do</title>
+<desc id="desc">Top: the six AirNow Air Quality Index categories drawn to scale from 0 to 500: Good 0 to 50, Moderate 51 to 100, Unhealthy for Sensitive Groups 101 to 150, Unhealthy 151 to 200, Very Unhealthy 201 to 300 and Hazardous 301 to 500. Below, for each category, EPA&#x27;s action for sensitive groups (heart or lung disease, older adults, children and teens, outdoor workers) and for everyone else, from being active outside up to avoiding all outdoor activity. Without air conditioning in extreme heat, a closed house can itself be dangerous. Conceptual, not to scale apart from the AQI bar.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z15-P32 · TECHNICAL REVIEW · NOT TO SCALE EXCEPT AQI BAR</text>
+<g id="z15-p32-artwork">
+<rect data-lo="0" data-hi="50" x="60.00" y="72" width="78.00" height="14" fill="#5aa469"/>
+<rect data-lo="51" data-hi="100" x="139.56" y="72" width="76.44" height="14" fill="#e8d44d"/>
+<rect data-lo="101" data-hi="150" x="217.56" y="72" width="76.44" height="14" fill="#ee8f3a"/>
+<rect data-lo="151" data-hi="200" x="295.56" y="72" width="76.44" height="14" fill="#d64b3a"/>
+<rect data-lo="201" data-hi="300" x="373.56" y="72" width="154.44" height="14" fill="#8d4fa0"/>
+<rect data-lo="301" data-hi="500" x="529.56" y="72" width="310.44" height="14" fill="#7a2234"/>
+<path d="M60.00 86v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="60" y="105" class="tiny" text-anchor="middle">0</text>
+<path d="M138.00 86v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="138" y="105" class="tiny" text-anchor="middle">50</text>
+<path d="M216.00 86v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="216" y="105" class="tiny" text-anchor="middle">100</text>
+<path d="M294.00 86v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="294" y="105" class="tiny" text-anchor="middle">150</text>
+<path d="M372.00 86v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="372" y="105" class="tiny" text-anchor="middle">200</text>
+<path d="M528.00 86v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="528" y="105" class="tiny" text-anchor="middle">300</text>
+<path d="M840.00 86v5" stroke="#183a30" stroke-width="1.4"/>
+<text x="840" y="105" class="tiny" text-anchor="middle">500</text>
+<text x="40" y="128" class="tiny mute">AQI category</text>
+<text x="300" y="128" class="tiny mute">sensitive groups</text>
+<text x="600" y="128" class="tiny mute">everyone else</text>
+<rect x="40" y="138" width="16" height="16" rx="3" fill="#5aa469" stroke="#183a30" stroke-width="1"/>
+<text x="64" y="152" class="tiny">Good 0-50</text>
+<text x="300" y="152" class="tiny">be active outside</text>
+<text x="600" y="152" class="tiny">be active outside</text>
+<rect x="40" y="168" width="16" height="16" rx="3" fill="#e8d44d" stroke="#183a30" stroke-width="1"/>
+<text x="64" y="182" class="tiny">Moderate 51-100</text>
+<text x="300" y="182" class="tiny">unusually sensitive: shorter, easier</text>
+<text x="600" y="182" class="tiny">good day to be active</text>
+<rect x="40" y="198" width="16" height="16" rx="3" fill="#ee8f3a" stroke="#183a30" stroke-width="1"/>
+<text x="64" y="212" class="tiny">Sensitive groups 101-150</text>
+<text x="300" y="212" class="tiny">shorter, less intense, more breaks</text>
+<text x="600" y="212" class="tiny">less likely to be affected</text>
+<rect x="40" y="228" width="16" height="16" rx="3" fill="#d64b3a" stroke="#183a30" stroke-width="1"/>
+<text x="64" y="242" class="tiny">Unhealthy 151-200</text>
+<text x="300" y="242" class="tiny">avoid long or intense activity</text>
+<text x="600" y="242" class="tiny">reduce long or intense activity</text>
+<rect x="40" y="258" width="16" height="16" rx="3" fill="#8d4fa0" stroke="#183a30" stroke-width="1"/>
+<text x="64" y="272" class="tiny">Very unhealthy 201-300</text>
+<text x="300" y="272" class="tiny">avoid all outdoor activity</text>
+<text x="600" y="272" class="tiny">avoid long or intense activity</text>
+<rect x="40" y="288" width="16" height="16" rx="3" fill="#7a2234" stroke="#183a30" stroke-width="1"/>
+<text x="64" y="302" class="tiny">Hazardous 301-500</text>
+<text x="300" y="302" class="tiny">remain indoors, keep activity low</text>
+<text x="600" y="302" class="tiny">avoid all outdoor activity</text>
+<text x="40" y="336" class="tiny warn">Offline without AirNow: treat heavy smoke or irritation as severe; no A/C in extreme heat: seek cooled space.</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Wheezing or chest tightness: clean air now, rescue inhaler; call 911 if severe or seek care.</text>
+</g>
 </svg>

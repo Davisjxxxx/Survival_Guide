@@ -69,17 +69,17 @@ visual: Conceptual core-thermal zone diagram highlighting ground insulation and 
 reviewer: Emergency and wilderness medicine
 
 Z10-P06 | Track patient trends over time with written logs for EMS handoff | NIH MedlinePlus and NPS Emergency Plan; new manuscript
-objective: Record objective timed observations so delayed rescuers can detect silent clinical deterioration immediately.
-applies: Any injured or ill patient waiting more than fifteen minutes for evacuation or clinical evaluation.
+objective: Record timed observations so responders can compare the person’s condition and see when it changed.
+applies: Any injured or ill patient waiting for evacuation or clinical evaluation.
 equipment: Waterproof notepad or index card, pencil (works in freezing wet weather), and watch.
 action: Write down the exact injury/onset time, mechanism of harm, allergies, current medications, and baseline mental status (alert, confused, responds to voice, or unresponsive) right after initial stabilization. @M20,T06
-action: Re-check and log breathing effort, skin color/warmth, bleeding dressing saturation, pain changes, and mental clarity at steady intervals—roughly every 15 minutes for unstable patients or every 30 to 60 minutes if stable. @M20,M05
+action: Keep watching an unstable or unresponsive patient's breathing and responsiveness the whole time; the log never replaces watching. Each time you reassess, and whenever anything changes, write the time with breathing effort, skin color/warmth, dressing saturation, pain and mental clarity. @M31,M22,M20
 action: Hand the written time-stamped sheet directly to EMS or SAR clinicians on arrival rather than relying on memory under stress. @M20,T06
 failure: Relying on verbal memory across a two-hour carryout and forgetting when a tourniquet was applied or when confusion first started. @M20,M02
 verify: Confirm times, baseline symptoms, interventions, and trend direction (improving, steady, or worsening) are legible on paper. @M20,ED
 stop: Downward trend in responsiveness, rising breathing effort, spreading swelling, or new neurological signs requires immediate emergency escalation regardless of earlier stability. @T02,M20,M11
-diagram: Log baseline time & mechanism | Recheck trends on fixed intervals | Transfer written sheet to EMS
-visual: Time-progression monitoring timeline mapping baseline assessment, 15-minute unstable rechecks, trend comparison, and EMS handoff. Conceptual, not to scale.
+diagram: Watch breathing and responsiveness continuously | Time each change and action | Hand the record to EMS
+visual: A continuous observation line extends to EMS handoff. Marks on the line show opportunities to record on a paper log with time, observed change and action columns. The marks are examples without a fixed time interval. Documentation must never interrupt watching breathing and responsiveness. Conceptual, not to scale.
 reviewer: Wilderness EMS and clinical documentation
 
 Z10-P07 | Deliver clear medical location and status reports to 911 or SAR dispatch | NPS Emergency Plan and American Red Cross; new manuscript
@@ -352,14 +352,14 @@ Z10-P26 | Handle chemical and electrical burns with scene isolation before care 
 objective: Protect rescuers from live electrical current or hazardous chemicals while initiating safe flushing and clinical escalation.
 applies: Fuel/battery/caustic chemical skin splashes or contact with energized wiring, generators, or lightning.
 equipment: Dry non-conductive isolation awareness, clean running water, protective gloves, and Poison Control / 911 contact.
-action: Stay back from energized equipment, floodwater or downed lines. Call 911 and approach only after qualified personnel or the dispatcher confirm the area is safe. @M07,T02
-action: For chemical skin exposure, keep yourself clear of contamination, start decontamination as directed by the product label and Poison Control, and remove contaminated clothing if safe. For many liquid splashes, start rinsing promptly with running water. Identify dry or water-reactive material to dispatch rather than improvising its treatment. @M15,M16
-action: Call 911 for serious electrical injury, breathing difficulty or collapse. Contact Poison Control promptly for substance-specific skin or eye instructions. Read the label from a safe location. @M15,M16,M18,T02
+action: Stay back from energized equipment, floodwater or downed lines. Call 911 when able and approach only after qualified personnel or dispatch confirm safety; if offline, never touch an energized victim or wade into floodwater. @M07,T02
+action: For chemical skin exposure, avoid contamination, follow the product label, Safety Data Sheet or Poison Control, and remove contaminated clothing if safe. Rinse many liquid splashes promptly with water unless guided otherwise. Report dry or water-reactive material rather than improvising wetting (if offline, follow label/SDS only). @M32,M15,M16
+action: Call 911 for serious electrical injury, breathing trouble or collapse, and contact Poison Control promptly when able; if offline, read the label safely, stay clear of hazards and arrange safe emergency transport. @M15,M16,M18,T02
 failure: Grabbing a person still touching an energized generator cord, or pouring a tiny cup of water onto dry caustic lime powder so it activates and spreads across skin. @M07,T01
-verify: Confirm power or chemical source is isolated, rescuers avoided contamination, and exact chemical identity or voltage context is logged for EMS. @M07,M16,T01
-stop: Any electrical contact, loss of consciousness, chest pain, or chemical eye/airway exposure requires immediate emergency medical evaluation. @M07,M18,T02
-diagram: Isolate power or brush dry chemical | Flush liquid chemical 20+ min clean | All electrical & eye exposures -> 911
-visual: System boundary diagram separating live electrical/chemical hazard zone from safe gloved brush-and-flush decontamination and 911 transfer. Conceptual, not to scale.
+verify: Confirm qualified personnel or dispatch declared safety, rescuers avoided contamination, and chemical identity or voltage context is logged for EMS. @M07,M16,T01
+stop: Electrical contact, collapse, chest pain or chemical eye/airway exposure requires urgent medical care; offline, stay clear of live current and fumes and seek care safely. @M07,M18,T02
+diagram: Electrical: stay back until confirmed safe | Chemical: label, SDS or Poison Control first | 911: electrical injury, eye or airway
+visual: System boundary diagram: no approach to an energized victim until qualified personnel or the dispatcher confirm safety; chemical care follows the label, Safety Data Sheet or Poison Control, with prompt rinsing for many liquids and dry or water-reactive material reported rather than wetted; 911 for electrical injury and eye or airway exposure. Conceptual, not to scale.
 reviewer: Burn care, occupational safety, and toxicology
 
 Z10-P27 | Practice field caregiver hygiene and body-fluid barrier precautions | CDC Safe Water and USDA/CDC Hand Hygiene; new manuscript
@@ -660,13 +660,13 @@ Z10-P48 | Prevent snow blindness (UV photokeratitis) and protect irritated eyes 
 objective: Shield corneas from intense snow and water UV glare and manage painful delayed snow blindness safely.
 applies: Bright snowfields, frozen lakes, glaciers, high elevations, and overcast bright snow glare.
 equipment: Wrap-around UV400 sunglasses or glacier goggles, spare sunglasses or improvised narrow-slit glare shield, and cool clean damp cloth.
-action: Wear wrap-around UV-blocking sunglasses or goggles continuously on snow, ice, and open water—even on hazy overcast days, because snow reflects intense ultraviolet radiation upward into unprotected eyes. @X10,M18
-action: Recognize delayed snow-blindness symptoms appearing 4 to 12 hours after exposure: severe gritty burning pain, tearing, swollen lids, headache, and extreme light sensitivity that can leave a traveler temporarily unable to open their eyes. @M18,X10
+action: Wear wrap-around sunglasses or snow goggles that block 99 percent or more of UV continuously on snow, ice and open water—sun reflected off snow, ice and water causes photokeratitis, which is usually not noticed until well after the damage. @E48
+action: Recognize snow blindness after exposure: pain, redness, tearing, a gritty feeling, swelling, blurriness, headache and strong light sensitivity, rarely temporary vision loss; get out of the sun into a dark room, remove contact lenses, and rest a cold cloth over closed eyes without rubbing. @E48
 action: Move into dim shelter, remove contact lenses gently, rest with eyes closed under a cool clean damp cloth, do NOT rub the eyes, and arrange guided exit and clinical eye evaluation if severe pain or vision loss persists. @M18
-failure: Hiking across a bright white lake on a cloudy March afternoon without sunglasses because the sun is behind thin clouds. @X10,M18
-verify: Confirm UV eyewear is worn before stepping onto snow/ice/water and spare eye protection is accessible. @X10,ED
+failure: Hiking across a bright white lake on a cloudy March afternoon without sunglasses because the sun is behind thin clouds. @E48
+verify: Confirm UV eyewear is worn before stepping onto snow/ice/water and spare eye protection is accessible. @E48,ED
 stop: Severe light pain, tearing, or impaired vision halts solo or hazardous travel immediately until guided out to safe shelter and medical review. @M18
-diagram: Snow/ice reflects UV even in clouds | Wear wrap-around UV400 eye cover | Gritty pain 4–12 h later -> shade, rest & MD
+diagram: Snow & ice reflect UV into the eyes | Wear 99%-UV wrap-around eye cover | Gritty pain later -> dark room, rest & eye doctor
 visual: Environmental UV-reflection schematic showing direct plus snow-reflected UV rays reaching unprotected eyes versus wrap-around UV400 shielding. Conceptual, not to scale.
 reviewer: Ophthalmology and mountain medicine
 
@@ -918,8 +918,8 @@ action: Activate 911/EMS early whenever a chronic condition fails to respond pro
 failure: Discovering mid-trip that a companion's rescue inhaler or epinephrine is buried at the bottom of a locked car at the trailhead. @T10,M20
 verify: Confirm personal rescue devices are carried on the person (protected from freezing/heat) and trip leaders know where they are stored. @T10,M20
 stop: Unrelieved breathing distress, chest pain, persistent confusion, or exhausted rescue supplies require immediate trip abort and 911 activation. @T02,M08
-diagram: Share personal action plan pre-trip | Keep own rescue gear on-body & protected | No fast relief -> abort & call 911
-visual: System boundary diagram separating pre-trip personal medical readiness and own-device support from clinical prescribing and EMS emergency care. Conceptual, not to scale.
+diagram: Carry the person’s own labeled supplies | Share the plan with permission | Seek emergency help for serious symptoms
+visual: A small pouch contains a labeled personal medicine package. A separate card names whose plan it is, where supplies are carried and whom to contact. The card represents that person’s own plan and gives no medication directions. Conceptual, not to scale.
 reviewer: Wilderness medicine and accessible emergency management
 
 Z10-P67 | Protect a person during a seizure without restraining limbs or entering the mouth | American Red Cross and NIH MedlinePlus First Aid; new manuscript
@@ -1030,8 +1030,8 @@ action: Monitor individuals with asthma, heart disease, pregnancy, children, and
 failure: Running hard trails in Very Unhealthy wildfire smoke wearing a damp bandana under the false belief it blocks fine smoke and gases. @D06,C19
 verify: Confirm exertion dropped, clean indoor air or route relocation is prioritized, and vulnerable travelers have own inhalers ready. @D06,D07
 stop: Active advancing flames, thick eye/throat-burning smoke, chest pain, or worsening wheezing requires immediate evacuation and clinical evaluation. @C19,D06,T02
-diagram: Reduce exertion & move to clean air | Fitted N95 filters PM2.5 (NOT CO/O2) | Wheezing or chest pain -> urgent 911
-visual: Comparative configuration contrasting bandana/surgical mask (no PM2.5 seal), fitted NIOSH N95 (PM2.5 only; no CO/O2), and clean indoor HEPA air/evacuation. Conceptual, not to scale.
+diagram: Prioritize cleaner air | Fit matters for particle filtration | No oxygen supply or gas protection
+visual: A cup-shaped respirator with two head straps is paired with a conceptual cutaway of its filter. Particles meet the filter; a separate dashed arrow shows that a particulate filter does not protect against gases. It supplies no oxygen. Proper fit and cleaner air remain important. Conceptual, not to scale.
 reviewer: Pulmonology, air quality, and wilderness medicine
 
 Z10-P75 | Assemble and inspect a training-matched wilderness first-aid kit | NIH MedlinePlus First Aid and NPS Ten Essentials; new manuscript
@@ -1044,8 +1044,8 @@ action: Inspect the entire kit before every season and after every outing to rep
 failure: Carrying a dusty five-year-old kit with dried-out tape, cracked gloves, and complex gadgets no one in the party knows how to operate. @M20,T12
 verify: Confirm every item is unexpired, dry-packed, familiar to the carrier, and matched to group size and trip length. @M20,E02
 stop: Do not launch remote multi-day travel with an uninspected kit or missing essential personal rescue medications. @M20,T10
-diagram: Match gear strictly to real training | Waterproof barriers, gauze, tweezers, log | Inspect & restock before every trip
-visual: Exploded four-module wilderness first-aid kit layout grouping barriers/bleeding, wound/blister care, environmental warmth, and patient log/personal rescue items. Conceptual, not to scale.
+diagram: Inspect dry wrappers | Check supplies and dates | Replace used items
+visual: An opened pouch holds wrapped gauze, gloves and a folded emergency blanket. A roll of tape, a closed personal supply packet and a contact card lie alongside. Check wrappers, dates and contents before repacking. Conceptual, not to scale.
 reviewer: Wilderness EMS and field education
 
 Z10-P76 | Protect personal prescription medications from cold, heat, and loss | FEMA Access Needs and NIH MedlinePlus First Aid; new manuscript
