@@ -1,10 +1,10 @@
 {
   "publication": "HOLD",
-  "register_sha256": "634e70f28caea70eef53bb7fdfa499853ff1a3777d2b33fa31d4535ab4dd4bc8",
+  "register_sha256": "99f5e523c64c4beada6c4a68b94fe34968ee6f19240167f0a39590d905762059",
   "counts": {
-    "completed_editorial_candidate": 271,
+    "completed_editorial_candidate": 281,
     "external_asset_blocked": 2,
-    "queued": 63,
+    "queued": 53,
     "specialist_blocked": 45
   },
   "tasks": {
@@ -6169,24 +6169,31 @@
       "source_findings": [
         "A04-N03"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map references, weather and group accountability",
       "mechanism": "Known trail/shore line / Bearing to sideways landmark / Intersection marks approx spot",
       "source_dependencies": "N03 §What is a Topographic Map > Contours and Relief | N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N08 §NOAA Magnetic Declination > definition and true-bearing conversion",
       "reader_claim_ids": [
-        "N01",
         "N03",
-        "N08",
+        "N20",
         "T06",
         "T08"
       ],
-      "source_basis": "N03 §What is a Topographic Map > Contours and Relief | N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N08 §NOAA Magnetic Declination > definition and true-bearing conversion",
-      "batch": "",
+      "source_basis": "N20 Bushwalking Victoria, Are Back Bearings Obsolete?, To check your position on a linear feature. T08 NOAA magnetic declination conversion.",
+      "batch": "W2C-B49",
       "reviewer": "Navigation and cartography",
-      "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
+      "dependencies": "Navigation and cartography review pending.",
       "predecessor_sha256": "1c5d979191e4d3423ca4c76d8b9c532eaa884f3b512e1130656e27056a1464c7",
-      "revised_sha256": ""
+      "revised_sha256": "60b7eb6b613ee6f1744c4b54062bd3ab4d743389e43b563301a0d409bf55d671",
+      "inspection_inputs": {
+        "reader/Z11-P34.html": "2fd53769daa3c7fd533a271731a5b30937ea966711aadbedead9f99c661cc9e4",
+        "reader/visuals/Z11-P34.svg": "60b7eb6b613ee6f1744c4b54062bd3ab4d743389e43b563301a0d409bf55d671",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B49-VISUAL-QA.json": "277e7f88c8f968b8c5040564783d7358fc50f7c416cf9ea64af21747aafe55f7"
+      }
     },
     "Z11-P36": {
       "source_findings": [
@@ -6223,33 +6230,41 @@
       "source_findings": [
         "A04-N06"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map references, weather and group accountability",
       "mechanism": "Fixed-elevation pressure drop / Wind direction shifts abruptly / Shorten route & stage shelter",
       "source_dependencies": "N06 §JetStream > Clouds, Fronts and Atmospheric Pressure | E16 §Wind Safety > High Wind Hazards | T14 §Emergency Alerts > WEA, EAS, and NOAA Weather Radio",
       "reader_claim_ids": [
         "E16",
         "E18",
         "N06",
-        "T14",
-        "T15"
+        "N21",
+        "T14"
       ],
-      "source_basis": "N06 §JetStream > Clouds, Fronts and Atmospheric Pressure | E16 §Wind Safety > High Wind Hazards | T14 §Emergency Alerts > WEA, EAS, and NOAA Weather Radio",
-      "batch": "",
+      "source_basis": "N21 NWS Boulder Pressure Definitions, Station Pressure. N06 NOAA JetStream, fronts. E16 NWS wind safety.",
+      "batch": "W2C-B49",
       "reviewer": "Meteorology and navigation",
-      "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
+      "dependencies": "Meteorology and navigation review pending.",
       "predecessor_sha256": "1a09c682a461050158bafaf60d2ef52c458beb6997667e1bfdba12d3205e20e9",
-      "revised_sha256": ""
+      "revised_sha256": "01c46d91c3b0161f1e9420dbfd73a543d25eb307a2431573ef0144728d50ce77",
+      "inspection_inputs": {
+        "reader/Z11-P39.html": "20e737852ffa98cbdee9a2adc3558ed020eda6c01779f1738b7f3b7747b422dd",
+        "reader/visuals/Z11-P39.svg": "01c46d91c3b0161f1e9420dbfd73a543d25eb307a2431573ef0144728d50ce77",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B49-VISUAL-QA.json": "277e7f88c8f968b8c5040564783d7358fc50f7c416cf9ea64af21747aafe55f7"
+      }
     },
     "Z11-P42": {
       "source_findings": [
         "A04-N06",
         "W2C-E089"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map references, weather and group accountability",
       "mechanism": "Elevation-matched NWS forecast / Watch=prepare; Warning=act / Live sky overrides stale radar",
       "source_dependencies": "T14 §Emergency Alerts > WEA, EAS, and NOAA Weather Radio | N06 §JetStream > Clouds, Fronts and Atmospheric Pressure | X10 §Annual Climate Conditions; seasonal descriptions",
       "reader_claim_ids": [
@@ -6257,17 +6272,26 @@
         "E18",
         "N06",
         "N07",
+        "N22",
         "T14",
         "T16",
         "X33",
         "X36"
       ],
-      "source_basis": "T14 §Emergency Alerts > WEA, EAS, and NOAA Weather Radio | N06 §JetStream > Clouds, Fronts and Atmospheric Pressure | X10 §Annual Climate Conditions; seasonal descriptions",
-      "batch": "",
+      "source_basis": "N22 NWS Chicago Weather Watcher Guide, radar estimates. T16 NWS Flood Watch vs Warning. X36 NPS All About Weather.",
+      "batch": "W2C-B49",
       "reviewer": "Meteorology and emergency management",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Meteorology and emergency management review pending.",
       "predecessor_sha256": "7ef174dc2dbdc41178f40fa421cd20cc754ab21b59bc3b955c3182ae1e5870cc",
-      "revised_sha256": ""
+      "revised_sha256": "25453ba8c13cc828585e32c4b44d9cb71ae7195464cd3a8d39e0f5c8e13fa679",
+      "inspection_inputs": {
+        "reader/Z11-P42.html": "0a99d3edb1865561ddc4969c0fabf8e287162c8bf904fa09b171822259824b1d",
+        "reader/visuals/Z11-P42.svg": "25453ba8c13cc828585e32c4b44d9cb71ae7195464cd3a8d39e0f5c8e13fa679",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B49-VISUAL-QA.json": "277e7f88c8f968b8c5040564783d7358fc50f7c416cf9ea64af21747aafe55f7"
+      }
     },
     "Z11-P43": {
       "source_findings": [
@@ -6428,35 +6452,41 @@
     },
     "Z11-P55": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map references, weather and group accountability",
       "mechanism": "Shelter & warmth buddy checks / Scheduled signal & battery log / Awake watch for arriving SAR",
       "source_dependencies": "E11 §Plan your hike; Stay together | E05 §Outside and find shelter | T12 §Build a Kit > Basic Disaster Supplies Kit and Maintenance",
       "reader_claim_ids": [
         "E02",
         "E05",
         "E06",
-        "E11",
         "N09",
         "T02",
         "T03",
         "T06",
-        "T09",
-        "T12"
+        "T09"
       ],
-      "source_basis": "E11 §Plan your hike; Stay together | E05 §Outside and find shelter | T12 §Build a Kit > Basic Disaster Supplies Kit and Maintenance",
-      "batch": "",
+      "source_basis": "N09/T06 NPS Outdoor Emergency Plan, Stay put, Inventory and conserve your resources and Signal for help. E05 NWS winter exposure.",
+      "batch": "W2C-B49",
       "reviewer": "Search and rescue and wilderness leadership",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Search and rescue and wilderness leadership review pending.",
       "predecessor_sha256": "49b4f26df79c794d01dfb1efcbe6543f91a9183397ed2aa810492e8cd8ecf572",
-      "revised_sha256": ""
+      "revised_sha256": "aa1e461ba5bc74d2be3213c29aab93328c2d0e904edb0b5d16ac06c8c0a5b583",
+      "inspection_inputs": {
+        "reader/Z11-P55.html": "a76a3c7eddf6876a7fd3fdb92242e731da086c4b196915580664f9bc6345be31",
+        "reader/visuals/Z11-P55.svg": "aa1e461ba5bc74d2be3213c29aab93328c2d0e904edb0b5d16ac06c8c0a5b583",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B49-VISUAL-QA.json": "277e7f88c8f968b8c5040564783d7358fc50f7c416cf9ea64af21747aafe55f7"
+      }
     },
     "Z11-P56": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map references, weather and group accountability",
       "mechanism": "Cell phone: tower-limited / 2-way sat: custom text, sub fee / 406 MHz PLB: direct SOS, no fee",
       "source_dependencies": "T11 §Make a Plan > Family Emergency Communication Plan | T14 §Emergency Alerts > WEA, EAS, and NOAA Weather Radio | E02 §Navigation; insulation; emergency shelter; emergency food and water",
       "reader_claim_ids": [
@@ -6464,16 +6494,25 @@
         "E02",
         "N05",
         "N12",
+        "N24",
         "T06",
         "T11",
         "T14"
       ],
-      "source_basis": "T11 §Make a Plan > Family Emergency Communication Plan | T14 §Emergency Alerts > WEA, EAS, and NOAA Weather Radio | E02 §Navigation; insulation; emergency shelter; emergency food and water",
-      "batch": "",
+      "source_basis": "N05/N12 NOAA SARSAT FAQs, beacon types and return link. N24 Garmin inReach Service Coverage Areas, IMPORTANT sky-view note at https://support.garmin.com/en-US/?faq=DwJvc1sJqO9L36mYxKmLl7.",
+      "batch": "W2C-B49",
       "reviewer": "Emergency communications and search and rescue",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Emergency communications and search and rescue review pending.",
       "predecessor_sha256": "a50b7e9cf93691d3b06bae6106f2ed50663692eb3d6307319ff1fc72082eb786",
-      "revised_sha256": ""
+      "revised_sha256": "fc85d00d4de2abc917bfce90b143ed125b94f72d843da6d00afd6edd2f1afd8f",
+      "inspection_inputs": {
+        "reader/Z11-P56.html": "2b9956d571fb43f48c97a89ba76a1ca556e5efb020de24279e99ad2ac45c4839",
+        "reader/visuals/Z11-P56.svg": "fc85d00d4de2abc917bfce90b143ed125b94f72d843da6d00afd6edd2f1afd8f",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B49-VISUAL-QA.json": "277e7f88c8f968b8c5040564783d7358fc50f7c416cf9ea64af21747aafe55f7"
+      }
     },
     "Z11-P60": {
       "source_findings": [],
@@ -6504,24 +6543,31 @@
     },
     "Z11-P62": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map references, weather and group accountability",
       "mechanism": "Low dim mode saves battery / 3 flashes when SAR is near / Never blind pilots/drivers",
       "source_dependencies": "E02 §Navigation; insulation; emergency shelter; emergency food and water | C11 §Fire and illumination | N09 §If You Get Lost; Seek help",
       "reader_claim_ids": [
-        "C11",
         "E02",
-        "E10",
         "N09",
-        "T01"
+        "N13",
+        "N26"
       ],
-      "source_basis": "E02 §Navigation; insulation; emergency shelter; emergency food and water | C11 §Fire and illumination | N09 §If You Get Lost; Seek help",
-      "batch": "",
+      "source_basis": "N26 NPS Outdoor Emergency Plan, Signal for help, Flash your flashlight. N13 National Park Service aviation search and rescue visitor protection.",
+      "batch": "W2C-B49",
       "reviewer": "Search and rescue and field equipment",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Search and rescue and field equipment review pending.",
       "predecessor_sha256": "9af1de54456883463f8928483fdae6c617c436d6253a0701f29b06fa852a5350",
-      "revised_sha256": ""
+      "revised_sha256": "20b484945bd1990031a5e54ab568a19b3945e15611838c97db07ebd4b89222a6",
+      "inspection_inputs": {
+        "reader/Z11-P62.html": "9c8c7131e42ca25206bda7d5d202a86f37d3277f3ed0b0feba6a6e336f71b123",
+        "reader/visuals/Z11-P62.svg": "20b484945bd1990031a5e54ab568a19b3945e15611838c97db07ebd4b89222a6",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B49-VISUAL-QA.json": "277e7f88c8f968b8c5040564783d7358fc50f7c416cf9ea64af21747aafe55f7"
+      }
     },
     "Z11-P63": {
       "source_findings": [],
@@ -6631,9 +6677,9 @@
       "source_findings": [
         "A04-N06"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map references, weather and group accountability",
       "mechanism": "Pre-trip: map, forecast & plan / En route: checkpoints & sky / Uncertainty: STOP, shelter & signal",
       "source_dependencies": "E01 §Before your trip and while visiting | N01 §US Topo Maps > Coordinate Grids, Scale and Currency | T08 §Definition and bearing conversion",
       "reader_claim_ids": [
@@ -6653,12 +6699,20 @@
         "T14",
         "T16"
       ],
-      "source_basis": "E01 §Before your trip and while visiting | N01 §US Topo Maps > Coordinate Grids, Scale and Currency | T08 §Definition and bearing conversion",
-      "batch": "",
+      "source_basis": "N25 NPS Trip Planning Guide, Emergency Plan and route brief. N10 NWS Turn Around Don’t Drown. E01/T06 NPS trip plan and emergency plan.",
+      "batch": "W2C-B49",
       "reviewer": "Navigation, meteorology and search and rescue",
-      "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Navigation, meteorology and search and rescue review pending.",
       "predecessor_sha256": "620a79efe925daa9ae4ee17b31ebec9b2b8899f9163db1b8df87f0f72be0ae3e",
-      "revised_sha256": ""
+      "revised_sha256": "1797a60c399cdf6a80c430f08fecbf11e0f4bfe891e4a44f1b8f77f64a10587f",
+      "inspection_inputs": {
+        "reader/Z11-P68.html": "c98cc70734f9bac9d218096eaccb94e0ff76650fb947d2d20a8fe145302ea024",
+        "reader/visuals/Z11-P68.svg": "1797a60c399cdf6a80c430f08fecbf11e0f4bfe891e4a44f1b8f77f64a10587f",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B49-VISUAL-QA.json": "277e7f88c8f968b8c5040564783d7358fc50f7c416cf9ea64af21747aafe55f7"
+      }
     },
     "Z11-R01": {
       "source_findings": [],
@@ -6689,9 +6743,9 @@
     },
     "Z11-R03": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map references, weather and group accountability",
       "mechanism": "Check date & scale bar / Read legend & contour interval / Verify current declination",
       "source_dependencies": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N02 §Topographic Map Symbols > Contours, Water, Vegetation and Boundaries | T08 §Definition and bearing conversion",
       "reader_claim_ids": [
@@ -6702,18 +6756,26 @@
         "N08",
         "T08"
       ],
-      "source_basis": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N02 §Topographic Map Symbols > Contours, Water, Vegetation and Boundaries | T08 §Definition and bearing conversion",
-      "batch": "",
+      "source_basis": "N11 USGS US Topo map collar and metadata. N02 USGS Topographic Map Symbols, Hydrography. T08 NOAA declination, dated references.",
+      "batch": "W2C-B49",
       "reviewer": "Cartography and navigation",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Cartography and navigation review pending.",
       "predecessor_sha256": "81797f5b32605a391684ff2f274fd17dede0de805ee02bf923010ff251195541",
-      "revised_sha256": ""
+      "revised_sha256": "9d5899ee2e98a5262e47aaacec82605f472809b640f50a066e394f117a98723b",
+      "inspection_inputs": {
+        "reader/Z11-R03.html": "ec7fd8df59377c666a8835ab228ab2319776154b7162639196d37a60790de876",
+        "reader/visuals/Z11-R03.svg": "9d5899ee2e98a5262e47aaacec82605f472809b640f50a066e394f117a98723b",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B49-VISUAL-QA.json": "277e7f88c8f968b8c5040564783d7358fc50f7c416cf9ea64af21747aafe55f7"
+      }
     },
     "Z11-R06": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map references, weather and group accountability",
       "mechanism": "Align baseplate start -> target / Apply current declination / Sight visible intermediate point",
       "source_dependencies": "T08 §Definition and bearing conversion | N08 §NOAA Magnetic Declination > definition and true-bearing conversion | T06 §If you get lost or hurt; call for help",
       "reader_claim_ids": [
@@ -6721,32 +6783,48 @@
         "T06",
         "T08"
       ],
-      "source_basis": "T08 §Definition and bearing conversion | N08 §NOAA Magnetic Declination > definition and true-bearing conversion | T06 §If you get lost or hurt; call for help",
-      "batch": "",
+      "source_basis": "N23 Silva 1-2-3, steps 1–3. T08 NOAA declination. A zero-declination teaching case isolates the map-to-field relationship.",
+      "batch": "W2C-B49",
       "reviewer": "Navigation and outdoor education",
-      "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
+      "dependencies": "Navigation and outdoor education review pending.",
       "predecessor_sha256": "fdb0b8e4ce794aab41161f6a8f02bb5850d8d8a07302319799cef0a41f284e39",
-      "revised_sha256": ""
+      "revised_sha256": "64915838e5b54f91a2d8104c89f77eda8545ef878de8a9453c565cba643a77f6",
+      "inspection_inputs": {
+        "reader/Z11-R06.html": "da347e5701f56fb402221619a9e7ea3b177e22dcac965ec45288b6a8c95549b4",
+        "reader/visuals/Z11-R06.svg": "64915838e5b54f91a2d8104c89f77eda8545ef878de8a9453c565cba643a77f6",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B49-VISUAL-QA.json": "277e7f88c8f968b8c5040564783d7358fc50f7c416cf9ea64af21747aafe55f7"
+      }
     },
     "Z11-R10": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Map references, weather and group accountability",
       "mechanism": "Primary + backup navigator / Rear sweep holds full count / Stay-put rule briefed to all",
       "source_dependencies": "E11 §Plan your hike; Stay together | E02 §Navigation; insulation; emergency shelter; emergency food and water | T06 §If you get lost or hurt; call for help",
       "reader_claim_ids": [
         "E02",
         "E11",
-        "N09",
+        "N25",
         "T06"
       ],
-      "source_basis": "E11 §Plan your hike; Stay together | E02 §Navigation; insulation; emergency shelter; emergency food and water | T06 §If you get lost or hurt; call for help",
-      "batch": "",
+      "source_basis": "N25 NPS Trip Planning Guide Package, Emergency Plan: preventing a group member from becoming lost. E11 NPS Hike Smart.",
+      "batch": "W2C-B49",
       "reviewer": "Outdoor leadership and search and rescue",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Outdoor leadership and search and rescue review pending.",
       "predecessor_sha256": "67ab4f004d9472bcda0f32da4d793629f05e58d20f64739b80adac272fce839c",
-      "revised_sha256": ""
+      "revised_sha256": "1441f0d5416eea3ca0394adfa687716db5259c11b89653f402573ef6b16f9558",
+      "inspection_inputs": {
+        "reader/Z11-R10.html": "609e16173a5285f4ac7b1afe55b6224c024bafb51ededab2f11589da76b04650",
+        "reader/visuals/Z11-R10.svg": "1441f0d5416eea3ca0394adfa687716db5259c11b89653f402573ef6b16f9558",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B49-VISUAL-QA.json": "277e7f88c8f968b8c5040564783d7358fc50f7c416cf9ea64af21747aafe55f7"
+      }
     },
     "Z09-P01": {
       "source_findings": [
@@ -11450,6 +11528,54 @@
       "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Orienteering_2024.pdf",
       "revision": "2024 orienteering pamphlet"
     },
+    "N20": {
+      "source_id": "BWV-BACK",
+      "section": "To check your position on a linear feature",
+      "conditions": "Known mapped line and unmistakable landmark",
+      "limitations": "Mistaken landmark or trail and poor intersection geometry may invalidate the estimate.",
+      "url": "https://bushwalkingvictoria.org.au/BWV-2021/wp-content/uploads/2022/05/Are-Back-Bearings-Obsolete.pdf",
+      "revision": "To check your position on a linear feature"
+    },
+    "N21": {
+      "source_id": "NWS-PRESS-DEF",
+      "section": "Station Pressure",
+      "conditions": "Readings at a station of known elevation",
+      "limitations": "No pressure trend alone identifies a specific storm or timing.",
+      "url": "https://www.weather.gov/bou/pressure_definitions",
+      "revision": "Station Pressure"
+    },
+    "N22": {
+      "source_id": "NWS-WX-GUIDE",
+      "section": "Base Reflectivity and rainfall estimates, PDF page 20",
+      "conditions": "Interpreting radar products",
+      "limitations": "A product aggregates observations; it does not establish conditions at the user’s exact site.",
+      "url": "https://www.weather.gov/media/lot/wxwatcher/LOT_Weather_Watcher_Guide.pdf",
+      "revision": "Base Reflectivity and radar rainfall estimates"
+    },
+    "N24": {
+      "source_id": "GARMIN-INREACH-MAN",
+      "section": "inReach Device Features, introductory paragraphs",
+      "conditions": "inReach Mini 2 communicating by satellite",
+      "limitations": "Specific phone and messenger functions vary by device, plan and region.",
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-802DEF62-EBB2-463C-8C51-C58FB29F89E3/EN-GB/GUID-5F259BE9-0FDF-4A17-A523-50207BBE5B8B.html",
+      "revision": "inReach Device Features"
+    },
+    "N25": {
+      "source_id": "NPS-GROUP-EMER",
+      "section": "Emergency Plan: Preventing a group member from becoming lost",
+      "conditions": "Organizing a hiking group",
+      "limitations": "The lead, checker and rear positions are example assignments.",
+      "url": "https://www.nps.gov/articles/upload/NPS-Trip-Planning-Guide-Package-February-2018.pdf",
+      "revision": "Emergency Plan, Preventing a group member from becoming lost"
+    },
+    "N26": {
+      "source_id": "NPS-E",
+      "section": "Signal for help: Flash your flashlight",
+      "conditions": "A lost person using a flashlight to signal for help",
+      "limitations": "Visibility, communication and rescue timing are uncertain.",
+      "url": "https://home.nps.gov/articles/gtgemergencyplan.htm",
+      "revision": "current web edition"
+    },
     "P01": {
       "source_id": "UMN-GARDEN",
       "section": "Site Selection, Sunlight, Frost Dates, and Short-Season Planning",
@@ -12981,7 +13107,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 82
+    "P2": 72
   },
   "specialist_holds": [
     {

@@ -3342,6 +3342,123 @@
           "remaining_dependencies": "Weather safety and shelter equipment review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B49",
+      "theme": "Map references, weather observations and group travel",
+      "relationship": "Worked bearings, reference elevations, time-stamped observations and relationships among people, equipment and response services.",
+      "plates": [
+        {
+          "page_id": "Z11-P34",
+          "physical_relationship": "The example map has north at the top. A straight sight line from a known trail toward an identified landmark points northeast. Its reciprocal from the landmark points southwest across the same trail. A ring marks the candidate position, and an adjacent note names the independent terrain check. Conceptual, not to scale.",
+          "source_basis": "N20 Bushwalking Victoria, Are Back Bearings Obsolete?, To check your position on a linear feature. T08 NOAA magnetic declination conversion.",
+          "construction": "scripts/w2c_plates_b49.py",
+          "geometry_validation": "Illustrative map bearings and rays, example pressure trend and relative signal duration. No geographic fix, battery interval, weather threshold or guarantee of rescue.",
+          "inspection": "Checked all ten revised map, device and group figures in color and grayscale, at 390/1280 in the actual reader and on each tagged A4/Letter sheet. Reciprocal arrows oppose on one line; the eastward course has north-up housing meridians. The SOS groups contain three short, three long and three short marks. The count sheet matches four people.",
+          "card_changes": "Removed arbitrary angles and position-error distances.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Navigation and cartography review pending."
+        },
+        {
+          "page_id": "Z11-P39",
+          "physical_relationship": "A time plot in the first panel shows three unnumbered pressure observations at one stationary site, decreasing in time. The second panel shows two instrument positions at different elevations along a slope. The two heights cannot isolate a weather trend. No rate or forecast threshold is supplied. Conceptual, not to scale.",
+          "source_basis": "N21 NWS Boulder Pressure Definitions, Station Pressure. N06 NOAA JetStream, fronts. E16 NWS wind safety.",
+          "construction": "scripts/w2c_plates_b49.py",
+          "geometry_validation": "Illustrative map bearings and rays, example pressure trend and relative signal duration. No geographic fix, battery interval, weather threshold or guarantee of rescue.",
+          "inspection": "Checked all ten revised map, device and group figures in color and grayscale, at 390/1280 in the actual reader and on each tagged A4/Letter sheet. Reciprocal arrows oppose on one line; the eastward course has north-up housing meridians. The SOS groups contain three short, three long and three short marks. The count sheet matches four people.",
+          "card_changes": "Removed implied pressure-based storm diagnosis.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Meteorology and navigation review pending."
+        },
+        {
+          "page_id": "Z11-P42",
+          "physical_relationship": "A sample map outline encloses a flood watch area. A smaller hatched example warning area is shown separately, with a clock beside the radar frame to denote observation time. These are distinct example products, not a forecast sequence or a real warning. Conceptual, not to scale.",
+          "source_basis": "N22 NWS Chicago Weather Watcher Guide, radar estimates. T16 NWS Flood Watch vs Warning. X36 NPS All About Weather.",
+          "construction": "scripts/w2c_plates_b49.py",
+          "geometry_validation": "Illustrative map bearings and rays, example pressure trend and relative signal duration. No geographic fix, battery interval, weather threshold or guarantee of rescue.",
+          "inspection": "Checked all ten revised map, device and group figures in color and grayscale, at 390/1280 in the actual reader and on each tagged A4/Letter sheet. Reciprocal arrows oppose on one line; the eastward course has north-up housing meridians. The SOS groups contain three short, three long and three short marks. The count sheet matches four people.",
+          "card_changes": "Limited alert examples to floods and removed unsupported radar delay interval.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Meteorology and emergency management review pending."
+        },
+        {
+          "page_id": "Z11-P55",
+          "physical_relationship": "A group stays together beside ground insulation and a pack. An open log pairs time with observations, supplies and communication attempts. The log records what happened without predicting a search window or a rescue arrival. Conceptual, not to scale.",
+          "source_basis": "N09/T06 NPS Outdoor Emergency Plan, Stay put, Inventory and conserve your resources and Signal for help. E05 NWS winter exposure.",
+          "construction": "scripts/w2c_plates_b49.py",
+          "geometry_validation": "Illustrative map bearings and rays, example pressure trend and relative signal duration. No geographic fix, battery interval, weather threshold or guarantee of rescue.",
+          "inspection": "Checked all ten revised map, device and group figures in color and grayscale, at 390/1280 in the actual reader and on each tagged A4/Letter sheet. Reciprocal arrows oppose on one line; the eastward course has north-up housing meridians. The SOS groups contain three short, three long and three short marks. The count sheet matches four people.",
+          "card_changes": "Removed assumed search windows, arrival times and a mandatory continuous watch.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Search and rescue and wilderness leadership review pending."
+        },
+        {
+          "page_id": "Z11-P56",
+          "physical_relationship": "A phone points toward a terrestrial tower. A two-way satellite messenger has separate outward and return arrows beside a satellite. A 406 MHz personal locator beacon has an outward distress arrow beside its deployed antenna. The groups represent different services; none promises delivery or response time. Conceptual, not to scale.",
+          "source_basis": "N05/N12 NOAA SARSAT FAQs, beacon types and return link. N24 Garmin inReach Service Coverage Areas, IMPORTANT sky-view note at https://support.garmin.com/en-US/?faq=DwJvc1sJqO9L36mYxKmLl7.",
+          "construction": "scripts/w2c_plates_b49.py",
+          "geometry_validation": "Illustrative map bearings and rays, example pressure trend and relative signal duration. No geographic fix, battery interval, weather threshold or guarantee of rescue.",
+          "inspection": "Checked all ten revised map, device and group figures in color and grayscale, at 390/1280 in the actual reader and on each tagged A4/Letter sheet. Reciprocal arrows oppose on one line; the eastward course has north-up housing meridians. The SOS groups contain three short, three long and three short marks. The count sheet matches four people.",
+          "card_changes": "Removed universal claims about subscriptions, location and rescue cancellation across all devices.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Emergency communications and search and rescue review pending."
+        },
+        {
+          "page_id": "Z11-P62",
+          "physical_relationship": "A headlamp has a strap and forward-facing lens. To its right, three short, three long and three short horizontal marks show the relative duration of the flashes in the SOS signal described by the National Park Service. Left to right is time. The drawing specifies no range or guaranteed recognition. Conceptual, not to scale.",
+          "source_basis": "N26 NPS Outdoor Emergency Plan, Signal for help, Flash your flashlight. N13 National Park Service aviation search and rescue visitor protection.",
+          "construction": "scripts/w2c_plates_b49.py",
+          "geometry_validation": "Illustrative map bearings and rays, example pressure trend and relative signal duration. No geographic fix, battery interval, weather threshold or guarantee of rescue.",
+          "inspection": "Checked all ten revised map, device and group figures in color and grayscale, at 390/1280 in the actual reader and on each tagged A4/Letter sheet. Reciprocal arrows oppose on one line; the eastward course has north-up housing meridians. The SOS groups contain three short, three long and three short marks. The count sheet matches four people.",
+          "card_changes": "Corrected three isolated flashes to the source\u2019s complete SOS sequence. Removed battery runtime and helicopter approach instructions.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Search and rescue and field equipment review pending."
+        },
+        {
+          "page_id": "Z11-P68",
+          "physical_relationship": "A folded trip plan shows an intended path and a copy retained by the trusted contact. In the second panel an observed stream crosses the route at the planned checkpoint, where the route mark stops at the near bank. The drawing provides no flood crossing or rescue timing. Conceptual, not to scale.",
+          "source_basis": "N25 NPS Trip Planning Guide, Emergency Plan and route brief. N10 NWS Turn Around Don\u2019t Drown. E01/T06 NPS trip plan and emergency plan.",
+          "construction": "scripts/w2c_plates_b49.py",
+          "geometry_validation": "Illustrative map bearings and rays, example pressure trend and relative signal duration. No geographic fix, battery interval, weather threshold or guarantee of rescue.",
+          "inspection": "Checked all ten revised map, device and group figures in color and grayscale, at 390/1280 in the actual reader and on each tagged A4/Letter sheet. Reciprocal arrows oppose on one line; the eastward course has north-up housing meridians. The SOS groups contain three short, three long and three short marks. The count sheet matches four people.",
+          "card_changes": "Linked the retained trip plan to the field checkpoint without a promised safe crossing.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Navigation, meteorology and search and rescue review pending."
+        },
+        {
+          "page_id": "Z11-R03",
+          "physical_relationship": "A specimen map margin places a bar scale and its unit beside an edition date and legend entry. On the right three labeled rays share an origin and distinguish grid, true and magnetic north. All rays and the specimen date are illustrative; the local dated declination must be checked separately. Conceptual, not to scale.",
+          "source_basis": "N11 USGS US Topo map collar and metadata. N02 USGS Topographic Map Symbols, Hydrography. T08 NOAA declination, dated references.",
+          "construction": "scripts/w2c_plates_b49.py",
+          "geometry_validation": "Illustrative map bearings and rays, example pressure trend and relative signal duration. No geographic fix, battery interval, weather threshold or guarantee of rescue.",
+          "inspection": "Checked all ten revised map, device and group figures in color and grayscale, at 390/1280 in the actual reader and on each tagged A4/Letter sheet. Reciprocal arrows oppose on one line; the eastward course has north-up housing meridians. The SOS groups contain three short, three long and three short marks. The count sheet matches four people.",
+          "card_changes": "Separated example historical date and diagram from current field bearings.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cartography and navigation review pending."
+        },
+        {
+          "page_id": "Z11-R06",
+          "physical_relationship": "A north-up map shows two marked landmarks on an eastward line. The compass baseplate edge follows that line from the start toward the target. The travel arrow points east while the housing meridians point to map north. The second panel shows the same forward sight toward a visible intermediate point, using a conceptual zero-declination example. Conceptual, not to scale.",
+          "source_basis": "N23 Silva 1-2-3, steps 1\u20133. T08 NOAA declination. A zero-declination teaching case isolates the map-to-field relationship.",
+          "construction": "scripts/w2c_plates_b49.py",
+          "geometry_validation": "Illustrative map bearings and rays, example pressure trend and relative signal duration. No geographic fix, battery interval, weather threshold or guarantee of rescue.",
+          "inspection": "Checked all ten revised map, device and group figures in color and grayscale, at 390/1280 in the actual reader and on each tagged A4/Letter sheet. Reciprocal arrows oppose on one line; the eastward course has north-up housing meridians. The SOS groups contain three short, three long and three short marks. The count sheet matches four people.",
+          "card_changes": "Added an explicitly zero-declination worked illustration.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Navigation and outdoor education review pending."
+        },
+        {
+          "page_id": "Z11-R10",
+          "physical_relationship": "In plan, an incoming trail splits into two branches. Four group markers remain on the incoming trail, with lead and rear positions labeled. Neither outgoing branch has a traveler. A count sheet has four marks to match the four group markers. Role assignments are an example. Conceptual, not to scale.",
+          "source_basis": "N25 NPS Trip Planning Guide Package, Emergency Plan: preventing a group member from becoming lost. E11 NPS Hike Smart.",
+          "construction": "scripts/w2c_plates_b49.py",
+          "geometry_validation": "Illustrative map bearings and rays, example pressure trend and relative signal duration. No geographic fix, battery interval, weather threshold or guarantee of rescue.",
+          "inspection": "Checked all ten revised map, device and group figures in color and grayscale, at 390/1280 in the actual reader and on each tagged A4/Letter sheet. Reciprocal arrows oppose on one line; the eastward course has north-up housing meridians. The SOS groups contain three short, three long and three short marks. The count sheet matches four people.",
+          "card_changes": "Illustrated an example count matched to four real positions and preserved immediate-threat exception.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Outdoor leadership and search and rescue review pending."
+        }
+      ]
     }
   ]
 }

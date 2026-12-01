@@ -1211,14 +1211,7 @@
     "type": "w2c_artwork"
   },
   "Z11-R03": {
-    "type": "exploded",
-    "components": [
-      "Publication Date",
-      "Graphic Scale Bar",
-      "Contour Interval",
-      "True/Grid/Mag North"
-    ],
-    "callout": "Reconstructed B014-P03 \u2014 look up current-year declination"
+    "type": "w2c_artwork"
   },
   "Z11-R04": {
     "type": "cutaway",
@@ -1235,14 +1228,7 @@
     "type": "w2c_artwork"
   },
   "Z11-R06": {
-    "type": "mechanism",
-    "nodes": [
-      "Baseplate Start -> Target Arrow",
-      "Apply Current Local Declination",
-      "Sight Intermediate Landmark"
-    ],
-    "callout": "Reconstructed B014-P06 \u2014 sanity-check direction to stop 180\u00b0 flips",
-    "accent": "#3d7a69"
+    "type": "w2c_artwork"
   },
   "Z11-R07": {
     "type": "decision_tree",
@@ -1263,24 +1249,7 @@
     "abort": "UNCERTAIN POSITION: Stop, record LKP, shelter & stay findable"
   },
   "Z11-R10": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Primary Navigator",
-        "note": "Leads checkpoints & calls halts at every fork",
-        "limit": "Never walk ahead alone"
-      },
-      {
-        "name": "Backup Navigator",
-        "note": "Carries independent paper map & cross-checks",
-        "limit": "Challenge mismatches early"
-      },
-      {
-        "name": "Rear Sweep",
-        "note": "Holds tail count & whistle stop communication",
-        "limit": "Zero uncounted stragglers"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P11": {
     "type": "w2c_artwork"
@@ -1394,14 +1363,7 @@
     "type": "w2c_artwork"
   },
   "Z11-P34": {
-    "type": "mechanism",
-    "nodes": [
-      "Confirmed Linear Trail/Shore",
-      "Bearing to Sideways Landmark (45-90\u00b0)",
-      "Map Intersection = Approx Spot"
-    ],
-    "callout": "Avoid shallow angles; verify local contours match intersection",
-    "accent": "#4d7c8f"
+    "type": "w2c_artwork"
   },
   "Z11-P35": {
     "type": "v02_artwork"
@@ -1423,14 +1385,7 @@
     "callout": "Lightning strikes miles ahead of rain \u2014 leave ridges before thunder"
   },
   "Z11-P39": {
-    "type": "mechanism",
-    "nodes": [
-      "Stationary Barometric Drop",
-      "Backing/Shifting Surface Wind",
-      "Approaching Front / Squall"
-    ],
-    "callout": "Climbing elevation mimics pressure drops \u2014 log while stationary",
-    "accent": "#4c8396"
+    "type": "w2c_artwork"
   },
   "Z11-P40": {
     "type": "environment",
@@ -1453,24 +1408,7 @@
     "callout": "Clear calm evenings form blinding ground fog rapidly"
   },
   "Z11-P42": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Advisory",
-        "note": "Caution for lower-grade travel hazards",
-        "limit": "Check elevation effects"
-      },
-      {
-        "name": "Watch",
-        "note": "Conditions favorable for severe weather",
-        "limit": "Keep exits & shelter open"
-      },
-      {
-        "name": "Warning",
-        "note": "Imminent/occurring threat \u2014 act immediately",
-        "limit": "Live sky overrides radar lag"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P43": {
     "type": "w2c_artwork"
@@ -1553,44 +1491,10 @@
     "abort": "UNFOUND / CHILD / COLD / WATER: Call 911 immediately; no solo search"
   },
   "Z11-P55": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Shelter & Warmth",
-        "note": "Maintains wind block, dry layers & pad",
-        "limit": "Buddy-check cold signs"
-      },
-      {
-        "name": "Signal & Watch",
-        "note": "Stays alert for aircraft/whistles/lights",
-        "limit": "Rotate awake shifts"
-      },
-      {
-        "name": "Supply & Power Log",
-        "note": "Tracks safe water, food & battery reserve",
-        "limit": "Avoid early drain"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P56": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Cell Phone",
-        "note": "Voice/SMS where towers reach; rich detail",
-        "limit": "Fails in valleys/outages"
-      },
-      {
-        "name": "2-Way Sat Messenger",
-        "note": "Custom texting & updates under open sky",
-        "limit": "Paid sub + battery charge"
-      },
-      {
-        "name": "406 MHz PLB",
-        "note": "Direct NOAA SARSAT SOS + 121.5 MHz homer",
-        "limit": "One-way grave danger only"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P57": {
     "type": "branch",
@@ -1619,24 +1523,7 @@
     "type": "v02_artwork"
   },
   "Z11-P62": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Dim Task Mode",
-        "note": "Conserves battery across long cold nights",
-        "limit": "Keep spare cells warm"
-      },
-      {
-        "name": "3-Pulse Flash",
-        "note": "Deploy when searchers/vehicles are heard",
-        "limit": "Aim into open clearing"
-      },
-      {
-        "name": "Pilot Safety Rule",
-        "note": "Illuminate ground beside you on approach",
-        "limit": "NEVER blind pilot eyes"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P63": {
     "type": "w2c_artwork"
@@ -1664,13 +1551,7 @@
     "type": "w2c_artwork"
   },
   "Z11-P68": {
-    "type": "decision_tree",
-    "gates": [
-      "Forecast, map & plan set?",
-      "Checkpoints & sky clear?",
-      "Proceed w/ group count"
-    ],
-    "abort": "UNCERTAINTY / WARNING: STOP, stabilize shelter & signal/call early"
+    "type": "w2c_artwork"
   },
   "Z12-P01": {
     "type": "environment",

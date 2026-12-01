@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">Distinguish a station trend from a change of elevation</title>
+<desc id="desc">A time plot in the first panel shows three unnumbered pressure observations at one stationary site, decreasing in time. The second panel shows two instrument positions at different elevations along a slope. The two heights cannot isolate a weather trend. No rate or forecast threshold is supplied. Conceptual, not to scale.</desc>
+<defs><marker id="m-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205b68"/></marker><marker id="m-reverse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8b3825"/></marker><marker id="m-load" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3b3b3b"/></marker><marker id="m-air" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6b7f8c"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#183a30"/></marker></defs>
+<style>text{font:650 19px system-ui,sans-serif;fill:#183a30}.small{font-size:17px}.tiny{font-size:15px}.head{font-size:18px;letter-spacing:.4px}.warn{fill:#8b3825}.ok{fill:#205b68}.mute{fill:#4c5d55}.inv{fill:#ffffff}.lead{fill:none;stroke:#365c50;stroke-width:1.6}</style>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#f2f3e9" stroke="#789481" stroke-width="2"/>
+<text x="24" y="32" class="small">Z11-P39 · TECHNICAL REVIEW · NOT TO SCALE</text>
+<g id="z11-p39-artwork">
+<rect x="24" y="50" width="416" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="40" y="76" class="head">One station • sample readings</text>
+<rect x="451" y="50" width="425" height="278" rx="10" fill="#f7f7ef" stroke="#a9b6aa" stroke-width="1.6"/>
+<text x="467" y="76" class="head">Moving instrument • two heights</text>
+<path d="M92 121v120h291" fill="none" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 149l108 27 108 29" fill="none" stroke="#45798a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="129" cy="149" r="6" fill="#89acae" stroke="#385547" stroke-width="2"/>
+<circle cx="237" cy="176" r="6" fill="#89acae" stroke="#385547" stroke-width="2"/>
+<circle cx="345" cy="205" r="6" fill="#89acae" stroke="#385547" stroke-width="2"/>
+<text x="67" y="111" class="tiny">Pressure</text>
+<text x="323" y="270" class="tiny">Time →</text>
+<path d="M485 254l75 -24 62 -53 82 -12 71 -36 61 -6v144H485Z" fill="#bec4a5" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M557 230v-18" fill="none" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="557" cy="206" r="8" fill="#e5d8ad" stroke="#385547" stroke-width="2"/>
+<path d="M776 129v-18" fill="none" stroke="#5b7062" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="776" cy="105" r="8" fill="#e5d8ad" stroke="#385547" stroke-width="2"/>
+<text x="474" y="299" class="tiny">Compare readings at the same elevation.</text>
+<rect x="24" y="345" width="852" height="32" rx="4" fill="#f7e5d9"/>
+<text x="37" y="367" class="small">Use an official forecast and alerts. A pressure change alone cannot predict a storm.</text>
+</g>
+</svg>

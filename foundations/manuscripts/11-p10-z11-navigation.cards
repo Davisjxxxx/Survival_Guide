@@ -22,8 +22,8 @@ action: Treat historical public-domain sheets (such as 1965 USGS quadrangles) st
 failure: Measuring trail distance on a 1:50,000 sheet using a 1:24,000 ruler, or applying a 40-year-old printed declination value. @N01,T08
 verify: State the map's publication year, scale, contour interval and current local declination before plotting your route. @N01,T08,ED
 stop: If the map margin lacks scale, north reference or legible symbols—or omits surrounding bailout roads—obtain a complete current sheet before departing. @N01,E01
-diagram: Check date & scale bar | Read legend & contour interval | Verify current declination
-visual: Exploded map-margin anatomy highlighting publication date, scale bar, contour interval and true/grid/magnetic north diagram. Conceptual, not to scale.
+diagram: Read date and units | Decode the symbol | Identify the north reference
+visual: A specimen map margin places a bar scale and its unit beside an edition date and legend entry. On the right three labeled rays share an origin and distinguish grid, true and magnetic north. All rays and the specimen date are illustrative; the local dated declination must be checked separately. Conceptual, not to scale.
 reviewer: Cartography and navigation
 
 Z11-R04 | Read elevation contours, low ground and water barriers | B014 reconstruction · r01 slot R04 (original B014-P04 missing)
@@ -64,8 +64,8 @@ action: Hold the compass level clear of metal, rotate your whole body until the 
 failure: Pointing the baseplate arrow backward toward the start point (walking 180 degrees opposite) or forgetting to apply local declination. @T08,N08
 verify: Check the bearing direction roughly on the oriented map (e.g., northeast vs southwest) before stepping off to catch 180-degree errors immediately. @T08,N08,ED
 stop: Practice bearings first on bounded known dry land; halt immediately if the compass reading disagrees with obvious terrain orientation. @N08,T06,ED
-diagram: Align baseplate start -> target | Apply current declination | Sight visible intermediate point
-visual: Mechanism diagram detailing baseplate travel-arrow orientation, declination adjustment and sanity-checking direction on an oriented map. Conceptual, not to scale.
+diagram: Edge from start to target | Set the north reference | Sight a visible point
+visual: A north-up map shows two marked landmarks on an eastward line. The compass baseplate edge follows that line from the start toward the target. The travel arrow points east while the housing meridians point to map north. The second panel shows the same forward sight toward a visible intermediate point, using a conceptual zero-declination example. Conceptual, not to scale.
 reviewer: Navigation and outdoor education
 
 Z11-R07 | Set checkpoint intervals, pace estimates and turnaround margins | B014 reconstruction · r01 slot R07 (original B014-P07 missing)
@@ -100,14 +100,14 @@ Z11-R10 | Assign group navigation roles and emergency accountability | B014 reco
 objective: Share map awareness and head-count duties across the party so one distracted leader never leads the group off-route.
 applies: Group travel in forests, mountains or winter terrain; reconstructs missing B014-P10.
 equipment: Multiple map copies, shared route plan, whistle for every person and agreed stop signals.
-action: Assign a primary navigator, a second independent map checker and a rear sweep so route decisions are double-checked and nobody drifts out of sight. @E11,E02,ED
-action: Brief every participant—including youth—on the day's checkpoints, turnaround time, whistle stop signal and the strict rule to stay put if separated. @E11,T06,N09
-action: Pause at every trail intersection until the rear sweep arrives and confirms the full group count before anyone steps onto the next leg. @E11,ED
+action: Choose a lead, second map checker and rear group member as appropriate for the party. Review the visible landmarks and difficult turns together. @N25,E11,ED
+action: Agree on checkpoints and the separation plan. Someone who becomes lost should stay put unless there is an immediate threat to life. @N25,T06
+action: At a junction, regroup and confirm everyone is present before committing to the next leg. @N25,E11,ED
 failure: Leaving navigation exclusively to one phone-holding hiker who walks ahead out of voice range past an unsigned trail fork. @E11,T06
 verify: Confirm at least two people carry independent maps and every member knows the stay-put rule and whistle stop signal. @E11,E02,ED
 stop: If visual/voice contact breaks or two navigators disagree on location, halt the entire group immediately until position is jointly resolved. @E11,T06,ED
-diagram: Primary + backup navigator | Rear sweep holds full count | Stay-put rule briefed to all
-visual: Comparative configuration contrasting shared multi-navigator accountability against single-leader group separation risk. Conceptual, not to scale.
+diagram: Keep lead and rear in contact | Regroup at the junction | Check the full count
+visual: In plan, an incoming trail splits into two branches. Four group markers remain on the incoming trail, with lead and rear positions labeled. Neither outgoing branch has a traveler. A count sheet has four marks to match the four group markers. Role assignments are an example. Conceptual, not to scale.
 reviewer: Outdoor leadership and search and rescue
 
 Z11-P11 | Halt and verify when whiteout or dense fog erases the trail | B014-P11 whiteout and NWS fog safety; adapted historical material
@@ -436,14 +436,14 @@ Z11-P34 | Narrow position along a trail or ridge using a single-feature resectio
 objective: Pinpoint approximately where you stand along a known linear trail, shoreline or ridge using one unmistakable distant landmark.
 applies: Confirming progress along a verified linear feature when one clear mapped peak, tower, island or inlet is visible.
 equipment: Oriented topographic map and baseplate compass with verified declination.
-action: Confirm positively which linear feature (trail, road, ridge crest or lakeshore) you are standing on right now. @N03,N01
-action: Take a field-to-map compass bearing (clear of metal, adjusted for current declination) to one unmistakable distant mapped landmark located roughly sideways (ideally 45–90 degrees off your trail axis). @N08,T08
-action: Use the correct map reference for the bearing. From the plotted landmark, draw the reciprocal direction back toward your known linear feature. Treat their crossing as a candidate location and compare it with the terrain. @N03,T08,ED
-failure: Sighting a landmark nearly straight ahead down the trail (shallow angle), where tiny compass error slides the intersection point half a mile along the line. @N08,N03
+action: Confirm the mapped linear feature where you stand. Identify a second, distinct landmark on the map and in view. @N20,N03
+action: Observe the bearing toward that landmark, using the correct north reference. A line close to parallel with the trail gives a poorly constrained crossing. @N20,T08,ED
+action: Plot the reciprocal from the landmark to the trail. Compare the candidate crossing with independent terrain evidence. @N20,N03
+failure: A nearly parallel sight line or a misidentified trail can place the crossing far from the observer. @N20,ED
 verify: Confirm surrounding slope direction, nearby stream crossings or contour shape matches the intersection point on the map. @N03,ED
 stop: If the landmark identity is uncertain (two similar peaks or islands) or terrain contradicts the intersection, treat position as unconfirmed until verified. @N03,T06
-diagram: Known trail/shore line | Bearing to sideways landmark | Intersection marks approx spot
-visual: Mechanism diagram illustrating a single-landmark bearing line intersecting a known trail handrail at a strong angle to estimate position. Conceptual, not to scale.
+diagram: Identify both mapped features | Plot the reciprocal | Compare surrounding terrain
+visual: The example map has north at the top. A straight sight line from a known trail toward an identified landmark points northeast. Its reciprocal from the landmark points southwest across the same trail. A ring marks the candidate position, and an adjacent note names the independent terrain check. Conceptual, not to scale.
 reviewer: Navigation and cartography
 
 Z11-P35 | Cross-check two visible landmark bearings for an approximate position fix | USGS topo and NOAA declination; new manuscript
@@ -503,17 +503,17 @@ visual: Environmental convective-storm profile mapping cumulus growth, anvil spr
 reviewer: Meteorology and weather safety
 
 Z11-P39 | Track barometric pressure trends and local wind shifts in the field | NOAA JetStream and NWS alerts; new manuscript
-objective: Combine simple pressure-drop cues and wind-direction shifts to detect deteriorating weather before storms arrive.
+objective: Keep a local pressure record that distinguishes changes in weather from changes in observation height.
 applies: Multi-day backcountry trips using a watch/handheld barometer or tracking regional weather alerts.
 equipment: Barometer/altimeter watch (when stationary) or NOAA Weather Radio and periodic log.
-action: Understand that falling barometric pressure at a FIXED elevation (especially rapid drops over a few hours) generally signals an approaching low-pressure system, front, wind or precipitation—whereas changing elevation while hiking alters pressure readings falsely. @N06,ED
-action: Check wind direction changes alongside cloud trends: winds backing or shifting abruptly ahead of darkening clouds warn of frontal passage and changing shelter exposure direction. @N06,E16
-action: Cross-check local pressure and wind cues with official NOAA Weather Radio or alert updates whenever reception allows. @T14,T15,N06
-failure: Misreading a watch barometer drop during a 1,500-foot mountain climb as an incoming hurricane, or ignoring a steep overnight drop while camped at one elevation. @N06,ED
+action: Compare pressure over time at one site and elevation using the same instrument setting. Moving uphill can change the reading even without a weather change. @N21
+action: Record wind and sky observations alongside the pressure trend. These observations alone cannot identify an approaching front or its arrival time. @N06,N21,ED
+action: Consult official forecasts and warnings when available. If communication fails, respond to observed hazards and use the preplanned refuge or exit. @T14,E16,ED
+failure: Combining readings from valley and ridge as though they came from a single stationary instrument confounds height with time. @N21
 verify: Record overnight stationary barometric trend and wind direction shift before committing to exposed second-day travel. @N06,ED
 stop: A steep stationary pressure drop combined with lowering clouds or rising gusts triggers shortening exposed legs and staging weather protection early. @N06,E16,E18
-diagram: Fixed-elevation pressure drop | Wind direction shifts abruptly | Shorten route & stage shelter
-visual: Mechanism diagram illustrating stationary barometric pressure fall, frontal wind shift and elevation-change reading artifacts. Conceptual, not to scale.
+diagram: Compare at one elevation | Observe wind separately | Check the current forecast
+visual: A time plot in the first panel shows three unnumbered pressure observations at one stationary site, decreasing in time. The second panel shows two instrument positions at different elevations along a slope. The two heights cannot isolate a weather trend. No rate or forecast threshold is supplied. Conceptual, not to scale.
 reviewer: Meteorology and navigation
 
 Z11-P40 | Recognize terrain wind funneling, ridge gusts and lake-effect squalls | NWS wind safety and NOAA marine/weather; new manuscript
@@ -548,14 +548,14 @@ Z11-P42 | Interpret official NWS weather forecasts, Watches, Warnings and radar 
 objective: Use official forecasts accurately while accounting for elevation differences, rural radar gaps and alert-tier urgency.
 applies: Pre-trip weather checks and live weather monitoring across rural, mountain and backcountry zones.
 equipment: Official NWS zone/point forecast, NOAA Weather Radio and alert-enabled phone.
-action: Read the forecast for the area you will actually travel, which may be very different from the one near home—in Rocky Mountain National Park, for example, temperatures are often moderate below about 9,400 feet while higher points can see snow even in July. @X33,X36
-action: Distinguish official tiers cleanly: **Advisory** (caution/inconvenience), **Watch** (conditions favorable; prepare and stay flexible) and **Warning** (imminent or occurring threat; act/shelter immediately). @T16,T14
-action: Recognize that phone radar images can lag several minutes behind reality and miss low-altitude mountain/valley precipitation beams—never let a stale green radar screen override real darkening skies and thunder overhead. @T14,N06,E18
+action: Read the current forecast and alert for the area and elevation of your route. @X33,X36
+action: For floods, a watch means conditions are favorable. A warning means flooding is imminent or occurring. Follow the protective action in the actual alert. @T16
+action: Check the observation time on radar. Local thunder, rising water and official warnings require action even if the last frame looked clear. @N22,T16,E18
 failure: Relying on a city forecast 40 miles away and 3,000 feet lower, or standing under building thunder because a cached radar app still shows clear air. @N06,T16,E07
 verify: Check both the elevation-matched NWS point forecast and active Watch/Warning status immediately before stepping onto the trail. @T14,T16,ED
 stop: Real-time severe local cues (thunder, outflow gusts, rising water, whiteout) ALWAYS override an optimistic or delayed phone forecast. @T16,E18,N07
-diagram: Elevation-matched NWS forecast | Watch=prepare; Warning=act | Live sky overrides stale radar
-visual: Comparative configuration contrasting NWS Advisory, Watch and Warning urgency tiers alongside rural radar-beam lag limits. Conceptual, not to scale.
+diagram: Read area and valid time | Prepare for a watch | Act on a warning or local danger
+visual: A sample map outline encloses a flood watch area. A smaller hatched example warning area is shown separately, with a clock beside the radar frame to denote observation time. These are distinct example products, not a forecast sequence or a real warning. Conceptual, not to scale.
 reviewer: Meteorology and emergency management
 
 Z11-P43 | Understand GPS multipath error, canopy shadow and cold battery failure | NPS Ten Essentials and navigation limits; new manuscript
@@ -727,31 +727,31 @@ visual: Decision tree managing immediate missing-person containment, bounded bud
 reviewer: Search and rescue and emergency management
 
 Z11-P55 | Organize safe group waiting roles during an overdue search delay | NPS emergency plan and Ready.gov planning; new manuscript
-objective: Keep morale steady, warmth intact and signaling continuous when rescue takes hours or overnight to arrive.
+objective: Keep the group sheltered and able to report changing conditions while waiting for help.
 applies: Stranded or overdue groups waiting safely in place for search and rescue.
 equipment: Shelter/insulation, watch, whistle, light, water/food inventory and communication device.
-action: Assign clear rotating tasks suited to each person's ability: shelter/insulation upkeep, scheduled audio/light signaling watch, medical/warmth buddy checks and water/battery conservation log. @E11,E05,T12,ED
-action: Set realistic expectations honestly—remote ground or air rescue can take many hours depending on weather, darkness and terrain—and prevent panic by keeping everyone warm, hydrated and occupied with calm routine checks. @N09,E05,T06
-action: Keep one awake listener/watcher during active search windows (especially when aircraft or vehicle lights are nearby) while others rest warmly inside dry layers. @N09,E05,ED
+action: Stay together at a safe location. Use available insulation and share observations about the group and its surroundings. @N09,E05,ED
+action: Assign manageable tasks, such as looking after supplies or recording the last message. Reassess if the site or someone’s condition changes. @N09,T06,ED
+action: Use available signals or communications and conserve essentials. The time a rescue will take is unknown. @N09,T06
 failure: Burning through all headlamp batteries and shouting hoarse in the first hour while ignoring shivering group members. @E02,E06,N09
-verify: Confirm everyone has an explicit role, dry warmth protection, rationed water/power plan and continuous readiness to answer searchers. @E05,N09,T12,ED
+verify: Check that everyone is accounted for, supplies are accessible and the last successful communication is distinguished from an attempted one. @N09,T06,ED
 stop: Escalate urgency immediately via any available channel if any waiting companion develops altered alertness, severe bleeding, chest pain or advancing hypothermia/heat stroke. @T02,T03,T09
-diagram: Shelter & warmth buddy checks | Scheduled signal & battery log | Awake watch for arriving SAR
-visual: Comparative configuration assigning complementary group waiting duties (shelter/warmth, signal watch, medical check, supply/power log). Conceptual, not to scale.
+diagram: Stay together | Protect warmth and supplies | Record observations and signals
+visual: A group stays together beside ground insulation and a pack. An open log pairs time with observations, supplies and communication attempts. The log records what happened without predicting a search window or a rescue arrival. Conceptual, not to scale.
 reviewer: Search and rescue and wilderness leadership
 
 Z11-P56 | Compare cell phones, two-way satellite messengers and 406 MHz PLBs | NOAA SARSAT and Ready.gov alerts; new manuscript
 objective: Match emergency communication hardware capabilities, subscription limits and sky-view requirements to remote trip risk.
 applies: Selecting emergency communication devices for backcountry, marine or disaster preparedness kits.
 equipment: Device specifications and NOAA SARSAT registration record (for PLBs).
-action: Recognize that **cell phones** provide rich voice/text and local 911 location where towers exist (and newer satellite-SOS models add limited sky-view text), yet rely on fragile batteries and fail broadly in valleys and regional outages. @T11,T14,E02
-action: Recognize that **two-way satellite messengers** allow custom texting, medical updates, check-ins and rescue cancellation under open sky, yet require active paid subscriptions, battery charging and commercial relay routing. @T06,N05,ED
-action: A registered 406 MHz PLB sends a distress alert through the Cospas-Sarsat system. Check the beacon model for homing or return-link features. A return-link indication is not a two-way conversation or a guarantee of rescue. @N05,N12
+action: A conventional cellular call needs a reachable network. Some phones offer separate satellite functions. Check the exact model and service before travel. @T11,T14,ED
+action: Garmin inReach satellite messaging and SOS depend on compatible active service and a clear sky view. Verify service before departure. @N24
+action: A registered 406 MHz PLB sends a distress alert through Cospas-Sarsat. A return-link indication on equipped models is neither a two-way conversation nor a promise of rescue. @N05,N12
 failure: Carrying an unsubscribed satellite messenger or an unregistered PLB into remote wilderness assuming pressing SOS works automatically. @N05,T06
 verify: Confirm active subscription or current NOAA registration, full battery charge/expiration date and practiced activation steps before departure. @N05,E02,ED
 stop: Never rely on any electronic device as a substitute for safe route judgment, shelter or a written trip plan left with a trusted contact. @E01,N05,T11
-diagram: Cell phone: tower-limited | 2-way sat: custom text, sub fee | 406 MHz PLB: direct SOS, no fee
-visual: Comparative configuration contrasting coverage, two-way texting, subscription needs and sky-view limits across phones, satellite messengers and 406 MHz PLBs. Conceptual, not to scale.
+diagram: Check terrestrial coverage | Verify satellite service | Identify beacon features
+visual: A phone points toward a terrestrial tower. A two-way satellite messenger has separate outward and return arrows beside a satellite. A 406 MHz personal locator beacon has an outward distress arrow beside its deployed antenna. The groups represent different services; none promises delivery or response time. Conceptual, not to scale.
 reviewer: Emergency communications and search and rescue
 
 Z11-P57 | Register and maintain a 406 MHz Personal Locator Beacon via NOAA SARSAT | NOAA SARSAT beacon guidance; new manuscript
@@ -828,14 +828,14 @@ Z11-P62 | Use headlamps and strobe patterns cleanly for nighttime search signali
 objective: Remain visible to night search teams while preserving essential task battery life across long dark hours.
 applies: Nighttime waiting for search and rescue or guiding arriving ground responders to a camp or road pullout.
 equipment: LED headlamp or flashlight with spare cold-protected batteries and optional strobe mode.
-action: Conserve primary battery power during long quiet night hours—use low dim light for personal camp tasks and save high-beam sweeps or flashing bursts for when you hear vehicles, voices, whistles or approaching aircraft. @E02,C11,N09
-action: Flash three deliberate light pulses (or activate a dedicated strobe mode) toward open sky or clearings when responders are nearby, avoiding shining bright beams directly into the eyes of approaching drivers or low helicopter pilots. @N09,E02,ED
-action: Keep spare lithium or alkaline batteries warm inside an inner pocket so subfreezing air does not cut runtime in half before searchers arrive. @E02,E10
-failure: Leaving a headlamp blasting on maximum turbo mode continuously for four hours until batteries die completely right before ground rescuers enter the valley. @E02,C11
-verify: Confirm working primary light, warm spare batteries and disciplined low-power conservation plan before sunset. @E02,C11,ED
-stop: Never shine blinding steady beams directly into helicopter windscreens during night approach—illuminate the ground clearing beside you instead. @N09,T01
-diagram: Low dim mode saves battery | 3 flashes when SAR is near | Never blind pilots/drivers
-visual: Comparative configuration contrasting battery-conserving dim task lighting, periodic high-beam distress flashes and safe helicopter ground-illumination. Conceptual, not to scale.
+action: Check the working light and spare batteries. Conserve available power for necessary tasks and signaling. @E02,N09
+action: To signal with a flashlight, NPS describes SOS as three short, three long and three short flashes. @N26
+action: Keep directed beams out of drivers’ and pilots’ eyes. If responders establish contact, follow their instructions. @N13,N09,ED
+failure: A depleted lamp or an obscured light may be missed. An unanswered signal does not establish that help is on the way. @N09,E02,ED
+verify: Check the working lamp and power supply and distinguish the short and long groups before the trip. @N26,E02
+stop: Avoid distracting passing drivers or aircraft. Stay put unless the site is unsafe and use other available ways to summon help. @N09,N13
+diagram: Check the lamp | Recognize short-long-short groups | Keep beams out of eyes
+visual: A headlamp has a strap and forward-facing lens. To its right, three short, three long and three short horizontal marks show the relative duration of the flashes in the SOS signal described by the National Park Service. Left to right is time. The drawing specifies no range or guaranteed recognition. Conceptual, not to scale.
 reviewer: Search and rescue and field equipment
 
 Z11-P63 | Call at once with your location first and keep a structured rescue report ready | ARC first aid and NPS emergency plan; new manuscript
@@ -918,6 +918,6 @@ action: When uncertainty or hazard strikes: execute STOP immediately, prioritize
 failure: Treating map reading, weather monitoring, group pacing and rescue signaling as disconnected tasks until a compound failure hits at dusk. @E01,E11,N06,N09
 verify: Walk through all three stages (pre-trip, checkpoint/weather, STOP/rescue) cleanly before stepping away from the trailhead. @E01,N09,ED
 stop: Any missing critical safety link (unverified weather warning, dead navigation backup, missing trip-plan contact or impaired companion) triggers postponing or shortening the route before risk compounds. @E01,T16,E02,E11
-diagram: Pre-trip: map, forecast & plan | En route: checkpoints & sky | Uncertainty: STOP, shelter & signal
-visual: Decision tree unifying pre-trip navigation/weather checks, live checkpoint discipline and emergency STOP/rescue escalation into one field workflow. Conceptual, not to scale.
+diagram: Leave a trip plan | Check the route together | Stop at a changed hazard
+visual: A folded trip plan shows an intended path and a copy retained by the trusted contact. In the second panel an observed stream crosses the route at the planned checkpoint, where the route mark stops at the near bank. The drawing provides no flood crossing or rescue timing. Conceptual, not to scale.
 reviewer: Navigation, meteorology and search and rescue
