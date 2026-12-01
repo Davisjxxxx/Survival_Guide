@@ -1,9 +1,9 @@
 {
   "publication": "HOLD",
-  "register_sha256": "3d849800bb1e41daf905b1973fe67f7d3534d7b701b35645e4e4733c89a826e1",
+  "register_sha256": "8ec8d92d93a56fd336ecf8301990ef220dd16f1116d8c1c97b8f3b6394e5936b",
   "counts": {
-    "completed_editorial_candidate": 236,
-    "queued": 104,
+    "completed_editorial_candidate": 242,
+    "queued": 98,
     "specialist_blocked": 41
   },
   "tasks": {
@@ -5761,24 +5761,37 @@
       }
     },
     "Z11-P13": {
-      "source_findings": [],
-      "state": "queued",
+      "source_findings": [
+        "A04-N03"
+      ],
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Route recognition, instrument inspection and pace calibration",
       "mechanism": "Moss & foliage = local shade / Sun/stars = rough clear-sky only / Trust map, compass or stay put",
       "source_dependencies": "N08 §NOAA Magnetic Declination > definition and true-bearing conversion | N07 §Fog Safety > Visibility Loss and Travel Hazards | T06 §If you get lost or hurt; call for help",
       "reader_claim_ids": [
+        "N03",
         "N07",
         "N08",
         "N09",
+        "N14",
+        "N16",
         "T06"
       ],
-      "source_basis": "N08 §NOAA Magnetic Declination > definition and true-bearing conversion | N07 §Fog Safety > Visibility Loss and Travel Hazards | T06 §If you get lost or hurt; call for help",
-      "batch": "",
+      "source_basis": "N16 NPS Katahdin Woods and Waters Mosses and Liverworts, habitat description; N14 USGS How To Get Your Map and Compass To Face the Same Direction; N09/T06 NPS lost-person plan.",
+      "batch": "W2C-B44",
       "reviewer": "Navigation and outdoor education",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Navigation and outdoor education review pending.",
       "predecessor_sha256": "5eb848577023f973324105755c028fb8cd3f5482b62997b2becd6a966ec77d41",
-      "revised_sha256": ""
+      "revised_sha256": "900f3979fae566ed8679b11caec5f6a08a36af85e8da7f7b628ddeb9cca0ce5f",
+      "inspection_inputs": {
+        "reader/Z11-P13.html": "587dc0c097e9e11af860fd364abb8a2efea6544e8c22843d7537822498264675",
+        "reader/visuals/Z11-P13.svg": "900f3979fae566ed8679b11caec5f6a08a36af85e8da7f7b628ddeb9cca0ce5f",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B44-VISUAL-QA.json": "90dbed853b23978e9af63f1253cffd3ed07b1102b597249b5dec5ad121512642"
+      }
     },
     "Z11-P15": {
       "source_findings": [],
@@ -5844,9 +5857,9 @@
     },
     "Z11-P19": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Route recognition, instrument inspection and pace calibration",
       "mechanism": "Old map / snow / blowdowns / Hidden bogs / gear / weather / Pre-plan bailout & trust ground",
       "source_dependencies": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N02 §Topographic Map Symbols > Contours, Water, Vegetation and Boundaries | N10 §Turn Around Don't Drown > Flooded Crossings and Terrain Detours",
       "reader_claim_ids": [
@@ -5861,12 +5874,20 @@
         "T06",
         "X12"
       ],
-      "source_basis": "N01 §US Topo Maps > Coordinate Grids, Scale and Currency | N02 §Topographic Map Symbols > Contours, Water, Vegetation and Boundaries | N10 §Turn Around Don't Drown > Flooded Crossings and Terrain Detours",
-      "batch": "",
+      "source_basis": "N01 USGS map scale and currency; N02 USGS Topographic Map Symbols; N10 NWS Turn Around Don’t Drown; T06/N09 NPS lost-person decision. Fictional mapped crossing, no actual trail or detour.",
+      "batch": "W2C-B44",
       "reviewer": "Navigation, cartography and search and rescue",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Navigation, cartography and search and rescue review pending.",
       "predecessor_sha256": "b3524680e81323a60d892fdc5c71ec7b72ed1b385b9a4db8287f7f0533acac24",
-      "revised_sha256": ""
+      "revised_sha256": "5fff7644876869155821be021ac84b7f99f4b3ae57f7203850e9ac58cbfc328d",
+      "inspection_inputs": {
+        "reader/Z11-P19.html": "2a43e1cebda0431977af3764522cf12d6addc7e3788e2dc7ce7ec921366adfa1",
+        "reader/visuals/Z11-P19.svg": "5fff7644876869155821be021ac84b7f99f4b3ae57f7203850e9ac58cbfc328d",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B44-VISUAL-QA.json": "90dbed853b23978e9af63f1253cffd3ed07b1102b597249b5dec5ad121512642"
+      }
     },
     "Z11-P21": {
       "source_findings": [],
@@ -5928,23 +5949,29 @@
       "source_findings": [
         "A04-N03"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Route recognition, instrument inspection and pace calibration",
       "mechanism": "Bias bearing slightly one side / Hit linear road/bank cleanly / Turn one known way to target",
       "source_dependencies": "N08 §NOAA Magnetic Declination > definition and true-bearing conversion | N03 §What is a Topographic Map > Contours and Relief | T06 §If you get lost or hurt; call for help",
       "reader_claim_ids": [
-        "N03",
-        "N08",
-        "N10",
-        "T06"
+        "N09",
+        "N17"
       ],
-      "source_basis": "N08 §NOAA Magnetic Declination > definition and true-bearing conversion | N03 §What is a Topographic Map > Contours and Relief | T06 §If you get lost or hurt; call for help",
-      "batch": "",
+      "source_basis": "N17 British Orienteering Route Choice, Control 4 aiming-off example at a vehicle track; N09 lost-person stop. The drawn right turn is relative to approach in this example, not a magnetic bearing.",
+      "batch": "W2C-B44",
       "reviewer": "Navigation and outdoor education",
-      "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
+      "dependencies": "Navigation and outdoor education review pending.",
       "predecessor_sha256": "1d161be695b9cd5e4c89206be072234d17f78aa236ee68bc5563d320b89872d2",
-      "revised_sha256": ""
+      "revised_sha256": "1fdd38fb280ff606ab7eb8a982ac0176c87ff544279f5aa661c90f12942c03d1",
+      "inspection_inputs": {
+        "reader/Z11-P25.html": "fb76373ba2654d5e7834b50a07f35ec2a7c73ffb93e7127c246fb79d000f8a94",
+        "reader/visuals/Z11-P25.svg": "1fdd38fb280ff606ab7eb8a982ac0176c87ff544279f5aa661c90f12942c03d1",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B44-VISUAL-QA.json": "90dbed853b23978e9af63f1253cffd3ed07b1102b597249b5dec5ad121512642"
+      }
     },
     "Z11-P26": {
       "source_findings": [],
@@ -6007,43 +6034,63 @@
     },
     "Z11-P28": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Route recognition, instrument inspection and pace calibration",
       "mechanism": "Intact liquid capsule / Free balanced north needle / Legible bezel & declination set",
       "source_dependencies": "N08 §NOAA Magnetic Declination > definition and true-bearing conversion | E02 §Navigation; insulation; emergency shelter; emergency food and water | T08 §Definition and bearing conversion",
       "reader_claim_ids": [
         "E02",
         "N08",
+        "N14",
+        "N18",
         "T08"
       ],
-      "source_basis": "N08 §NOAA Magnetic Declination > definition and true-bearing conversion | E02 §Navigation; insulation; emergency shelter; emergency food and water | T08 §Definition and bearing conversion",
-      "batch": "",
+      "source_basis": "N18 Silva Compass School, housing, travel arrow, needle and magnetic zones; N14 USGS map orientation and interference; T08 current declination.",
+      "batch": "W2C-B44",
       "reviewer": "Navigation and field equipment",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Navigation and field equipment review pending.",
       "predecessor_sha256": "7fc4d08749dfb7d96bab81652572dc387604c1df6a03408883a171900a6b2f12",
-      "revised_sha256": ""
+      "revised_sha256": "6e169ebb9a422a7d789ee635bfb2b5e9b67fc02b525aed75068ffc88af029f43",
+      "inspection_inputs": {
+        "reader/Z11-P28.html": "321cb8999f62f8f9b7a06694cbfbf38758421266e0c92d4568314325968ce32f",
+        "reader/visuals/Z11-P28.svg": "6e169ebb9a422a7d789ee635bfb2b5e9b67fc02b525aed75068ffc88af029f43",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B44-VISUAL-QA.json": "90dbed853b23978e9af63f1253cffd3ed07b1102b597249b5dec5ad121512642"
+      }
     },
     "Z11-P33": {
-      "source_findings": [],
-      "state": "queued",
+      "source_findings": [
+        "A04-N03"
+      ],
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Route recognition, instrument inspection and pace calibration",
       "mechanism": "Pre-measure flat double-steps / Shorten stride for snow/steep / Pair time + pace to catch misses",
       "source_dependencies": "E01 §Before your trip and while visiting | E11 §Plan your hike; Stay together | T06 §If you get lost or hurt; call for help",
       "reader_claim_ids": [
-        "E01",
-        "E11",
+        "N03",
         "N09",
         "N15",
+        "N19",
         "T06"
       ],
-      "source_basis": "E01 §Before your trip and while visiting | E11 §Plan your hike; Stay together | T06 §If you get lost or hurt; call for help",
-      "batch": "",
+      "source_basis": "N19 Scouting America Orienteering, Judging Distance on the Ground; N15 NC State Pacing, final two paragraphs on terrain/calibration; N09/T06 NPS emergency plan.",
+      "batch": "W2C-B44",
       "reviewer": "Navigation and outdoor leadership",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Navigation and outdoor leadership review pending.",
       "predecessor_sha256": "3b38583958d23e3b42f94d169bcc309e965f637791705c91261908dc64e5dfa9",
-      "revised_sha256": ""
+      "revised_sha256": "6a0625a395fc67ec3fdd60df9a54a8c16a520097da27ef526cd036dc0f6b3bb4",
+      "inspection_inputs": {
+        "reader/Z11-P33.html": "29af2867a79301d9dcd47c19a8d4146396320d4e24d32e61bcf536e2564e5b39",
+        "reader/visuals/Z11-P33.svg": "6a0625a395fc67ec3fdd60df9a54a8c16a520097da27ef526cd036dc0f6b3bb4",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B44-VISUAL-QA.json": "90dbed853b23978e9af63f1253cffd3ed07b1102b597249b5dec5ad121512642"
+      }
     },
     "Z11-P34": {
       "source_findings": [
@@ -6186,26 +6233,34 @@
       "source_findings": [
         "A04-N03"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Map, weather and communications",
+      "group": "Route recognition, instrument inspection and pace calibration",
       "mechanism": "Flat woods hide landmarks / Unchecked walkers veer in circles / Stay on trails or short compass hops",
       "source_dependencies": "N08 §NOAA Magnetic Declination > definition and true-bearing conversion | N03 §What is a Topographic Map > Contours and Relief | E01 §Before your trip and while visiting",
       "reader_claim_ids": [
         "E01",
         "N02",
-        "N03",
-        "N08",
+        "N07",
         "N09",
-        "T06",
-        "X12"
+        "N10",
+        "N14",
+        "T06"
       ],
-      "source_basis": "N08 §NOAA Magnetic Declination > definition and true-bearing conversion | N03 §What is a Topographic Map > Contours and Relief | E01 §Before your trip and while visiting",
-      "batch": "",
+      "source_basis": "E01 NPS hiking safety (stay on designated trails); N07 NWS visibility loss; T06/N09 NPS If You Get Lost. Constructed forest plan supplies no off-trail bearing.",
+      "batch": "W2C-B44",
       "reviewer": "Navigation and search and rescue",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Navigation and search and rescue review pending.",
       "predecessor_sha256": "bd313d19ec3df8509594411377ce11d7733b18ad4a6e362f44d3dd98677642ac",
-      "revised_sha256": ""
+      "revised_sha256": "e3f2418becabbc21939a26f9e48f277edcb3abac79eca3499460ba1f27bc957f",
+      "inspection_inputs": {
+        "reader/Z11-P44.html": "bcea5b6781a73dd581f2b8f5f7733a414819b6c31e9bdcf05eda5dd75641a02e",
+        "reader/visuals/Z11-P44.svg": "e3f2418becabbc21939a26f9e48f277edcb3abac79eca3499460ba1f27bc957f",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B44-VISUAL-QA.json": "90dbed853b23978e9af63f1253cffd3ed07b1102b597249b5dec5ad121512642"
+      }
     },
     "Z11-P46": {
       "source_findings": [
@@ -11048,6 +11103,38 @@
       "url": "https://content.ces.ncsu.edu/using-a-compass-and-pacing",
       "revision": "Reviewed/revised 2024-02-29"
     },
+    "N16": {
+      "source_id": "NPS-MOSS",
+      "section": "Description and moss habitat",
+      "conditions": "Mosses in Katahdin Woods and Waters",
+      "limitations": "Habitat description does not establish a directional bearing.",
+      "url": "https://www.nps.gov/kaww/learn/nature/mossesandliverworts.htm",
+      "revision": "National monument natural history"
+    },
+    "N17": {
+      "source_id": "BO-ROUTE",
+      "section": "Control 4, approach to the vehicle track",
+      "conditions": "Bounded orienteering example with known linear feature and target",
+      "limitations": "Drift, unsafe terrain or uncertainty about the actual side invalidate the inference.",
+      "url": "https://www.britishorienteering.org.uk/routechoice",
+      "revision": "Control 4 worked example"
+    },
+    "N18": {
+      "source_id": "SILVA-COMP",
+      "section": "Direction of travel arrow, housing, compass needle and magnetic zones",
+      "conditions": "Compatible liquid-filled Silva baseplate compasses",
+      "limitations": "No universal acceptable bubble size, settling time or bubble diagnosis.",
+      "url": "https://silvasweden.com/en/blogs/compass-school/hur-kompasser-fungerar",
+      "revision": "Compass school instrument anatomy"
+    },
+    "N19": {
+      "source_id": "SCOUT-PACING",
+      "section": "Judging Distance on the Ground, pace-counting method",
+      "conditions": "Measured practice course with a consistent counting convention",
+      "limitations": "No universal stride length or elapsed-time multiplier indicates position.",
+      "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Orienteering_2024.pdf",
+      "revision": "2024 orienteering pamphlet"
+    },
     "P01": {
       "source_id": "UMN-GARDEN",
       "section": "Site Selection, Sunlight, Frost Dates, and Short-Season Planning",
@@ -12507,7 +12594,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 117
+    "P2": 111
   },
   "specialist_holds": [
     {

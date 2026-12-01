@@ -325,6 +325,7 @@ def run(args, recovery):
             "check_w2c.py",
             "test_foundation_controls.py",
             "test_grid_down_adversarial.py",
+            "test_m8_safety_controls.py",
             "check_a04.py",
             "check_rt01.py",
             "w2c_specialist_packets.py",

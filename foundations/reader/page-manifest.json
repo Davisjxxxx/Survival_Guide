@@ -36650,24 +36650,24 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Reject folklore myths such as \"moss grows on the north side of trees\" or single-tree branch lean—local shade, dampness, slope aspect and wind shear control moss and growth far more than compass north.",
+        "text": "Moss can occur on trunks, rocks and other moist surfaces. Its presence on a particular face does not establish compass north.",
         "claims": [
-          "N08",
+          "N16",
           "ED"
         ]
       },
       {
-        "text": "Recognize that even real astronomical cues (sun arc or stars) require clear skies, accurate local time/season understanding and yield only coarse approximate orientation—not precise trail bearings.",
+        "text": "A leaning branch or a patch of sun on the ground does not verify a route. Look for terrain features you can match independently to the current map.",
         "claims": [
-          "N08",
-          "N07",
+          "N14",
+          "N03",
           "ED"
         ]
       },
       {
-        "text": "Rely on verified instruments (oriented paper map, metal-clear compass, verified offline GPS) paired with terrain features; when instruments and position fail together, stop and signal rather than guessing.",
+        "text": "Orient the map using a functioning compass clear of interference and check the terrain. If a safe route cannot be established, stay in a safe place and signal.",
         "claims": [
-          "N08",
+          "N14",
           "T06",
           "N09"
         ]
@@ -36702,8 +36702,8 @@
         "N09"
       ]
     },
-    "diagram": "Moss & foliage = local shade | Sun/stars = rough clear-sky only | Trust map, compass or stay put",
-    "visual": "Comparative configuration contrasting unreliable folklore cues, coarse clear-sky astronomical checks and verified map-and-compass instruments. Conceptual, not to scale.",
+    "diagram": "Observe the growth surface | Orient the map | Verify terrain or stop",
+    "visual": "A tree trunk and a boulder carry irregular moss patches. The moisture-associated growth has no direction arrow. A separate compass shows a two-ended needle and a travel arrow fixed to the baseplate. Use a verified map and compass with identifiable terrain. Conceptual, not to scale.",
     "reviewer": "Navigation and outdoor education"
   },
   {
@@ -37042,28 +37042,29 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Watch for six classic route breakdowns: (1) outdated maps hiding washed-out bridges or beaver-flooded trails, (2) snow-buried signs and false animal tracks, (3) windthrow blowdowns forcing off-trail detours around hazards.",
+        "text": "Check for changes since mapping, snow obscuring markings, and storm debris blocking a trail. A map may still depict a bridge that has washed away.",
         "claims": [
           "N01",
           "N02",
-          "N10"
+          "N10",
+          "ED"
         ]
       },
       {
-        "text": "Watch for the other three traps: (4) small cliffs/bogs hidden below contour intervals, (5) phone battery death or iron-rock compass deflection, and (6) shrinking daylight or fast-moving weather fronts invalidating a morning plan.",
+        "text": "Small terrain features may be missing at the map scale. Navigation equipment can fail, and weather or daylight can change the plan. Verify each constraint independently.",
         "claims": [
-          "N02",
+          "N01",
           "N08",
           "E18",
           "E02"
         ]
       },
       {
-        "text": "Keep one pre-identified bailout exit ready for every route segment so a blocked bridge, blowdown or rising creek triggers a calm reroute instead of risky improvisation.",
+        "text": "Look up closures and verified alternative routes before departure. At a missing or flooded crossing, stay on known safe ground; do not improvise a crossing.",
         "claims": [
           "E01",
           "N10",
-          "ED"
+          "T06"
         ]
       }
     ],
@@ -37097,8 +37098,8 @@
         "N09"
       ]
     },
-    "diagram": "Old map / snow / blowdowns | Hidden bogs / gear / weather | Pre-plan bailout & trust ground",
-    "visual": "Failure-mode overview grouping six recurring map-to-ground breakdown triggers with pre-planned bailout recovery. Conceptual, not to scale.",
+    "diagram": "Compare map age and conditions | Inspect crossing from safe ground | Stop when the route is unverified",
+    "visual": "A constructed plan shows a trail crossing a creek on a mapped bridge. A separate field view shows two disconnected bridge abutments and water in the gap. The example supplies no alternate crossing. Conceptual, not to scale.",
     "reviewer": "Navigation, cartography and search and rescue"
   },
   {
@@ -37423,25 +37424,23 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that even skilled compass walkers drift slightly left or right over distance—if you aim dead-center at a bridge on a river and hit the bank slightly off, you will not know whether to turn left or right.",
+        "text": "If you aim directly at a small target and miss, seeing a linear feature alone may leave you unsure which side of the target you reached.",
         "claims": [
-          "N08",
+          "N17"
+        ]
+      },
+      {
+        "text": "On a bounded practice course, plan to meet a clearly identifiable safe trail on a specified side of the target. Account for possible drift.",
+        "claims": [
+          "N17",
           "ED"
         ]
       },
       {
-        "text": "Deliberately bias your compass bearing a few degrees to one known side (for example, aiming slightly upstream of a bridge or east of a trailhead on an east-west road) so you arrive with certainty on that known side.",
+        "text": "Confirm both the trail and your arrival side before turning. In the drawing, arrival is left of the target and the verified trail leads right. If either fact is uncertain, stop and reassess.",
         "claims": [
-          "N08",
-          "N03",
-          "ED"
-        ]
-      },
-      {
-        "text": "Upon reaching the linear road, trail or bank, turn confidently in the single known direction toward your target until you reach it.",
-        "claims": [
-          "N08",
-          "N03",
+          "N17",
+          "N09",
           "ED"
         ]
       }
@@ -37449,33 +37448,31 @@
     "batch": "11-p10-z11-navigation",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Eliminate left-or-right guesswork when approaching a small camp, bridge or trailhead located along a road or shoreline.",
-    "applies": "Walking a compass leg toward a specific point situated on a linear feature (river, road, lakeshore or main trail).",
+    "objective": "Use a bounded practice trail to understand how a deliberately offset approach can reduce uncertainty about which way to turn.",
+    "applies": "Supervised orienteering practice on safe ground with an identifiable, continuous linear feature.",
     "equipment": "Topographic map and baseplate compass with current declination set.",
     "failure": {
-      "text": "Walking straight at a small hidden dock on a long wooded shoreline, missing by 100 yards and turning the wrong direction for miles.",
+      "text": "Mistaking another trail for the planned one makes the intended turn unreliable.",
       "claims": [
-        "N08",
-        "T06"
+        "N17",
+        "ED"
       ]
     },
     "verify": {
-      "text": "State clearly before starting the leg which side you aimed off toward and which way you will turn upon hitting the linear feature.",
+      "text": "Identify the planned arrival side and a way to recognize it on the ground.",
       "claims": [
-        "N08",
-        "ED"
+        "N17"
       ]
     },
     "stop": {
-      "text": "Never aim off toward a hazardous cliff, swamp or river confluence—always choose the safer, unobstructed side of the target.",
+      "text": "Do not use an unsafe feature or an unverified arrival point to direct further travel. Stay on safe ground and reassess.",
       "claims": [
-        "N10",
-        "N03",
-        "ED"
+        "N17",
+        "N09"
       ]
     },
-    "diagram": "Bias bearing slightly one side | Hit linear road/bank cleanly | Turn one known way to target",
-    "visual": "Mechanism diagram comparing uncertain dead-center drift against deliberate one-sided aiming-off toward a bridge on a linear river bank. Conceptual, not to scale.",
+    "diagram": "Choose bounded ground | Confirm feature and side | Follow the verified trail toward target",
+    "visual": "On a fictional practice map a diagonal arrow leads from the start to a confirmed meeting point left of the target on a continuous trail. A second arrow goes right along that trail toward the target. This geometry depends on confirming both the trail and the arrival side. Conceptual, not to scale.",
     "reviewer": "Navigation and outdoor education"
   },
   {
@@ -37609,25 +37606,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Inspect the liquid capsule for large air bubbles (a tiny cold-weather bubble that disappears in warmth is common, whereas a large bubble that pins or tilts the needle degrades accuracy) and check for cracked housing or leaking fluid.",
+        "text": "Inspect the capsule for damage, leakage or a bubble that interferes with reading or needle movement. Follow the maker’s guidance for the actual model.",
         "claims": [
-          "N08",
-          "E02",
+          "N18",
           "ED"
         ]
       },
       {
-        "text": "Check that the magnetized needle swings freely, settles promptly without sticking to the glass, has a clearly marked north tip and shows no reversed polarity from past magnet exposure (test against known true/magnetic reference outdoors).",
+        "text": "Keep the compass level and clear of interference. Check that the needle swings freely, can be read and agrees with a known magnetic reference. Check model suitability for the magnetic zone.",
         "claims": [
-          "N08",
+          "N18",
+          "N14",
           "ED"
         ]
       },
       {
-        "text": "Verify the rotating bezel turns smoothly without slipping loose, degree graduations remain legible and any adjustable declination screw matches your current trip zone.",
+        "text": "Check that the bezel holds its setting and the markings remain legible. If the model has a declination adjustment, confirm it for the trip location and date.",
         "claims": [
+          "N18",
           "T08",
-          "N08",
           "ED"
         ]
       }
@@ -37639,10 +37636,10 @@
     "applies": "Pre-trip gear inspection and periodic field checks of liquid-filled baseplate compasses.",
     "equipment": "Baseplate compass checked outdoors away from steel desks, magnets and electronics.",
     "failure": {
-      "text": "Carrying a cheap novelty keychain compass or a magnetized-reversed pocket compass stored next to a magnetic phone case into foggy woods.",
+      "text": "A damaged housing or needle that drags can give a plausible-looking direction that cannot be trusted.",
       "claims": [
-        "N08",
-        "E02"
+        "N18",
+        "ED"
       ]
     },
     "verify": {
@@ -37660,8 +37657,8 @@
         "E02"
       ]
     },
-    "diagram": "Intact liquid capsule | Free balanced north needle | Legible bezel & declination set",
-    "visual": "Exploded anatomy of a liquid-filled baseplate compass labeling travel arrow, rotating bezel, orienting arrow, north needle and declination scale. Conceptual, not to scale.",
+    "diagram": "Inspect capsule and markings | Check free needle and correct model | Compare against known reference",
+    "visual": "A top view shows the travel arrow, rotating bezel, free needle and liquid-filled housing. The colored end of the needle is tilted relative to the baseplate arrow in this arbitrary instrument position. Needle balance and response must be checked on the actual model. Conceptual, not to scale.",
     "reviewer": "Navigation and field equipment"
   },
   {
@@ -37915,25 +37912,24 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Measure your normal double-step pace count (counting every time your left foot strikes) over a measured flat 100-meter or 100-yard course at home wearing a typical pack before heading to the backcountry.",
+        "text": "On a measured course, count each contact of the same foot using a consistent convention. Record the course length, count and conditions.",
         "claims": [
-          "E01",
-          "ED"
+          "N19",
+          "N15"
         ]
       },
       {
-        "text": "Adjust distance and time expectations downward for uphill grades, deep snow, heavy mud, thick brush, heavy packs and group fatigue—terrain shortens stride length dramatically compared to flat pavement.",
+        "text": "Compare repeat counts on safe ground with different slopes and surfaces. Do not assume the level-ground calibration applies in snow, brush or mud.",
         "claims": [
-          "E01",
-          "E11",
+          "N19",
+          "N15"
+        ]
+      },
+      {
+        "text": "Use pace and time as estimates alongside reliable map and terrain checkpoints. Neither tells you an exact position.",
+        "claims": [
           "N15",
-          "ED"
-        ]
-      },
-      {
-        "text": "Pair pace counting (best for short segments under a few hundred yards) with elapsed clock time (best for longer trail legs, adding extra minutes for elevation climb) so you catch missed junctions early.",
-        "claims": [
-          "E01",
+          "N03",
           "ED"
         ]
       }
@@ -37943,30 +37939,31 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Track roughly how far you have traveled along a leg so you know when an expected junction or landmark is overdue.",
     "applies": "Trail and backcountry navigation between verified map checkpoints.",
-    "equipment": "Pre-measured personal pace count (double-steps per 100 meters or 100 yards) and wristwatch.",
+    "equipment": "Measured practice course, personal pace-count record, timepiece and map.",
     "failure": {
-      "text": "Assuming a 3-mph flat-park walking pace applies in ankle-deep winter snow or steep rocky climbs, misjudging arrival time by hours.",
+      "text": "Applying a level-ground calibration unchanged to a steep or obstructed segment can place the expected checkpoint too far away.",
       "claims": [
-        "E01",
-        "E11"
+        "N15",
+        "N19"
       ]
     },
     "verify": {
-      "text": "Recalibrate your elapsed-time estimate against actual map distance at the first two confirmed trail checkpoints.",
+      "text": "At a confirmed checkpoint, compare the observed count and time against the measured or mapped segment.",
       "claims": [
-        "E01",
+        "N15",
+        "N19",
         "ED"
       ]
     },
     "stop": {
-      "text": "When elapsed time or pace count passes 1.5x the expected window for a checkpoint without seeing it, STOP immediately and verify position rather than pushing further.",
+      "text": "When an expected checkpoint is missing, stop on safe ground and verify position. If you cannot establish a safe route, stay findable and signal.",
       "claims": [
         "T06",
         "N09"
       ]
     },
-    "diagram": "Pre-measure flat double-steps | Shorten stride for snow/steep | Pair time + pace to catch misses",
-    "visual": "Comparative configuration contrasting flat-ground stride length and walking speed against uphill, mud, brush and snow terrain adjustments. Conceptual, not to scale.",
+    "diagram": "Calibrate on measured ground | Count the same foot | Reassess at a missing checkpoint",
+    "visual": "Alternating sole prints lie between two course markers. Three left-foot prints have numbered ticks; intervening right-foot prints are unnumbered. The diagram shows a counting convention rather than a distance per step. Terrain changes require a new estimate. Conceptual, not to scale.",
     "reviewer": "Navigation and outdoor leadership"
   },
   {
@@ -38600,26 +38597,25 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Recognize that without distinct hills or sightlines, human walkers naturally veer steadily in circles—staying strictly on signed, maintained trails is the highest-safety default in flat dense woods.",
+        "text": "When trees, snow or fog hide distant features, stay on a confirmed designated trail and check its markers against the map.",
         "claims": [
-          "N08",
-          "N03",
-          "E01"
+          "E01",
+          "N07",
+          "N14"
         ]
       },
       {
-        "text": "If forced off a clear tread briefly, keep distances very short, rely strictly on disciplined short-target compass leaps paired with pace counts and unmistakable catching backstops (roads, rivers, lake shores).",
+        "text": "If the trail disappears or you cannot confirm your position, stop on safe ground. Do not guess a direction to a road, watercourse or distant opening.",
         "claims": [
-          "N08",
-          "N03",
-          "ED"
+          "T06",
+          "N09"
         ]
       },
       {
-        "text": "Watch closely for subtle ground clues—water flow direction, subtle drainage ridges, vegetation shifts from upland pine to wet alder/spruce bog—to avoid stumbling into swamps or hidden water.",
+        "text": "Water or wet ground ahead is a reason to reassess access, not a feature that authorizes a crossing. Use terrain clues only with independent position checks.",
         "claims": [
           "N02",
-          "X12",
+          "N10",
           "ED"
         ]
       }
@@ -38629,18 +38625,19 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Prevent circular drifting and disorientation when dense trees or flat snowy plains hide distant landmarks.",
     "applies": "Boreal flatwoods, bog complexes, snow-covered prairies and dense second-growth forests lacking high viewpoints.",
-    "equipment": "Baseplate compass, detailed 1:24,000 map, pace count and marked reversible trail awareness.",
+    "equipment": "Current offline map, working compass and trip plan with marked trail checkpoints.",
     "failure": {
-      "text": "Stepping 200 yards off a flat northern forest trail to look at wildlife without noting a return compass bearing or handrail, losing the trail completely.",
+      "text": "Following a gap between trees beyond the last confirmed marker can lead away from the trail.",
       "claims": [
-        "N08",
+        "E01",
         "T06"
       ]
     },
     "verify": {
-      "text": "Before leaving any flat-forest trail even briefly, note the exact compass direction back to the trail handrail and keep visual contact where possible.",
+      "text": "Identify the last confirmed marker or checkpoint. A compass direction without a verified route does not establish safe travel.",
       "claims": [
-        "N08",
+        "N09",
+        "N14",
         "ED"
       ]
     },
@@ -38651,8 +38648,8 @@
         "N09"
       ]
     },
-    "diagram": "Flat woods hide landmarks | Unchecked walkers veer in circles | Stay on trails or short compass hops",
-    "visual": "Failure-mode schematic illustrating unconscious circular walking drift in featureless flat forest and mandatory handrail/stay-put recovery. Conceptual, not to scale.",
+    "diagram": "Stay on the confirmed tread | Check markers and known features | Stop if the safe route is lost",
+    "visual": "A constructed forest plan shows similar tree crowns on either side of a continuous marked trail. A visible trail marker and a stopping point are on the tread; no route through unverified ground is drawn. Neither vegetation nor a change in ground cover establishes position. Conceptual, not to scale.",
     "reviewer": "Navigation and search and rescue"
   },
   {

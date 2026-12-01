@@ -1433,24 +1433,7 @@
     "callout": "Adapted B014-P12 \u2014 see USGS 1965 Ely symbol excerpt in evidence"
   },
   "Z11-P13": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Plant Folklore (Reject)",
-        "note": "Moss & branches reflect local shade/wind only",
-        "limit": "Unreliable; causes drift"
-      },
-      {
-        "name": "Sun / Stars (Coarse)",
-        "note": "Needs clear sky & time; rough orientation only",
-        "limit": "Fails in fog & overcast"
-      },
-      {
-        "name": "Map + Compass",
-        "note": "Verified instrument & terrain match",
-        "limit": "Keep clear of metal/iron"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P14": {
     "type": "v01_artwork"
@@ -1480,10 +1463,7 @@
     "abort": "LOW LIGHT / UNCERTAIN: Stop 45-60 min before dark & build camp"
   },
   "Z11-P19": {
-    "type": "failure_mode",
-    "cause": "Old maps, buried signs, blowdowns, hidden bogs, dead phone/weather",
-    "cue": "Ground terrain contradicts dashed map line or sign vanishes",
-    "correction": "Trust permanent terrain, use pre-planned bailout or halt early"
+    "type": "w2c_artwork"
   },
   "Z11-P20": {
     "type": "decision_tree",
@@ -1521,14 +1501,7 @@
     "callout": "Hitting the backstop without seeing target = immediate overshoot stop"
   },
   "Z11-P25": {
-    "type": "mechanism",
-    "nodes": [
-      "Deliberate One-Side Bearing Bias",
-      "Arrive on Known Side of River/Road",
-      "Turn One Certain Way to Target"
-    ],
-    "callout": "Eliminates left-or-right guesswork; bias away from hazards",
-    "accent": "#3f7566"
+    "type": "w2c_artwork"
   },
   "Z11-P26": {
     "type": "w2c_artwork"
@@ -1537,14 +1510,7 @@
     "type": "w2c_artwork"
   },
   "Z11-P28": {
-    "type": "exploded",
-    "components": [
-      "Clear Liquid Capsule",
-      "Free North Needle",
-      "Legible Rotating Bezel",
-      "Verified Declination"
-    ],
-    "callout": "Store away from magnets & phones; retire leaky or sticky compasses"
+    "type": "w2c_artwork"
   },
   "Z11-P29": {
     "type": "failure_mode",
@@ -1562,24 +1528,7 @@
     "type": "w2c_artwork"
   },
   "Z11-P33": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Flat Measured Trail",
-        "note": "Baseline pre-measured double-steps / 100 m",
-        "limit": "Calibrate wearing pack"
-      },
-      {
-        "name": "Steep Climb / Mud",
-        "note": "Shorter stride & add elevation climb time",
-        "limit": "Recheck at first 2 points"
-      },
-      {
-        "name": "Deep Winter Snow",
-        "note": "Sharp pace drop; short daylight window",
-        "limit": "Stop if >1.5x overdue"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z11-P34": {
     "type": "mechanism",
@@ -1664,10 +1613,7 @@
     "type": "w2c_artwork"
   },
   "Z11-P44": {
-    "type": "failure_mode",
-    "cause": "Featureless flatwoods, snowplains or bogs lack visual anchors",
-    "cue": "Unconscious circular walking drift off unsigned spur",
-    "correction": "Stay on signed trails; use short compass hops & catching backstops"
+    "type": "w2c_artwork"
   },
   "Z11-P45": {
     "type": "environment",
