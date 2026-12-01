@@ -1,10 +1,10 @@
 {
   "publication": "HOLD",
-  "register_sha256": "1460b32acc021ccc6e5a1da335f2b16511faac00bba2cc7960235911b5cf00ca",
+  "register_sha256": "32105966873138074b58a08e01760909b5465b64c1c9a33c52ac9b04007e7aa9",
   "counts": {
-    "completed_editorial_candidate": 291,
+    "completed_editorial_candidate": 297,
     "external_asset_blocked": 2,
-    "queued": 43,
+    "queued": 37,
     "specialist_blocked": 45
   },
   "tasks": {
@@ -7886,9 +7886,9 @@
     },
     "Z02-P27": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Shelter and environment",
+      "group": "Sleep systems and shelter support geometry",
       "mechanism": "Dry outer shell off walls / Full uncompressed insulating loft / Dry sleeper; breathe outside",
       "source_dependencies": "E10 §Outside > Protect yourself from frostbite and hypothermia | E20 §Camping: What to Bring > Shelter and Sleep System | W06 §How to store emergency water; Safe storage containers",
       "reader_claim_ids": [
@@ -7896,38 +7896,56 @@
         "E06",
         "E10",
         "E20",
-        "T03",
-        "W06"
+        "E53",
+        "T03"
       ],
-      "source_basis": "E10 §Outside > Protect yourself from frostbite and hypothermia | E20 §Camping: What to Bring > Shelter and Sleep System | W06 §How to store emergency water; Safe storage containers",
-      "batch": "",
+      "source_basis": "E53 Sea to Summit Physics of Insulation in Sleeping Bags, flattening by the sleeper and foot box. E10 NWS winter wet exposure. Sea to Summit How to Store Your Gear for the Winter, Sleeping Bags, uncompressed storage.",
+      "batch": "W2C-B51",
       "reviewer": "Cold-weather shelter and field equipment",
-      "dependencies": "Generic cross_section box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Cold-weather shelter and field equipment review pending.",
       "predecessor_sha256": "37718fce38130b4f3ed9aae8793cef3912936630067013f2ff7575a9ed4877c8",
-      "revised_sha256": ""
+      "revised_sha256": "da8707c2597cedef2a86e242181420e9dc13fb6afe41564feda7135428abbdb9",
+      "inspection_inputs": {
+        "reader/Z02-P27.html": "3b325a20bf4249f01a12d6b631f07143358fc3842d16b3968374079cd302103e",
+        "reader/visuals/Z02-P27.svg": "da8707c2597cedef2a86e242181420e9dc13fb6afe41564feda7135428abbdb9",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B51-VISUAL-QA.json": "e5c018faf28643e233492cc89b7dbc8b09eab062a2f2f7449289abc202f767b1"
+      }
     },
     "Z02-P28": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Shelter and environment",
+      "group": "Sleep systems and shelter support geometry",
       "mechanism": "Outer wind/radiant barrier / Dry lofted clothing inside / Ground pad below; vent face",
       "source_dependencies": "E09 §Insulation; Emergency Shelter | E05 §Outside and find shelter | E15 §Cold Weather Safety > Wind Chill and Dressing for Cold",
       "reader_claim_ids": [
         "C02",
+        "E03",
         "E05",
         "E06",
         "E09",
         "E10",
-        "E15",
+        "E53",
+        "E54",
         "T03"
       ],
-      "source_basis": "E09 §Insulation; Emergency Shelter | E05 §Outside and find shelter | E15 §Cold Weather Safety > Wind Chill and Dressing for Cold",
-      "batch": "",
+      "source_basis": "E54 SOL Emergency Bivvy, weather protection and reflective material; comparison with SOL Escape Lite breathable model, https://www.surviveoutdoorslonger.com/products/escape-lite-bivvy. E53 sleeping bag loft. E05 NWS dry insulation and ground separation.",
+      "batch": "W2C-B51",
       "reviewer": "Cold-weather shelter and wilderness medicine",
-      "dependencies": "Generic cross_section box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Cold-weather shelter and wilderness medicine review pending.",
       "predecessor_sha256": "37d3fa70458f146d3a253500c32019b0dce892434da0195af70c3e5daa858c5d",
-      "revised_sha256": ""
+      "revised_sha256": "7f00451bbd910e932850c18923b138ea035b6ee1abaab9b15a0a03cb2f7861ef",
+      "inspection_inputs": {
+        "reader/Z02-P28.html": "278ef238f0637801ad29ec77e468d7fec2809f471e817077d60f7905d5a8b8dc",
+        "reader/visuals/Z02-P28.svg": "7f00451bbd910e932850c18923b138ea035b6ee1abaab9b15a0a03cb2f7861ef",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B51-VISUAL-QA.json": "e5c018faf28643e233492cc89b7dbc8b09eab062a2f2f7449289abc202f767b1"
+      }
     },
     "Z02-P29": {
       "source_findings": [],
@@ -7989,42 +8007,62 @@
     },
     "Z02-P31": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Shelter and environment",
+      "group": "Sleep systems and shelter support geometry",
       "mechanism": "Dome: stake against wind / Tunnel: stake tension critical / Trek-pole: aligned guy geometry",
       "source_dependencies": "E20 §Camping: What to Bring > Shelter and Sleep System | E16 §Wind Safety > High Wind Hazards | E17 §During a Tornado: home, outside, vehicle",
       "reader_claim_ids": [
         "E16",
         "E17",
-        "E20"
+        "E20",
+        "E51",
+        "E55",
+        "E56"
       ],
-      "source_basis": "E20 §Camping: What to Bring > Shelter and Sleep System | E16 §Wind Safety > High Wind Hazards | E17 §During a Tornado: home, outside, vehicle",
-      "batch": "",
+      "source_basis": "E55 Hilleberg Handbook 2026, Which tent shape is best for my trips?, p. 17. E56 MSR Thru-Hiker Mesh House, Assembly Instructions, illustrations 1–2. E51 MSR Staking.",
+      "batch": "W2C-B51",
       "reviewer": "Shelter equipment specialist",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Shelter equipment specialist review pending.",
       "predecessor_sha256": "b8d99e9da411d46b447a2a7b4a7fd0963801ad66bd036e312368c099aa40d51e",
-      "revised_sha256": ""
+      "revised_sha256": "53c854e8bdf9b8df1f2317b6112c43ef2343348d41f0793b2d767eaa470d8f94",
+      "inspection_inputs": {
+        "reader/Z02-P31.html": "7c74b96f42901c213b95774005fd3f916332cd9619ffe603b834f02d83d73089",
+        "reader/visuals/Z02-P31.svg": "53c854e8bdf9b8df1f2317b6112c43ef2343348d41f0793b2d767eaa470d8f94",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B51-VISUAL-QA.json": "e5c018faf28643e233492cc89b7dbc8b09eab062a2f2f7449289abc202f767b1"
+      }
     },
     "Z02-P33": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Shelter and environment",
+      "group": "Sleep systems and shelter support geometry",
       "mechanism": "Gravity loads supports / Wind loads fabric and frame / Tension reaches anchors",
       "source_dependencies": "E16 §Wind Safety > High Wind Hazards | E20 §Camping: What to Bring > Shelter and Sleep System | E13 §What You Can Do to Reduce Risk",
       "reader_claim_ids": [
         "E05",
         "E13",
         "E16",
-        "E20"
+        "E51",
+        "E57"
       ],
-      "source_basis": "E16 §Wind Safety > High Wind Hazards | E20 §Camping: What to Bring > Shelter and Sleep System | E13 §What You Can Do to Reduce Risk",
-      "batch": "",
+      "source_basis": "E57 Engineering Statics, Section 5.2 Table 5.2.1, cable or link in tension. E51 MSR Using Guy-Outs, detail 2. E13 USFS hazard trees. Conceptual force directions only.",
+      "batch": "W2C-B51",
       "reviewer": "Structural safety and shelter equipment",
-      "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
+      "dependencies": "Structural safety and shelter equipment review pending.",
       "predecessor_sha256": "ce15386a85b079e89c761badd7e8c0914d4e6c69aa4c2fbab89dffabadf64215",
-      "revised_sha256": ""
+      "revised_sha256": "f14a3eaa3e2bbfd2cb75f1cc35724bfb433e96f3c8d7f6a0aa4a5f96275bd139",
+      "inspection_inputs": {
+        "reader/Z02-P33.html": "322e73d793bae32632133527287be886357224542a16f8ffd3dc53a49a810434",
+        "reader/visuals/Z02-P33.svg": "f14a3eaa3e2bbfd2cb75f1cc35724bfb433e96f3c8d7f6a0aa4a5f96275bd139",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B51-VISUAL-QA.json": "e5c018faf28643e233492cc89b7dbc8b09eab062a2f2f7449289abc202f767b1"
+      }
     },
     "Z02-P34": {
       "source_findings": [],
@@ -8261,50 +8299,66 @@
     },
     "Z02-P44": {
       "source_findings": [],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Shelter and environment",
+      "group": "Sleep systems and shelter support geometry",
       "mechanism": "Sound live trees + wide straps / Low hang clear of hazards / Underbody pad blocks wind loss",
       "source_dependencies": "E03 §Finding a campsite | E13 §What You Can Do to Reduce Risk | E22 §Principle 2 > Travel and Camp on Durable Surfaces",
       "reader_claim_ids": [
         "E03",
         "E05",
-        "E06",
         "E07",
         "E13",
-        "E15",
         "E16",
-        "E20",
-        "E22"
+        "E58",
+        "E59"
       ],
-      "source_basis": "E03 §Finding a campsite | E13 §What You Can Do to Reduce Risk | E22 §Principle 2 > Travel and Camp on Durable Surfaces",
-      "batch": "",
+      "source_basis": "E58 ENO Safety and Instructions, items 1–4 and 8. E59 ENO UnderQuilt on SkyLite, separate attachments. E13 USFS hazard trees; local land-manager authorization remains necessary.",
+      "batch": "W2C-B51",
       "reviewer": "Shelter equipment and land management",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Shelter equipment and land management review pending.",
       "predecessor_sha256": "da8e8f15e66f87a85e10e7e04bd8acbbc0d624ae7023b7c8bc289a58c3772de1",
-      "revised_sha256": ""
+      "revised_sha256": "b3938793e1625e5e363e4aed3c8fc3e58f3910a077b3cb18a564f2ee64bb7e81",
+      "inspection_inputs": {
+        "reader/Z02-P44.html": "c91230e723269f45f4215a3800d62cbadf97d2a551dc81858c98deb7daaf7a28",
+        "reader/visuals/Z02-P44.svg": "b3938793e1625e5e363e4aed3c8fc3e58f3910a077b3cb18a564f2ee64bb7e81",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B51-VISUAL-QA.json": "e5c018faf28643e233492cc89b7dbc8b09eab062a2f2f7449289abc202f767b1"
+      }
     },
     "Z02-P45": {
       "source_findings": [
         "W2C-E118"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Shelter and environment",
+      "group": "Sleep systems and shelter support geometry",
       "mechanism": "Wet snow bows roof panels / Clear early & free perimeter / Exit if poles bend or tear",
       "source_dependencies": "E25 §Winter Weather > Stay Safe During Winter Storms | E20 §Camping: What to Bring > Shelter and Sleep System | E05 §Outside and find shelter",
       "reader_claim_ids": [
         "E05",
         "E14",
         "E20",
-        "E25"
+        "E25",
+        "E55",
+        "W41"
       ],
-      "source_basis": "E25 §Winter Weather > Stay Safe During Winter Storms | E20 §Camping: What to Bring > Shelter and Sleep System | E05 §Outside and find shelter",
-      "batch": "",
+      "source_basis": "E55 Hilleberg Handbook, p. 17, dome and tunnel static snow loading. W41 USGS Snow Water Equivalent, water mass varies at the same depth. E25 Ready.gov winter weather and shelter. Geometry is an unrated mechanical example.",
+      "batch": "W2C-B51",
       "reviewer": "Cold-weather shelter and equipment safety",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Cold-weather shelter and equipment safety review pending.",
       "predecessor_sha256": "3450ca5a7b2a514edbf6f758a3cbfc2f4f031b14a19d82fbf4320c2ee87cc1e1",
-      "revised_sha256": ""
+      "revised_sha256": "9b56156755899af802fddf166c20b33de3448bf6fc7d556143d6dccdbe93c478",
+      "inspection_inputs": {
+        "reader/Z02-P45.html": "b577722a8f18ee58bd3c34d9683c7e1bc0cd99de6cf7567808a89006de005dae",
+        "reader/visuals/Z02-P45.svg": "9b56156755899af802fddf166c20b33de3448bf6fc7d556143d6dccdbe93c478",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B51-VISUAL-QA.json": "e5c018faf28643e233492cc89b7dbc8b09eab062a2f2f7449289abc202f767b1"
+      }
     },
     "Z02-P46": {
       "source_findings": [],
@@ -10771,6 +10825,62 @@
       "limitations": "A material name or visual comparison gives no strength rating.",
       "url": "https://www.gearaid.com/blogs/learn/which-sealant-should-i-use",
       "revision": "Seam Grip SIL and note on coated faces"
+    },
+    "E53": {
+      "source_id": "STS-SLEEP-LOFT",
+      "section": "The degree to which insulation is flattened by the sleeper",
+      "conditions": "Lofted sleeping-bag insulation",
+      "limitations": "No universal temperature or duration follows from the teaching section.",
+      "url": "https://seatosummit.com/blogs/product-care/the-physics-of-insulation-in-sleeping-bags",
+      "revision": "The degree to which insulation is flattened by the sleeper"
+    },
+    "E54": {
+      "source_id": "SOL-BIVVY",
+      "section": "Emergency Bivvy, features and weather protection",
+      "conditions": "Thin reflective emergency cover of the named type",
+      "limitations": "The construction and breathability of other bivvies vary. No heat-retention percentage is assigned.",
+      "url": "https://www.surviveoutdoorslonger.com/products/emergency-bivvy-with-rescue-whistle",
+      "revision": "Heat reflective material and weather protection"
+    },
+    "E55": {
+      "source_id": "HILLEBERG-SHAPE",
+      "section": "Which tent shape is best for my trips?, page 17",
+      "conditions": "Dome and tunnel examples",
+      "limitations": "Shape alone does not establish safe snow load, time or weather limits.",
+      "url": "https://cdn.hilleberg.com/cms/support/order-catalog/Hilleberg2026Handbook-EN.pdf",
+      "revision": "Which tent shape is best for my trips?, page 17"
+    },
+    "E56": {
+      "source_id": "MSR-MESH",
+      "section": "Prepare for setup; Attach cord and stake",
+      "conditions": "Thru-Hiker Mesh House example using poles",
+      "limitations": "This mesh shelter drawing is not a storm rating or weatherproof cover.",
+      "url": "https://www.msrgear.com/on/demandware.static/-/Library-Sites-cdiSharedLibrary/default/dw14d4b43e/pdf/manuals/81-871_ThruHikerMeshHouse_1_19_Instructions_EN.pdf",
+      "revision": "81-871, Prepare for setup; attach cord and stake"
+    },
+    "E57": {
+      "source_id": "STATICS-FBD",
+      "section": "Section 5.2, table of two-dimensional support reactions",
+      "conditions": "Conceptual taut straight guy and an applied roof weight",
+      "limitations": "An isolated force direction does not establish capacity or give a complete shelter analysis.",
+      "url": "https://engineeringstatics.org/Chapter_05-free-body-diagrams.html",
+      "revision": "Section 5.2, support reactions in two dimensions, Table 5.2.1"
+    },
+    "E58": {
+      "source_id": "ENO-SAFETY",
+      "section": "Hammock safety instructions, items 1–4 and 8",
+      "conditions": "ENO equipment, model-specific site and gear suitability",
+      "limitations": "Appearance does not certify support capacity. Local land rules can prohibit use.",
+      "url": "https://eaglesnestoutfittersinc.com/pages/safety-instructions",
+      "revision": "Hammock safety instructions, items 1–4 and 8"
+    },
+    "E59": {
+      "source_id": "ENO-QUILT",
+      "section": "Installing an ENO UnderQuilt on a SkyLite hammock",
+      "conditions": "Compatible SkyLite and UnderQuilt model combination",
+      "limitations": "The underquilt does not carry the occupant or rate the bed suspension.",
+      "url": "https://eaglesnestoutfittersinc.com/blogs/product-education/how-to-set-up-your-eno-underquilt-with-the-skylite-hammock",
+      "revision": "Installing the UnderQuilt suspension on the SkyLite"
     },
     "F01": {
       "source_id": "FSG-4",
@@ -13255,7 +13365,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 62
+    "P2": 56
   },
   "specialist_holds": [
     {

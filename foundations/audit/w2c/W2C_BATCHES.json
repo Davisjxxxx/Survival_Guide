@@ -3576,6 +3576,79 @@
           "remaining_dependencies": "Field equipment safety and occupational safety review pending."
         }
       ]
+    },
+    {
+      "batch": "W2C-B51",
+      "theme": "Sleeping insulation and shelter supports",
+      "relationship": "Spacing between insulation layers, the shape of the frame, and the directions of forces at individual shelter components.",
+      "plates": [
+        {
+          "page_id": "Z02-P27",
+          "physical_relationship": "Two equal-width cross sections of an insulated bag chamber have the same top and bottom shell boundaries but different spacing. A lofted section has depth between its faces; compression reduces that spacing. A tent-wall detail shows an air gap between damp wall and the foot box. Thickness is schematic and no temperature rating is implied. Conceptual, not to scale.",
+          "source_basis": "E53 Sea to Summit Physics of Insulation in Sleeping Bags, flattening by the sleeper and foot box. E10 NWS winter wet exposure. Sea to Summit How to Store Your Gear for the Winter, Sleeping Bags, uncompressed storage.",
+          "construction": "scripts/w2c_plates_b51.py",
+          "geometry_validation": "Representative sections, side views and component diagrams. No weather rating, structural qualification, allowable tree load or universal thermal performance.",
+          "inspection": "Inspected all six physical plates at phone and desktop widths, in color and grayscale, and in Letter/A4 print. Redrew the tunnel front end and continuous outer roof; reviewed the repaired shape. Checked downward roof weight, line-of-action of guy pull, open face, quilt position and original roof contour. No safe load or temperature is specified.",
+          "card_changes": "Replaced generalized heat-loss claims with the illustrated chamber and foot-box compression.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-weather shelter and field equipment review pending."
+        },
+        {
+          "page_id": "Z02-P28",
+          "physical_relationship": "A side view shows a person\u2019s uncovered head beside an open-ended reflective cover. Dry insulation surrounds the body below the cover, and a distinct pad separates it from the ground. The cover, insulation and pad have different roles. The diagram does not rate warmth or prescribe an opening size. Conceptual, not to scale.",
+          "source_basis": "E54 SOL Emergency Bivvy, weather protection and reflective material; comparison with SOL Escape Lite breathable model, https://www.surviveoutdoorslonger.com/products/escape-lite-bivvy. E53 sleeping bag loft. E05 NWS dry insulation and ground separation.",
+          "construction": "scripts/w2c_plates_b51.py",
+          "geometry_validation": "Representative sections, side views and component diagrams. No weather rating, structural qualification, allowable tree load or universal thermal performance.",
+          "inspection": "Inspected all six physical plates at phone and desktop widths, in color and grayscale, and in Letter/A4 print. Redrew the tunnel front end and continuous outer roof; reviewed the repaired shape. Checked downward roof weight, line-of-action of guy pull, open face, quilt position and original roof contour. No safe load or temperature is specified.",
+          "card_changes": "Removed universal vapor, tear and thermal performance claims across models.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-weather shelter and wilderness medicine review pending."
+        },
+        {
+          "page_id": "Z02-P31",
+          "physical_relationship": "Three isolated sketches show intersecting arches of a dome, a tunnel with spaced arches that do not cross, and a trekking-pole-supported mesh shelter with straight end supports. Each is a teaching example. The frame shape gives no storm or snow rating and never replaces model-specific anchoring instructions. Conceptual, not to scale.",
+          "source_basis": "E55 Hilleberg Handbook 2026, Which tent shape is best for my trips?, p. 17. E56 MSR Thru-Hiker Mesh House, Assembly Instructions, illustrations 1\u20132. E51 MSR Staking.",
+          "construction": "scripts/w2c_plates_b51.py",
+          "geometry_validation": "Representative sections, side views and component diagrams. No weather rating, structural qualification, allowable tree load or universal thermal performance.",
+          "inspection": "Inspected all six physical plates at phone and desktop widths, in color and grayscale, and in Letter/A4 print. Redrew the tunnel front end and continuous outer roof; reviewed the repaired shape. Checked downward roof weight, line-of-action of guy pull, open face, quilt position and original roof contour. No safe load or temperature is specified.",
+          "card_changes": "Removed universal single-point failure and pole-layout claims.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Shelter equipment specialist review pending."
+        },
+        {
+          "page_id": "Z02-P33",
+          "physical_relationship": "A roof section shows downward arrows for weight above the support, an oblique arrow for wind pressure on the windward face, and an upright pole below. A separate enlarged guy connection shows a straight tensioned line from a fly attachment to a stake. The arrow shows the guy pulling on the fly toward the stake. Size and force magnitude are unspecified. Conceptual, not to scale.",
+          "source_basis": "E57 Engineering Statics, Section 5.2 Table 5.2.1, cable or link in tension. E51 MSR Using Guy-Outs, detail 2. E13 USFS hazard trees. Conceptual force directions only.",
+          "construction": "scripts/w2c_plates_b51.py",
+          "geometry_validation": "Representative sections, side views and component diagrams. No weather rating, structural qualification, allowable tree load or universal thermal performance.",
+          "inspection": "Inspected all six physical plates at phone and desktop widths, in color and grayscale, and in Letter/A4 print. Redrew the tunnel front end and continuous outer roof; reviewed the repaired shape. Checked downward roof weight, line-of-action of guy pull, open face, quilt position and original roof contour. No safe load or temperature is specified.",
+          "card_changes": "Corrected the original expectation that every load-bearing junction exhibits even tension.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Structural safety and shelter equipment review pending."
+        },
+        {
+          "page_id": "Z02-P44",
+          "physical_relationship": "An unoccupied hammock is shown between two schematic supports. Its two end connections carry the bed; a lofted underquilt sits against the underside on its own attachments. A detail distinguishes the broad webbing surface from a narrow cord. The image establishes no tree strength, suspension rating or approved site. Conceptual, not to scale.",
+          "source_basis": "E58 ENO Safety and Instructions, items 1\u20134 and 8. E59 ENO UnderQuilt on SkyLite, separate attachments. E13 USFS hazard trees; local land-manager authorization remains necessary.",
+          "construction": "scripts/w2c_plates_b51.py",
+          "geometry_validation": "Representative sections, side views and component diagrams. No weather rating, structural qualification, allowable tree load or universal thermal performance.",
+          "inspection": "Inspected all six physical plates at phone and desktop widths, in color and grayscale, and in Letter/A4 print. Redrew the tunnel front end and continuous outer roof; reviewed the repaired shape. Checked downward roof weight, line-of-action of guy pull, open face, quilt position and original roof contour. No safe load or temperature is specified.",
+          "card_changes": "Removed generalized tree-strength, exposure temperature and universal setup implications.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Shelter equipment and land management review pending."
+        },
+        {
+          "page_id": "Z02-P45",
+          "physical_relationship": "Two sections show an unoccupied tent profile before and after snow accumulates. A dashed contour retains the earlier roof shape; the visible roof sags beneath a snow layer. Downward arrows show added weight. The drawing gives no safe snow depth, duration or pole capacity. Conceptual, not to scale.",
+          "source_basis": "E55 Hilleberg Handbook, p. 17, dome and tunnel static snow loading. W41 USGS Snow Water Equivalent, water mass varies at the same depth. E25 Ready.gov winter weather and shelter. Geometry is an unrated mechanical example.",
+          "construction": "scripts/w2c_plates_b51.py",
+          "geometry_validation": "Representative sections, side views and component diagrams. No weather rating, structural qualification, allowable tree load or universal thermal performance.",
+          "inspection": "Inspected all six physical plates at phone and desktop widths, in color and grayscale, and in Letter/A4 print. Redrew the tunnel front end and continuous outer roof; reviewed the repaired shape. Checked downward roof weight, line-of-action of guy pull, open face, quilt position and original roof contour. No safe load or temperature is specified.",
+          "card_changes": "Removed uncertain in-tent clearing procedure and fixed wait duration.",
+          "disposition": "PROVISIONAL_EDITORIAL_CANDIDATE",
+          "remaining_dependencies": "Cold-weather shelter and equipment safety review pending."
+        }
+      ]
     }
   ]
 }

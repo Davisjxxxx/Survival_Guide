@@ -2,6 +2,12 @@
 
 **Publication: HOLD. No qualified human approval was added; every acceptance below is an AI-checked editorial candidate.**
 
+## December 1 review edition through W2C-B51
+
+B49 added ten navigation and group travel plates. B50 added ten equipment safety and condition plates. B51 added six sleep-system and shelter-support plates. The technical register has 297 editorial candidates, 37 open production tasks, 45 specialist blockers and two authenticated-photography blockers. The parked compact atlas has 75 entries and 342 upstream routes. Publication remains on hold.
+
+The preceding full archive, M19/B48, has 4,320 independently verified entries. Its extracted reader packages passed 596 accessibility scans across three viewport widths. Letter and A4 proofs at the B51 milestone incorporate the twenty-six subsequent plates.
+
 ## December 1 review edition through W2C-B48
 
 The reader has 271 provisional technical plates. B47 adds seven geological material plates and B48 adds six shelter and campsite plates. Of the 110 remaining technical tasks, 63 are queued, 45 require specialists and two require authenticated comparison photographs. The 25 project-wide specialist sign-offs remain open.
