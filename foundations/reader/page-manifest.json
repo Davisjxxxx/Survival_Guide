@@ -27770,27 +27770,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Match tool design to the actual material and cut—use saws for cross-cutting deadwood, small knives for fine shaping and proper levers or shovels for prying and digging.",
+        "text": "Identify the work and material first. Choose a tool designed for that contact, such as a trowel for loose soil.",
         "claims": [
-          "K01",
-          "K02",
-          "K03"
-        ]
-      },
-      {
-        "text": "Favor lower-energy controlled tools (folding saw, compact fixed blade) over high-energy swinging tools (axes, machetes) whenever fatigue, tight space or limited training increases miss risk.",
-        "claims": [
-          "K01",
+          "K27",
           "K03",
           "ED"
         ]
       },
       {
-        "text": "Leave unnecessary heavy or specialized tools out of field kits and never attempt high-risk felling or structural fabrication beyond your training and equipment.",
+        "text": "For a recessed screw, match the driver type and size to the recess. A poor fit can damage the fastener or allow slipping.",
         "claims": [
-          "K01",
-          "K10",
-          "ED"
+          "K29"
+        ]
+      },
+      {
+        "text": "Stop and seek trained assistance if you lack the appropriate tool, skill or a stable work area.",
+        "claims": [
+          "K27",
+          "K10"
         ]
       }
     ],
@@ -27823,8 +27820,8 @@
         "K10"
       ]
     },
-    "diagram": "Define task and material | Pick lowest-risk matched tool | Stay inside skill boundaries",
-    "visual": "Comparative configuration contrasting folding saws, small fixed blades and swinging axes by energy hazard, control and appropriate camp tasks. Conceptual, not to scale.",
+    "diagram": "Identify the contact surface | Match tool and material | Stop outside training",
+    "visual": "Examples pair a recessed screw with a matching driver tip and loose earth with a small trowel. The driver has a handle and shaft; the trowel has a broad soil-moving blade. The objects show different intended contacts without any cutting or striking technique. Conceptual, not to scale.",
     "reviewer": "Forestry tool safety and occupational safety"
   },
   {
@@ -27835,26 +27832,23 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Check wooden or composite handles for hairline splits, rot, wobble or loose head wedges; never swing an axe or hammer with a moving head.",
+        "text": "Look for cracks, splits or looseness in wooden handles and tool heads. Remove damaged tools from use.",
         "claims": [
-          "K02",
-          "K03",
-          "K04"
+          "K26"
         ]
       },
       {
-        "text": "Test folding-knife and folding-saw locking mechanisms slowly with fingers completely clear of the closing arc to confirm zero blade play or slip.",
+        "text": "Inspect moving parts as the manufacturer directs. An unreliable latch or displaced pivot is a reason to withdraw the tool without force-testing it.",
         "claims": [
-          "K01",
-          "K02",
+          "K27",
+          "K32",
           "ED"
         ]
       },
       {
-        "text": "Inspect metal edges and striking faces for cracks, chips, heavy rust or mushroomed rims that can snap or throw metal shards under load.",
+        "text": "Examine impact-tool heads for mushrooming and check for visible damage. Do not strike a deformed head.",
         "claims": [
-          "K02",
-          "K12"
+          "K26"
         ]
       }
     ],
@@ -27888,8 +27882,8 @@
         "K12"
       ]
     },
-    "diagram": "Check handle & head wedge | Verify blade lock safely | Inspect edge & striking poll",
-    "visual": "Exploded pre-use inspection view highlighting axe head wedge, handle grain, folder lock bar and striking-face integrity points. Conceptual, not to scale.",
+    "diagram": "Inspect handle and head | Identify mushrooming | Isolate a failed lock",
+    "visual": "A hammer handle has a lengthwise split below the head. A separate enlarged impact tool has a flared, mushroomed striking face. A third sketch identifies a folding tool pivot where an unreliable lock requires withdrawal. No device is operated during inspection. Conceptual, not to scale.",
     "reviewer": "Tool safety and forestry maintenance"
   },
   {
@@ -28031,34 +28025,32 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Choose a sturdy modest fixed-blade knife when repeated wood prep or wet/cold gloved handling makes pivot grit and folding-lock failure a concern.",
+        "text": "A fixed blade needs a fitted cover that encloses the edge during storage and transport.",
         "claims": [
-          "K01",
-          "K02",
+          "K28",
+          "K30"
+        ]
+      },
+      {
+        "text": "A folding design has a pivot. Identify the closing path and follow the model instructions for its lock and storage.",
+        "claims": [
+          "K27",
+          "K32",
           "ED"
         ]
       },
       {
-        "text": "Choose a locking folding knife strictly for light slicing, cord cutting and food/repair tasks—recognizing that pivot pins and locks are mechanical weak points under sideways twist or batoning.",
+        "text": "A pliers-based multi-tool may carry several folding implements. Identify which functions the model provides and use each only as intended.",
         "claims": [
-          "K01",
-          "K02",
-          "ED"
-        ]
-      },
-      {
-        "text": "Choose a pliers-based multi-tool when gear maintenance (zippers, stove nuts, wire, small screws, pot gripping) is the main need, knowing small fold-out blades have narrow grips and thin geometry.",
-        "claims": [
-          "K07",
-          "K01",
-          "ED"
+          "K32",
+          "K27"
         ]
       }
     ],
     "batch": "10-p09-z09-tools",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Match blade tang strength, lock limits and compact utility tools to expected field tasks without overloading light mechanisms.",
+    "objective": "Distinguish fixed, folding and pliers-based assemblies and recognize their storage and inspection needs.",
     "applies": "Choosing a primary cutting or repair tool for day hikes, backpacking, vehicle kits or home emergency kits.",
     "equipment": "Fixed-blade knife with rigid sheath, locking folding knife or pliers-based multi-tool.",
     "failure": {
@@ -28069,23 +28061,23 @@
       ]
     },
     "verify": {
-      "text": "Confirm the carried blade or multi-tool fits the actual tasks planned, opens safely and stores in a secure sheath or pouch.",
+      "text": "Check the guards, moving parts and intended function of the actual tool.",
       "claims": [
-        "K01",
-        "K02",
-        "K07",
-        "ED"
+        "K27",
+        "K28",
+        "K32"
       ]
     },
     "stop": {
-      "text": "Never rely on a non-locking slip-joint blade for heavy push cuts or wet gloved work; stop and change tools whenever a blade flexes or binds.",
+      "text": "Stop if the cover, hinge or lock is damaged, or the task would require improvising a use beyond the model instructions.",
       "claims": [
-        "K01",
-        "K02"
+        "K27",
+        "K28",
+        "K32"
       ]
     },
-    "diagram": "Fixed blade: rigid tang | Folder: light slice only | Multi-tool: pliers & repair",
-    "visual": "Comparative configuration contrasting structural tang continuity, lock vulnerability and primary tasks across fixed blades, folders and multi-tools. Conceptual, not to scale.",
+    "diagram": "Identify the fitted sheath | Locate moving joints | Verify the implement on the model",
+    "visual": "A fixed blade is shown inside its fitted sheath. A closed folder has a visible single pivot within the handle. A pliers-based multi-tool has opposing jaws and two folding handles. The three static views distinguish storage and moving joints without prescribing a cutting operation. Conceptual, not to scale.",
     "reviewer": "Tool safety and field equipment"
   },
   {
@@ -28096,27 +28088,26 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Prefer a sharp folding saw or bow saw for cross-cutting dead branches up to wrist thickness—saws cut cleanly with far less calorie burn and no high-energy swing miss path.",
+        "text": "A bow saw holds its blade between the ends of a frame. Inspect the blade, frame and attachment points according to the model instructions.",
         "claims": [
           "K03",
           "K05",
-          "ED"
+          "K27"
         ]
       },
       {
-        "text": "Recognize that bow saws handle thicker downed logs efficiently with replaceable blades, yet frame tension and blade alignment must be checked before every cut.",
+        "text": "A folding saw has a blade that closes into its handle. Inspect its pivot and any lock before use, keeping clear of the closing path.",
         "claims": [
-          "K03",
-          "K04",
-          "ED"
+          "K27",
+          "K03"
         ]
       },
       {
-        "text": "Reserve hatchets and short axes for trained operators working on a low solid chopping block; short-handled hatchets easily deflect into knees or shins when swung at mid-air sticks.",
+        "text": "A hatchet has a head fixed to a handle. Check the handle and guard the edge for transport. Leave swinging-tool work to trained operators.",
         "claims": [
-          "K03",
-          "K02",
-          "ED"
+          "K26",
+          "K30",
+          "K03"
         ]
       }
     ],
@@ -28134,11 +28125,11 @@
       ]
     },
     "verify": {
-      "text": "Confirm the selected tool matches wood diameter, operator training and safe cutting support before starting.",
+      "text": "Identify the attachment, guard or locking parts and any training the job requires.",
       "claims": [
-        "K01",
-        "K03",
-        "ED"
+        "K26",
+        "K27",
+        "K30"
       ]
     },
     "stop": {
@@ -28149,8 +28140,8 @@
         "E06"
       ]
     },
-    "diagram": "Folding saw: compact & safe | Bow saw: thicker clean cuts | Hatchet: high swing-miss risk",
-    "visual": "Comparative configuration contrasting energy hazard, wood-diameter fit and precision across folding saws, bow saws and camp hatchets. Conceptual, not to scale.",
+    "diagram": "Identify the blade supports | Locate the folding pivot | Guard edges before transport",
+    "visual": "A bow saw has a frame joining the ends of a narrow blade, a folded pruning saw has a pivot and an enclosed blade, and a hatchet head is protected by a fitted guard. Static views show what to inspect and cover before transport. No working stroke or capacity is depicted. Conceptual, not to scale.",
     "reviewer": "Forestry tool safety"
   },
   {
@@ -28226,25 +28217,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that hardened knife blades and thin screwdriver shanks are engineered for cutting or torque—NOT sideways bending—and can snap explosively under prying leverage.",
+        "text": "Do not use knives or ordinary screwdrivers as pry bars. Choose equipment intended for the task.",
         "claims": [
-          "K02",
-          "K01"
+          "K28",
+          "K29"
         ]
       },
       {
-        "text": "Use a solid hardwood lever, flat metal tent-stake puller, multi-tool pliers or purpose-made pry bar for lifting, separating or digging stubborn items.",
+        "text": "A bent profile can be visible without handling the edge. Stop if a tool deforms, jams or no longer operates as intended.",
         "claims": [
-          "K02",
-          "K06",
-          "K07"
+          "K27",
+          "ED"
         ]
       },
       {
-        "text": "Protect eyes and hands from sudden release whenever pulling frozen ground stakes or freeing stuck latches.",
+        "text": "Keep people away from the damaged or bound tool. Follow the manufacturer’s recovery or service instructions before further work.",
         "claims": [
-          "K08",
-          "K02"
+          "K27",
+          "ED"
         ]
       }
     ],
@@ -28269,14 +28259,14 @@
       ]
     },
     "stop": {
-      "text": "Stop immediately the instant any knife blade flexes laterally or binds tightly in wood—withdraw straight back and switch to a wooden wedge or lever.",
+      "text": "Stop if a tool binds or deforms. Keep clear of the loaded area and obtain competent assistance when recovery is uncertain.",
       "claims": [
-        "K02",
-        "K06"
+        "K27",
+        "ED"
       ]
     },
-    "diagram": "Sideways pry bends hard blade | Brittle snap launches sharp tip | Switch to wooden lever or pliers",
-    "visual": "Failure-mode illustration linking lateral prying stress on hardened steel blades to sudden fracture and wooden-lever substitution. Conceptual, not to scale.",
+    "diagram": "Compare the edge-on profiles | Recognize unintended bending | Isolate the damaged tool",
+    "visual": "An unused thin metal tool is viewed edge-on. A second example has a visible bend beside a dashed straight reference. The views show damage only, with no fulcrum, leverage position or demonstration of prying. Conceptual, not to scale.",
     "reviewer": "Tool safety and occupational safety"
   },
   {
@@ -28338,8 +28328,8 @@
         "ED"
       ]
     },
-    "diagram": "Fitted rigid sheath | Handle-first safe handoff | Dry wipe & high-vis mark",
-    "visual": "Exploded safe-carry kit showing fitted rigid blade guard, handle-first transfer zone, dry cloth maintenance and high-visibility marker. Conceptual, not to scale.",
+    "diagram": "Enclose the edge | Check cover retention | Keep storage out of foot traffic",
+    "visual": "A sheath encloses the entire fixed blade, while a keeper strap runs across the handle near the sheath mouth. A plan view separates a designated visible tool-storage spot from a walking path. No sharp edge lies exposed in the path. Conceptual, not to scale.",
     "reviewer": "Forestry tool safety"
   },
   {
@@ -30041,26 +30031,23 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Replace a snapped boot lace immediately with thin utility cord melted or knotted cleanly at the tips, checking that tension secures the heel without cutting off foot circulation—especially in cold weather.",
+        "text": "Inspect the lace and eyelets. Use a suitable replacement lace if the upper and its eyelets remain intact. Check the fit before proceeding.",
         "claims": [
           "K07",
-          "E10",
           "ED"
         ]
       },
       {
-        "text": "If a boot sole peels loose at the toe, wrap several snug turns of high-strength tape or heavy cord around the forefoot sole-and-upper junction strictly as a short-term exit measure—recognizing tape wears down fast on sharp rock and becomes slick on snow or wet roots.",
+        "text": "A peeling sole is a failed bond between the upper and outsole. A compatible repair may require preparation and full curing time.",
         "claims": [
-          "K07",
-          "K08",
-          "ED"
+          "K31"
         ]
       },
       {
-        "text": "Inspect feet at the very next stop for hot spots, blisters, dampness or numbness caused by shifted seams or tight emergency wraps.",
+        "text": "Check gaiter closures separately. Reassess route, traction and balance, and stop if footwear cannot support safe travel.",
         "claims": [
-          "E10",
-          "E06",
+          "K07",
+          "E01",
           "ED"
         ]
       }
@@ -30068,9 +30055,9 @@
     "batch": "10-p09-z09-tools",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Maintain safe traction, ankle stability and dry socks until the party exits after boot-sole delamination or lace failure.",
+    "objective": "Distinguish a broken lace from a separated outsole and decide whether the footwear can still be used safely.",
     "applies": "Broken shoelaces, peeling boot soles or torn gaiters during trail travel or evacuation.",
-    "equipment": "Spare utility cord (paracord), sturdy adhesive tape, zip ties and dry spare socks.",
+    "equipment": "Compatible spare lace and repair materials identified for the boot or gaiter.",
     "failure": {
       "text": "Tightly strapping tape over a boot instep in cold weather, constricting blood flow and accelerating toe frostbite, or trusting taped soles on steep wet granite.",
       "claims": [
@@ -30080,10 +30067,10 @@
       ]
     },
     "verify": {
-      "text": "Confirm secure heel fit, comfortable toe circulation, intact traction awareness and dry socks inside the repaired boot.",
+      "text": "Check the lace, eyelets, sole bond, fit and ability to travel safely. A temporary fix does not establish traction on steep or wet terrain.",
       "claims": [
+        "K31",
         "K07",
-        "E10",
         "ED"
       ]
     },
@@ -30095,8 +30082,8 @@
         "E11"
       ]
     },
-    "diagram": "Cord lace without constriction | Short-term sole wrap (slick!) | Check feet & exit early",
-    "visual": "Exploded footwear field-repair layout detailing cord lace routing, circulation check zones and temporary sole-wrap traction warnings. Conceptual, not to scale.",
+    "diagram": "Locate failed bond or lace | Check compatible repair requirements | Reassess safe travel",
+    "visual": "The side of a boot shows the outsole peeling down from the toe of the upper. A separate view shows a broken lace at two eyelets on an otherwise intact upper. The different failure locations call for different equipment decisions; no tape wrap or restored traction is shown. Conceptual, not to scale.",
     "reviewer": "Field equipment safety and wilderness medicine"
   },
   {
@@ -30673,26 +30660,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Scrub sticky conifer pitch out of saw gullets and knife hinges gently with a brush and safe cleaner, keeping fingers well away from sharp saw tooth points—gummed teeth bind and snap blades.",
+        "text": "Identify pitch, grit or corrosion without touching sharp edges. Use the cleaning method specified for the particular saw or tool.",
         "claims": [
-          "K04",
-          "K03",
-          "ED"
+          "K27",
+          "K04"
         ]
       },
       {
-        "text": "Dry carbon-steel blades and multi-tool pivots thoroughly after rain, snow or damp use and wipe a paper-thin coat of clean protective oil (food-safe oil on food knives) to stop rust pitting.",
+        "text": "After wet use or cleaning, dry the tool and moving parts as instructed. Only use lubricants the manufacturer specifies for that model and use.",
         "claims": [
-          "K04",
-          "K01",
-          "ED"
+          "K32",
+          "K27"
         ]
       },
       {
-        "text": "Store leather-sheathed knives and axes clean and dry; trapped moisture inside damp leather corrodes carbon steel overnight.",
+        "text": "Check that a cover or sheath is dry and suitable before storing the tool.",
         "claims": [
-          "K04",
-          "ED"
+          "K27",
+          "K30"
         ]
       }
     ],
@@ -30710,10 +30695,10 @@
       ]
     },
     "verify": {
-      "text": "Confirm clean tooth gullets, smooth dry pivot action, lightly oiled corrosion-free steel and dry sheath storage.",
+      "text": "Check the tool and cover for remaining moisture and debris. A damaged hinge or lock needs service.",
       "claims": [
-        "K04",
-        "K01",
+        "K27",
+        "K32",
         "ED"
       ]
     },
@@ -30724,8 +30709,8 @@
         "K02"
       ]
     },
-    "diagram": "Clear pitch from teeth/hinges | Dry completely after wet use | Thin oil film & dry sheath",
-    "visual": "Exploded maintenance workflow showing saw gullet cleaning, pivot drying, light oil corrosion barrier and dry sheath storage. Conceptual, not to scale.",
+    "diagram": "Identify residue in the gullet | Inspect and dry the hinge | Use the specified storage method",
+    "visual": "An enlarged section of saw teeth shows a deposit between two adjacent teeth. A separate closed folding tool has droplets near the hinge and is shown beside a clean drying cloth. No fingers are placed near the teeth or closing path. Use the cleaning method specified for the product. Conceptual, not to scale.",
     "reviewer": "Tool maintenance and field equipment"
   },
   {
@@ -30799,26 +30784,26 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Spot a dull or rolled edge by checking whether a blade slips off wood instead of biting smoothly or glints brightly along the very apex under light—forcing a dull blade causes sudden uncontrolled slips.",
-        "claims": [
-          "K01",
-          "K04",
-          "K02"
-        ]
-      },
-      {
-        "text": "Spot a warped or tooth-damaged saw blade when the saw persistently curves sideways in a straight cut, chatters violently or jams repeatedly even in open kerfs.",
+        "text": "Observe the edge without touching it. A rounded apex and missing edge material are different visible conditions.",
         "claims": [
           "K04",
-          "K05",
+          "K27",
           "ED"
         ]
       },
       {
-        "text": "Pause work calmly to touch up a mildly dulled bevel safely, or swap to a spare blade/backup tool rather than muscling through tough material.",
+        "text": "Inspect a saw plate for a persistent bend or damaged teeth. Do not force a cut to test a suspected defect.",
         "claims": [
+          "K27",
           "K04",
-          "K01"
+          "ED"
+        ]
+      },
+      {
+        "text": "Isolate damaged equipment and follow the model’s repair or replacement instructions.",
+        "claims": [
+          "K26",
+          "K27"
         ]
       }
     ],
@@ -30837,11 +30822,10 @@
       ]
     },
     "verify": {
-      "text": "Confirm smooth predictable bite at light hand pressure and straight tracking in saw cuts before continuing.",
+      "text": "Check the tool against its intended shape and condition. Leave uncertain damage for qualified inspection.",
       "claims": [
-        "K01",
-        "K04",
-        "ED"
+        "K26",
+        "K27"
       ]
     },
     "stop": {
@@ -30851,8 +30835,8 @@
         "K04"
       ]
     },
-    "diagram": "Dull/bent blade resists cut | Extra force triggers violent slip | Hone safely or swap tool",
-    "visual": "Failure-mode illustration linking rolled bevels and warped saw plates to increased push-force slip hazards and safe honing/swap recovery. Conceptual, not to scale.",
+    "diagram": "Look at the edge profile | Identify chips and warping | Withdraw defective tools",
+    "visual": "Enlarged static sections distinguish a rounded edge, a missing chip along an edge viewed from the side and a bowed saw plate compared with an unbent reference line. Shapes show damage, without assigning a bevel angle or requiring a test cut. Conceptual, not to scale.",
     "reviewer": "Tool maintenance and occupational safety"
   },
   {
@@ -30863,25 +30847,23 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Check folding tool locks for grit buildup, incomplete lock-bar travel or wobbly pivot pins—never force a gritty stuck blade open by gripping the sharp edge with bare fingers.",
+        "text": "Look for a displaced pivot or debris at the locking recess. If the lock does not seat, remove the tool from use.",
         "claims": [
-          "K01",
-          "K02",
+          "K27",
+          "K32",
           "ED"
         ]
       },
       {
-        "text": "Match screwdriver tips and hex wrenches snugly to fastener heads; loose undersized drivers cam out, stripping screw slots permanently and jabbing palms.",
+        "text": "Match the screwdriver tip to the type and size of the fastener. A rounded recess may no longer hold the correct tip.",
         "claims": [
-          "K01",
-          "K02"
+          "K29"
         ]
       },
       {
-        "text": "Inspect snowshoe clevis pins, ski/pole locks and stove linkages for bent clips or backing-out screws before leaving camp.",
+        "text": "A pin no longer spanning the joint leaves that connection uncertain. Isolate the equipment and follow its service instructions.",
         "claims": [
-          "K07",
-          "E02",
+          "K27",
           "ED"
         ]
       }
@@ -30915,8 +30897,8 @@
         "K02"
       ]
     },
-    "diagram": "Grit jams lock or wrong bit | Blade collapses or strips screw | Clean, match bit or retire tool",
-    "visual": "Failure-mode analysis linking gritty locks, worn pivot pins and mismatched drivers to blade collapse and fastener damage with safe recovery. Conceptual, not to scale.",
+    "diagram": "Check the driver recess | Identify the displaced pin | Withdraw an unreliable lock",
+    "visual": "Three enlarged parts show a driver recess with rounded walls, a hinge pin backed out from two aligned leaves, and a lock with debris in its engagement recess. The examples do not require moving or force-testing a sharp tool. Conceptual, not to scale.",
     "reviewer": "Field equipment safety and occupational safety"
   },
   {

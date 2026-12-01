@@ -1,10 +1,10 @@
 {
   "publication": "HOLD",
-  "register_sha256": "99f5e523c64c4beada6c4a68b94fe34968ee6f19240167f0a39590d905762059",
+  "register_sha256": "1460b32acc021ccc6e5a1da335f2b16511faac00bba2cc7960235911b5cf00ca",
   "counts": {
-    "completed_editorial_candidate": 281,
+    "completed_editorial_candidate": 291,
     "external_asset_blocked": 2,
-    "queued": 53,
+    "queued": 43,
     "specialist_blocked": 45
   },
   "tasks": {
@@ -6830,31 +6830,41 @@
       "source_findings": [
         "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Tool condition and protective storage",
       "mechanism": "Define task and material / Pick lowest-risk matched tool / Stay inside skill boundaries",
       "source_dependencies": "K01 §Hand Tools > General Safety Rules | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K03 §Tool Selection, Inspection and Safe Transport",
       "reader_claim_ids": [
         "K01",
         "K02",
         "K03",
-        "K10"
+        "K10",
+        "K27",
+        "K29"
       ],
-      "source_basis": "K01 §Hand Tools > General Safety Rules | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K03 §Tool Selection, Inspection and Safe Transport",
-      "batch": "",
+      "source_basis": "K27 CCOHS General Hand Tool Operation, basic tips; K29 CCOHS Screwdrivers, matching tip type and size. K03 USFS tool selection.",
+      "batch": "W2C-B50",
       "reviewer": "Forestry tool safety and occupational safety",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Forestry tool safety and occupational safety review pending.",
       "predecessor_sha256": "b117ddd05371d708c4c51f6e16b8f5882503035ca59f10f4d3b779d99b01ae84",
-      "revised_sha256": ""
+      "revised_sha256": "7f91b99663ea694cfd522aae2423d3540be6c14d02d23883ec463a6da5b3ac98",
+      "inspection_inputs": {
+        "reader/Z09-P01.html": "497d58c05d16ac3696a769675286b258607af41774288e714ed1080142931822",
+        "reader/visuals/Z09-P01.svg": "7f91b99663ea694cfd522aae2423d3540be6c14d02d23883ec463a6da5b3ac98",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B50-VISUAL-QA.json": "e55364d6476e22c67154e225a13c39f33b1cfba6075c017e9f4ce7676b48e2a4"
+      }
     },
     "Z09-P02": {
       "source_findings": [
         "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Tool condition and protective storage",
       "mechanism": "Check handle & head wedge / Verify blade lock safely / Inspect edge & striking poll",
       "source_dependencies": "K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K03 §Tool Selection, Inspection and Safe Transport | K04 §Sharpening, Filing and Handle Maintenance",
       "reader_claim_ids": [
@@ -6862,93 +6872,131 @@
         "K02",
         "K03",
         "K04",
-        "K12"
+        "K12",
+        "K26",
+        "K27",
+        "K32"
       ],
-      "source_basis": "K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K03 §Tool Selection, Inspection and Safe Transport | K04 §Sharpening, Filing and Handle Maintenance",
-      "batch": "",
+      "source_basis": "K26 OSHA 1926.301(a), (c) and (d); K27 CCOHS general hand tool inspection; K32 model-specific moving parts.",
+      "batch": "W2C-B50",
       "reviewer": "Tool safety and forestry maintenance",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Tool safety and forestry maintenance review pending.",
       "predecessor_sha256": "69cbbbfc1368ff048129a508abde4dda4fe9c4880c39cb3ed9958592dce9c9a1",
-      "revised_sha256": ""
+      "revised_sha256": "05240a593e048486cb80e2fa82c21a46a601498c37d6d02de80f36c7e69c85ec",
+      "inspection_inputs": {
+        "reader/Z09-P02.html": "44d4898ea9ad36c094da060883ae42c91b28722b6d95c060c39f329bdf5a3fd8",
+        "reader/visuals/Z09-P02.svg": "05240a593e048486cb80e2fa82c21a46a601498c37d6d02de80f36c7e69c85ec",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B50-VISUAL-QA.json": "e55364d6476e22c67154e225a13c39f33b1cfba6075c017e9f4ce7676b48e2a4"
+      }
     },
     "Z09-P05": {
       "source_findings": [
         "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Tool condition and protective storage",
       "mechanism": "Fixed blade: rigid tang / Folder: light slice only / Multi-tool: pliers & repair",
       "source_dependencies": "K01 §Hand Tools > General Safety Rules | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K07 §Repair Kit and Tools",
       "reader_claim_ids": [
-        "K01",
         "K02",
-        "K07"
+        "K07",
+        "K27",
+        "K28",
+        "K30",
+        "K32"
       ],
-      "source_basis": "K01 §Hand Tools > General Safety Rules | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K07 §Repair Kit and Tools",
-      "batch": "",
+      "source_basis": "K28 CCOHS Working Safely with Sharp Blades or Edges, intended use and guarding. K32 Leatherman Multi-tools 101, Pliers and common implements.",
+      "batch": "W2C-B50",
       "reviewer": "Tool safety and field equipment",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Tool safety and field equipment review pending.",
       "predecessor_sha256": "eabcc07285f2ae60fb1fff8839103a60bc54855677c3152b18bf838f403e9e93",
-      "revised_sha256": ""
+      "revised_sha256": "bfb6a5ec32f5efad84278587095377ed6c3b23a739d0820b06219a1dd30eb6c5",
+      "inspection_inputs": {
+        "reader/Z09-P05.html": "a1c33b057bb25ab513ea878ab04387fa03ceba3737b716be10b45acde77cc441",
+        "reader/visuals/Z09-P05.svg": "bfb6a5ec32f5efad84278587095377ed6c3b23a739d0820b06219a1dd30eb6c5",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B50-VISUAL-QA.json": "e55364d6476e22c67154e225a13c39f33b1cfba6075c017e9f4ce7676b48e2a4"
+      }
     },
     "Z09-P06": {
       "source_findings": [
         "A04-K02",
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Tool condition and protective storage",
       "mechanism": "Folding saw: compact & safe / Bow saw: thicker clean cuts / Hatchet: high swing-miss risk",
       "source_dependencies": "K03 §Tool Selection, Inspection and Safe Transport | K05 §Sawing, Splitting and Lever Principles | K04 §Sharpening, Filing and Handle Maintenance",
       "reader_claim_ids": [
         "E06",
-        "K01",
         "K02",
         "K03",
-        "K04",
         "K05",
-        "K08"
+        "K08",
+        "K26",
+        "K27",
+        "K30"
       ],
-      "source_basis": "K03 §Tool Selection, Inspection and Safe Transport | K05 §Sawing, Splitting and Lever Principles | K04 §Sharpening, Filing and Handle Maintenance",
-      "batch": "",
+      "source_basis": "K03/K05 USDA Handtools for Trail Work, Sawing and Safe Trail Work. K30 Trail Maintenance Notebook, Tool Safety.",
+      "batch": "W2C-B50",
       "reviewer": "Forestry tool safety",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Forestry tool safety review pending.",
       "predecessor_sha256": "60b5b666c3e50d76bf54225f64467b76111975b858e0dac9ace781ebe8890b1f",
-      "revised_sha256": ""
+      "revised_sha256": "a983a995f9e046c119cfaf1af9ce0166fc1f1f7ae897286266c7bf54edc23161",
+      "inspection_inputs": {
+        "reader/Z09-P06.html": "89f2f90e9d1faf8872978472c4227065a53f62cbf334317e971099f4e30de36e",
+        "reader/visuals/Z09-P06.svg": "a983a995f9e046c119cfaf1af9ce0166fc1f1f7ae897286266c7bf54edc23161",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B50-VISUAL-QA.json": "e55364d6476e22c67154e225a13c39f33b1cfba6075c017e9f4ce7676b48e2a4"
+      }
     },
     "Z09-P08": {
       "source_findings": [
-        "A04-K02",
-        "A04-K08"
+        "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Tool condition and protective storage",
       "mechanism": "Sideways pry bends hard blade / Brittle snap launches sharp tip / Switch to wooden lever or pliers",
       "source_dependencies": "K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K01 §Hand Tools > General Safety Rules | K06 §Forces and Tools > Simple Machines and Mechanical Advantage",
       "reader_claim_ids": [
         "K01",
         "K02",
-        "K06",
-        "K07",
-        "K08"
+        "K27",
+        "K28",
+        "K29"
       ],
-      "source_basis": "K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K01 §Hand Tools > General Safety Rules | K06 §Forces and Tools > Simple Machines and Mechanical Advantage",
-      "batch": "",
+      "source_basis": "K28 CCOHS Working Safely with Sharp Blades or Edges, explicit prohibition on prying with knives. K27 general inspection.",
+      "batch": "W2C-B50",
       "reviewer": "Tool safety and occupational safety",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Tool safety and occupational safety review pending.",
       "predecessor_sha256": "77cfc53cdd3ef8810ce18f72dd0bcdf90578dab55677a179466d0a99f694520c",
-      "revised_sha256": ""
+      "revised_sha256": "c4e2af95f69d2a148510985391c7c51f6088cc34a6e06add1580c2b647ec302b",
+      "inspection_inputs": {
+        "reader/Z09-P08.html": "d424236ea1c748fc2b59735fa3aac173f8c405a44e507248cd7340fdd4624654",
+        "reader/visuals/Z09-P08.svg": "c4e2af95f69d2a148510985391c7c51f6088cc34a6e06add1580c2b647ec302b",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B50-VISUAL-QA.json": "e55364d6476e22c67154e225a13c39f33b1cfba6075c017e9f4ce7676b48e2a4"
+      }
     },
     "Z09-P09": {
       "source_findings": [
         "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Tool condition and protective storage",
       "mechanism": "Fitted rigid sheath / Handle-first safe handoff / Dry wipe & high-vis mark",
       "source_dependencies": "K03 §Tool Selection, Inspection and Safe Transport | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K11 §Principle 2 and 5 > Low-Impact Construction and Material Use",
       "reader_claim_ids": [
@@ -6957,12 +7005,20 @@
         "K04",
         "K11"
       ],
-      "source_basis": "K03 §Tool Selection, Inspection and Safe Transport | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K11 §Principle 2 and 5 > Low-Impact Construction and Material Use",
-      "batch": "",
+      "source_basis": "K30 USFS Trail Maintenance and Construction Notebook, Tool Safety, PDF page 266. K28 CCOHS sharp edges, maintenance and storage.",
+      "batch": "W2C-B50",
       "reviewer": "Forestry tool safety",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Forestry tool safety review pending.",
       "predecessor_sha256": "0697755ef1fbb15f8b5b6cd12e3270cea28fc86aa83f27b6fa1af46ef4fe2ac3",
-      "revised_sha256": ""
+      "revised_sha256": "434178356cde47815cd2016a840616b407918908fa9b5d0f6d06f5b0e95ed8af",
+      "inspection_inputs": {
+        "reader/Z09-P09.html": "f1f3d2a22425ce9d51065aa803570d44beb61b7d7fae358b553dde7b76f80862",
+        "reader/visuals/Z09-P09.svg": "434178356cde47815cd2016a840616b407918908fa9b5d0f6d06f5b0e95ed8af",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B50-VISUAL-QA.json": "e55364d6476e22c67154e225a13c39f33b1cfba6075c017e9f4ce7676b48e2a4"
+      }
     },
     "Z09-P10": {
       "source_findings": [
@@ -7415,26 +7471,33 @@
       "source_findings": [
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Tool condition and protective storage",
       "mechanism": "Cord lace without constriction / Short-term sole wrap (slick!) / Check feet & exit early",
       "source_dependencies": "K07 §Repair Kit and Tools | E10 §Outside > Protect yourself from frostbite and hypothermia | K08 §Personal Protective Equipment and Work Area Control",
       "reader_claim_ids": [
         "E01",
-        "E06",
         "E10",
         "E11",
         "K07",
-        "K08",
+        "K31",
         "T04"
       ],
-      "source_basis": "K07 §Repair Kit and Tools | E10 §Outside > Protect yourself from frostbite and hypothermia | K08 §Personal Protective Equipment and Work Area Control",
-      "batch": "",
+      "source_basis": "K31 GEAR AID Aquaseal SR tips, separation between outsole and upper, preparation and cure. K07 NPS repair kit and tools.",
+      "batch": "W2C-B50",
       "reviewer": "Field equipment safety and wilderness medicine",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Field equipment safety and wilderness medicine review pending.",
       "predecessor_sha256": "ba47efbe373c9a4fda494540454d55057b0845da793f61b6ffe6927d2e84f2eb",
-      "revised_sha256": ""
+      "revised_sha256": "e60c2871c765dd8476e1e210aa61491764218cd148902513d8c8e820390d8bf7",
+      "inspection_inputs": {
+        "reader/Z09-P37.html": "a145bea86e0fec05e303e639d1bbb8fc83ebb45a9c4ad3c7e97d1f5ca76323c2",
+        "reader/visuals/Z09-P37.svg": "e60c2871c765dd8476e1e210aa61491764218cd148902513d8c8e820390d8bf7",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B50-VISUAL-QA.json": "e55364d6476e22c67154e225a13c39f33b1cfba6075c017e9f4ce7676b48e2a4"
+      }
     },
     "Z09-P38": {
       "source_findings": [],
@@ -7574,67 +7637,96 @@
       "source_findings": [
         "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Tool condition and protective storage",
       "mechanism": "Clear pitch from teeth/hinges / Dry completely after wet use / Thin oil film & dry sheath",
       "source_dependencies": "K04 §Sharpening, Filing and Handle Maintenance | K03 §Tool Selection, Inspection and Safe Transport | K01 §Hand Tools > General Safety Rules",
       "reader_claim_ids": [
-        "K01",
         "K02",
         "K03",
-        "K04"
+        "K04",
+        "K27",
+        "K30",
+        "K32"
       ],
-      "source_basis": "K04 §Sharpening, Filing and Handle Maintenance | K03 §Tool Selection, Inspection and Safe Transport | K01 §Hand Tools > General Safety Rules",
-      "batch": "",
+      "source_basis": "K27 CCOHS General Hand Tool Operation, keeping tools clean and dry. K32 Leatherman Multi-tools 101, care. K03/K04 USFS saw care.",
+      "batch": "W2C-B50",
       "reviewer": "Tool maintenance and field equipment",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Tool maintenance and field equipment review pending.",
       "predecessor_sha256": "0f9ca74516f2e26342843e6d05792716c43aafcb7ff59754e4396d2e67cbc021",
-      "revised_sha256": ""
+      "revised_sha256": "b00820eb06ca4b7dc131cae8990e2545677e5a892e1eff476d91ea44ddff3327",
+      "inspection_inputs": {
+        "reader/Z09-P47.html": "bdc1bb130c3c2e122dde68c603dc5843618a98a3ccbaa5f000abf6558b85692d",
+        "reader/visuals/Z09-P47.svg": "b00820eb06ca4b7dc131cae8990e2545677e5a892e1eff476d91ea44ddff3327",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B50-VISUAL-QA.json": "e55364d6476e22c67154e225a13c39f33b1cfba6075c017e9f4ce7676b48e2a4"
+      }
     },
     "Z09-P49": {
       "source_findings": [
         "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Tool condition and protective storage",
       "mechanism": "Dull/bent blade resists cut / Extra force triggers violent slip / Hone safely or swap tool",
       "source_dependencies": "K01 §Hand Tools > General Safety Rules | K04 §Sharpening, Filing and Handle Maintenance | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches",
       "reader_claim_ids": [
         "K01",
         "K02",
         "K04",
-        "K05"
+        "K26",
+        "K27"
       ],
-      "source_basis": "K01 §Hand Tools > General Safety Rules | K04 §Sharpening, Filing and Handle Maintenance | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches",
-      "batch": "",
+      "source_basis": "K26 OSHA 1926.301(a); K27 CCOHS inspect defects; K04 USFS Handtools for Trail Work, Sharpening.",
+      "batch": "W2C-B50",
       "reviewer": "Tool maintenance and occupational safety",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Tool maintenance and occupational safety review pending.",
       "predecessor_sha256": "b6f0cc93e24ef46d167abd602ee19d1088fb4ed98c1286d61d21da70fff14ed1",
-      "revised_sha256": ""
+      "revised_sha256": "0c0eb6136270f8e746b82f736dd56428be427f5f47aef64acfd3ffb68800cda7",
+      "inspection_inputs": {
+        "reader/Z09-P49.html": "d494b85fc3b3c594bec5b22b1a43efea3328b9e8f933ba8a987fbedcccd22ebf",
+        "reader/visuals/Z09-P49.svg": "0c0eb6136270f8e746b82f736dd56428be427f5f47aef64acfd3ffb68800cda7",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B50-VISUAL-QA.json": "e55364d6476e22c67154e225a13c39f33b1cfba6075c017e9f4ce7676b48e2a4"
+      }
     },
     "Z09-P50": {
       "source_findings": [
         "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Tool condition and protective storage",
       "mechanism": "Grit jams lock or wrong bit / Blade collapses or strips screw / Clean, match bit or retire tool",
       "source_dependencies": "K01 §Hand Tools > General Safety Rules | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K07 §Repair Kit and Tools",
       "reader_claim_ids": [
-        "E02",
         "K01",
         "K02",
-        "K07"
+        "K07",
+        "K27",
+        "K29",
+        "K32"
       ],
-      "source_basis": "K01 §Hand Tools > General Safety Rules | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K07 §Repair Kit and Tools",
-      "batch": "",
+      "source_basis": "K29 CCOHS screwdriver tip fit. K27 general hand tool inspection. K32 Leatherman model-specific moving parts.",
+      "batch": "W2C-B50",
       "reviewer": "Field equipment safety and occupational safety",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Field equipment safety and occupational safety review pending.",
       "predecessor_sha256": "beb708f2847a27d57251b170c110d2badd07d477c069a7e745ee834a584407a2",
-      "revised_sha256": ""
+      "revised_sha256": "f0910e06bc0b25abd2ff23390548464126b5a922a570d294c512bcfd53b1d147",
+      "inspection_inputs": {
+        "reader/Z09-P50.html": "2c2f09e23e068c9908f7075c261666a44666ad9e0f4268a7456a7fbbf92264ad",
+        "reader/visuals/Z09-P50.svg": "f0910e06bc0b25abd2ff23390548464126b5a922a570d294c512bcfd53b1d147",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B50-VISUAL-QA.json": "e55364d6476e22c67154e225a13c39f33b1cfba6075c017e9f4ce7676b48e2a4"
+      }
     },
     "Z09-P51": {
       "source_findings": [
@@ -11088,6 +11180,62 @@
       "url": "https://www.petzl.com/gb/en/sport/tech-tips/product-information-and-specifications/rad-line-joining-knots/RADsystem-pe04-noeuds-de-jonction-JIVE_SPO_a77w0000000PC2zAAG.html",
       "revision": "Laboratory impact test observations"
     },
+    "K26": {
+      "source_id": "OSHA-301-TOOLS",
+      "section": "1926.301(a), (c) and (d)",
+      "conditions": "Construction hand tools",
+      "limitations": "Illustrative defect recognition; no field repair approval.",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.301",
+      "revision": "1926.301(a), (c), (d)"
+    },
+    "K27": {
+      "source_id": "CCOHS-GEN",
+      "section": "Basic safety tips for hand tools",
+      "conditions": "Portable hand tools",
+      "limitations": "Follow the specific product instructions.",
+      "url": "https://www.ccohs.ca/oshanswers/safety_haz/hand_tools/general.html",
+      "revision": "What are some basic tips when using hand tools?"
+    },
+    "K28": {
+      "source_id": "CCOHS-SHARP",
+      "section": "Safe use of hand tools with sharp blades",
+      "conditions": "Guarding and tool selection",
+      "limitations": "No operating or sharpening technique is depicted.",
+      "url": "https://www.ccohs.ca/oshanswers/safety_haz/sharp_blades.html",
+      "revision": "What do I need to know about the safe use of hand tools with sharp blades?"
+    },
+    "K29": {
+      "source_id": "CCOHS-DRIVER",
+      "section": "Tips for screwdrivers; what to avoid",
+      "conditions": "Selecting a driver for a fastener",
+      "limitations": "Damaged fasteners may require a qualified repair.",
+      "url": "https://www.ccohs.ca/oshanswers/safety_haz/hand_tools/screwdrivers.html",
+      "revision": "What are some tips to know when using screwdrivers?"
+    },
+    "K30": {
+      "source_id": "USFS-TRAIL-NOTE",
+      "section": "Tool Safety, PDF page 266",
+      "conditions": "Carrying, loading and storing trail cutting tools",
+      "limitations": "A cover does not make a damaged tool serviceable.",
+      "url": "https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/trail-maintenance-notebook.pdf",
+      "revision": "Tool Safety, PDF page 266"
+    },
+    "K31": {
+      "source_id": "GEARAID-SHOE",
+      "section": "Repairing separating soles and seams",
+      "conditions": "Eligible footwear and this specific adhesive",
+      "limitations": "The procedure gives no immediate field traction or stability guarantee.",
+      "url": "https://www.gearaid.com/blogs/learn/aquaseal-sr-tips",
+      "revision": "Repairing separating soles and seams"
+    },
+    "K32": {
+      "source_id": "LEATHERMAN-101",
+      "section": "Pliers and common implements; care and maintenance",
+      "conditions": "Leatherman pliers-based tools",
+      "limitations": "Individual locking mechanisms and care requirements differ.",
+      "url": "https://www.leatherman.com/blogs/product-deep-dives/multi-tools-101-a-complete-beginners-guide",
+      "revision": "Pliers and common implements; maintenance guidance"
+    },
     "L01": {
       "source_id": "MN-DNR-TRAP",
       "section": "Minnesota trapping licensing, seasons, and statutory limits",
@@ -13107,7 +13255,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 72
+    "P2": 62
   },
   "specialist_holds": [
     {
