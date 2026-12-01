@@ -2,6 +2,18 @@
 
 **Publication: HOLD. No qualified human approval was added; every acceptance below is an AI-checked editorial candidate.**
 
+## December 1 final technical register and M21 review edition
+
+All 381 registered tasks have a disposition. The review edition contains 328 provisional editorial candidates. Of the other 53 tasks, 50 require specialist work, two require authenticated comparison photographs and one requires a source-specific material comparison. No technical tasks remain queued. The 25 project-wide specialist assignments are separate from this task count.
+
+The supplied checkpoint was `2380cfb4f41639e9e0cc0731188dc3de9bc4017d`. Work beyond it, including the M8 safety regression checkpoint `0ba6d8ea88c6535aa48e2b7a9df689928d06d9d3`, is preserved in branch history. The edition adds 217 candidates to the supplied 111. B52–B55 contributed 31 plates covering stove and water safety, unlit fire kits, wildlife and wood observations, workpiece support, and camp hardware.
+
+Z08-P45 needs a controlled source comparison for resin-rich wood and matched wood dust. Z08-P43 needs authenticated dry stalk and lookalike photographs. Z06-P23 needs an authenticated, matched waterfowl comparison. Z09-P16, P17 and P18 retain their predecessor artwork and corrected reader briefs. H06 needs to check the actual multi-part knot geometry and the limits of claims about the specified cord and anchor. These three briefs have no completed plate credit.
+
+All 16 canonical zones, 1,016 allocated pages, 75 atlas entries and 342 upstream links are retained. The compact atlas stays separate. The 157 diagnostic photography requirements, 68 non-diagnostic realistic briefs and 12 clinical holds remain in their respective registers. Reviewers can open the specialist packet index in this directory. The machine-readable per-task report is `W2C_COMPLETION.json`; the event history is `W2C_WORK_EVENTS.json`. A qualified finding or new authenticated evidence can reopen a specific blocked task. Publication remains on HOLD.
+
+Owner decisions cover the compact atlas layout, Z12-P20 with the cold-water specialists, CDC/EPA edition defaults, Bell Museum image rights and authorization for any paid illustration production.
+
 ## December 1 review edition through W2C-B51
 
 B49 added ten navigation and group travel plates. B50 added ten equipment safety and condition plates. B51 added six sleep-system and shelter-support plates. The technical register has 297 editorial candidates, 37 open production tasks, 45 specialist blockers and two authenticated-photography blockers. The parked compact atlas has 75 entries and 342 upstream routes. Publication remains on hold.

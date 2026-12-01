@@ -156,6 +156,13 @@ def run(args, recovery):
             or digest(FOUND / f"reader/visuals/{pid}.svg"),
             revised_sha256=r["revised_sha256"],
         )
+        held_original = FOUND / "visual/w2c_context/held_predecessors" / f"{pid}.svg"
+        if held_original.exists() and not r["revised_sha256"]:
+            tasks[pid]["predecessor_sha256"] = digest(held_original)
+            tasks[pid]["current_brief_sha256"] = digest(
+                FOUND / f"reader/visuals/{pid}.svg"
+            )
+            tasks[pid]["preserved_brief"] = held_original.relative_to(FOUND).as_posix()
         previous = packaged.get(pid, {}).get("inspection_inputs")
         if previous:
             tasks[pid]["inspection_inputs"] = previous

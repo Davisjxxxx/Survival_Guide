@@ -1,12 +1,11 @@
 {
   "publication": "HOLD",
-  "register_sha256": "1cc0b1c4fa2bad528d4f87099eed9544d7778b1e0aa0ca61fd457048a48b1345",
+  "register_sha256": "78c96b1b26f92c8820ca46dc4b887906bfc2217d6ea284f4f76afbe0f08c392c",
   "counts": {
-    "completed_editorial_candidate": 322,
+    "completed_editorial_candidate": 328,
     "external_asset_blocked": 2,
-    "queued": 9,
     "source_blocked": 1,
-    "specialist_blocked": 47
+    "specialist_blocked": 50
   },
   "tasks": {
     "Z11-R05": {
@@ -7255,65 +7254,71 @@
       "source_findings": [
         "W2C-E004"
       ],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Mechanics and tools",
       "mechanism": "Round turn + 2 half hitches / Clove hitch: static start only / Back up hitches against wind",
       "source_dependencies": "K09 §Cordage, Anchors and Rigging Boundaries | E16 §Wind Safety > High Wind Hazards | K11 §Principle 2 and 5 > Low-Impact Construction and Material Use",
       "reader_claim_ids": [
-        "E16",
-        "E22",
         "K09",
-        "K11"
+        "K11",
+        "K38"
       ],
-      "source_basis": "K09 §Cordage, Anchors and Rigging Boundaries | E16 §Wind Safety > High Wind Hazards | K11 §Principle 2 and 5 > Low-Impact Construction and Material Use",
+      "source_basis": "H06 rigging safety: Scout Association Simple Knots Essentials, Common Knots pp. 2–3. Instructor to trace both post wraps, the diagonal crossing and two half hitches on the standing part of a physical sample. No source here qualifies retention during alternating gusts.",
       "batch": "",
       "reviewer": "Rigging safety and land management",
       "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
       "predecessor_sha256": "bd0068104a4eb0396d0a1178bd25af33989ee70417af9d37c164222e274c8150",
-      "revised_sha256": ""
+      "revised_sha256": "",
+      "current_brief_sha256": "1046855e673124edd3c21c8791e181dfc87b3cc8a2650b3229b14252c65e11b9",
+      "preserved_brief": "visual/w2c_context/held_predecessors/Z09-P16.svg"
     },
     "Z09-P17": {
       "source_findings": [
         "W2C-E004"
       ],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Mechanics and tools",
       "mechanism": "Midshipman grip slides & locks / Trucker redirect tensions line / Stop before over-stressing seams",
       "source_dependencies": "K09 §Cordage, Anchors and Rigging Boundaries | E20 §Camping: What to Bring > Shelter and Sleep System | K06 §Forces and Tools > Simple Machines and Mechanical Advantage",
       "reader_claim_ids": [
-        "E16",
-        "E20",
         "K06",
-        "K09"
+        "K09",
+        "K39",
+        "K40"
       ],
-      "source_basis": "K09 §Cordage, Anchors and Rigging Boundaries | E20 §Camping: What to Bring > Shelter and Sleep System | K06 §Forces and Tools > Simple Machines and Mechanical Advantage",
+      "source_basis": "H06 rigging safety: Scouting America Introduction to Outdoor Leader Skills, Hitches, knots, and bends p. 50, and Kayaking, Tying a trucker’s hitch PDF p. 47. Qualify a real sample of the specified adjustable variant and independent redirect, their strand paths and attachment directions. Source figures do not qualify wet release or a tarp load.",
       "batch": "",
       "reviewer": "Shelter equipment and rigging safety",
       "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
       "predecessor_sha256": "e47abf0b3821f5d96c96cad77f599bc68dfd543d3c0eab194911cb9970ab03ab",
-      "revised_sha256": ""
+      "revised_sha256": "",
+      "current_brief_sha256": "7f9274887f52db48d349c2146a8fb91105375f8fafa7e5945b8c1abbf78cbe46",
+      "preserved_brief": "visual/w2c_context/held_predecessors/Z09-P17.svg"
     },
     "Z09-P18": {
       "source_findings": [
         "W2C-E004"
       ],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Mechanics and tools",
       "mechanism": "Sheet bend: unequal cords / Double fisherman: slick equal cords / Reject square knot for loads",
       "source_dependencies": "K09 §Cordage, Anchors and Rigging Boundaries | E16 §Wind Safety > High Wind Hazards",
       "reader_claim_ids": [
-        "E16",
-        "K09"
+        "K09",
+        "K38",
+        "K41"
       ],
-      "source_basis": "K09 §Cordage, Anchors and Rigging Boundaries | E16 §Wind Safety > High Wind Hazards",
+      "source_basis": "H06 rigging safety: Scout Association Simple Knots Essentials p. 2, Sheet Bend; Petzl RAD LINE joining knots sections 1 and 4.1. Instructor to qualify a physical two-cord sheet bend and opposing double-fisherman barrels, bight/tail orientation and intended cord pair. The RAD LINE tests do not establish a universal slick-cord ranking.",
       "batch": "",
       "reviewer": "Rigging safety and field education",
       "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
       "predecessor_sha256": "fcf4a9f6bd5158267ae4306488ea40e5952d6b719373fc5313a7952fe47a3130",
-      "revised_sha256": ""
+      "revised_sha256": "",
+      "current_brief_sha256": "bd023f73ff952ed32aef152d293503171f6b81646a56712cfa3d2c8e86c3da7c",
+      "preserved_brief": "visual/w2c_context/held_predecessors/Z09-P18.svg"
     },
     "Z09-P19": {
       "source_findings": [
@@ -7397,121 +7402,166 @@
         "A04-K02",
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Workpiece support and camp hardware",
       "mechanism": "Brace workpiece solidly / Keep support hand behind edge / Short controlled cuts away",
       "source_dependencies": "K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K08 §Personal Protective Equipment and Work Area Control | K03 §Tool Selection, Inspection and Safe Transport",
       "reader_claim_ids": [
         "E06",
         "K02",
         "K03",
-        "K08"
+        "K27",
+        "K28",
+        "K33"
       ],
-      "source_basis": "K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K08 §Personal Protective Equipment and Work Area Control | K03 §Tool Selection, Inspection and Safe Transport",
-      "batch": "",
+      "source_basis": "K33 Scouts additional tips for safe knife use, fingers, clear work area and direction. K27 CCOHS basic hand-tool safety.",
+      "batch": "W2C-B55",
       "reviewer": "Tool safety and outdoor education",
-      "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
+      "dependencies": "Tool safety and outdoor education review pending.",
       "predecessor_sha256": "02d36ef6eefed534fb2351a50879490f37c52fe3fd3cf69a3f8af93c71a4e8cc",
-      "revised_sha256": ""
+      "revised_sha256": "30e892319b51db242aaff2796aa69547190dd5243c729ee5ca3c443c8b7ca76a",
+      "inspection_inputs": {
+        "reader/Z09-P22.html": "52a7bd2493ba766167d0bbc5e337b3ebc9fbe6374385ecbbf2e1620f20fa36ed",
+        "reader/visuals/Z09-P22.svg": "30e892319b51db242aaff2796aa69547190dd5243c729ee5ca3c443c8b7ca76a",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B55-VISUAL-QA.json": "138d461362736fc211f6212416859ca79ae7f908d7e8e96491e246b88a3ada58"
+      }
     },
     "Z09-P23": {
       "source_findings": [
         "A04-K02",
         "W2C-E004"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Workpiece support and camp hardware",
       "mechanism": "Saw sound deadwood clean / Chamfer top & notch cleanly / Quick-release toggle hardware",
       "source_dependencies": "K03 §Tool Selection, Inspection and Safe Transport | K05 §Sawing, Splitting and Lever Principles | K12 §Wedges, Chisels and Striking Surfaces",
       "reader_claim_ids": [
         "E16",
         "E22",
         "K02",
-        "K03",
-        "K05",
+        "K07",
         "K09",
         "K11",
-        "K12"
+        "K34",
+        "K37"
       ],
-      "source_basis": "K03 §Tool Selection, Inspection and Safe Transport | K05 §Sawing, Splitting and Lever Principles | K12 §Wedges, Chisels and Striking Surfaces",
-      "batch": "",
+      "source_basis": "K34 Scouts Nights Away, tent pegging, pp.49–50. K37 Animated Knots, Marlinspike Hitch, structure and correct end. K11 NPS low-impact collection.",
+      "batch": "W2C-B55",
       "reviewer": "Outdoor education and land management",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Outdoor education and land management review pending.",
       "predecessor_sha256": "36acb63811387f1aefdfae27925b6789449a778572f3d533e91e56ba211362c5",
-      "revised_sha256": ""
+      "revised_sha256": "17dbb279f0b33e552a73c412925c9236b710ec16014904d78521919921f393db",
+      "inspection_inputs": {
+        "reader/Z09-P23.html": "8cf69d0942f01b62d20fcb197f57999193fb7e2d3f050158a201a5cf7d6eab87",
+        "reader/visuals/Z09-P23.svg": "17dbb279f0b33e552a73c412925c9236b710ec16014904d78521919921f393db",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B55-VISUAL-QA.json": "138d461362736fc211f6212416859ca79ae7f908d7e8e96491e246b88a3ada58"
+      }
     },
     "Z09-P27": {
       "source_findings": [
         "A04-K08",
         "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Workpiece support and camp hardware",
       "mechanism": "Straight knot-free wood / Wooden wedge & deadwood club / Never hammer steel or folders",
       "source_dependencies": "K01 §Hand Tools > General Safety Rules | K08 §Personal Protective Equipment and Work Area Control | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches",
       "reader_claim_ids": [
         "K01",
         "K02",
         "K08",
-        "K12"
+        "K12",
+        "K27",
+        "K36"
       ],
-      "source_basis": "K01 §Hand Tools > General Safety Rules | K08 §Personal Protective Equipment and Work Area Control | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches",
-      "batch": "",
+      "source_basis": "K36 Forest Service Ax Manual, Splitting Wood, p.165, figure 11–68 and grain discussion. K27 CCOHS matched tools; K06 elementary wedge mechanics.",
+      "batch": "W2C-B55",
       "reviewer": "Forestry tool safety and materials mechanics",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Forestry tool safety and materials mechanics review pending.",
       "predecessor_sha256": "5e8e66089557830e660ab3ed09ed39d8aa38a3257ca167bbfde78d7c21d22f0a",
-      "revised_sha256": ""
+      "revised_sha256": "146163cf39eddb61ed620049a3bbc0e79d20ba9f80257a22ca1d024cae742204",
+      "inspection_inputs": {
+        "reader/Z09-P27.html": "8cd9c492fb4173ba23413a5abad9320b12b67b49cff712efcea28b3866bc3002",
+        "reader/visuals/Z09-P27.svg": "146163cf39eddb61ed620049a3bbc0e79d20ba9f80257a22ca1d024cae742204",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B55-VISUAL-QA.json": "138d461362736fc211f6212416859ca79ae7f908d7e8e96491e246b88a3ada58"
+      }
     },
     "Z09-P29": {
       "source_findings": [
         "A04-K02",
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Workpiece support and camp hardware",
       "mechanism": "Steel-on-steel spalls shards / Mushroomed rim fractures / Use wood mallet & intact faces",
       "source_dependencies": "K12 §Wedges, Chisels and Striking Surfaces | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K08 §Personal Protective Equipment and Work Area Control",
       "reader_claim_ids": [
         "K02",
         "K08",
-        "K12"
+        "K12",
+        "K26",
+        "K34",
+        "K35"
       ],
-      "source_basis": "K12 §Wedges, Chisels and Striking Surfaces | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches | K08 §Personal Protective Equipment and Work Area Control",
-      "batch": "",
+      "source_basis": "K35 CCOHS Hand Tools – Hammers, selecting hammer and face. K26 OSHA 1926.301(c), mushroomed impact-tool heads. K34 Scouts Nights Away, matching peg and mallet.",
+      "batch": "W2C-B55",
       "reviewer": "Occupational safety and forestry tool safety",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Occupational safety and forestry tool safety review pending.",
       "predecessor_sha256": "c8bb34d6009ed6a184b2942bd6e347f8cfb53f5effe7bb1abf53b0a8bd8e4edc",
-      "revised_sha256": ""
+      "revised_sha256": "31eefa5368db6adc60e2439e4569aa7c9beedc8f09876fdb450b4fa10f60d8f8",
+      "inspection_inputs": {
+        "reader/Z09-P29.html": "8f99bd43b9984dfc4f3d9b22bd8a2e8a0df27eacabdbafa1bf63ffd1a017d530",
+        "reader/visuals/Z09-P29.svg": "31eefa5368db6adc60e2439e4569aa7c9beedc8f09876fdb450b4fa10f60d8f8",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B55-VISUAL-QA.json": "138d461362736fc211f6212416859ca79ae7f908d7e8e96491e246b88a3ada58"
+      }
     },
     "Z09-P30": {
       "source_findings": [
-        "A04-K02",
         "W2C-E004"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Workpiece support and camp hardware",
       "mechanism": "Tapered wedge: tightens fit / Tight wrap + splint: spreads load / Temporary fix ≠ factory spec",
       "source_dependencies": "K04 §Sharpening, Filing and Handle Maintenance | K06 §Forces and Tools > Simple Machines and Mechanical Advantage | K12 §Wedges, Chisels and Striking Surfaces",
       "reader_claim_ids": [
         "E20",
-        "K02",
         "K04",
-        "K06",
         "K07",
         "K09",
-        "K12"
+        "K20",
+        "K26"
       ],
-      "source_basis": "K04 §Sharpening, Filing and Handle Maintenance | K06 §Forces and Tools > Simple Machines and Mechanical Advantage | K12 §Wedges, Chisels and Striking Surfaces",
-      "batch": "",
+      "source_basis": "K04 USFS Handtools for Trail Work, Tools for Rehandling and wedge fit pp.53–54. K20 MSR Tents and Shelters owner manual, Pole Repair detail 4. K26 OSHA handle condition.",
+      "batch": "W2C-B55",
       "reviewer": "Mechanical safety and field equipment",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Mechanical safety and field equipment review pending.",
       "predecessor_sha256": "2dcd4e70b666eb00cbd5623919fd067d2a82eee44b0731855bc1f5d677a121d1",
-      "revised_sha256": ""
+      "revised_sha256": "800583fc501c7fc63c55fa312078e3f2b7e748bfe44f13a472064eb7cc1a5333",
+      "inspection_inputs": {
+        "reader/Z09-P30.html": "6a83020288176a9cae5f775302512a18543c00fd80a9b405557895aa2db0d2bf",
+        "reader/visuals/Z09-P30.svg": "800583fc501c7fc63c55fa312078e3f2b7e748bfe44f13a472064eb7cc1a5333",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B55-VISUAL-QA.json": "138d461362736fc211f6212416859ca79ae7f908d7e8e96491e246b88a3ada58"
+      }
     },
     "Z09-P34": {
       "source_findings": [],
@@ -7754,21 +7804,31 @@
       "source_findings": [
         "A04-K02"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Workpiece support and camp hardware",
       "mechanism": "Immobilize blade solidly / File/hone with guarded fingers / Preserve angle; test on wood",
       "source_dependencies": "K04 §Sharpening, Filing and Handle Maintenance | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches",
       "reader_claim_ids": [
         "K02",
-        "K04"
+        "K04",
+        "K28",
+        "K36"
       ],
-      "source_basis": "K04 §Sharpening, Filing and Handle Maintenance | K02 §Hand Tools > Knives, Chisels, Impact and Wrenches",
-      "batch": "",
+      "source_basis": "K36 USDA Forest Service Ax Manual, Sharpening an Ax Head p.79, secured bench and guarded file. K04 USFS Handtools for Trail Work, care and handle maintenance.",
+      "batch": "W2C-B55",
       "reviewer": "Tool maintenance and forestry safety",
-      "dependencies": "Generic exploded box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Tool maintenance and forestry safety review pending.",
       "predecessor_sha256": "e9d32480739a7a0ff4e2d9b5927b5c884ea4d0fa91883d2d07b904ac44641405",
-      "revised_sha256": ""
+      "revised_sha256": "4eb20e5cde8d7bb1273a3890ad09a64d4af5822794d437e712dd2436765bc2ce",
+      "inspection_inputs": {
+        "reader/Z09-P46.html": "9f30750a97c27d3fb5de6e8b6bdf11f5b016efe28f45dbfc3cda7d83f2a4567b",
+        "reader/visuals/Z09-P46.svg": "4eb20e5cde8d7bb1273a3890ad09a64d4af5822794d437e712dd2436765bc2ce",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B55-VISUAL-QA.json": "138d461362736fc211f6212416859ca79ae7f908d7e8e96491e246b88a3ada58"
+      }
     },
     "Z09-P47": {
       "source_findings": [
@@ -11620,6 +11680,78 @@
       "url": "https://www.leatherman.com/blogs/product-deep-dives/multi-tools-101-a-complete-beginners-guide",
       "revision": "Pliers and common implements; maintenance guidance"
     },
+    "K33": {
+      "source_id": "SCOUT-SHARP",
+      "section": "Some additional tips for safe knife use: hand position, work area and cutting direction",
+      "conditions": "Supervised craft work with a suitable tool",
+      "limitations": "The teaching diagram is not a grip or a certification of technique.",
+      "url": "https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/safe-camping-residentials-and-outdoor-skills/scout-knife-safety-guidance/some-additional-tips-for-safe-knife-use/",
+      "revision": "Fingers, direction and clear work area"
+    },
+    "K34": {
+      "source_id": "SCOUT-NIGHTS",
+      "section": "Tent pegging, PDF pp. 49–50",
+      "conditions": "Suitable purpose-made or approved tent pegs for the actual site",
+      "limitations": "No illustrated wooden fitting has a certified holding force or hot-load rating.",
+      "url": "https://cms.scouts.org.uk/media/odvingcv/night-away_text-v16_ky-ls-oct-2020_print-v2.pdf",
+      "revision": "Tent pegging, wooden pegs and notches, PDF pp. 49–50"
+    },
+    "K35": {
+      "source_id": "CCOHS-HAMMERS",
+      "section": "Things to know about hammers; what to avoid",
+      "conditions": "Choosing the correct hammer and target",
+      "limitations": "The words metal or wood alone do not specify a safe pairing.",
+      "url": "https://www.ccohs.ca/oshanswers/safety_haz/hand_tools/hammers.html",
+      "revision": "Things to know about hammers; what to avoid"
+    },
+    "K36": {
+      "source_id": "USFS-AX-GUARD",
+      "section": "Sharpening an Ax Head, printed p.79; Splitting Wood, p.165",
+      "conditions": "Forest Service tool examples",
+      "limitations": "No universal bevel angle, manual stroke or permission for impact on a knife.",
+      "url": "https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf18232812P/1823-2812P_AxManual_508_10-21-20c_150dpi.pdf",
+      "revision": "Sharpening an Ax Head p. 79; Splitting Wood p. 165"
+    },
+    "K37": {
+      "source_id": "GROG-MARLIN",
+      "section": "Structure and correct end",
+      "conditions": "Teaching model of a spike or stick within a bight",
+      "limitations": "A bare bight and toggle do not validate a complete hitch or a load rating.",
+      "url": "https://www.animatedknots.com/marlinspike-hitch-knot",
+      "revision": "Structure and correct end; not a general suspension rating"
+    },
+    "K38": {
+      "source_id": "SCOUT-SIMPLE-KNOTS",
+      "section": "Common knots, PDF pp. 2–3, round turn and two half-hitches, clove hitch, sheet bend",
+      "conditions": "Camp utility examples",
+      "limitations": "No wet-material, overnight or gust retention test.",
+      "url": "https://prod-cms.scouts.org.uk/media/3549/gruffalo-knot-tying.pdf",
+      "revision": "Common knots, PDF pp. 2–3"
+    },
+    "K39": {
+      "source_id": "BSA-GUYLINE",
+      "section": "Hitches, knots, and bends, PDF p. 50, taut-line hitch",
+      "conditions": "Tent guyline adjustment",
+      "limitations": "No universal wet grip, holding force or release performance.",
+      "url": "https://www.scouting.org/wp-content/uploads/2018/08/3364018OLskills_Aug.pdf",
+      "revision": "Hitches, knots, and bends, PDF p. 50"
+    },
+    "K40": {
+      "source_id": "BSA-REDIRECT",
+      "section": "Transportation and Rescues, Tying a trucker’s hitch, PDF p. 47",
+      "conditions": "Identifying a redirect in the illustrated arrangement",
+      "limitations": "The drawing does not establish a safe tarp tension or release under load.",
+      "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Kayaking.pdf",
+      "revision": "Transportation and Rescues, Tying a trucker’s hitch, PDF p. 47"
+    },
+    "K41": {
+      "source_id": "PETZL-TAIL-TEST",
+      "section": "RAD LINE joining knots, sections 1 (Notes), 4 and 4.1",
+      "conditions": "Tests on two strands of the named RAD LINE cord only",
+      "limitations": "No strength, tail length or slip ranking transfers to arbitrary utility cord.",
+      "url": "https://www.petzl.com/gb/en/sport/tech-tips/product-information-and-specifications/rad-line-joining-knots/RADsystem-pe04-noeuds-de-jonction-JIVE_SPO_a77w0000000PC2zAAG.html",
+      "revision": "Laboratory impact test observations"
+    },
     "L01": {
       "source_id": "MN-DNR-TRAP",
       "section": "Minnesota trapping licensing, seasons, and statutory limits",
@@ -13671,7 +13803,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 31
+    "P2": 25
   },
   "specialist_holds": [
     {
