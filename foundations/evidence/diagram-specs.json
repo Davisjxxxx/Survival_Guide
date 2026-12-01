@@ -932,34 +932,10 @@
     "callout": "Keep edges covered during carry and clearly parked off footpaths"
   },
   "Z09-P10": {
-    "type": "comparison",
-    "options": [
-      {
-        "name": "Nylon / Polyester",
-        "note": "Strong utility cord; poly stretches less wet",
-        "limit": "Not climbing/rescue rope"
-      },
-      {
-        "name": "Polypropylene",
-        "note": "Floats & rot-resistant; low knot friction",
-        "limit": "Degrades fast in sunlight"
-      },
-      {
-        "name": "Natural Fiber",
-        "note": "Good dry knot grip; variable unrated strength",
-        "limit": "Rots damp; wears fast"
-      }
-    ]
+    "type": "w2c_artwork"
   },
   "Z09-P11": {
-    "type": "mechanism",
-    "nodes": [
-      "Inspect Full Fiber Length",
-      "Reciprocating Bend & Abrasion",
-      "Light Utility Tension Only"
-    ],
-    "callout": "Moving bowstrings wear fast \u2014 gentle hand pull \u2260 load cert",
-    "accent": "#8c6d48"
+    "type": "w2c_artwork"
   },
   "Z09-P12": {
     "type": "mechanism",
@@ -972,14 +948,7 @@
     "accent": "#7a6845"
   },
   "Z09-P13": {
-    "type": "cross_section",
-    "layers": [
-      "Outer fiber tension (concentrated at tight bend)",
-      "Inner core grit abrasion (sand acts like file)",
-      "Sharp rock/metal corner (cuts sheath rapidly)",
-      "Clean padded curve + dressed knot (protected)"
-    ],
-    "callout": "Every knot lowers straight-line strength; pad sharp corners"
+    "type": "w2c_artwork"
   },
   "Z09-P14": {
     "type": "w2c_artwork"
@@ -1054,13 +1023,7 @@
     "correction": "Stand laterally outside snap-back axis; pad edges & ease load"
   },
   "Z09-P21": {
-    "type": "decision_tree",
-    "gates": [
-      "Non-human utility load?",
-      "Cord intact & padded?",
-      "Use camp utility cord"
-    ],
-    "abort": "HUMAN WEIGHT / FALL RISK: Certified rescue gear & trained SAR only"
+    "type": "w2c_artwork"
   },
   "Z09-P22": {
     "type": "mechanism",
@@ -1231,13 +1194,7 @@
     "type": "v01_artwork"
   },
   "Z09-P45": {
-    "type": "decision_tree",
-    "gates": [
-      "Conceptual principle only?",
-      "Zero life/crush hazard?",
-      "Apply for light utility"
-    ],
-    "abort": "RATED / LIFE-SAFETY LOAD: Certified hardware & trained pros only"
+    "type": "w2c_artwork"
   },
   "Z09-P46": {
     "type": "exploded",
@@ -1278,10 +1235,7 @@
     "correction": "Clean carefully, match bit snugly or retire defective folder"
   },
   "Z09-P51": {
-    "type": "failure_mode",
-    "cause": "Friction glazing, crushed internal core or UV powdering",
-    "cue": "Mushy flat spot, shiny melt mark or shrinking knot tail",
-    "correction": "Cut out end wear or retire full rope; re-tie & verify tails"
+    "type": "w2c_artwork"
   },
   "Z09-P52": {
     "type": "decision_tree",
@@ -5748,27 +5702,7 @@
     "hazard": "STOP: Never touch unknown sap or protected wetlands"
   },
   "Z08-P38": {
-    "type": "seasonal_timeline",
-    "variant": "fiber_decay",
-    "phases": [
-      {
-        "window": "Fresh dry",
-        "focus": "Pliable sound strand"
-      },
-      {
-        "window": "Wet/damp",
-        "focus": "Swelling & rot risk"
-      },
-      {
-        "window": "UV/abrasion",
-        "focus": "Fuzzing & brittle dry"
-      },
-      {
-        "window": "Retire",
-        "focus": "Discard frayed cord"
-      }
-    ],
-    "threshold": "STOP: Natural cordage is never rated for human/overhead loads"
+    "type": "w2c_artwork"
   },
   "Z08-P39": {
     "type": "w2c_artwork"
@@ -5819,12 +5753,7 @@
     "exclusion": "HOLD: Verify dried stalk ID; never handle unknown umbels"
   },
   "Z08-P44": {
-    "type": "system_boundary",
-    "variant": "b007a_cord",
-    "zone_a": "Educational lawful bast fiber",
-    "zone_b": "Rated commercial cordage tasks",
-    "barrier": "Zero load rating on wild fiber",
-    "hazard": "STOP: Never load improvised twine overhead or for life safety"
+    "type": "w2c_artwork"
   },
   "Z08-P45": {
     "type": "correct_vs_wrong",

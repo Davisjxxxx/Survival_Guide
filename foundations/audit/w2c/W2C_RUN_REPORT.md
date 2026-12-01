@@ -2,6 +2,16 @@
 
 **Publication: HOLD. No qualified human approval was added; every acceptance below is an AI-checked editorial candidate.**
 
+## December 1 review edition through W2C-B46
+
+The review edition contains 258 provisional technical plates across 16 zones and 1,016 allocated pages. B44 added six navigation plates, B45 added eight water and shore-safety plates, and B46 added eight cordage and materials plates. The 381-task completion register lists 76 open production tasks, 45 specialist-blocked tasks and two tasks awaiting authenticated matched imagery. All 28 remaining P1 tasks have a specialist dependency. The older counts below describe the November 29 checkpoint.
+
+B46 restores both consolidated proof formats after three batches. Each zone has its own tagged Letter and A4 proof. Separate compact atlas materials contain 75 entries with 342 upstream links. The owner and specialist questions recorded below remain open.
+
+Use `W2C_COMPLETION.json` for per-task states, exact source dependencies and predecessor/revision hashes. `W2C_WORK_EVENTS.json` retains corrections and reservations. From the review worktree, `python scripts/w2c_controller.py resume` lists interrupted work and `python scripts/w2c_controller.py next` selects an available group.
+
+## November 29 checkpoint
+
 Branch `review/opus-wave-2c-production-20261125` (draft PR #11), stacked on A04 checkpoint `500f11e` (PR #10). Astra's RT01 adversarial review (PR #12) was implemented on this branch. Reported at the post-M12 checkpoint (2026-11-29): milestone M8 (three-authority gas-valve reconciliation W2C-R2 and the dedicated five-claim + U11 evidence repair) was followed by W2C-B21–B43 with proof milestones M9–M12 and by corpus-wide M8 safety regression tests. Every tagged proof is current and none is withheld.
 
 ## 1. Returned reconstructions

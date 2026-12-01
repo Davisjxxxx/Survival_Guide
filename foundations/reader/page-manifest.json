@@ -26364,52 +26364,57 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that wet storage accelerates microbial rot in natural bast and cotton fibers, cutting strength drastically before visible breakage.",
+        "text": "Retting is a processing step that separates bast fibers from stem tissues. Findings from processed kenaf samples do not establish the strength of stored twine.",
         "claims": [
-          "R18"
+          "R30"
         ]
       },
       {
-        "text": "Inspect both natural fibers and synthetic cords for UV sun-bleaching, stiff chalky texture, fuzzing abrasion, and knot-pinch flattening.",
+        "text": "Look at the unloaded strand. Broken fibers or an uneven profile indicate possible deterioration; appearance alone does not identify its cause or remaining strength.",
         "claims": [
-          "R18",
-          "K04"
+          "K22",
+          "R30",
+          "ED"
         ]
       },
       {
-        "text": "Dry wet cordage thoroughly in shade with airflow and retire any frayed, mildewed, or sun-brittle cord before use.",
+        "text": "Keep suspect material separate. Store products according to their maker’s instructions and keep educational samples unloaded.",
         "claims": [
-          "R18",
-          "K04"
+          "K22",
+          "R30",
+          "ED"
         ]
       }
     ],
     "batch": "17-p16-z08-materials",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Recognize how moisture, rot bacteria, sunlight UV, and abrasion degrade plant fibers and manufactured cordage over time.",
+    "objective": "Distinguish controlled fiber processing from deterioration of stored cord.",
     "applies": "Inspecting stored natural fibers and field cordage before light utility tasks.",
-    "equipment": "Visual and gentle hand-tension check.",
-    "diagram": "Track damp rot and mildew odor | Inspect UV bleaching and fuzzing | Retire frayed or brittle cordage",
-    "visual": "Conceptual timeline illustrating fiber degradation from fresh dry strand through damp mildew weakening to brittle failure.",
+    "equipment": "Unloaded, identified natural-fiber sample, dry work surface and storage record.",
+    "diagram": "Distinguish processing from deterioration | Inspect unloaded twine | Keep suspect material aside",
+    "visual": "A loosely looped sample is separated from a magnified view of a deteriorated strand. Frayed ends and a locally thinned profile show observable defects. The drawing supplies no timeline, microbial diagnosis or estimate of remaining strength. Conceptual, not to scale.",
     "failure": {
-      "text": "Packing damp natural twine in sealed bags breeds rot rapidly and causes unexpected snaps during camp utility tasks.",
+      "text": "A musty or visibly degraded sample may look dry after storage; drying alone cannot restore a known rating.",
       "claims": [
-        "R18"
+        "K22",
+        "R30",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Cordage is dry, flexible, unfrayed, and restricted strictly within non-life-safety limits.",
+      "text": "Record the source, condition and unresolved limits of the sample.",
       "claims": [
-        "R18",
-        "K04"
+        "R30",
+        "K22",
+        "ED"
       ]
     },
     "stop": {
-      "text": "Stop using any cordage that smells musty, sheds powdery dust, snaps under light hand pull, or shows melted/cut strands.",
+      "text": "Set degraded or untraceable cord aside. Do not hand-pull it to qualify it for a load.",
       "claims": [
-        "R18",
-        "K04"
+        "K22",
+        "ED"
       ]
     },
     "reviewer": "Materials and cordage specialist"
@@ -26729,24 +26734,27 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Preserve B007A cordage concepts strictly as non-rated educational material demonstrations using lawfully obtained dead-plant fibers.",
+        "text": "Use only identified, lawfully obtained material for unloaded study. Keep its source and collection permission with the sample.",
         "claims": [
           "R18",
-          "K04"
+          "R30",
+          "ED"
         ]
       },
       {
-        "text": "Inspect twisted natural fibers closely for dry brittleness, uneven thickness, and sharp abrasion points where strands shear rapidly under friction.",
+        "text": "Compare loose bast fibers with an assembled sample. Changes in thickness or surface condition are observations; they cannot establish strength.",
         "claims": [
-          "R18",
-          "K04"
+          "R30",
+          "K22",
+          "ED"
         ]
       },
       {
-        "text": "Use maintained manufactured cordage for any shelter ridgeline, pack lashing, or critical field tie-down rather than improvised bast twine.",
+        "text": "Keep this sample out of equipment inventories for towing, overhead loads and human support. Use product-specific instructions and qualified equipment when consequences are significant.",
         "claims": [
+          "K22",
           "R18",
-          "K04"
+          "ED"
         ]
       }
     ],
@@ -26756,13 +26764,14 @@
     "objective": "Reconcile historical B007A natural cordage material notes with strict conservation laws and zero-load-rating safety boundaries.",
     "applies": "Supervised educational study of natural fiber cordage limitations.",
     "equipment": "Lawfully collected dead-plant fiber only; maintained commercial cord for real loads.",
-    "diagram": "Confirm lawful non-toxic fiber | Inspect splice & abrasion wear | Never rate natural cord for loads",
-    "visual": "Conceptual system boundary separating unrated educational natural bast twine from tested commercial cordage.",
+    "diagram": "Retain source and permission | Observe loose fibers and twine | Assign no load rating",
+    "visual": "A magnified fan of plant fibers lies next to a short irregular twine sample. An attached specimen tag records known source, collection permission and educational use. No anchorage, hanging object or load test is shown. Conceptual, not to scale.",
     "failure": {
-      "text": "Trusting hand-twisted plant fibers for heavy loads or overhead tie-downs results in abrupt unannounced parting.",
+      "text": "Assigning an undocumented plant-fiber sample a safe load from its appearance could expose people to failure.",
       "claims": [
-        "R18",
-        "K04"
+        "K22",
+        "R30",
+        "ED"
       ]
     },
     "verify": {
@@ -28330,24 +28339,25 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Recognize that nylon stretches slightly when wet and absorbs modest shock cleanly, whereas polyester stretches less when wet (often preferred for taut tarp ridgelines).",
+        "text": "Nylon, polyester and polypropylene name fiber materials. A braided or laid construction describes how strands are assembled. Read both fields on the product record.",
         "claims": [
-          "K09",
-          "E20",
+          "K21"
+        ]
+      },
+      {
+        "text": "The example nylon and polyester fibers are denser than fresh water; polypropylene fiber is less dense. Elongation and abrasion performance also depend on the product. A generic property or a floating sample cannot establish the strength of a finished rope.",
+        "claims": [
+          "K21",
+          "K22",
           "ED"
         ]
       },
       {
-        "text": "Recognize that polypropylene floats on water and resists rot, yet slips more easily in simple knots and degrades quickly under prolonged sunlight (UV) and friction heat.",
+        "text": "An unknown natural-fiber sample has no assigned load rating. Keep it for unloaded study. The historical cordage reference does not supply product-specific ratings.",
         "claims": [
           "K09",
-          "ED"
-        ]
-      },
-      {
-        "text": "Recognize that natural plant fibers (hemp, sisal, field-harvested inner bark) grip knots well when dry yet vary enormously in strength, fray under abrasion and rot when stored damp—zero universal load rating applies.",
-        "claims": [
-          "K09",
+          "K21",
+          "K22",
           "ED"
         ]
       }
@@ -28355,20 +28365,22 @@
     "batch": "10-p09-z09-tools",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Match cordage material stretch, moisture behavior, knot grip and UV resistance to camp utility tasks.",
+    "objective": "Distinguish fiber material from rope construction and match known products to their stated camp utility use.",
     "applies": "Choosing guyline, lashing, dry-bag tie-down and utility haul cordage for non-life-safety field use.",
     "equipment": "Identified commercial utility cordage (e.g., nylon paracord, polyester guyline, polypropylene) or prepared natural fiber for training.",
     "failure": {
-      "text": "Using slick UV-faded polypropylene twine with a sloppy knot on a storm-exposed ridge tarp, or assuming camp paracord equals certified climbing rope.",
+      "text": "Assuming a cord is suitable because it resembles a rated product leaves its material, history and intended use unresolved.",
       "claims": [
-        "K09",
-        "E16"
+        "K21",
+        "K22",
+        "K09"
       ]
     },
     "verify": {
-      "text": "Confirm the cordage matches wet/dry stretch and knot-holding needs and stays strictly within non-life-safety utility use.",
+      "text": "Match the actual product record and intended camp use. Keep unidentified samples out of consequential loads.",
       "claims": [
-        "K09",
+        "K21",
+        "K22",
         "ED"
       ]
     },
@@ -28379,8 +28391,8 @@
         "K08"
       ]
     },
-    "diagram": "Nylon/Poly: guyline & utility | Polypropylene: floats, slips, UV-weak | Natural fiber: variable & unrated",
-    "visual": "Comparative configuration contrasting wet stretch, knot friction, UV aging and utility limits across nylon, polyester, polypropylene and natural cordage. Conceptual, not to scale.",
+    "diagram": "Read fiber identity | Read construction | Check intended use and limits",
+    "visual": "A braided cord sample and a loose natural-fiber bundle are shown beside a product record. Its table compares nylon and polyester fibers, denser than fresh water, with less dense polypropylene fibers. These sample textures cannot identify an unknown fiber or assign its strength. Conceptual, not to scale.",
     "reviewer": "Rigging safety and materials mechanics"
   },
   {
@@ -28391,25 +28403,25 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Inspect the entire length for thin pinched spots, brittle dry kinks, rot discoloration, cut strands and weak splices before tying—the narrowest damaged section governs failure.",
+        "text": "With the sample fully unloaded, look along its length for missing strands and changes in diameter. The defect in the drawing is visible without pulling.",
         "claims": [
+          "K22",
+          "K23",
+          "ED"
+        ]
+      },
+      {
+        "text": "A cut, frayed patch or unknown history leaves serviceability unresolved. Evidence about a specified manufactured product cannot assign capacity to found twine.",
+        "claims": [
+          "K23",
           "K09",
           "ED"
         ]
       },
       {
-        "text": "Understand moving-cord wear from B007A/B008: reciprocating bowstrings suffer intense bending fatigue and surface friction at the spindle wrap, snapping far sooner than static tie-downs.",
+        "text": "Set suspect line aside. Use an identified product appropriate to the intended task. Do not proof-load it by hand or use found rope to make a sling.",
         "claims": [
-          "K09",
-          "C12",
-          "ED"
-        ]
-      },
-      {
-        "text": "Perform a gentle controlled low-level hand-pull check away from eyes and face, accepting that field hand-pulling verifies only basic integrity for light utility—NOT any engineered load rating.",
-        "claims": [
-          "K09",
-          "K08",
+          "K22",
           "ED"
         ]
       }
@@ -28417,20 +28429,21 @@
     "batch": "10-p09-z09-tools",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Inspect found string or prepared plant fibers systematically before trusting them in moving or tensioned mechanisms.",
-    "applies": "Evaluating salvaged utility twine or natural fiber cordage for bow-drill training, light lashings or temporary non-critical ties.",
-    "equipment": "Candidate natural or salvaged cordage tested at low safe hand tension (never overhead or life-safety).",
+    "objective": "Recognize visible damage in unloaded unknown cord and keep it out of consequential service.",
+    "applies": "Unloaded examination of a salvaged twine or natural-fiber teaching sample.",
+    "equipment": "Unloaded sample on a table, good light and a tag for its unknown history.",
     "failure": {
-      "text": "Wrapping uninspected dry brittle grass or nicked twine under high tension where sudden snap-back whips toward eyes or collapses a loaded assembly.",
+      "text": "Pulling on an unknown cord can expose a person to a sudden break while providing no rated strength.",
       "claims": [
+        "K22",
         "K09",
-        "K08"
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm uniform thickness, flexible unrotted fibers and strict confinement to light non-life-safety utility or supervised training.",
+      "text": "The suspect length remains unloaded and is separated from serviceable equipment.",
       "claims": [
-        "K09",
+        "K22",
         "ED"
       ]
     },
@@ -28441,8 +28454,8 @@
         "K08"
       ]
     },
-    "diagram": "Inspect full fiber length | Moving wraps suffer rapid wear | Gentle check ≠ load rating",
-    "visual": "Mechanism diagram illustrating tension concentration, bend fatigue and surface abrasion on moving natural or salvaged cordage. Conceptual, not to scale.",
+    "diagram": "Inspect the unloaded length | Note missing fibers | Set unknown or damaged line aside",
+    "visual": "An unloaded length of unknown twine narrows where outer fibers are visibly severed. Loose ends protrude at the damaged section. Its history and material are unknown. No hand pull or test load is shown. Conceptual, not to scale.",
     "reviewer": "Materials mechanics and rigging safety"
   },
   {
@@ -28515,24 +28528,26 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that EVERY knot reduces straight-line rope strength because tight bends concentrate stress unevenly across outer versus inner fibers—tighter radii weaken cord more sharply.",
+        "text": "A sharp edge concentrates rope contact over a short region. A broader curve distributes contact over a longer path. Use the actual maker’s bend limits when they apply.",
         "claims": [
-          "K09",
-          "K06"
+          "K21",
+          "K22",
+          "ED"
         ]
       },
       {
-        "text": "Recognize that embedded sand grit acts like internal sandpaper inside braided rope fibers under cyclic tension, while wet nylon and sharp metal/rock edges accelerate cut-through failure.",
+        "text": "Rough surfaces can abrade exterior yarns. Grit or damage may also be concealed; wet performance and bend effects depend on the product.",
         "claims": [
-          "K09",
-          "K08"
+          "K21",
+          "K22",
+          "K23"
         ]
       },
       {
-        "text": "Pad or route tensioned lines over smooth rounded surfaces rather than sharp rock corners, sheet-metal edges or rough dry bark grooves, and shake grit off lines before stowing.",
+        "text": "Avoid sharp contact and withdraw damaged equipment. Knots, a protective cloth or a visually smooth curve do not establish a safe working load.",
         "claims": [
           "K09",
-          "K08",
+          "K22",
           "ED"
         ]
       }
@@ -28540,20 +28555,21 @@
     "batch": "10-p09-z09-tools",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Account for real-world strength reductions caused by tight bends, moisture, grit and sharp edges in camp rigging.",
+    "objective": "Recognize contact and abrasion hazards without assigning a universal reduction in rope strength.",
     "applies": "Every tensioned tarp ridgeline, gear haul line, tie-down or lash assembly using utility rope or cord.",
     "equipment": "Utility rope, smooth attachment padding (cloth/bark guard where lawful) and visual inspection habit.",
     "failure": {
-      "text": "Running a tight synthetic guyline directly across a sharp granite edge in high wind, sawing through the sheath within an hour.",
+      "text": "A moving cord rubbing against a sharp rough edge may be damaged without a predictable time to failure.",
       "claims": [
-        "K09",
-        "E16"
+        "K23",
+        "K09"
       ]
     },
     "verify": {
-      "text": "Confirm knots are dressed neatly without twisted crossings, sharp contact corners are avoided or padded and lines stay clean of embedded grit.",
+      "text": "Check contact points and the product instructions. The illustration supplies neither a minimum bend radius nor a capacity.",
       "claims": [
-        "K09",
+        "K21",
+        "K22",
         "ED"
       ]
     },
@@ -28564,8 +28580,8 @@
         "K08"
       ]
     },
-    "diagram": "Tight bend stresses outer fibers | Grit & sharp edges cut sheath | Pad corners & dress knots cleanly",
-    "visual": "Material cross-section illustrating uneven fiber stress inside a tight knot bend alongside sharp-edge sheath abrasion and internal grit wear. Conceptual, not to scale.",
+    "diagram": "Recognize concentrated contact | Avoid damaging surfaces | Check actual product limits",
+    "visual": "A cutaway compares a cord turning across a sharp right-angle corner with a cord following a broad rounded surface. The first contact is concentrated near the corner; the second follows a longer arc. Neither example gives a permitted bend radius or safe load. Conceptual, not to scale.",
     "reviewer": "Rigging safety and materials mechanics"
   },
   {
@@ -29000,24 +29016,25 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Treat paracord, hardware-store rope, tarp guylines, bungee cords and natural fibers strictly as non-life-safety utility lines—never use them to support human body weight, rappel, belay or arrest falls.",
+        "text": "Reserve camp cord and improvised plant fiber for their intended noncritical uses. Keep them out of any system that supports a person or arrests a fall.",
         "claims": [
           "K09",
-          "K08"
-        ]
-      },
-      {
-        "text": "Recognize that life-safety ropes, harnesses and carabiners require independent standards certification (UIAA/CE/NFPA), documented fall history and formal technical training outside camp craft.",
-        "claims": [
-          "K09",
-          "K08",
+          "K22",
           "ED"
         ]
       },
       {
-        "text": "Never attach bungee cords with open metal hooks under heavy stretch near eye level—rebound hook strikes cause severe eye trauma.",
+        "text": "Keep identified protective equipment with its instructions, traceable product identification and inspection history. Different activities and products have different requirements.",
         "claims": [
-          "K08",
+          "K24",
+          "K22",
+          "ED"
+        ]
+      },
+      {
+        "text": "Separating the two inventories can prevent a mix-up. A labeled case, clean rope or familiar brand does not qualify a user or establish serviceability.",
+        "claims": [
+          "K24",
           "K09",
           "ED"
         ]
@@ -29052,8 +29069,8 @@
         "T06"
       ]
     },
-    "diagram": "Utility cord: tarps & gear | Certified gear: formal training | Zero human weight on camp cord",
-    "visual": "Decision tree enforcing an absolute separation between non-life-safety camp utility cordage and certified technical rescue systems. Conceptual, not to scale.",
+    "diagram": "Label camp cord | Keep protective equipment traceable | Seek qualified help",
+    "visual": "One bin contains a short camp cord marked utility only. A separate closed equipment case has fields for inventory ID and inspection record. Nothing connects the two containers; no human-support system is assembled. Conceptual, not to scale.",
     "reviewer": "Technical rescue, rigging safety and occupational safety"
   },
   {
@@ -30521,27 +30538,24 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Separate conceptual physics drawings (which illustrate force directions, knot topology or load-path principles) from certified engineering specifications backed by laboratory load testing and material grade control.",
+        "text": "The downward arrow in this drawing represents weight. Its length has no force scale and supplies no safe working load.",
         "claims": [
           "K06",
-          "K09",
           "ED"
         ]
       },
       {
-        "text": "Recognize that real field materials—deadwood grain, wet rope, field-tied knots, soil anchors and worn gear—have wide unmeasured variability that invalidates textbook ideal ratios.",
+        "text": "An actual fiber sling record identifies its manufacturer, material, construction and rating for the applicable hitch and angle. Those data cannot be read from a sketch.",
         "claims": [
-          "K06",
-          "K09",
-          "K04"
+          "K22"
         ]
       },
       {
-        "text": "Use ONLY independently certified, manufacturer-rated equipment and qualified technical procedures whenever failure could drop a heavy load onto people or involve human suspension.",
+        "text": "Keep unverified materials and improvised systems away from overhead lifting and human support. Refer consequential work to qualified personnel with the appropriate equipment.",
         "claims": [
           "K09",
-          "K08",
-          "K01"
+          "K22",
+          "ED"
         ]
       }
     ],
@@ -30575,8 +30589,8 @@
         "T02"
       ]
     },
-    "diagram": "Conceptual diagram = principle | Real wood/cord varies widely | Rated loads need certified gear",
-    "visual": "Decision tree separating conceptual mechanical schematics from laboratory-tested manufacturer specifications and life-safety exclusions. Conceptual, not to scale.",
+    "diagram": "Identify force direction | Read equipment identity | Verify applicable rating separately",
+    "visual": "A sample block and downward weight arrow illustrate a force direction without a magnitude. A separate example of an unfilled sling identification record lists manufacturer, construction and rated hitch conditions. Blank fields cannot authorize a lift. Conceptual, not to scale.",
     "reviewer": "Mechanical engineering, rigging safety and editorial governance"
   },
   {
@@ -30902,24 +30916,26 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Feel along tensioned utility ropes for flat mushy sections (indicating crushed internal core strands), stiff glossy melted spots (friction glazing) or fuzzy torn outer sheaths exposing white inner filaments.",
+        "text": "Inspect a loose, fully unloaded rope. In a core-and-sheath construction a breach may expose inner yarns. Follow the exact model instructions for visual and tactile checks.",
         "claims": [
+          "K24",
           "K09",
-          "K08"
+          "ED"
         ]
       },
       {
-        "text": "Check all critical utility knots after initial wind gusts or rain—watch for shrinking tails, distorted loops or loosening coils on slick wet cordage.",
+        "text": "In the second example, fibers have fused together. A glossy surface alone does not establish heat damage; evaluate the actual product and keep suspect equipment out of service.",
         "claims": [
-          "K09",
-          "E16"
+          "K23",
+          "K24"
         ]
       },
       {
-        "text": "Cut out damaged end segments cleanly (fusing synthetic ends carefully away from dry fuels) or retire the entire rope if mid-line core damage or UV powdering appears.",
+        "text": "A shorter exposed tail at the same knot exit is evidence of movement. Withdraw suspect equipment and follow the maker’s disposition. No tail length in the figure is a safe threshold.",
         "claims": [
-          "K09",
-          "C02",
+          "K22",
+          "K24",
+          "K25",
           "ED"
         ]
       }
@@ -30929,7 +30945,7 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Catch cordage wear and knot creep before tensioned tarps, packs or utility lines part unexpectedly.",
     "applies": "Inspecting camp guylines, haul ropes, lashings and tie-downs after storms, heavy friction or long storage.",
-    "equipment": "Visual and tactile inch-by-inch rope inspection in good light.",
+    "equipment": "Unloaded rope, good light, product identification and maker’s inspection directions.",
     "failure": {
       "text": "Reusing a sun-brittle, friction-glazed synthetic cord with an exposed inner core to guy out a shelter in rising wind.",
       "claims": [
@@ -30938,8 +30954,10 @@
       ]
     },
     "verify": {
-      "text": "Confirm uniform round tactile feel, intact unglazed sheath and ample tail security on every active camp knot.",
+      "text": "Separate the suspect line from equipment in use. Visible condition alone gives no residual strength measurement.",
       "claims": [
+        "K22",
+        "K23",
         "K09",
         "ED"
       ]
@@ -30951,8 +30969,8 @@
         "K08"
       ]
     },
-    "diagram": "Glazed sheath or mushy core | Shortening tail warns knot slip | Retire damaged line & re-tie",
-    "visual": "Failure-mode illustration identifying friction-glazed sheaths, crushed cores and creeping knot tails alongside safe retirement cues. Conceptual, not to scale.",
+    "diagram": "Unload before inspection | Recognize sheath breach or fused fibers | Withdraw suspect equipment",
+    "visual": "A cutaway shows the outer braided cover interrupted across a section of rope. Parallel inner yarns are visible at the breach. A second sample has a localized fused patch. Two views at the same knot exit show a shorter exposed tail later. This is an observation of movement, with no safe minimum length or return-to-service test. Conceptual, not to scale.",
     "reviewer": "Rigging safety and materials mechanics"
   },
   {

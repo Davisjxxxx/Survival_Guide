@@ -1,10 +1,11 @@
 {
   "publication": "HOLD",
-  "register_sha256": "1022a911bd2ac64966430fcdc4d5e3304cb1aee8c0df0867d5d2364d9c6c3839",
+  "register_sha256": "bc8c14569f74371142a3752a57393ff60eb4934a72718c5807e0ba222f1f3119",
   "counts": {
-    "completed_editorial_candidate": 250,
-    "queued": 90,
-    "specialist_blocked": 41
+    "completed_editorial_candidate": 258,
+    "external_asset_blocked": 2,
+    "queued": 76,
+    "specialist_blocked": 45
   },
   "tasks": {
     "Z11-R05": {
@@ -4670,7 +4671,7 @@
         "A04-B10",
         "A04-B21"
       ],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Diagnostic evidence boundary",
       "mechanism": "Classify major phytotoxin families / Separate raw hazard from folklore / Keep processing on specialist HOLD",
@@ -4682,7 +4683,7 @@
         "B21",
         "B24"
       ],
-      "source_basis": "B10 §Poisonous plants, berries, and dose-dependent pediatric risk | B11 §Maine case description and editorial note | B21 §Ethnobotanical limits, preparation hazards, and permit rules",
+      "source_basis": "The required plate makes taxon-, plant-part- and toxin-specific clinical comparisons. B10/B11/B21 and the historical brief do not qualify all pairings or mechanisms. Phytotoxicologist and clinical toxicologist must approve the comparison; consumption remains withheld.",
       "batch": "",
       "reviewer": "Phytotoxicologist and clinical toxicologist",
       "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
@@ -4721,7 +4722,7 @@
         "A04-B19",
         "A04-B07"
       ],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Diagnostic evidence boundary",
       "mechanism": "Reject old, buggy, or wet fungi / Never seal fungi in plastic bags / Never eat raw wild mushrooms",
@@ -4735,7 +4736,7 @@
         "B19",
         "B24"
       ],
-      "source_basis": "B05 §Separate fungal voucher collections and microscopic/macro traits | B08 §Mushroom poisoning syndrome classes and specimen retention | B19 §Terrestrial invasive species and roadside contamination hazards",
+      "source_basis": "The requested failure plate links decay, species-dependent metal uptake and distinct raw or heat-stable toxins. A generic spoiled specimen cannot establish these mechanisms or food safety. Refer the exact conditions and exclusions to a mycologist and food toxicologist.",
       "batch": "",
       "reviewer": "Qualified mycologist and food toxicologist",
       "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
@@ -5380,21 +5381,29 @@
       "source_findings": [
         "A04-R18"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Geological specimen and material",
+      "group": "Unloaded cord structures, local wear and product records",
       "mechanism": "Track damp rot and mildew odor / Inspect UV bleaching and fuzzing / Retire frayed or brittle cordage",
       "source_dependencies": "R18 §Natural plant fiber harvest limits and conservation ethics | K04 §Sharpening, Filing and Handle Maintenance",
       "reader_claim_ids": [
-        "K04",
-        "R18"
+        "K22",
+        "R30"
       ],
-      "source_basis": "R18 §Natural plant fiber harvest limits and conservation ethics | K04 §Sharpening, Filing and Handle Maintenance",
-      "batch": "",
+      "source_basis": "R30 Ramesh et al., Textile Research Journal, abstract on processed kenaf fibers; K22 OSHA inspections for damage in manufactured natural-fiber slings. USDA ARS abstract 293009 corroborates fiber separation.",
+      "batch": "W2C-B46",
       "reviewer": "Materials and cordage specialist",
-      "dependencies": "Generic seasonal_timeline box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Materials and cordage specialist review pending.",
       "predecessor_sha256": "fb403b44e38e642bcbadbf6abf0f444b379f1c5b5ddb9a6216db3719b80e7bda",
-      "revised_sha256": ""
+      "revised_sha256": "fceae5e8ff2f30bee371ce3a2be712f51e8ebdb2c2d23c677781d142469274e9",
+      "inspection_inputs": {
+        "reader/Z08-P38.html": "a8789b6c5501b7fbdfb8ea2fc4bf7af083d66f58bcd63568ae5e9c70e90ff5f2",
+        "reader/visuals/Z08-P38.svg": "fceae5e8ff2f30bee371ce3a2be712f51e8ebdb2c2d23c677781d142469274e9",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B46-VISUAL-QA.json": "e02719ee69257fa89853141092f148c21eb6f7a78a8cda03451c230d1bf47d1c"
+      }
     },
     "Z08-P39": {
       "source_findings": [
@@ -5480,7 +5489,7 @@
     },
     "Z08-P43": {
       "source_findings": [],
-      "state": "queued",
+      "state": "external_asset_blocked",
       "priority": "P2",
       "group": "Geological specimen and material",
       "mechanism": "Verify non-native mullein stalk / Check rain and insect pith damage / Avoid toxic hollow-stem lookalikes",
@@ -5491,7 +5500,7 @@
         "C16",
         "R15"
       ],
-      "source_basis": "R15 §Regional wood species, grain, bark, and moisture variability | B11 §Maine case description and editorial note | B14 §Wild parsnip (Pastinaca sativa) phytophotodermatitis",
+      "source_basis": "A04 requires matched, authenticated same-stage stem views for the named dried-stalk and toxic lookalike exclusion. R15/B11/B14 supply no such comparison. Retain the existing brief until provenance-cleared specimens and a botanist are available.",
       "batch": "",
       "reviewer": "Botanist and firecraft instructor",
       "dependencies": "Generic lookalike_diagnostic box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Named comparison lacks matched same-stage source views and expert exclusion review.)",
@@ -5502,22 +5511,32 @@
       "source_findings": [
         "A04-R18"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Geological specimen and material",
+      "group": "Unloaded cord structures, local wear and product records",
       "mechanism": "Confirm lawful non-toxic fiber / Inspect splice & abrasion wear / Never rate natural cord for loads",
       "source_dependencies": "R18 §Natural plant fiber harvest limits and conservation ethics | K04 §Sharpening, Filing and Handle Maintenance | K06 §Forces and Tools > Simple Machines and Mechanical Advantage",
       "reader_claim_ids": [
         "K04",
         "K06",
-        "R18"
+        "K22",
+        "R18",
+        "R30"
       ],
-      "source_basis": "R18 §Natural plant fiber harvest limits and conservation ethics | K04 §Sharpening, Filing and Handle Maintenance | K06 §Forces and Tools > Simple Machines and Mechanical Advantage",
-      "batch": "",
+      "source_basis": "R30 Ramesh et al. industrial kenaf study, abstract; R18 collection and conservation; K22 OSHA Identification and exclusion of old rope for slings. Historical B007A material stays educational.",
+      "batch": "W2C-B46",
       "reviewer": "Cordage and materials specialist",
-      "dependencies": "Generic system_boundary box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Boundary boxes repeat the text without making the isolation or movement relationship visible.)",
+      "dependencies": "Cordage and materials specialist review pending.",
       "predecessor_sha256": "0a4a2c174e4af7015be910aed98baa90949eb3c52ebcedd6612f9183b6beeecc",
-      "revised_sha256": ""
+      "revised_sha256": "8e2268c299f1f9a17938555cc7891a7bbefc3dd6885d2cca72f747147290811d",
+      "inspection_inputs": {
+        "reader/Z08-P44.html": "b2f9e97dde5907eeec9e3adee6297e4250a0b2db23cb05568fe81d6f3899628a",
+        "reader/visuals/Z08-P44.svg": "8e2268c299f1f9a17938555cc7891a7bbefc3dd6885d2cca72f747147290811d",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B46-VISUAL-QA.json": "e02719ee69257fa89853141092f148c21eb6f7a78a8cda03451c230d1bf47d1c"
+      }
     },
     "Z08-P45": {
       "source_findings": [],
@@ -6818,68 +6837,94 @@
         "W2C-E004",
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Unloaded cord structures, local wear and product records",
       "mechanism": "Nylon/Poly: guyline & utility / Polypropylene: floats, slips, UV-weak / Natural fiber: variable & unrated",
       "source_dependencies": "K09 §Cordage, Anchors and Rigging Boundaries | E20 §Camping: What to Bring > Shelter and Sleep System | E16 §Wind Safety > High Wind Hazards",
       "reader_claim_ids": [
-        "E16",
-        "E20",
         "K08",
-        "K09"
+        "K09",
+        "K21",
+        "K22"
       ],
-      "source_basis": "K09 §Cordage, Anchors and Rigging Boundaries | E20 §Camping: What to Bring > Shelter and Sleep System | E16 §Wind Safety > High Wind Hazards",
-      "batch": "",
+      "source_basis": "K21 Samson Rope warning insert, comparison of fiber characteristics and construction. K22 OSHA fiber slings identification. Historical K09 has an unresolved locator and supplies no polymer rating.",
+      "batch": "W2C-B46",
       "reviewer": "Rigging safety and materials mechanics",
-      "dependencies": "Generic comparison box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Panels may lack equivalent viewpoints, shared scale, and a decisive observable difference.)",
+      "dependencies": "Rigging safety and materials mechanics review pending.",
       "predecessor_sha256": "da7fea7565e6cc88f89dd22428990c94845e397fe58ed29a4655f2c9947890ab",
-      "revised_sha256": ""
+      "revised_sha256": "b35f225cda5112e86a633d8299d09067454f76709e6a486f164b4e6825517fd1",
+      "inspection_inputs": {
+        "reader/Z09-P10.html": "ff10a066f9450fe159f1a118ffc5a551b824749f78cedfa175d12f82833f3475",
+        "reader/visuals/Z09-P10.svg": "b35f225cda5112e86a633d8299d09067454f76709e6a486f164b4e6825517fd1",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B46-VISUAL-QA.json": "e02719ee69257fa89853141092f148c21eb6f7a78a8cda03451c230d1bf47d1c"
+      }
     },
     "Z09-P11": {
       "source_findings": [
         "W2C-E004",
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Unloaded cord structures, local wear and product records",
       "mechanism": "Inspect full fiber length / Moving wraps suffer rapid wear / Gentle check ≠ load rating",
       "source_dependencies": "K09 §Cordage, Anchors and Rigging Boundaries | C12 §Background and Procedure > Bow Drill | K08 §Personal Protective Equipment and Work Area Control",
       "reader_claim_ids": [
-        "C12",
         "K08",
-        "K09"
+        "K09",
+        "K22",
+        "K23"
       ],
-      "source_basis": "K09 §Cordage, Anchors and Rigging Boundaries | C12 §Background and Procedure > Bow Drill | K08 §Personal Protective Equipment and Work Area Control",
-      "batch": "",
+      "source_basis": "K22 OSHA fiber-rope slings Inspections and Repairing/Reconditioning; K23 Samson K-100 Cut Strands and Understanding Abrasion. K09 historical locator retained as unresolved.",
+      "batch": "W2C-B46",
       "reviewer": "Materials mechanics and rigging safety",
-      "dependencies": "Generic mechanism box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Generic boxes may omit contacts, force direction, containment or actual component motion.)",
+      "dependencies": "Materials mechanics and rigging safety review pending.",
       "predecessor_sha256": "12260ec4b4f1d91acad3cf9fbf7ca93afab0c52d52a521dca1d307e42d4f7768",
-      "revised_sha256": ""
+      "revised_sha256": "69dd915e5479208efcf851800005ca70b726925349f701702c95e3fac2277adb",
+      "inspection_inputs": {
+        "reader/Z09-P11.html": "0d5f0a380cee2ccb25f6583ae5bf16f1ec479dcda178067d17c2e0333857b09a",
+        "reader/visuals/Z09-P11.svg": "69dd915e5479208efcf851800005ca70b726925349f701702c95e3fac2277adb",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B46-VISUAL-QA.json": "e02719ee69257fa89853141092f148c21eb6f7a78a8cda03451c230d1bf47d1c"
+      }
     },
     "Z09-P13": {
       "source_findings": [
         "W2C-E004",
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Unloaded cord structures, local wear and product records",
       "mechanism": "Tight bend stresses outer fibers / Grit & sharp edges cut sheath / Pad corners & dress knots cleanly",
       "source_dependencies": "K09 §Cordage, Anchors and Rigging Boundaries | K06 §Forces and Tools > Simple Machines and Mechanical Advantage | K08 §Personal Protective Equipment and Work Area Control",
       "reader_claim_ids": [
-        "E16",
-        "K06",
         "K08",
-        "K09"
+        "K09",
+        "K21",
+        "K22",
+        "K23"
       ],
-      "source_basis": "K09 §Cordage, Anchors and Rigging Boundaries | K06 §Forces and Tools > Simple Machines and Mechanical Advantage | K08 §Personal Protective Equipment and Work Area Control",
-      "batch": "",
+      "source_basis": "K21 Samson Rope warning insert, construction and abrasion; K23 Samson K-100 Understanding Abrasion; K22 OSHA sling operating practices and sharp edges. K09 historical scope retained.",
+      "batch": "W2C-B46",
       "reviewer": "Rigging safety and materials mechanics",
-      "dependencies": "Generic cross_section box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Rigging safety and materials mechanics review pending.",
       "predecessor_sha256": "1a90b4da83cf2026384c1bd40f4be88cc66c1f78128c677fa398b65381cf635d",
-      "revised_sha256": ""
+      "revised_sha256": "38e37e9dd64ca9f1efdd687e327f50edd5b3c6da3e326c5cdaa47a025b1d4b2d",
+      "inspection_inputs": {
+        "reader/Z09-P13.html": "f89c567826f8f110cd988c8e1218f1a77ac482aa797296d652ea761e7e5ab595",
+        "reader/visuals/Z09-P13.svg": "38e37e9dd64ca9f1efdd687e327f50edd5b3c6da3e326c5cdaa47a025b1d4b2d",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B46-VISUAL-QA.json": "e02719ee69257fa89853141092f148c21eb6f7a78a8cda03451c230d1bf47d1c"
+      }
     },
     "Z09-P16": {
       "source_findings": [
@@ -6973,7 +7018,7 @@
         "A04-K08",
         "W2C-E004"
       ],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Mechanics and tools",
       "mechanism": "Stored stretch energy / Sharp edge or weak knot parts / Stand clear of snap-back axis",
@@ -6982,7 +7027,7 @@
         "K08",
         "K09"
       ],
-      "source_basis": "K08 §Personal Protective Equipment and Work Area Control | K09 §Cordage, Anchors and Rigging Boundaries",
+      "source_basis": "The registered physical brief calls for a lateral safe-standing area for recoil. Anchor, break point, bends, attachments and stored energy alter the path. K08/K09 supply no universally safe zone; a rigging and occupational safety reviewer must qualify or replace that geometry.",
       "batch": "",
       "reviewer": "Rigging safety and occupational safety",
       "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
@@ -6994,23 +7039,33 @@
         "W2C-E004",
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Unloaded cord structures, local wear and product records",
       "mechanism": "Utility cord: tarps & gear / Certified gear: formal training / Zero human weight on camp cord",
       "source_dependencies": "K09 §Cordage, Anchors and Rigging Boundaries | K08 §Personal Protective Equipment and Work Area Control | T02 §First Aid Steps > Call 9-1-1",
       "reader_claim_ids": [
         "K08",
         "K09",
+        "K22",
+        "K24",
         "T02",
         "T06"
       ],
-      "source_basis": "K09 §Cordage, Anchors and Rigging Boundaries | K08 §Personal Protective Equipment and Work Area Control | T02 §First Aid Steps > Call 9-1-1",
-      "batch": "",
+      "source_basis": "K22 OSHA Natural and Synthetic Fiber Rope Slings, identification, qualified selection and loss of markings; K24 Petzl rope inspection and traceability. Separate intended uses and no rescue procedure.",
+      "batch": "W2C-B46",
       "reviewer": "Technical rescue, rigging safety and occupational safety",
-      "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Technical rescue, rigging safety and occupational safety review pending.",
       "predecessor_sha256": "5f30bf0a048a445fe8248c92931b89051c1646b240dfd9e140ef9e6ce72d75a9",
-      "revised_sha256": ""
+      "revised_sha256": "82692eeaf93b96dd1b835899111013af95fc79daefbb088c628d4e59c2fe942a",
+      "inspection_inputs": {
+        "reader/Z09-P21.html": "e77e91f0b51db67ba9d38ca885f7cae01943f1a160b06751d091bf3c771e1cef",
+        "reader/visuals/Z09-P21.svg": "82692eeaf93b96dd1b835899111013af95fc79daefbb088c628d4e59c2fe942a",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B46-VISUAL-QA.json": "e02719ee69257fa89853141092f148c21eb6f7a78a8cda03451c230d1bf47d1c"
+      }
     },
     "Z09-P22": {
       "source_findings": [
@@ -7336,25 +7391,32 @@
         "W2C-E004",
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Unloaded cord structures, local wear and product records",
       "mechanism": "Conceptual diagram = principle / Real wood/cord varies widely / Rated loads need certified gear",
       "source_dependencies": "K06 §Forces and Tools > Simple Machines and Mechanical Advantage | K09 §Cordage, Anchors and Rigging Boundaries | K04 §Sharpening, Filing and Handle Maintenance",
       "reader_claim_ids": [
-        "K01",
-        "K04",
         "K06",
         "K08",
         "K09",
+        "K22",
         "T02"
       ],
-      "source_basis": "K06 §Forces and Tools > Simple Machines and Mechanical Advantage | K09 §Cordage, Anchors and Rigging Boundaries | K04 §Sharpening, Filing and Handle Maintenance",
-      "batch": "",
+      "source_basis": "K06 NPS Forces and Tools; K22 OSHA fiber sling Identification and Rated loads. Unfilled record for teaching only. K09 historical citation remains unresolved.",
+      "batch": "W2C-B46",
       "reviewer": "Mechanical engineering, rigging safety and editorial governance",
-      "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
+      "dependencies": "Mechanical engineering, rigging safety and editorial governance review pending.",
       "predecessor_sha256": "7de3e22623965f6758ce5d57a28670d921013799cc2a94a14ba78c9a94cd5ce0",
-      "revised_sha256": ""
+      "revised_sha256": "1f440d63d89a91fb19526030d7d96f877402544181250c511ed9eef0604b318d",
+      "inspection_inputs": {
+        "reader/Z09-P45.html": "084b1fd7028316594b2dfba480824dd74c2f2a8a4b3689ed7d10eab5d24d919c",
+        "reader/visuals/Z09-P45.svg": "1f440d63d89a91fb19526030d7d96f877402544181250c511ed9eef0604b318d",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B46-VISUAL-QA.json": "e02719ee69257fa89853141092f148c21eb6f7a78a8cda03451c230d1bf47d1c"
+      }
     },
     "Z09-P46": {
       "source_findings": [
@@ -7447,23 +7509,34 @@
         "W2C-E004",
         "A04-K08"
       ],
-      "state": "queued",
+      "state": "completed_editorial_candidate",
       "priority": "P2",
-      "group": "Mechanics and tools",
+      "group": "Unloaded cord structures, local wear and product records",
       "mechanism": "Glazed sheath or mushy core / Shortening tail warns knot slip / Retire damaged line & re-tie",
       "source_dependencies": "K09 §Cordage, Anchors and Rigging Boundaries | K08 §Personal Protective Equipment and Work Area Control | E16 §Wind Safety > High Wind Hazards",
       "reader_claim_ids": [
-        "C02",
         "E16",
         "K08",
-        "K09"
+        "K09",
+        "K22",
+        "K23",
+        "K24",
+        "K25"
       ],
-      "source_basis": "K09 §Cordage, Anchors and Rigging Boundaries | K08 §Personal Protective Equipment and Work Area Control | E16 §Wind Safety > High Wind Hazards",
-      "batch": "",
+      "source_basis": "K24 Petzl technical notice sections 2–3, core and sheath; K23 Samson K-100 Melted/Glazed Fiber versus compression; K22 OSHA inspection/removal. Product examples remain separate; K09 historical locator retained. K25 Petzl RAD LINE joining knots, laboratory tail-slippage observations only.",
+      "batch": "W2C-B46",
       "reviewer": "Rigging safety and materials mechanics",
-      "dependencies": "Generic failure_mode box template replaces an observable physical, mechanical, anatomical, or spatial relationship (The visible trigger, failure state and safe exit need a subject-specific scene or mechanism.)",
+      "dependencies": "Rigging safety and materials mechanics review pending.",
       "predecessor_sha256": "98a13ff4cfc055916592656482a62e279b818022b28abe9736cde55b25d5a0c3",
-      "revised_sha256": ""
+      "revised_sha256": "769d0db58e4484afb70b9a4da2c5fd0676982db1f7702eb0bc1863a571d45ff1",
+      "inspection_inputs": {
+        "reader/Z09-P51.html": "310b1cde903751f2ea966e923576882fc3bb0223e3517e3d452d2729c024d977",
+        "reader/visuals/Z09-P51.svg": "769d0db58e4484afb70b9a4da2c5fd0676982db1f7702eb0bc1863a571d45ff1",
+        "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+        "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+        "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397",
+        "visual/w2c_technical/qa/W2C-B46-VISUAL-QA.json": "e02719ee69257fa89853141092f148c21eb6f7a78a8cda03451c230d1bf47d1c"
+      }
     },
     "Z09-P53": {
       "source_findings": [
@@ -8804,7 +8877,7 @@
     },
     "Z04-P55": {
       "source_findings": [],
-      "state": "queued",
+      "state": "specialist_blocked",
       "priority": "P2",
       "group": "Water system",
       "mechanism": "Halt exertion in shelter / Screen dehydration and heat signs / Call responders early with location",
@@ -8822,7 +8895,7 @@
         "W09",
         "W15"
       ],
-      "source_basis": "E08 §Protect yourself from heat | E05 §Outside and find shelter | W09 §Overview and water treatment methods",
+      "source_basis": "The task requires a symptom-based dehydration and heat assessment linked to escalation with and without communications. Keep the brief for wilderness medicine, public health and rescue review rather than drawing an unqualified triage pathway.",
       "batch": "",
       "reviewer": "Wilderness medicine, public health and search and rescue",
       "dependencies": "Generic decision_tree box template replaces an observable physical, mechanical, anatomical, or spatial relationship (A shared template may omit the specific physical cue or relationship described by the card.)",
@@ -9046,7 +9119,7 @@
       "source_findings": [
         "A04-L14"
       ],
-      "state": "queued",
+      "state": "external_asset_blocked",
       "priority": "P2",
       "group": "Wildlife and equipment safety",
       "mechanism": "Confirm upland species before any act / Protect all raptors and songbirds / Verify season and blaze clothing",
@@ -9057,7 +9130,7 @@
         "H14",
         "L14"
       ],
-      "source_basis": "H02 §Hunting licenses, zones, seasons, and legal methods | H14 §Migratory Bird Treaty Act federal protections | L14 §Raptor and migratory bird vulnerability to exposed bait sets",
+      "source_basis": "A04 requires authenticated matched bird views for a named protected-species exclusion. Regulatory citations H02/H14/L14 cannot supply the missing original views or an ornithologist identification. Retain the predecessor.",
       "batch": "",
       "reviewer": "Ornithologist and hunter-education reviewer",
       "dependencies": "Generic lookalike_diagnostic box template replaces an observable physical, mechanical, anatomical, or spatial relationship (Named comparison lacks matched same-stage source views and expert exclusion review.)",
@@ -10778,6 +10851,46 @@
       "url": "https://www.msrgear.com/on/demandware.static/-/Library-Sites-cdiSharedLibrary/default/dw576efedd/pdf/manuals/MSR_Tents10_OManual_EN.pdf",
       "revision": "MSR_Tents10_OManual_EN, pp. 2, 4, 7–9"
     },
+    "K21": {
+      "source_id": "SAMSON-FIBERS",
+      "section": "Rope Selection, Comparison of Fiber Characteristics; Firmness, Construction, and Abrasion",
+      "conditions": "Documented nylon, polyester and polypropylene fibers and selected rope constructions",
+      "limitations": "A sample appearance or generic fiber property cannot assign load capacity.",
+      "url": "https://www.samsonrope.com/docs/default-source/default-document-library/warning-insert.pdf",
+      "revision": "Rope Selection, Comparison of Fiber Characteristics"
+    },
+    "K22": {
+      "source_id": "OSHA-FIBER-SLING",
+      "section": "Identification; Inspections; Repairing/Reconditioning; Operating practices",
+      "conditions": "Industrial natural and synthetic fiber rope slings",
+      "limitations": "Industrial sling guidance does not certify camp cord or a life-safety system.",
+      "url": "https://www.osha.gov/safe-sling-use/nat-synth-fiber",
+      "revision": "Identification, inspection and operating practices"
+    },
+    "K23": {
+      "source_id": "SAMSON-K100-INSP",
+      "section": "Understanding Abrasion; Cut Strands; Melted/Glazed Fiber",
+      "conditions": "Inspection examples from Samson K-100 technical bulletin",
+      "limitations": "A sheen alone does not distinguish compression from melting; thresholds are specific to the product.",
+      "url": "https://www.samsonrope.com/docs/default-source/technical-bulletins/k100_inspection_retirement_vertical_format_hr.pdf",
+      "revision": "K-100 inspection and retirement bulletin"
+    },
+    "K24": {
+      "source_id": "PETZL-ROPE-INSP",
+      "section": "Section 2 Nomenclature; section 3 Before and after each use",
+      "conditions": "The core-and-sheath rope covered by this notice",
+      "limitations": "A drawing cannot diagnose an internal defect or put personal protective equipment back into service.",
+      "url": "https://www.petzl.com/sfc/servlet.shepherd/version/download/068Tx00000AQeFjIAL",
+      "revision": "Sections 2 and 3"
+    },
+    "K25": {
+      "source_id": "PETZL-TAIL-TEST",
+      "section": "Laboratory test results: observed tail slippage",
+      "conditions": "Specified cord, knot and laboratory configurations",
+      "limitations": "Test results do not set a camp-cord threshold or authorize a rigging configuration.",
+      "url": "https://www.petzl.com/gb/en/sport/tech-tips/product-information-and-specifications/rad-line-joining-knots/RADsystem-pe04-noeuds-de-jonction-JIVE_SPO_a77w0000000PC2zAAG.html",
+      "revision": "Laboratory impact test observations"
+    },
     "L01": {
       "source_id": "MN-DNR-TRAP",
       "section": "Minnesota trapping licensing, seasons, and statutory limits",
@@ -11689,6 +11802,14 @@
       "limitations": "No failure timing, load measurement or safe approach follows.",
       "url": "https://www.nps.gov/zion/learn/nature/rockfall-in-zion-national-park.htm",
       "revision": "National Park Service article"
+    },
+    "R30": {
+      "source_id": "KENAF-RETTING",
+      "section": "Abstract and comparative material properties",
+      "conditions": "Industrial kenaf samples in the cited study",
+      "limitations": "The experiment gives no field process, exposure time or rating for a handmade cord.",
+      "url": "https://doi.org/10.1177/0040517515576322",
+      "revision": "Textile Research Journal, DOI 10.1177/0040517515576322"
     },
     "T01": {
       "source_id": "ARC",
@@ -12693,7 +12814,7 @@
   },
   "remaining_by_priority": {
     "P1": 28,
-    "P2": 103
+    "P2": 95
   },
   "specialist_holds": [
     {
