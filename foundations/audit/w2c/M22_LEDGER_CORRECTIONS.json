@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-01",
+  "publication": "HOLD",
+  "baseline_commit": "a4d44d04963aab87c594ddfa7f81b53f49c0dc89",
+  "scope": "Final metadata-only sweep of current ledger records for the 46 M22 manuscript cards; root applies exact replacements. No production repository files are changed by this proposal.",
+  "ledger_sha256_at_review": "443097806e986a0924f9a2c10b95f2a4afca3f0bcafec40e7b18b01c8d22278a",
+  "replacement_count": 16,
+  "affected_page_count": 10,
+  "reviewed_ledger_record_count": 21,
+  "replacements": [
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B09",
+      "page_id": "Z12-P09",
+      "field": "card_changes",
+      "old": "Second and third actions now follow the NWS guidance (cloth on the antenna or door; about 10 minutes each hour with the pipe cleared and a window open), citing E28; caption describes the scene.",
+      "new": "M22: kit and fuel preparation cite E61/E68. Emergency engine heat retains the bounded NWS interval, safe exhaust access, staying awake and the garage prohibition. Removed the carbon-monoxide-safe objective and zero CO sleep stage claim. Objective, action 3, stop rule and diagram now state risk reduction and immediate fresh-air escape for suspected CO without delay for checks or shutdown; precautions do not certify safe air. Caption matches the current stranded-vehicle figure.",
+      "reason": "The current metadata predates the four late instruction-surface corrections and omits their immediate-escape boundary.",
+      "supporting_claim_ids": [
+        "E28",
+        "E61",
+        "E68",
+        "C16",
+        "C07"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B13",
+      "page_id": "Z12-P64",
+      "field": "physical_relationship",
+      "old": "The Great Lakes warning tiers on a proportional knots scale (Small Craft 22-33, Gale 34-47, Storm 48-63, Hurricane Force 64+) with the wave and Special Marine Warning notes, above waves growing across the fetch from a sheltered launch.",
+      "new": "NWS Grand Rapids warning tiers appear on a proportional knots scale: Small Craft 22-33, Gale 34-47, Storm 48-63 and Hurricane Force 64+, with the wave and Special Marine Warning notes. Below, waves grow across the fetch from a sheltered launch. Advisory criteria vary by forecast area and are not a safe operating limit for every craft. The wind-against-tidal-current mechanism is addressed in the card but is not drawn.",
+      "reason": "The old physical description generalized the Grand Rapids example to all Great Lakes warning tiers and omitted the local-product limit.",
+      "supporting_claim_ids": [
+        "X29",
+        "X31",
+        "X38"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B13",
+      "page_id": "Z12-P64",
+      "field": "source_basis",
+      "old": "X29 NWS Grand Rapids definitions; X30 NWS Great Lakes mariner's guide; X31 NOAA JetStream Waves (wind speed, duration, fetch).",
+      "new": "X29 NWS Grand Rapids, https://www.weather.gov/grr/marine, Warning and Advisory Definitions: the plate is this forecast-office example, with regional variation bounded by W2C-E160 and the NWS marine FAQ. X31 NOAA JetStream Waves supports wind speed, duration and fetch. X38 NWS Safe Boating Pamphlet, p. 2, While on the Water, Stay Alert, supports the separate opposing-wind/strong-tidal-current action; its regional warning thresholds are not imported. No boat-specific safe crossing limit is supplied.",
+      "reason": "Use the current X29/X31/X38 mappings; the older X30 pamphlet is no longer cited by this card, and the undrawn current mechanism now has bounded primary support.",
+      "supporting_claim_ids": [
+        "X29",
+        "X31",
+        "X38"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B13",
+      "page_id": "Z12-P64",
+      "field": "card_changes",
+      "old": "First action gives the NWS Great Lakes thresholds and Special Marine Warning (X29, X30) and notes coastal differences; fetch action cites X31; X06 citations re-pointed (W2C-E070). The wind-against-tide action keeps X06 and is flagged, undrawn.",
+      "new": "M22: first action, caption and plate labels identify NWS Grand Rapids and require the actual forecast-area product; advisory levels are not universal craft operating limits. The wind-against-tide action now cites X38 instead of X06. The fetch action retains X31. Historical W2C-E070 remains preserved; current source scope is recorded in W2C-E160.",
+      "reason": "The old record falsely says the current action keeps X06 and frames the warning bands as Great Lakes-wide.",
+      "supporting_claim_ids": [
+        "X29",
+        "X31",
+        "X38"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B14",
+      "page_id": "Z14-P23",
+      "field": "physical_relationship",
+      "old": "A sorting table feeding a storage crate of sound, firm, unblemished produce and a use-first crate of nicked, bruised, split or rotting produce, with gentle minimal handling.",
+      "new": "A sorting table feeds two separate containers: sound, firm, unblemished produce goes to long-term storage, while rotten, slimy or moldy produce goes to discard and stays out of food preparation and preservation. Minor bruising on otherwise sound produce is assessed separately and trimmed before use. The figure retains gentle, minimal handling.",
+      "reason": "The old physical description routes rotting produce into a use-first food crate, contrary to the repaired figure and card.",
+      "supporting_claim_ids": [
+        "P40",
+        "P46",
+        "P39"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B14",
+      "page_id": "Z14-P23",
+      "field": "source_basis",
+      "old": "P40 UMN Extension (handle without nicking or bruising; less handling, longer storage; rotting produce spreads disease).",
+      "new": "P40 UMN Extension, Harvesting and Storing Home Garden Vegetables, Harvest: handle gently and select high-quality produce for storage; rotting produce does not keep and can affect other stock. P46 FDA, https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely, Prepare Safely: discard rotten produce, trim minor damage only on otherwise sound produce, and wash under running water before preparation. P39 retains crop-specific storage conditions. No cooking, canning or other preservation recovery of rotten produce is authorized.",
+      "reason": "The current discard route and minor-damage distinction require P46; P40 alone does not accurately describe the newly corrected food-use boundary.",
+      "supporting_claim_ids": [
+        "P40",
+        "P46",
+        "P39"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B14",
+      "page_id": "Z14-P23",
+      "field": "card_changes",
+      "old": "Citations re-pointed to P40; the brush-not-wash clause is flagged (W2C-E075) and the stage label now names gentle handling; caption updated.",
+      "new": "M22: title, objective, actions, failure, verify, stop, diagram and caption now separate sound storage produce, minor damage and rot. Rotten produce is discarded and kept out of food. The brush-not-wash clause is removed; P46 supplies washing before preparation and trimming of minor damage on otherwise sound produce. The plate title, description, drawn labels and expected-label check replace the use-first route with discard. Historical W2C-E075 remains preserved.",
+      "reason": "The old metadata says the removed brush-not-wash clause remains flagged and does not record the repaired unsafe use-first route.",
+      "supporting_claim_ids": [
+        "P40",
+        "P46",
+        "P39"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B18",
+      "page_id": "Z15-P42",
+      "field": "physical_relationship",
+      "old": "Two-panel blackout cascade tracing regional grid loss across fuel pumps, ATMs/card readers, limited cellular backup, and water/septic pressure alongside pre-storm household planning buffers and utility restoration priority order.",
+      "new": "Two panels show a blackout affecting fuel pumps, ATMs and card readers, limited cellular backup, and water or electrically powered household systems, alongside pre-storm household planning buffers. The restoration inset gives Xcel Minnesota public-safety and broad-service priorities as an incident-specific utility example. It does not show a fixed multistage repair sequence or promise a household restoration time.",
+      "reason": "The old physical description still calls the replacement inset a utility restoration priority order.",
+      "supporting_claim_ids": [
+        "D11",
+        "D36",
+        "D30",
+        "D16",
+        "U01",
+        "U08",
+        "U16",
+        "W14"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B18",
+      "page_id": "Z15-P42",
+      "field": "source_basis",
+      "old": "D11 Ready.gov Power Outages (W2C-E087 removes unsourced hours-to-a-day cell-tower backup claim), D16, U01, U08, U16, U17, W14.",
+      "new": "D11 Ready.gov Power Outages supports cascading service-interruption planning; no cell-tower duration is imported. D36 Xcel Energy, https://newsroom.xcelenergy.com/news/xcel-energy-working-to-restore-power-to-customers-after-severe-storms-hit-minnesota, June 10, 2026 Minnesota storm update, crew priorities and Prepare and stay safe: address public-safety hazards, then jobs serving many customers. This is utility-specific and gives no household deadline. D30 retains alternate heat, cooling and medical-power planning; D16, U01, U08, U16 and W14 retain the existing household-buffer sources. Fuel and cash targets are planning choices, not restoration forecasts.",
+      "reason": "The newly sourced restoration inset needs its D36 mapping and bounded incident context instead of implying that D11 supplies a universal repair ladder.",
+      "supporting_claim_ids": [
+        "D11",
+        "D36",
+        "D30",
+        "D16",
+        "U01",
+        "U08",
+        "U16",
+        "W14"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B18",
+      "page_id": "Z15-P42",
+      "field": "card_changes",
+      "old": "Removed unsourced hours-to-a-day cell-tower backup duration per W2C-E087; framed half-tank and cash as planning buffers; caption and stage labels updated.",
+      "new": "M22: replace the fixed restoration ladder and household-delay inference with D36 Xcel Minnesota public-safety and broad-service priorities, with no fixed household restoration time. Update action 3, diagram stages, caption and plate description and drawn restoration labels to the incident-specific scope. Retain household reserves and early relocation planning. The earlier W2C-E087 removal of a cell-tower backup duration remains in effect; half-tank and cash remain planning buffers.",
+      "reason": "The old current-change summary omits the major restoration-source and figure repair.",
+      "supporting_claim_ids": [
+        "D11",
+        "D36",
+        "D30",
+        "D16",
+        "W14"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B24",
+      "page_id": "Z14-P14",
+      "field": "source_basis",
+      "old": "P04: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/harvesting-and-storing-home-garden-vegetables \u2014 Storage conditions; Squash, winter.",
+      "new": "P39/P40 UMN Extension, https://extension.umn.edu/planting-and-growing-guides/harvesting-and-storing-home-garden-vegetables, Storage and Squash, winter: use crop-specific storage conditions and sound harvests. The current card pairs these with its existing P01/P15 household crop and pantry planning references. The illustrated storage capacity and planting-volume match are editorial planning examples, not a crop-yield or complete-nutrition guarantee.",
+      "reason": "P04 is a retired operational citation on this card. The current storage guidance maps to the bounded P39/P40 claims.",
+      "supporting_claim_ids": [
+        "P39",
+        "P40",
+        "P01",
+        "P15"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B24",
+      "page_id": "Z14-P33",
+      "field": "source_basis",
+      "old": "P04: https://www.extension.iastate.edu/keokuk/files/documents/Harvesting%20and%20Storing%20vegetables.pdf \u2014 Iowa State University, Harvesting and Storing Vegetables > Sanitation of storage room.",
+      "new": "P40 UMN Extension, https://extension.umn.edu/planting-and-growing-guides/harvesting-and-storing-home-garden-vegetables, Harvest: select high-quality produce; rotting stock does not keep and can affect other stored vegetables. P46 FDA, https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely, Prepare Safely: discard rotten produce; do not preserve it. P39 supplies crop-specific storage conditions. Layer-by-layer checks, a condition log and cleaning affected equipment are conservative editorial workflow, not a validated inspection schedule.",
+      "reason": "The current record maps P04 to an Iowa State PDF, while the corrected card uses P40/P46/P39 and no longer relies on that legacy claim or locator.",
+      "supporting_claim_ids": [
+        "P40",
+        "P46",
+        "P39"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B26",
+      "page_id": "Z12-P68",
+      "field": "source_basis",
+      "old": "N07: https://www.weather.gov/safety/fog-boating \u2014 Boating in Fog: reduced visibility, collision avoidance, chart, safe location and shipping lanes.",
+      "new": "X39: https://www.weather.gov/safety/fog-boating, Boating in Fog, navigation and safety tips: reduced-visibility disorientation, shipping-lane avoidance, position-finding tools and signals, and holding position only where safe. The current card also retains its broader N07 fog and X05 marine-planning references, but the boating-specific page and depicted traffic-lane exclusion map to X39. No shoreline, stopped position or route is automatically safe.",
+      "reason": "N07 points to the general NWS fog page; the separately verified boating-in-fog URL is the new X39 source and must be mapped correctly.",
+      "supporting_claim_ids": [
+        "X39",
+        "N07",
+        "X05"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B37",
+      "page_id": "Z04-P46",
+      "field": "source_basis",
+      "old": "W06/W13: https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html \u2014 Choosing a container and Don\u2019t use unsafe containers. https://www.cdc.gov/water-emergency/about/index.html \u2014 Steps for boiling water. A storage vessel has no implied heat rating; follow the cookware manufacturer.",
+      "new": "W46/W06 CDC, https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html, Choosing a container and Do not use unsafe containers: food-grade intended use, durable tight-closing vessels and exclusion of former toxic-chemical containers. W01/W02 CDC, https://www.cdc.gov/water-emergency/about/index.html, chemical-contamination exclusion and Steps for boiling water, retain the separate water-treatment boundaries. A storage vessel has no implied direct-heat rating; actual cookware instructions and the card's conservative editorial heat-use exclusion govern.",
+      "reason": "The current container-selection claim is W46. W13 must not remain as the operative support for this repaired card.",
+      "supporting_claim_ids": [
+        "W46",
+        "W06",
+        "W01",
+        "W02"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B37",
+      "page_id": "Z09-P39",
+      "field": "source_basis",
+      "old": "W06/W13/W01: https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html \u2014 Choosing a container, Don\u2019t use unsafe containers, and Storing the water. A separate cloth tool roll is an editorial non-food example. No salvaged vessel acquires a food or heat rating.",
+      "new": "W46/W06 CDC, https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html, Choosing a container and Do not use unsafe containers: known suitable potable vessels and exclusion of former toxic-chemical containers. W35 covers cleaning, sanitizing, labelling and storage, with air-drying after the sanitizer is emptied. W01 retains the chemical-water exclusion. The separate cloth tool roll and actual-cookware heat check are editorial applications; rinsing or appearance does not qualify an unknown or former chemical vessel.",
+      "reason": "Replace the operative W13 mapping with the current W46/W35 claims and keep non-food use and heat suitability separate.",
+      "supporting_claim_ids": [
+        "W46",
+        "W06",
+        "W35",
+        "W01",
+        "W02"
+      ]
+    },
+    {
+      "path": "foundations/audit/w2c/W2C_BATCHES.json",
+      "batch": "W2C-B24",
+      "page_id": "Z14-P79",
+      "field": "source_basis",
+      "old": "P15: https://extension.usu.edu/preserve-the-harvest/research/food-storage-in-home \u2014 Utah State University Extension, Food Storage in Home > storage room and shelf rotation.",
+      "new": "P15 is the existing Ready.gov Food claim, https://www.ready.gov/food, Emergency Food Inventory: non-perishable rotation, dietary needs and tools. P39 UMN Extension, https://extension.umn.edu/planting-and-growing-guides/harvesting-and-storing-home-garden-vegetables, Storage and crop entries, supports crop-specific storage planning. The notebook and using household records for the next planting plan are editorial workflow. This metadata correction does not newly re-verify Ready.gov or map P15 to a Utah State source.",
+      "reason": "The old ledger attaches a Utah State URL to P15, whose actual source row is Ready.gov Food. Correct the source-to-claim mapping using existing current-card claims without adding new evidence.",
+      "supporting_claim_ids": [
+        "P15",
+        "P39"
+      ]
+    }
+  ],
+  "current_claim_source_mappings": [
+    {
+      "claim_id": "C07",
+      "source_id": "CPSC-CO",
+      "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet",
+      "locator": "CO poisoning symptoms; what to do if suspected",
+      "limitations": "CO is colorless and odorless; symptoms mimic viral illness or altitude fatigue and can incapacitate sleepers without waking.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "C16",
+      "source_id": "CDC-CO",
+      "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+      "locator": "Carbon Monoxide Poisoning Basics > Sources and Prevention",
+      "limitations": "Vent cracks and open garage doors do not prevent lethal CO accumulation.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "D11",
+      "source_id": "READY-POWER",
+      "url": "https://www.ready.gov/power-outages",
+      "locator": "Preparing for a power outage; during an outage",
+      "limitations": "Half-tank and cash targets are household planning choices, not predictions of backup limitations.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "D16",
+      "source_id": "READY-FIN",
+      "url": "https://www.ready.gov/financial-preparedness",
+      "locator": "Vital Documents, Cash Reserves, Insurance, and Post-Disaster Recovery",
+      "limitations": "Online-only cloud portals are inaccessible during power and telecom outages.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "D30",
+      "source_id": "READY-POWER",
+      "url": "https://www.ready.gov/power-outages",
+      "locator": "How to Protect Yourself During a Power Outage; Preparing for a Power Outage",
+      "limitations": "Locations, hours, accessibility and pet policies are set locally.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "D36",
+      "source_id": "XCEL-MN-RESTORATION",
+      "url": "https://newsroom.xcelenergy.com/news/xcel-energy-working-to-restore-power-to-customers-after-severe-storms-hit-minnesota",
+      "locator": "Minnesota storm update; crew priorities and Prepare and stay safe",
+      "limitations": "This incident report sets no guaranteed household restoration time and does not authorize customer repairs.",
+      "source_record_checked": "2026-12-01"
+    },
+    {
+      "claim_id": "E28",
+      "source_id": "NWS-W",
+      "url": "https://www.weather.gov/safety/winter-during",
+      "locator": "In a vehicle; outdoors: stay dry, avoid overexertion",
+      "limitations": "Engine-run timing is a general NWS guideline; local responders may direct otherwise.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "E61",
+      "source_id": "CDC-WINTER-SAFE",
+      "url": "https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html",
+      "locator": "Be careful while traveling; If you get stranded",
+      "limitations": "These precautions reduce risk; none proves safe air. Immediate traffic, fire, flood or CO hazards require their own escape response.",
+      "source_record_checked": "2026-12-01"
+    },
+    {
+      "claim_id": "E68",
+      "source_id": "CDC-WINTER-PREP",
+      "url": "https://www.cdc.gov/winter-weather/safety/",
+      "locator": "Furnace and vent check; Get your car ready; Create an emergency car kit",
+      "limitations": "Does not provide vent-installation dimensions, snow removal, roof access, repair or appliance-restart procedures.",
+      "source_record_checked": "2026-12-01"
+    },
+    {
+      "claim_id": "N07",
+      "source_id": "NWS-FOG",
+      "url": "https://www.weather.gov/safety/fog",
+      "locator": "Fog Safety > Visibility Loss and Travel Hazards",
+      "limitations": "Compass bearings alone cannot reveal hidden cliffs, thin ice or drop-offs in zero visibility.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "P01",
+      "source_id": "UMN-GARDEN",
+      "url": "https://extension.umn.edu/planting-and-growing-guides/planting-vegetable-garden",
+      "locator": "Site Selection, Sunlight, Frost Dates, and Short-Season Planning",
+      "limitations": "Microclimates, low frost pockets, and soil clay/sand composition shift local planting windows by weeks.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "P15",
+      "source_id": "READY-FOOD",
+      "url": "https://www.ready.gov/food",
+      "locator": "Emergency Food Inventory > Non-Perishable Rotation, Dietary Needs, and Tools",
+      "limitations": "Do not invent unverified multi-decade shelf lives; commercial \"Best By\" dates reflect quality while damaged, rusted, or dented-seam cans pose safety hazards.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "P39",
+      "source_id": "UMN-STORE",
+      "url": "https://extension.umn.edu/planting-and-growing-guides/harvesting-and-storing-home-garden-vegetables",
+      "locator": "Storage; Basements, Home refrigerators, Root cellars; crop entries (page reviewed 2026)",
+      "limitations": "Home storage guidance; shelf lives are estimates.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "P40",
+      "source_id": "UMN-STORE",
+      "url": "https://extension.umn.edu/planting-and-growing-guides/harvesting-and-storing-home-garden-vegetables",
+      "locator": "Harvest; Onions; Potatoes; Squash, winter (page reviewed 2026)",
+      "limitations": "Garlic curing is not covered on this page.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "P46",
+      "source_id": "W2C_AUDIT_FDA_PRODUCE",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+      "locator": "Prepare Safely",
+      "limitations": "No instruction authorizes cooking, canning or preserving rotten produce. Crop-specific storage and preservation suitability remain separate decisions.",
+      "source_record_checked": "2026-12-01"
+    },
+    {
+      "claim_id": "U01",
+      "source_id": "READY-POWER",
+      "url": "https://www.ready.gov/power-outages",
+      "locator": "Power Outages > Preparing and Responding Safely",
+      "limitations": "Home outage durations vary widely by grid damage; extended winter outages require heat/evacuation contingencies.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "U08",
+      "source_id": "READY-WATER",
+      "url": "https://www.ready.gov/water",
+      "locator": "Water > Emergency Household Supply, Shutoff, and Alternate Indoor Sources",
+      "limitations": "Never use water from radiators, hot-water boilers, or chemically treated toilet tanks for drinking.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "U16",
+      "source_id": "READY-ALERTS",
+      "url": "https://www.ready.gov/alerts",
+      "locator": "Household Emergency Communications During Grid and Cell Outages",
+      "limitations": "Cordless landline handsets and VoIP routers fail immediately when house power drops unless separately backed up.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "W01",
+      "source_id": "CDC-W",
+      "url": "https://www.cdc.gov/water-emergency/about/index.html",
+      "locator": "Water with fuel or toxic chemicals in it",
+      "limitations": "Does not list contaminant-specific lab remediation; applies to emergency consumer decisions only.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "W02",
+      "source_id": "CDC-W",
+      "url": "https://www.cdc.gov/water-emergency/about/index.html",
+      "locator": "Boil > Steps for boiling water",
+      "limitations": "Does not remove dissolved metals, nitrates, fuel, or cyanotoxins.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "W06",
+      "source_id": "CDC-S",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+      "locator": "How to store emergency water; Safe storage containers",
+      "limitations": "Container shelf durability and rotation depend on plastic/material type and storage heat.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "W14",
+      "source_id": "CDC-S",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+      "locator": "How Much Water to Store; Rotation",
+      "limitations": "Backcountry active travel demands vary sharply by exertion, temperature, and humidity.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "W35",
+      "source_id": "CDC-S",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+      "locator": "Cleaning and sanitizing a water storage container; labelling and storage",
+      "limitations": "Page dated 2025-06-27. No rinse step follows sanitizing.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "W46",
+      "source_id": "CDC-S",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+      "locator": "Choosing a container; Don't use unsafe containers",
+      "limitations": "A recycling resin code is not the source's acceptance test. Container selection is separate from cleaning and sanitizing under W35.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "X05",
+      "source_id": "USCG-SAFE",
+      "url": "https://www.uscgboating.org",
+      "locator": "Boating Safety > Float Plans, VHF-DSC, Weather and Abandon-Ship Limits",
+      "limitations": "Open-water craft operations require vessel-specific seamanship beyond general survival cards.",
+      "source_record_checked": "2026-11-24"
+    },
+    {
+      "claim_id": "X29",
+      "source_id": "NWS-GRR-MARINE",
+      "url": "https://www.weather.gov/grr/marine",
+      "locator": "Warning and Advisory Definitions",
+      "limitations": "Great Lakes definitions; coastal thresholds differ by region.",
+      "source_record_checked": "2026-11-28"
+    },
+    {
+      "claim_id": "X31",
+      "source_id": "NOAA-JS-WAVES",
+      "url": "https://www.noaa.gov/jetstream/ocean/waves",
+      "locator": "Waves: wind speed, wind duration and fetch",
+      "limitations": "General principle; local depth and shoreline shape also matter.",
+      "source_record_checked": "2026-11-28"
+    },
+    {
+      "claim_id": "X38",
+      "source_id": "W2C_AUDIT_NWS_BOATING",
+      "url": "https://www.weather.gov/media/ffc/SafeBoatingPamphlet.pdf",
+      "locator": "Page 2: While on the Water, Stay Alert",
+      "limitations": "No safe crossing threshold, boat-specific limit or generalized shallow-water calculation is given. The pamphlet's regional warning thresholds are not imported.",
+      "source_record_checked": "2026-12-01"
+    },
+    {
+      "claim_id": "X39",
+      "source_id": "W2C_AUDIT_NWS_FOG_BOATING",
+      "url": "https://www.weather.gov/safety/fog-boating",
+      "locator": "Boating in Fog: navigation and safety tips",
+      "limitations": "Holding position is conditional on safety; a shoreline or a stopped vessel is not automatically safe. Craft-specific navigation and signaling rules still apply.",
+      "source_record_checked": "2026-12-01"
+    }
+  ],
+  "reviewed_ledger_records": [
+    {
+      "page_id": "Z02-P20",
+      "batch": "W2C-B39",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z02-P45",
+      "batch": "W2C-B51",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z02-P49",
+      "batch": "W2C-R3",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z02-P51",
+      "batch": "W2C-B40",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z02-P52",
+      "batch": "W2C-B40",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z02-P53",
+      "batch": "W2C-B39",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z04-P46",
+      "batch": "W2C-B37",
+      "status": "EXACT_CORRECTIONS_PROPOSED"
+    },
+    {
+      "page_id": "Z09-P39",
+      "batch": "W2C-B37",
+      "status": "EXACT_CORRECTIONS_PROPOSED"
+    },
+    {
+      "page_id": "Z12-P07",
+      "batch": "W2C-B25",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z12-P09",
+      "batch": "W2C-B09",
+      "status": "EXACT_CORRECTIONS_PROPOSED"
+    },
+    {
+      "page_id": "Z12-P10",
+      "batch": "W2C-B09",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z12-P64",
+      "batch": "W2C-B13",
+      "status": "EXACT_CORRECTIONS_PROPOSED"
+    },
+    {
+      "page_id": "Z12-P68",
+      "batch": "W2C-B26",
+      "status": "EXACT_CORRECTIONS_PROPOSED"
+    },
+    {
+      "page_id": "Z14-P14",
+      "batch": "W2C-B24",
+      "status": "EXACT_CORRECTIONS_PROPOSED"
+    },
+    {
+      "page_id": "Z14-P16",
+      "batch": "W2C-B23",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z14-P23",
+      "batch": "W2C-B14",
+      "status": "EXACT_CORRECTIONS_PROPOSED"
+    },
+    {
+      "page_id": "Z14-P24",
+      "batch": "W2C-B14",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z14-P33",
+      "batch": "W2C-B24",
+      "status": "EXACT_CORRECTIONS_PROPOSED"
+    },
+    {
+      "page_id": "Z14-P41",
+      "batch": "W2C-B06",
+      "status": "NO_REMOVED_RULE_ASSERTION_FOUND_IN_SCOPED_FIELDS"
+    },
+    {
+      "page_id": "Z14-P79",
+      "batch": "W2C-B24",
+      "status": "EXACT_CORRECTIONS_PROPOSED"
+    },
+    {
+      "page_id": "Z15-P42",
+      "batch": "W2C-B18",
+      "status": "EXACT_CORRECTIONS_PROPOSED"
+    }
+  ],
+  "changed_manuscript_pages_without_current_ledger_records": [
+    "Z02-P18",
+    "Z02-P24",
+    "Z02-P41",
+    "Z02-P42",
+    "Z11-P40",
+    "Z11-P41",
+    "Z11-P45",
+    "Z12-P01",
+    "Z12-P42",
+    "Z12-P54",
+    "Z12-P57",
+    "Z12-P60",
+    "Z12-P71",
+    "Z12-P72",
+    "Z12-P74",
+    "Z13-P14",
+    "Z13-P24",
+    "Z13-P34",
+    "Z14-P20",
+    "Z14-P22",
+    "Z14-P28",
+    "Z14-P29",
+    "Z14-P34",
+    "Z14-P64",
+    "Z15-P45"
+  ],
+  "preserved_historical_mentions": [
+    {
+      "page_id": "Z02-P49",
+      "field": "card_changes",
+      "reason": "The mention of E25 describes the historical scope repair; it does not cite E25 as current operational support."
+    }
+  ],
+  "caption_alignment_note": {
+    "pages": [
+      "Z12-P57",
+      "Z12-P74",
+      "Z14-P20",
+      "Z14-P29",
+      "Z14-P34"
+    ],
+    "result": "These five final generic-figure caption corrections do not have current W2C ledger records; no ledger row is added or altered for them."
+  },
+  "limits": [
+    "Inspection fields are excluded. Root records the final actual-reader and print inspections separately for all 75 recaptured candidates.",
+    "No disposition, publication hold, specialist assignment, queue item, source row, claim row or historical evidence decision is changed.",
+    "Source mappings use current card claims and existing source records. The Ready.gov P15 mapping correction is not a claim of new live retrieval.",
+    "The full ledger hash is a review snapshot only. Apply each replacement by batch, page ID, field and exact old value, allowing unrelated inspection fields to have changed."
+  ]
+}

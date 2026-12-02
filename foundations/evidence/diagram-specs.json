@@ -350,13 +350,13 @@
     "type": "cutaway",
     "variant": "enclosure",
     "layers": [
-      "Taut outer fly (air gap)",
-      "Open high & low vents",
-      "Dry loft clear of walls"
+      "Model-specific fly separation",
+      "Use designed vents",
+      "Protect dry bedding"
     ],
-    "callout": "Vent warm breath out",
+    "callout": "Condensation can remain",
     "accent": "#79a4b4",
-    "hazard": "Never dry tent with stove"
+    "hazard": "No fuel-burning stove inside"
   },
   "Z02-P25": {
     "type": "v02_artwork"
@@ -408,16 +408,16 @@
   },
   "Z02-P41": {
     "type": "branch",
-    "question": "Would the plan put snow overhead?",
-    "yes": "Use stable surface refuge",
-    "no": "Check terrain and exposure",
-    "stop": "Avoid avalanche runouts and drifting exits"
+    "question": "Roofed snow excavation proposed?",
+    "yes": "Do not build or enter from this guide",
+    "no": "Choose appropriate reachable refuge",
+    "stop": "Avoid avalanche terrain and hidden drainages"
   },
   "Z02-P42": {
     "type": "failure_mode",
-    "cause": "Snow overhead",
-    "correction": "Leave for safer shelter",
-    "cue": "Roof or exit failure"
+    "cause": "Using an unverified snow roof",
+    "cue": "No validated occupancy criteria",
+    "correction": "Do not build or enter from this guide"
   },
   "Z02-P43": {
     "type": "cutaway",
@@ -447,7 +447,7 @@
     "type": "w2c_artwork"
   },
   "Z02-P49": {
-    "type": "v02_artwork"
+    "type": "w2c_artwork"
   },
   "Z02-P50": {
     "type": "v02_artwork"
@@ -1086,11 +1086,11 @@
     "type": "environment",
     "variant": "wind_tree",
     "zones": [
-      "Funneled mountain pass gusts",
-      "Sudden lake-effect snow squall",
-      "Sheltered lower valley refuge"
+      "Exposed wind hazards",
+      "Localized lake-effect snow",
+      "Appropriate refuge"
     ],
-    "callout": "Calm valleys mask 45+ mph ridge gusts and snapping timber"
+    "callout": "Check local warnings; no fixed wind or elevation threshold"
   },
   "Z11-P41": {
     "type": "environment",
@@ -1252,11 +1252,11 @@
     "type": "environment",
     "variant": "terrain",
     "zones": [
-      "Open wind-swept drift corridor",
-      "Snow-hidden creek/ice edge",
-      "Sheltered upland timber refuge"
+      "Wind-driven settled snow",
+      "Hidden drainage voids",
+      "Reachable suitable shelter"
     ],
-    "callout": "Clear sky + wind still creates blinding ground blizzards"
+    "callout": "Ground blizzards can occur with little or no new snowfall"
   },
   "Z12-P02": {
     "type": "w2c_artwork"
@@ -1488,9 +1488,9 @@
   },
   "Z12-P42": {
     "type": "failure_mode",
-    "cause": "Weak snowpack layer collapses under load, wind or rapid warming",
-    "cue": "Recent slides, shooting cracks, hollow whumpf or wet pinwheels",
-    "correction": "Retreat immediately onto disconnected low-angle ground"
+    "cause": "Unstable snow may release",
+    "cue": "Slides, cracks or whumpfing",
+    "correction": "Avoid steep slopes and runouts"
   },
   "Z12-P43": {
     "type": "environment",
@@ -1586,11 +1586,11 @@
     "type": "environment",
     "variant": "watershed",
     "zones": [
-      "Normal low-tide wet bench",
-      "Storm swell + king-tide surge",
-      "High inland bluff bypass trail"
+      "Route-specific tidal cutoff",
+      "Storm water above prediction",
+      "Designated overland route"
     ],
-    "callout": "Check exact local tide table; cross headlands ONLY on falling tide"
+    "callout": "Tide height and route restrictions must both permit passage"
   },
   "Z12-P55": {
     "type": "w2c_artwork"
@@ -1625,7 +1625,7 @@
     "type": "failure_mode",
     "cause": "Coastal salt spray, abrasive beach sand & rolling advection fog",
     "cue": "Seized sandy zippers, overnight blade rust & sudden zero visibility",
-    "correction": "Seal electronics/tools, rinse fresh & hold high ground in fog"
+    "correction": "Stop an uncertain coastal crossing; use a known safe exit"
   },
   "Z12-P61": {
     "type": "environment",
@@ -1685,21 +1685,21 @@
     "type": "environment",
     "variant": "terrain",
     "zones": [
-      "Sunny warm afternoon start",
-      "36\u00b0F evening rain/sleet trap",
-      "Rotten thaw ice & high creeks"
+      "Warm starting conditions",
+      "Cold rain and wet clothing",
+      "Dry layers and rain cover"
     ],
-    "callout": "Shoulder seasons demand full cold-wet layers & shore-only detours"
+    "callout": "Wet conditions can cause dangerous cooling even above freezing"
   },
   "Z12-P72": {
     "type": "environment",
     "variant": "terrain",
     "zones": [
-      "Valley rain & mild air",
-      "Treeline shift to wet snow",
-      "Subfreezing dusk glare-ice lock"
+      "Changing route weather",
+      "Wet snow and cooling",
+      "Reassess clothing and footing"
     ],
-    "callout": "Layer up while fingers work; descend early before trails glaze over"
+    "callout": "Wet surfaces and snowmelt can refreeze as temperatures fall"
   },
   "Z12-P73": {
     "type": "environment",
@@ -1714,9 +1714,9 @@
   "Z12-P74": {
     "type": "decision_tree",
     "gates": [
-      "Water/fuel/daylight >50%?",
-      "Forecast, terrain & health OK?",
-      "Continue within margins"
+      "Resource margin confirmed?",
+      "Local hazards acceptable?",
+      "Stay within planned limits"
     ],
     "abort": "ANY LIMIT CROSSED: Abort early BEFORE reaching point of no return"
   },
@@ -3019,10 +3019,10 @@
   "Z13-P14": {
     "type": "system_boundary",
     "variant": "panel_gen",
-    "zone_a": "OPEN DRIVEWAY\nTailpipe 100% clear of snow",
-    "barrier": "OUTDOOR AIR GAP\nFar from house vents",
-    "zone_b": "ATTACHED GARAGE\nLethal CO backflow even open",
-    "hazard": "NEVER idle a vehicle inside a garage to charge phones or warm up"
+    "zone_a": "PARKED OUTDOORS\nEngine off for charging",
+    "barrier": "ACTUAL EQUIPMENT\nCheck documented limits",
+    "zone_b": "ATTACHED GARAGE\nNever idle, even open",
+    "hazard": "Suspected CO: fresh air immediately; call 911 if communication works"
   },
   "Z13-P15": {
     "type": "w2c_artwork"
@@ -3082,16 +3082,11 @@
     "reason": "Hidden coals inside seemingly cold ash stay hot enough to ignite wood for days"
   },
   "Z13-P24": {
-    "type": "cutaway",
-    "variant": "ground_pit",
-    "layers": [
-      "Snowdrift burying low PVC vent",
-      "Sidewall intake & exhaust pipes",
-      "Clear hand-shoveled airflow channel"
-    ],
-    "callout": "Clear every storm",
-    "accent": "#d4e5ec",
-    "hazard": "Blocked vent = indoor CO"
+    "type": "branch",
+    "question": "Can the furnace vent be checked safely?",
+    "yes": "Observe for snow; follow actual instructions",
+    "no": "Stay clear and use qualified help",
+    "stop": "CO alarm or suspected exposure: fresh air immediately; call 911 if signal"
   },
   "Z13-P25": {
     "type": "w2c_artwork"
@@ -3157,23 +3152,23 @@
     "variant": "utility",
     "steps": [
       {
-        "label": "Food-grade",
-        "detail": "HDPE #2 jugs only (never milk/chem jugs)"
+        "label": "Select vessel",
+        "detail": "Suitable food-grade storage; tight lid"
       },
       {
-        "label": "Soap wash",
-        "detail": "Wash interior cleanly with warm dish soap"
+        "label": "Wash and rinse",
+        "detail": "Wash with soap; rinse completely"
       },
       {
-        "label": "30 s sanitize",
-        "detail": "CDC dilute bleach swirl + safe rinse"
+        "label": "Sanitize and dry",
+        "detail": "CDC recipe; 30 s minimum; air-dry"
       },
       {
-        "label": "Label & rotate",
-        "detail": "Mark DRINKING WATER & date; swap 6 mo"
+        "label": "Fill and date",
+        "detail": "Label drinking water; rotate in 6 mo"
       }
     ],
-    "cue": "Containers that ever held fuel or toxic chemicals can NEVER be made potable"
+    "cue": "Never reuse a vessel that held toxic chemicals"
   },
   "Z13-P35": {
     "type": "correct_vs_wrong",
@@ -3681,23 +3676,23 @@
     "variant": "canning",
     "steps": [
       {
-        "label": "Cool morning",
-        "detail": "Harvest early once heavy dew dries"
+        "label": "Check maturity",
+        "detail": "Use crop-specific harvest guidance"
       },
       {
-        "label": "Sharp cut",
-        "detail": "Leave 1\u20132 in woody stem on winter squash"
+        "label": "Handle gently",
+        "detail": "Prevent breaks, nicks and bruises"
       },
       {
-        "label": "Zero tossing",
-        "detail": "Set roots gently in ventilated crates"
+        "label": "Inspect condition",
+        "detail": "Keep rotten produce out of food"
       },
       {
-        "label": "Fast shade",
-        "detail": "Move out of hot sun immediately"
+        "label": "Match storage",
+        "detail": "Use the conditions for the crop"
       }
     ],
-    "cue": "Avoid brushing wet bean/tomato vines in rain \u2014 spreads fungal spores fast"
+    "cue": "Select sound produce and keep handling gentle and limited"
   },
   "Z14-P23": {
     "type": "w2c_artwork"
@@ -3733,13 +3728,13 @@
     "type": "cutaway",
     "variant": "vessel",
     "layers": [
-      "Tops trimmed \u00bd in above crown",
-      "Barely damp sand/peat (never wet)",
-      "Hold 32\u201340\u00b0F ventilated bin"
+      "Prepared sound produce",
+      "Perforated produce bag",
+      "Crop-specific cold-moist storage"
     ],
-    "callout": "Wrap dense cabbage dry in paper",
+    "callout": "Ventilate and protect from rodents",
     "accent": "#d4e5ec",
-    "hazard": "Soggy sealed bags cause slime"
+    "hazard": "Discard rotten produce"
   },
   "Z14-P30": {
     "type": "w2c_artwork"
@@ -3757,11 +3752,11 @@
     "type": "environment",
     "variant": "terrain",
     "zones": [
-      "10\u201312 in dry straw mulch",
-      "Advancing MN hard frost & voles",
-      "Dig bulk roots indoors pre-freeze"
+      "Carrots: harvest usable roots",
+      "Parsnips: crop-specific late harvest",
+      "Accessible stored food reserve"
     ],
-    "callout": "Outdoor mulch extends late fall \u2014 dig winter stock indoors early"
+    "callout": "A garden bed does not guarantee midwinter food access"
   },
   "Z14-P35": {
     "type": "sequence_plate",
@@ -4012,7 +4007,7 @@
       "Thick vapor-tight freezer wrap",
       "Spaced single layer at \u22640\u00b0F"
     ],
-    "callout": "Max ~2\u20133 lb/cu ft/day unfrozen",
+    "callout": "Load only what freezes within 24 h",
     "accent": "#d4e5ec",
     "hazard": "Narrow-neck glass shatters frozen"
   },

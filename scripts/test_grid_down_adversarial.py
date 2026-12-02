@@ -197,7 +197,7 @@ class GridDownAdversarialTests(unittest.TestCase):
 
     def test_weather_and_multi_hazard_offline_fallbacks(self):
         cases = [
-            ('Z12-P09', [r'stay with the vehicle', r'whiteout', r'tailpipe'], [r'tailpipe', r'never walk blind']),
+            ('Z12-P09', [r'stay with the vehicle', r'whiteout', r'tailpipe|exhaust'], [r'tailpipe', r'never walk blind']),
             ('Z12-P10', [r'downed power line', r'never touch, move or drive'], [r'never go near a downed', r'never touch or clear']),
             ('Z15-P32', [r'heavy visible smoke', r'closed house.*dangerous|cooled space'], [r'offline without airnow', r'cooled space']),
             ('Z12-P32', [r'shade', r'never.*closed parked car', r'rather than walking'], [r'shade beside', r'never walk into heat']),
@@ -402,7 +402,7 @@ class GridDownAdversarialTests(unittest.TestCase):
             ('Z15-P01', [r'wea', r'opt-in', r'noaa weather radio'], [r'wea', r'opt-in', r'noaa']),
             ('Z15-P06', [r'waterproof', r'encrypted offline', r'small-denomination cash'], [r'waterproof', r'encrypted offline', r'\$1–\$20']),
             ('Z15-P08', [r'grab-and-go', r'stay-home', r'never delay an urgent evacuation'], [r'72 hr', r'14–30 day', r'never delay']),
-            ('Z15-P42', [r'limited backup power', r'half-tank', r'restoration order'], [r'fuel pumps stop', r'limited', r'priority order']),
+            ('Z15-P42', [r'limited backup power', r'half-tank', r'incident-specific', r'does not guarantee|no household deadline', r'updates are unavailable|without updates'], [r'fuel pumps stop', r'limited', r'incident-specific', r'no guaranteed']),
             ('Z15-P44', [r'boil water', r'do not drink', r'do not use', r'official utility lab clearance'], [r'microbial only', r'never boil', r'no tap use', r'official clearance']),
             ('Z15-P50', [r'evacuate immediately', r'shelter in place', r'mandatory evacuation orders always override'], [r'evacuate immediately', r'shelter in place', r'mandatory orders always override']),
         ]
@@ -412,6 +412,7 @@ class GridDownAdversarialTests(unittest.TestCase):
                 self.assertTrue(has_all(svg_drawn_labels(pid), svg_req), f'{pid} SVG alone missing required boundary')
         for text in (card_prose(self.cards['Z15-P42']), svg_drawn_labels('Z15-P42'), html_alt('Z15-P42')):
             self.assertNotRegex(text, r'hours to a day')
+            self.assertNotRegex(text.lower(), r'priority order|taps restored last|hospitals.*main feeders|days longer than downtown')
 
     def test_b19_environmental_mountain_and_coastal_figure_alone_and_prose(self):
         b19_cases = [

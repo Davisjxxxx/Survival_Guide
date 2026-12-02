@@ -181,8 +181,8 @@ def z15_p42():
               'elevators, well/septic pumps, and water pressure can drop (triggering Boil Water notices). '
               'Right: practical household planning buffers staged before storms—keeping vehicle fuel above '
               'half-tank, small cash, stored potable water, NOAA/AM-FM radio, and paper contacts/meds—plus '
-              'realistic utility restoration order (downed wires, transmission/substations, hospitals/water '
-              'plants, main feeders, then individual tap lines). Conceptual, not to scale.')
+              'Xcel Energy\'s Minnesota public-safety and broad-service priorities. These are a utility-specific '
+              'example, not a fixed repair sequence or household deadline. Conceptual, not to scale.')
     p.panel(24, 46, 412, 290, 'bad', '✕ CASCADING GRID BLACKOUT')
     p.panel(450, 46, 426, 290, 'ok', '✓ HOUSEHOLD BUFFERS & RESTORATION')
 
@@ -202,7 +202,7 @@ def z15_p42():
         p.text(172, ny + 5, label, 'tiny')
     p.text(44, 314, 'Water pressure loss can trigger Boil Water orders', 'tiny warn')
 
-    # Right: Practical buffers + restoration ladder
+    # Right: Practical buffers + bounded utility-specific restoration guidance
     p.add(f'<rect x="468" y="88" width="390" height="108" rx="7" fill="#ffffff" stroke="{FLOW}" stroke-width="1.6"/>')
     p.text(484, 110, 'PRE-STORM HOUSEHOLD BUFFERS (PLANNING)', 'tiny ok')
     p.lines(484, 134, ['• vehicle fuel ≥1/2 tank & small-bill cash',
@@ -210,10 +210,10 @@ def z15_p42():
                        '• NOAA/AM-FM radio & paper contacts/meds'], 'tiny', pitch=22)
 
     p.add(f'<rect x="468" y="210" width="390" height="108" rx="7" fill="#ffffff" stroke="{INK}" stroke-width="1.5"/>')
-    p.text(484, 232, 'UTILITY RESTORATION PRIORITY ORDER', 'tiny')
-    p.lines(484, 256, ['1. Downed wires -> 2. Transmission & substations',
-                       '3. Hospitals & water plants -> 4. Main feeders',
-                       '5. Side-street & rural taps restored LAST'], 'tiny', pitch=22)
+    p.text(484, 232, 'RESTORATION IS INCIDENT-SPECIFIC', 'tiny')
+    p.lines(484, 256, ['Xcel MN: public-safety hazards first',
+                       'Then jobs serving many customers',
+                       'No guaranteed household repair time'], 'tiny', pitch=22)
 
     p.band('Grid loss hits fuel, ATMs, comms & water; stage buffers early; exit before heat/meds fail')
     return p
@@ -326,7 +326,10 @@ def verify_plates():
     assert 'WEA' in z15_p01().svg() and 'NOAA' in z15_p01().svg()
     assert '$1–$20' in z15_p06().svg() and 'encrypted' in z15_p06().svg()
     assert '72 hr' in z15_p08().svg() and '14–30 day' in z15_p08().svg()
-    assert 'hours to a day' not in z15_p42().svg() and 'PRIORITY ORDER' in z15_p42().svg()
+    restoration = z15_p42().svg()
+    assert 'hours to a day' not in restoration and 'PRIORITY ORDER' not in restoration
+    assert 'RESTORATION IS INCIDENT-SPECIFIC' in restoration
+    assert 'No guaranteed household repair time' in restoration
     assert 'NEVER BOIL' in z15_p44().svg() and 'NO TAP USE' in z15_p44().svg()
     assert 'EVACUATE IMMEDIATELY' in z15_p50().svg() and 'SHELTER IN PLACE' in z15_p50().svg()
     print(f'PASS: {len(PLATES)} W2C-B18 plates parse cleanly and satisfy semantic boundary checks')

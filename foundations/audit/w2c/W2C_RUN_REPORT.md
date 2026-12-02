@@ -2,13 +2,29 @@
 
 **Publication: HOLD. No qualified human approval was added; every acceptance below is an AI-checked editorial candidate.**
 
+## December 1 M22 source and instruction-surface checkpoint
+
+This is the current checkpoint. The sections below it are retained historical milestone reports.
+
+The review edition retains all 1,016 pages and 16 zones. M22 makes 239 field corrections on 46 existing manuscript cards, updates 19 diagram specifications and 27 active SVGs, and adds 14 source records and 18 bounded claims. Decisions W2C-E136 through W2C-E162 record the source work. None of the current operational cards cites the targeted legacy claims E25, X06, P04, P05, P17 or W13. Their historical findings and the four affected owner-frozen Z16 citations remain visible.
+
+The substantive repairs cover snow-shelter and equipment limits, immediate CO escape and engine-off routine charging, route-specific tides, Grand Rapids marine-advisory scope, crop-specific storage, discard of rotten produce, the CDC water-container air-dry sequence, and incident-specific utility restoration. The protected-bird comparison now uses an exclusion label. Generic captions agree with the schematics actually drawn.
+
+W2C-R3 formally supersedes the Z02-P49 snow-cavity illustration with a manufactured surface tent. Its A04/V02 predecessor remains byte-identical. This is one repair task on an existing page. The final register contains **382 tasks: 329 provisional editorial candidates, 50 specialist-blocked, two authenticated-image-blocked and one source-blocked**. No workable task remains queued. The 25 project-wide specialist assignments are separate and still open.
+
+The checkpoint passes 100 regression tests, current-input checks on 52 changed reader surfaces, reinspection of 75 candidates across 14 batches, 1,016-vector bounds/collision checks, all W2C/A04 custody gates and 11 RT01 acceptance receipts. All 37 tagged proofs are current; none is withheld. The compact atlas remains separate and unpromoted. Package inventories and member hashes are verified, with each repository volume below the 45 MiB ceiling.
+
+The detailed audit is [M22_SOURCE_AND_SURFACE_REPAIRS.md](M22_SOURCE_AND_SURFACE_REPAIRS.md); exact before/after fields, evidence, provenance and current receipt hashes are in [M22_CHANGESET.json](M22_CHANGESET.json). The previously reported unpushed 45-card/21-claim pass was unavailable and is not counted as recovered work. This continuation starts from verified commit `a4d44d04963aab87c594ddfa7f81b53f49c0dc89`.
+
+Draft PR #11 remains open and unmerged. Publication remains **HOLD**. No specialist, human, field, physical-print, diagnostic-image or rights approval was added.
+
 ## December 1 final technical register and M21 review edition
 
 All 381 registered tasks have a disposition. The review edition contains 328 provisional editorial candidates. Of the other 53 tasks, 50 require specialist work, two require authenticated comparison photographs and one requires a source-specific material comparison. No technical tasks remain queued. The 25 project-wide specialist assignments are separate from this task count.
 
 The supplied checkpoint was `2380cfb4f41639e9e0cc0731188dc3de9bc4017d`. Work beyond it, including the M8 safety regression checkpoint `0ba6d8ea88c6535aa48e2b7a9df689928d06d9d3`, is preserved in branch history. The edition adds 217 candidates to the supplied 111. B52–B55 contributed 31 plates covering stove and water safety, unlit fire kits, wildlife and wood observations, workpiece support, and camp hardware.
 
-Z08-P45 needs a controlled source comparison for resin-rich wood and matched wood dust. Z08-P43 needs authenticated dry stalk and lookalike photographs. Z06-P23 needs an authenticated, matched waterfowl comparison. Z09-P16, P17 and P18 retain their predecessor artwork and corrected reader briefs. H06 needs to check the actual multi-part knot geometry and the limits of claims about the specified cord and anchor. These three briefs have no completed plate credit.
+Z08-P45 needs a controlled source comparison for resin-rich wood and matched wood dust. Z08-P43 needs authenticated dry stalk and lookalike photographs. Z06-P23 needs an authenticated, matched upland-game/protected-bird comparison. Z09-P16, P17 and P18 retain their predecessor artwork and corrected reader briefs. H06 needs to check the actual multi-part knot geometry and the limits of claims about the specified cord and anchor. These three briefs have no completed plate credit.
 
 All 16 canonical zones, 1,016 allocated pages, 75 atlas entries and 342 upstream links are retained. The compact atlas stays separate. The 157 diagnostic photography requirements, 68 non-diagnostic realistic briefs and 12 clinical holds remain in their respective registers. Reviewers can open the specialist packet index in this directory. The machine-readable per-task report is `W2C_COMPLETION.json`; the event history is `W2C_WORK_EVENTS.json`. A qualified finding or new authenticated evidence can reopen a specific blocked task. Publication remains on HOLD.
 

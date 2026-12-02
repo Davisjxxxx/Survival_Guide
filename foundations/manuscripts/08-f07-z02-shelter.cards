@@ -75,7 +75,7 @@ equipment: Weather forecast showing wind shift direction, shelter guyline kit an
 action: Observe cloud motion, tree sway, snow drift tails and forecast frontal passages to identify both current wind direction and expected overnight wind shifts. @E15,E16,ED
 action: Aim the lowest, narrowest or most reinforced side of the shelter into the expected wind and place the door on the leeward or crosswind side to limit blowing rain and drifting snow. @E15,E16,E20
 action: Avoid pitching an open tarp mouth directly into oncoming wind—open fronts act like parachutes that tear tie-outs and strip away trapped calm air. @E16,E05
-failure: Facing a tent door into an approaching cold front because the sunset view faces west, flooding the vestibule and packing snow across the zipper. @E15,E16,E25
+failure: Choosing a tent orientation for the view while ignoring the model instructions, changing wind and a clear exit. @E51,ED
 verify: Confirm the windward profile is low and guyed cleanly while the doorway opens into calmer leeward air with a clear exit. @E15,E16,ED
 stop: If shifting gusts push against an exposed broad wall and threaten pole or anchor failure, re-orient before dark or move to a more sheltered site. @E16,E05
 diagram: Wind hits narrow low profile | Door faces calmer leeward side | Watch for frontal wind shift
@@ -102,10 +102,10 @@ applies: Any outdoor or travel disruption where multiple shelter options might b
 equipment: Local map, weather alerts and realistic assessment of travel distance and visibility.
 action: For lightning, enter a substantial building with electricity or plumbing, or a fully enclosed metal-topped vehicle with the windows up. A tent or open picnic shelter is inadequate. @E07,E24
 action: Choose a campsite and equipment that suit ordinary conditions. Identify hazard-specific refuge or an exit before severe weather arrives. @E03,E20,E07,E17
-action: If stranded in a winter storm, follow the vehicle-specific guidance. Do not leave a safe vehicle to search blindly for another shelter. @E14,E25
+action: If stranded in a winter storm, follow the vehicle-specific guidance. Do not leave a safe vehicle to search blindly for another shelter. @E14,E61
 failure: Spending hours building a shaky branch hut while a trailhead vehicle or ranger shelter sits safely twenty minutes back along a verified road. @E14,E05,ED
 verify: Identify the hazard, a refuge appropriate to that hazard and a safely reachable route. @E24,E14,ED
-stop: Never leave a safe building or stranded winter vehicle into blinding visibility or severe storm hazards just to try a different shelter. @E14,E17,E25
+stop: Do not leave a safe building or stranded vehicle to search blindly through poor winter visibility. Move only when the present location is dangerous or a safe route to appropriate refuge is established. @E14,E60,T06,ED
 diagram: Identify the actual hazard | For lightning use proper refuge | Check safe access
 visual: A substantial building and a fully enclosed, metal-topped car with closed windows are examples of lightning refuge. A fabric tent has a rejection mark. The comparison concerns lightning only; other hazards require different choices. Conceptual, not to scale.
 reviewer: Emergency management and wilderness shelter
@@ -153,17 +153,17 @@ visual: Mechanism diagram mapping conductive, convective, evaporative and radiat
 reviewer: Cold-weather shelter and wilderness medicine
 
 Z02-P24 | Control interior condensation with airflow and rainfly clearance | B012 P18 and NPS camping shelter guidance; new manuscript
-objective: Prevent exhaled water vapor and damp gear from soaking sleeping bags and frosting inner shelter walls.
+objective: Reduce condensation and keep sleeping insulation away from wet fabric and gear; no tent configuration guarantees dry bedding.
 applies: Occupied single-wall or double-wall tents, bivies and tarps in cool, humid or freezing weather.
-equipment: Tent with functional upper and lower vents, rainfly guylines, absorbent cloth and dry storage bags.
-action: Keep manufacturer-designed high and low vents open—even in cold weather—so warm moist breath escapes upward rather than condensing onto fabric and dripping onto bedding. @E05,E20,E25
-action: Guy out the rainfly cleanly so a continuous air gap separates the wet outer fly from the breathable inner tent wall; fabric touching fabric wicks water straight inside. @E20,E05,ED
-action: Keep wet boots, rain shells and packs out of dry sleeping spaces where practical, and wipe down interior frost or condensation gently before packing or shifting bags. @E10,E20,ED
-failure: Zipping every tent vent completely shut in cold air to stay warm, turning the shelter interior into a dripping condensation chamber that wets sleeping loft. @E05,E10,E25
-verify: Confirm upper/lower vents remain clear, rainfly stands off the inner canopy and sleeping bags stay clear of damp wall edges. @E20,E25,ED
+equipment: Tent instructions, designed vents, compatible guylines and dry storage bags.
+action: Use the tent model’s designed vents to reduce condensation. Ventilation cannot guarantee dry fabric or bedding in every condition. @E62
+action: Pitch and guy the rainfly according to the model instructions so it stays separated from the inner tent. Do not infer that one gap size suits all tents. @E62,ED
+action: Keep wet gear away from bedding where practical and follow the model’s care instructions. @E62,ED
+failure: Closing the designed vents and storing wet gear beside bedding, then assuming the sleeping insulation will stay dry. @E62,ED
+verify: Check the model’s vent settings and fly clearance, and keep bedding away from damp fabric. @E62,ED
 stop: Never run a stove, candle or heater inside a tent to dry condensation; if wet bedding compromises warmth, replace with dry reserves or relocate to safer refuge. @C05,C16,E06
-diagram: Open high and low vents | Keep fly-to-inner air gap | Protect dry sleeping loft
-visual: Cutaway view of a double-wall tent illustrating warm vapor airflow out upper vents, rainfly clearance gap and dry bedding separation. Conceptual, not to scale.
+diagram: Use designed vents | Follow model fly clearance | Protect dry bedding
+visual: Conceptual double-wall tent section showing model-specific fly separation, designed ventilation and dry bedding kept away from wet fabric. No vent position, gap dimension or dry-air guarantee is supplied. Conceptual, not to scale.
 reviewer: Cold-weather shelter specialist
 
 Z02-P25 | Layer groundsheets without funneling rainwater under the tent floor | B012 P12 and NPS camping gear; new manuscript
@@ -390,31 +390,31 @@ diagram: Separate sleeping and fire areas | Recognize spark damage | Use the no-
 visual: An open-sided windbreak covers an insulated ground pad. In a separate detail, a moving spark reaches the surface of a fabric swatch and a small hole interrupts the fabric. The two drawings have independent scales and show no campfire-to-shelter setback. Conceptual, not to scale.
 reviewer: Fire prevention and cold-weather shelter
 
-Z02-P41 | Recognize why snow trenches require training, tools and roof-stability checks | B012 P15 snow trench; adapted historical material
-objective: Understand the collapse, drift-burial and exhaustion hazards of excavated snow trenches before attempting any digging.
+Z02-P41 | Avoid unverified roofed snow trenches | B012 P15 preserved as historical context; conservative editorial exclusion
+objective: Recognize the limits of this guide: it does not validate a roofed snow excavation or a snow shelter construction procedure.
 applies: Winter snowpack environments; this card states hazard boundaries and is NOT an untrained construction specification.
-equipment: Formal winter training, avalanche check, snow shovel, dry reserve layers and rescue communication plan.
-action: Prefer existing stable buildings, safe vehicles or rated tents over digging snow when exposure, wind or fatigue is rising—digging burns heavy energy and causes dangerous sweating. @E14,E10,E25
-action: Exclude avalanche slopes, cornices, stream channels and unstable granular snow; snow depth alone NEVER proves roof strength or block cohesion. @E23,E04,ED
-action: Avoid roofed excavations in this guide. Use stable surface shelter and insulation or an established refuge. Tools or training alone do not establish roof capacity at a specific site. @E23,E25,ED
-failure: Digging a roofed snow trench with bare gloves in sugary unconsolidated snow, soaking clothing with sweat and risking sudden slab collapse. @E10,E23,E25
+equipment: Dry reserve layers, suitable surface shelter and a rescue communication plan; no equipment list validates a snow roof.
+action: Prefer a safely reachable established refuge and dry insulation. Avoid exhausting digging or sweat-soaked clothing while already exposed to cold. @E14,E10,E60,ED
+action: Avoid avalanche terrain and stream channels. Do not use snow depth, appearance or a hand test as a roof-strength assessment. @E23,E67,ED
+action: Do not construct, enter or sleep beneath a roofed snow excavation on the basis of this guide. Neither tools nor training alone establish that a particular roof is safe. @E23,ED
+failure: Treating snow depth or a diagram as proof that an excavated roof can support itself while digging so hard that clothing becomes wet with sweat. @E10,ED
 verify: Confirm avalanche terrain is excluded, dry layers stay protected from sweat and no occupant sleeps beneath an unverified snow roof. @E23,E10,E05,ED
-stop: Leave if an excavation shows movement, drift affects exit, or exposure worsens. Get to safer ground without entering runout terrain and seek help. @E23,E25,T06
-diagram: Depth ≠ roof strength | Sweat & collapse hazards | Unroofed windwall or rated refuge
-visual: Cutaway hazard schematic of a snow trench illustrating unvalidated roof loading, drift-blocked exit risk and mandatory escape clearance. Conceptual, not to scale.
+stop: Leave an excavation if movement, exit obstruction or worsening exposure is observed. Avoid avalanche runout terrain, protect against further cooling and seek emergency help when communication is available. @E23,E06,T06,ED
+diagram: Depth does not prove roof strength | Avoid exhausting excavation | Choose appropriate reachable refuge
+visual: Conceptual decision schematic rejecting construction or entry into a roofed snow excavation on the basis of this guide. It provides no roof test, construction method, escape clearance or occupancy approval. Conceptual, not to scale.
 reviewer: Cold-weather shelter and snow-safety specialist
 
-Z02-P42 | Recognize why snow caves and quinzhees carry collapse and air hazards | B012 P16 snow cave / quinzhee; adapted historical material
-objective: Identify fatal collapse, suffocation, drifting-exit and carbon monoxide boundaries that make excavated snow caves advanced-only.
+Z02-P42 | Recognize the limits of unverified snow-cave and quinzhee guidance | B012 P16 preserved as historical context; no approved construction or occupancy procedure
+objective: Recognize an unverified shelter proposal and preserve the prohibition on construction or entry based on this guide.
 applies: Deep-snow backcountry zones; strictly an informational hazard boundary, NOT an approved improvised survival procedure.
-equipment: Qualified winter instructor supervision, avalanche evaluation, dedicated shovels, snow probe/markers and CO-free heat rules.
-action: Treat snow caves and quinzhees as structural systems requiring specialized training, proper snow sintering evaluation and supervised practice—never as a no-gear emergency shortcut. @E23,E25,ED
-action: Recognize four acute hazards inside snow enclosures: unverified ceiling collapse (especially during warming or rain-on-snow), blocked ventilation holes, snow-drifted exits and rapid lethal CO from any stove or candle. @C05,C16,E25
-action: Avoid avalanche runouts, unstable snow and cornices. Treat this as hazard recognition; do not enter, excavate or test an overhead snow cavity using the diagram. @E23,E25,ED
-failure: Attempting an unsupervised quinzhee in wet warming snow or lighting a small camp stove inside a snow cave to warm the air. @C05,C16,E25
-verify: Confirm that without qualified training and suitable snowpack, the group chooses existing refuge, rated winter tent or surface windbreak and rescue signaling instead. @E05,E14,T06,ED
+equipment: Appropriate surface shelter, dry insulation and rescue communication; no listed equipment establishes safe occupancy.
+action: Avoid avalanche terrain and seek appropriate reachable refuge. This guide provides no validated snow-cave or quinzhee construction, roof-stability or occupancy criteria; do not use the drawing to build or enter one. @E23,E05,ED
+action: An exit or ventilation opening does not establish safe occupancy. Never operate fuel-burning camping equipment inside a snow enclosure. @C05,C16,ED
+action: Avoid avalanche runouts, unstable snow and cornices. Do not enter, excavate or test an overhead snow cavity using the diagram. @E23,ED
+failure: Treating an unverified snow enclosure as approved shelter, or lighting a camping stove inside it. @C05,C16,ED
+verify: Confirm that the group has a safely reachable refuge or appropriate surface shelter. Training, tools and a ventilation hole do not qualify a snow enclosure under this guide. @E05,E14,T06,ED
 stop: Exit immediately to fresh air and safer shelter if collapse, an obstructed exit or poor air is suspected. Seek emergency help for symptoms of CO exposure or serious cold illness. @E23,C07,T03
-diagram: Roof can fail without warning | Drift can block exit and air | Use stable surface refuge
+diagram: No roof validation | No occupancy or ventilation approval | Choose appropriate reachable refuge
 visual: Hazard schematic. Layout gives no construction, ventilation or occupancy criteria.
 reviewer: Cold-weather shelter, avalanche and carbon monoxide safety
 
@@ -451,11 +451,11 @@ objective: Recognize added roof weight and deformation, and keep an exit availab
 applies: Occupied manufactured tents and tarps during wet snow, sleet or heavy overnight snowfall.
 equipment: Light, suitable cold-weather clothing and a preplanned substantial refuge.
 action: Snow adds weight to the roof. Similar depths can represent different water contents, and tents differ in how they handle loading. @E55,W41
-action: A change in the roof contour, binding door or damaged pole is a reason to leave while a safe route remains. Do not work beneath a deformed roof. @E25,E55,ED
+action: A change in the roof contour, binding door or damaged pole is a reason to leave while a safe route remains. Do not work beneath a deformed roof. @E55,ED
 action: Follow the specific model’s weather limits and care instructions. A smooth roof or a clear door does not establish safe load capacity. @E55,E20,ED
-failure: A sagging roof and obstructed exit can worsen while an occupied tent continues to collect snow. @E25,E55,ED
-verify: Identify the changed profile and an open exit. Move to substantial shelter if conditions or equipment are uncertain. @E25,E55,ED
-stop: If wet snow loads faster than you can safely clear it, poles bend sharply or fabric tears, exit immediately while routes remain passable and move to substantial shelter. @E25,E14,E05
+failure: Remaining beneath a deformed tent roof because the snow depth appears small or the doorway still opens. @E55,ED
+verify: Identify the changed profile and an open exit. Move to substantial shelter if conditions or equipment are uncertain. @E55,ED
+stop: Leave while a safe exit remains if the roof deforms, a pole is damaged, a door binds or conditions exceed the model’s limits. Move to safer reachable shelter; do not delay below a deformed roof to remove snow. @E55,E20,ED
 diagram: Notice added weight | Compare the roof profile | Leave before an exit is blocked
 visual: Two sections show an unoccupied tent profile before and after snow accumulates. A dashed contour retains the earlier roof shape; the visible roof sags beneath a snow layer. Downward arrows show added weight. The drawing gives no safe snow depth, duration or pole capacity. Conceptual, not to scale.
 reviewer: Cold-weather shelter and equipment safety
@@ -502,18 +502,18 @@ diagram: Trace the fly drip line | Look for an exposed footprint | Leave a flood
 visual: A side cutaway shows a tent floor above a footprint that projects beyond the fly drip line. Rain falling onto the exposed lip can run between the sheet and the tent floor. The water path is one possible cause of a wet floor, not a leak diagnosis. Conceptual, not to scale.
 reviewer: Shelter equipment and flood safety
 
-Z02-P49 | Prevent drifting snow from sealing shelter exits and high vents overnight | Ready.gov winter weather and B012 P18; new manuscript
-objective: Keep winter shelter doorways and ventilation openings clear during blowing snow so air exchange and escape stay intact.
+Z02-P49 | Check winter shelter exits and designed vents as snow drifts | NWS ground blizzards, MSR condensation limits and conservative exit planning
+objective: Keep an actual exit usable and follow model-specific ventilation instructions; neither check proves safe air or guarantees escape.
 applies: Tents, vehicles, cabins and winter camps during snowstorms or strong ground-blizzard drifting.
-equipment: Small scoop or gloved hand, headlamp, interior exit marker and dry spare layers.
-action: Recognize that wind-driven snow drifts rapidly in the lee of shelters and vehicles, quietly burying lower vents, zippers and doors even after snowfall stops. @E25,E15
-action: Schedule periodic awake checks during overnight storms to clear drifted snow from doorways, high vents and—for vehicles—exhaust areas, ensuring unobstructed breathing air and egress. @E25,C05,ED
-action: Keep a small scoop or snow clearing tool reachable inside the shelter entrance so occupants are never trapped behind a wind-packed drift slab. @E25,ED
-failure: Waking to a wind-packed snow wall blocking the sole tent door and sealing perimeter vents airtight. @E25
-verify: Confirm both air vents and primary doorway open cleanly to outside air and a clearing tool stays staged just inside the exit. @E25,ED
-stop: If drifting snow continuously seals the shelter or interior air feels stale and humid, vacate to substantial shelter when safely reachable or call for rescue assistance. @E25,C07,T06
-diagram: Wind drifts snow in lee | Vents & door risk burial | Check & clear periodically
-visual: Cutaway view of a winter shelter showing leeward snow-drift accumulation against doorway and vent openings with staged inside clearing tool. Conceptual, not to scale.
+equipment: Headlamp, suitable clearing equipment, dry layers and an identified safer refuge.
+action: Wind can move existing snow even after snowfall stops. Recheck whether snow obstructs the actual doorway or the model’s ventilation openings. @D33,E62,ED
+action: Keep a passable exit and follow the model’s ventilation instructions. Do not interpret a clear vent, fresh smell or periodic check as proof of safe air. @E62,C07,ED
+action: Keep necessary light and suitable clearing equipment reachable, but do not rely on a tool as a guarantee that a buried exit can be opened. @E02,ED
+failure: Assuming a staged shovel or a scheduled check guarantees that a drifting doorway will remain usable. @ED
+verify: Check that occupants can open the actual exit and that designed vents are unobstructed. Do not occupy a shelter whose exit or ventilation cannot be maintained. @E62,ED
+stop: Leave for safer reachable refuge before the exit becomes unusable. For suspected CO exposure, escape to fresh air immediately and call 911 when communication works; do not wait to clear snow or investigate. @C07,T06,ED
+diagram: Wind can move existing snow | Check the actual exit and vents | Leave before access is lost
+visual: Conceptual manufactured surface tent with an actual open doorway, an outward exit arrow, a model-defined vent and drifting snow outside. The vent position varies by model. Check or clear only from safe access and leave before access is lost; the drawing gives no air-quality or escape guarantee. No snow cavity, construction dimensions or combustion equipment are shown. Conceptual, not to scale.
 reviewer: Cold-weather shelter and winter response
 
 Z02-P50 | Keep fuel stoves, lanterns and heaters completely outside tents and vestibules | CPSC camping equipment and CDC CO basics; new manuscript
@@ -534,25 +534,25 @@ Z02-P51 | Keep vehicle exhaust clear of snow and recognize idling CO danger | NW
 objective: Prevent lethal exhaust intrusion when using a stranded vehicle as temporary winter weather shelter.
 applies: Vehicle immobilized in snowdrifts, blizzards or storm closures where staying with the vehicle is safer than walking into poor visibility.
 equipment: Dry blankets/layers, shovel or snow scraper, phone/radio, visibility marker and working CO awareness.
-action: Use dry layers and blankets while sheltering in a vehicle. Engine heat is not a substitute for a winter emergency kit. @E14,E05,E25
+action: Use dry layers and blankets while sheltering in a vehicle. Engine heat is not a substitute for a winter emergency kit. @E61
 action: Snow can obstruct the tailpipe and allow carbon monoxide to enter the cabin. Leave the engine off when the outlet is blocked or you cannot verify it is clear. @E14,C16
 action: Never run a vehicle in a garage or other enclosed area. Follow NWS stranded-vehicle guidance for the conditions. A window opening or lack of odor cannot establish safe air. @C16,C07,E14
-failure: Falling asleep with an idling car while blowing snow packs around the rear bumper and channels odorless carbon monoxide into the cabin. @E14,E25,C16,C07
-verify: Confirm tailpipe clearance visually before any brief engine run, stay awake while running and keep everyone alert for headache or dizziness. @E25,C07,ED
+failure: Sleeping in an idling vehicle while snow obstructs the exhaust and odorless carbon monoxide enters the cabin. @E61,C07
+verify: Before any brief engine use, verify that the exhaust outlet is clear and stay awake. If clearance cannot be safely checked, keep the engine off. A clear outlet or absent symptoms does not prove safe cabin air. @E61,C07,ED
 stop: If CO exposure is suspected, get everyone to fresh air immediately and call 911. Do not delay escape to investigate or clear the exhaust. @C07,C16,T02
 diagram: Identify the outlet | Recognize drifting snow | Leave engine off when exhaust is obstructed
 visual: A parked car is shown from the side. An enlarged rear detail shows a tailpipe outlet buried in snow. The detail is a reason to leave the engine off. Carbon monoxide has no warning smell, and this drawing cannot verify the condition of an actual exhaust system. Conceptual, not to scale.
 reviewer: Winter response, carbon monoxide safety and emergency medicine
 
 Z02-P52 | Maintain clear interior air exchange and recognize carbon monoxide symptoms | CPSC CO fact sheet and CDC CO basics; new manuscript
-objective: Ensure continuous fresh-air circulation in any occupied shelter and spot early carbon monoxide poisoning cues before incapacitation.
+objective: Recognize CO alarms or suspected exposure and leave promptly. Ventilation, absent odor and absent symptoms cannot establish safe air.
 applies: Tents, cabins, campers, vehicles and household rooms during winter storms or power outages.
 equipment: Battery-backed CO alarm (for cabins, campers and homes), unobstructed vents and pre-agreed outdoor fresh-air rally point.
-action: Keep shelter air pathways unobstructed by gear, snow or improvised plastic seals; verify battery-backed CO alarms work on every level and outside sleeping areas in cabins and homes. @C09,E25,E24
+action: Follow the shelter’s ventilation instructions and keep its designed openings unobstructed. In cabins and homes, maintain CO alarms on every level and outside sleeping areas. Ventilation and alarms do not authorize indoor camping stoves or other prohibited fuel-burning equipment. @E62,C09,C16,ED
 action: Watch every occupant for flu-like CO warning symptoms without fever—headache, dizziness, weakness, nausea, vomiting, chest pain or confusion—knowing sleepers can be overcome without waking. @C07,C16
 action: Treat simultaneous symptoms in more than one person or pet inside an enclosed space as suspected CO poisoning until proven otherwise. @C07,C16,ED
 failure: Dismissing group headaches and nausea inside a heated cabin or camper as tiredness or mild altitude sickness and going back to sleep. @C07,C05
-verify: Confirm fresh-air vents are open, zero unvented fuel appliances run indoors and every occupant knows the immediate exit route to fresh air. @C09,C16,ED
+verify: Confirm that prohibited fuel-burning camping appliances are absent, the shelter’s intended ventilation is maintained and occupants know the exit to fresh air. @C09,C16,E62,ED
 stop: If a CO alarm sounds or any symptom of carbon monoxide poisoning appears, leave immediately to fresh outdoor air and call 911—do not re-enter to shut off gear. @C07,C09,T02
 diagram: Recognize alarm or exposure | Leave through the exit | Call 911 from outdoors
 visual: A floor plan shows a person and a CO alarm indoors. An exit arrow passes through a gap in the exterior wall to an outdoor meeting point. A call for help is shown on the outdoor side. The drawing does not prescribe a detector mounting location. Conceptual, not to scale.
@@ -565,7 +565,7 @@ equipment: Reachable headlamp per occupant, easy-access footwear and warm jacket
 action: Keep the route to the shelter door clear of loose gear, packs and cords. Follow the shelter maker’s instructions. @E20,ED
 action: Place a light and suitable footwear within reach, beside the route out. Agree where essential items are kept. @E02,T12,ED
 action: Show occupants how to open the actual door and any manufacturer-designated secondary exit. Do not treat a ventilation opening as an exit. @E20,T10,ED
-failure: Blocking a tent's only door with wet packs and tangled cords while burying the headlamp at the bottom of a sleeping bag. @E02,E25,ED
+failure: Blocking a tent’s door with packs and cords while keeping the light out of reach. @E02,ED
 verify: With lights off, each occupant can locate their headlamp and touch the exit zipper without climbing over another person or gear pile. @E02,ED
 stop: Correct a blocked or jammed door before sleeping in the shelter. @E20,ED
 diagram: Find the actual door | Stage light and footwear beside it | Keep the passage clear

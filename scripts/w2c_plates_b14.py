@@ -1,6 +1,6 @@
 """Wave 2C batch W2C-B14: sorting, curing, storage conditions, monitoring and ethylene in home storage.
 
-Plates draw sorting sound produce from culls; the University of Minnesota Extension curing
+Plates draw separating sound storage produce from spoiled produce for discard; the University of Minnesota Extension curing
 steps (onions at room temperature 2 to 4 weeks, potatoes at 50 to 60 F for 14 days, no curing
 for winter squash); the three long-term storage conditions on a temperature by humidity chart
 with the short-term cool and moist spot; a cold room with ventilation, insulation, rodent
@@ -8,7 +8,7 @@ protection and a thermometer-hygrometer at crate height; and which stored crops 
 harmed by ethylene, after USDA Agriculture Handbook 66. Checks: the storage boxes sit at their
 UMN temperature ranges and humidities on the chart; the curing bars are proportional to days.
 Sources: claims P39-P41 (UMN Extension, reviewed 2026; USDA ARS Handbook 66, 2016; read
-2026-11-28). Run with --out, --write or --check.
+2026-11-28) and P46 (FDA produce handling, checked 2026-12-01). Run with --out, --write or --check.
 """
 import argparse
 from pathlib import Path
@@ -33,12 +33,12 @@ def produce(x, y, kind='potato', bad=False):
 
 # ---------------------------------------------------------------- Z14-P23 sorting
 def z14_p23():
-    p = Plate('Z14-P23', 'Sort sound produce from nicked, bruised or rotting produce before storage',
-              'Freshly harvested produce on a sorting table is divided into two crates. Sound, firm, unblemished produce '
-              'goes into long-term storage, labelled with crop and date. Anything nicked, bruised, split, soft or '
-              'showing rot goes into a use-first crate for cooking or preserving now, because rotting produce does not '
-              'keep and can spread disease to other stored vegetables. Handle produce as little and as gently as '
-              'possible: the less it is handled, the longer it lasts. Conceptual, not to scale.')
+    p = Plate('Z14-P23', 'Store sound produce and keep rotten produce out of food',
+              'Freshly harvested produce on a sorting table is divided into two separate containers. Sound, firm, '
+              'unblemished produce goes into long-term storage, labelled with crop and date. Rotten, slimy or moldy '
+              'produce goes to discard and stays out of food preparation and preservation. Minor bruising on otherwise '
+              'sound produce is assessed separately and trimmed before use. Handle produce gently and as little as '
+              'possible. Conceptual, not to scale.')
     p.panel(24, 46, 852, 290, 'neutral', 'SORT BEFORE ANYTHING IS STORED')
     p.add('<rect x="320" y="100" width="260" height="14" rx="3" fill="#8a7350"/><path d="M336 114v60M564 114v60" stroke="#8a7350" stroke-width="5"/>')
     for i, (k, b) in enumerate([('potato', False), ('onion', False), ('potato', True), ('squash', False), ('carrot', True), ('onion', False)]):
@@ -54,9 +54,9 @@ def z14_p23():
     p.add(crate(526, 246, 130, fill='#d9b98a'))
     for i, k in enumerate(('potato', 'carrot', 'onion')):
         p.add(produce(550 + i * 38, 238, k, True))
-    p.lines(672, 240, ['USE FIRST: nicked,', 'bruised, split, soft', 'or rotting; rot can', 'spread in storage'], 'tiny warn')
+    p.lines(672, 240, ['DISCARD: rotten,', 'slimy or moldy;', 'keep out of food'], 'tiny warn')
     p.text(450, 196, 'handle gently and as little as possible', 'tiny mute', anchor='middle')
-    p.band('Cull any produce that turns soft, slimy, sour-smelling or moldy in storage.')
+    p.band('Minor bruises on otherwise sound produce: trim before use. Discard rotten produce.')
     return p.svg()
 
 
@@ -239,7 +239,7 @@ def checks():
     out['Z14-P25'] = dict(zones=got, accepted=zone_ok and got == want)
     for page in ('Z14-P23', 'Z14-P26', 'Z14-P27'):
         svg = PLATES[page]()
-        key = {'Z14-P23': 'USE FIRST', 'Z14-P26': 'crate height', 'Z14-P27': 'isocoumarin'}[page]
+        key = {'Z14-P23': 'DISCARD', 'Z14-P26': 'crate height', 'Z14-P27': 'isocoumarin'}[page]
         out[page] = dict(accepted=key in svg)
     return out
 

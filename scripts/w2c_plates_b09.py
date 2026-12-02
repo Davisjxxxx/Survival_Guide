@@ -145,35 +145,39 @@ def car(x, y, fill='#7c8c95'):
 
 
 def z12_p09():
-    p = Plate('Z12-P09', 'Stranded in snow: stay with the car and keep the exhaust clear',
-              'Left: a car stranded in a snowdrift. Occupants stay inside with the winter kit in the cabin; a bright '
-              'cloth on the antenna makes the car visible; the exhaust pipe is dug clear before the engine runs, a '
-              'window is open a little and the engine runs about 10 minutes each hour for heat. Right: a snow-blocked '
-              'tailpipe sends exhaust and carbon monoxide into the cabin; this is crossed out. Leaving the car in '
-              'blowing snow quickly disorients people. Conceptual, not to scale.')
-    p.panel(24, 46, 540, 290, 'ok', '✓ STAY, CLEAR, VENTILATE')
+    p = Plate('Z12-P09', 'Stranded in snow: winter supplies and the exhaust hazard',
+              'Left: a stranded vehicle with warm supplies inside and a bright cloth for visibility. The drawing '
+              'summarizes NWS emergency heating precautions for a vehicle stuck in a winter storm: about 10 minutes '
+              'of engine operation each hour, an exhaust outlet verified clear from safe access, and a window open '
+              'a little. If the exhaust cannot be checked safely, keep the engine off. These precautions do not '
+              'certify safe air. Right: snow obstructs a tailpipe and exhaust can enter the cabin. CO has no warning '
+              'smell. Suspected exposure requires immediate escape to fresh air without waiting for equipment '
+              'checks, and an emergency call when communication works. No routine charging authorization is shown. '
+              'Conceptual, not to scale.')
+    p.panel(24, 46, 540, 290, 'neutral', 'STRANDED: BOUNDED PRECAUTIONS')
     p.panel(578, 46, 298, 290, 'bad', '✕ BLOCKED TAILPIPE')
     p.add(f'<path d="M40 268q120-30 260-6t250-10V320H40z" fill="{SNOW}" stroke="#9aa59c" stroke-width="1.6"/>')
     p.add(car(150, 196))
     p.add('<path d="M330 216v-70" stroke="#2f3b40" stroke-width="2"/><path d="M330 146l26 8-26 8z" fill="#c4472f"/>')
     p.add('<path d="M154 238h-24" stroke="#4a4f52" stroke-width="5"/><path d="M118 230q-10 -14 -2 -28M108 230q-12 -16 -4 -32" fill="none" stroke="#9aa59c" stroke-width="2"/>')
     p.add('<rect x="244" y="194" width="10" height="20" fill="#ffffff" stroke="#183a30" stroke-width="1"/>')
-    p.lines(40, 96, ['exhaust pipe dug clear', 'before the engine runs'], 'tiny')
+    p.lines(40, 96, ['exhaust clear before use;', 'check only from safe access'], 'tiny')
     p.lead((96, 120), (128, 226))
     p.lines(372, 152, ['bright cloth on', 'the antenna'], 'tiny')
     p.lines(372, 210, ['window open a little'], 'tiny')
     p.lead((370, 206), (256, 202))
     p.add('<circle cx="396" cy="104" r="16" fill="#ffffff" stroke="#183a30" stroke-width="2"/><path d="M396 104v-10M396 104l7 4" stroke="#183a30" stroke-width="2"/>')
-    p.lines(418, 100, ['engine about', '10 min each hour'], 'tiny')
-    p.lines(40, 296, ['stay inside: blowing snow disorients;', 'kit, blankets and light in the cabin'], 'tiny')
+    p.lines(418, 100, ['heat only: about', '10 min each hour'], 'tiny')
+    p.lines(40, 296, ['kit and blankets inside; stay awake;', 'clearance/window do not prove safe air'], 'tiny')
     p.add(f'<path d="M594 268q80-20 266-6V320H594z" fill="{SNOW}" stroke="#9aa59c" stroke-width="1.6"/>')
     p.add(car(620, 196, '#9aa59c'))
     p.add(f'<path d="M596 232h30v24h-30z" fill="{SNOW}" stroke="#9aa59c" stroke-width="1.2"/>')
     for k in range(3):
         p.arrow(f'M{640 + k * 18} {236 - k * 4}q20-30 {50 - k * 6}-22', 'reverse', 2.2)
     p.add(cross(830, 112, 12))
-    p.lines(594, 96, ['snow-blocked tailpipe:', 'exhaust and CO enter'], 'tiny warn')
-    p.band('Traffic, flood, fire or CO smell: exit to off-road refuge; call 911 if signal; never walk blind.')
+    p.lines(594, 96, ['snow-blocked tailpipe:', 'exhaust and CO can enter'], 'tiny warn')
+    p.lines(594, 296, ['CO has no warning smell.', 'Suspected exposure: escape now.'], 'tiny warn')
+    p.band('CO suspected: fresh air now; call 911 if signal. Never walk blind in blowing snow.')
     return p.svg()
 
 
@@ -224,7 +228,10 @@ def checks():
     p02, p09, p10 = z12_p02(), z12_p09(), z12_p10()
     out['Z12-P02'] = dict(objects_not_below_air='never below' in p02, accepted='never below' in p02)
     out['Z12-P09'] = dict(engine_interval='10 min each hour' in p09, blocked_tailpipe='BLOCKED TAILPIPE' in p09,
-                          accepted='10 min each hour' in p09 and 'BLOCKED TAILPIPE' in p09)
+                          immediate_escape='fresh air now' in p09, no_odor_trigger='CO smell' not in p09,
+                          no_air_guarantee='do not prove safe air' in p09,
+                          accepted='10 min each hour' in p09 and 'BLOCKED TAILPIPE' in p09
+                          and 'fresh air now' in p09 and 'CO smell' not in p09 and 'do not prove safe air' in p09)
     out['Z12-P10'] = dict(downed_line_rule='never go near a downed' in p10, accepted='never go near a downed' in p10)
     out['Z12-P03'] = dict(accepted='sweating can lead to a chill' in z12_p03())
     return out

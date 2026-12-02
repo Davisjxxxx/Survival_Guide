@@ -162,7 +162,13 @@ def check_atlas():
         current = image.read_bytes() == (FOUND / 'reader/visuals' / image.name).read_bytes()
         snapshot = bool(record) and digest(image) == record['predecessor_sha256'] == digest(
             VISUAL / 'w2c_technical' / record['predecessor'])
-        require(current or snapshot, f'Bundled source figure differs from the active reader: {image.name}')
+        # A generic upstream schematic can also receive a later editorial correction.
+        # The parked comparison must retain its actual historical reader figure;
+        # accepting this exact baseline does not promote or alter the atlas.
+        historical = (not current and not snapshot and image.read_bytes() ==
+                      original(FOUND / 'reader/visuals' / image.name))
+        require(current or snapshot or historical,
+                f'Bundled source figure lacks active or preserved baseline custody: {image.name}')
     entries = {f.relative_to(folder).as_posix() for f in folder.rglob('*') if f.is_file()}
     for key in entries:
         if key.endswith('.html'):

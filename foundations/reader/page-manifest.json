@@ -2264,11 +2264,10 @@
     "applies": "Pitching manufactured tents, tarps or emergency windbreaks in breezy, wet or winter conditions.",
     "equipment": "Weather forecast showing wind shift direction, shelter guyline kit and natural terrain wind cues.",
     "failure": {
-      "text": "Facing a tent door into an approaching cold front because the sunset view faces west, flooding the vestibule and packing snow across the zipper.",
+      "text": "Choosing a tent orientation for the view while ignoring the model instructions, changing wind and a clear exit.",
       "claims": [
-        "E15",
-        "E16",
-        "E25"
+        "E51",
+        "ED"
       ]
     },
     "verify": {
@@ -2377,7 +2376,7 @@
         "text": "If stranded in a winter storm, follow the vehicle-specific guidance. Do not leave a safe vehicle to search blindly for another shelter.",
         "claims": [
           "E14",
-          "E25"
+          "E61"
         ]
       }
     ],
@@ -2404,11 +2403,12 @@
       ]
     },
     "stop": {
-      "text": "Never leave a safe building or stranded winter vehicle into blinding visibility or severe storm hazards just to try a different shelter.",
+      "text": "Do not leave a safe building or stranded vehicle to search blindly through poor winter visibility. Move only when the present location is dangerous or a safe route to appropriate refuge is established.",
       "claims": [
         "E14",
-        "E17",
-        "E25"
+        "E60",
+        "T06",
+        "ED"
       ]
     },
     "diagram": "Identify the actual hazard | For lightning use proper refuge | Check safe access",
@@ -2616,26 +2616,22 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Keep manufacturer-designed high and low vents open—even in cold weather—so warm moist breath escapes upward rather than condensing onto fabric and dripping onto bedding.",
+        "text": "Use the tent model’s designed vents to reduce condensation. Ventilation cannot guarantee dry fabric or bedding in every condition.",
         "claims": [
-          "E05",
-          "E20",
-          "E25"
+          "E62"
         ]
       },
       {
-        "text": "Guy out the rainfly cleanly so a continuous air gap separates the wet outer fly from the breathable inner tent wall; fabric touching fabric wicks water straight inside.",
+        "text": "Pitch and guy the rainfly according to the model instructions so it stays separated from the inner tent. Do not infer that one gap size suits all tents.",
         "claims": [
-          "E20",
-          "E05",
+          "E62",
           "ED"
         ]
       },
       {
-        "text": "Keep wet boots, rain shells and packs out of dry sleeping spaces where practical, and wipe down interior frost or condensation gently before packing or shifting bags.",
+        "text": "Keep wet gear away from bedding where practical and follow the model’s care instructions.",
         "claims": [
-          "E10",
-          "E20",
+          "E62",
           "ED"
         ]
       }
@@ -2643,22 +2639,20 @@
     "batch": "08-f07-z02-shelter",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Prevent exhaled water vapor and damp gear from soaking sleeping bags and frosting inner shelter walls.",
+    "objective": "Reduce condensation and keep sleeping insulation away from wet fabric and gear; no tent configuration guarantees dry bedding.",
     "applies": "Occupied single-wall or double-wall tents, bivies and tarps in cool, humid or freezing weather.",
-    "equipment": "Tent with functional upper and lower vents, rainfly guylines, absorbent cloth and dry storage bags.",
+    "equipment": "Tent instructions, designed vents, compatible guylines and dry storage bags.",
     "failure": {
-      "text": "Zipping every tent vent completely shut in cold air to stay warm, turning the shelter interior into a dripping condensation chamber that wets sleeping loft.",
+      "text": "Closing the designed vents and storing wet gear beside bedding, then assuming the sleeping insulation will stay dry.",
       "claims": [
-        "E05",
-        "E10",
-        "E25"
+        "E62",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm upper/lower vents remain clear, rainfly stands off the inner canopy and sleeping bags stay clear of damp wall edges.",
+      "text": "Check the model’s vent settings and fly clearance, and keep bedding away from damp fabric.",
       "claims": [
-        "E20",
-        "E25",
+        "E62",
         "ED"
       ]
     },
@@ -2670,8 +2664,8 @@
         "E06"
       ]
     },
-    "diagram": "Open high and low vents | Keep fly-to-inner air gap | Protect dry sleeping loft",
-    "visual": "Cutaway view of a double-wall tent illustrating warm vapor airflow out upper vents, rainfly clearance gap and dry bedding separation. Conceptual, not to scale.",
+    "diagram": "Use designed vents | Follow model fly clearance | Protect dry bedding",
+    "visual": "Conceptual double-wall tent section showing model-specific fly separation, designed ventilation and dry bedding kept away from wet fabric. No vent position, gap dimension or dry-air guarantee is supplied. Conceptual, not to scale.",
     "reviewer": "Cold-weather shelter specialist"
   },
   {
@@ -3707,31 +3701,31 @@
   {
     "id": "Z02-P41",
     "zone": "Z02",
-    "title": "Recognize why snow trenches require training, tools and roof-stability checks",
-    "origin": "B012 P15 snow trench; adapted historical material",
+    "title": "Avoid unverified roofed snow trenches",
+    "origin": "B012 P15 preserved as historical context; conservative editorial exclusion",
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Prefer existing stable buildings, safe vehicles or rated tents over digging snow when exposure, wind or fatigue is rising—digging burns heavy energy and causes dangerous sweating.",
+        "text": "Prefer a safely reachable established refuge and dry insulation. Avoid exhausting digging or sweat-soaked clothing while already exposed to cold.",
         "claims": [
           "E14",
           "E10",
-          "E25"
-        ]
-      },
-      {
-        "text": "Exclude avalanche slopes, cornices, stream channels and unstable granular snow; snow depth alone NEVER proves roof strength or block cohesion.",
-        "claims": [
-          "E23",
-          "E04",
+          "E60",
           "ED"
         ]
       },
       {
-        "text": "Avoid roofed excavations in this guide. Use stable surface shelter and insulation or an established refuge. Tools or training alone do not establish roof capacity at a specific site.",
+        "text": "Avoid avalanche terrain and stream channels. Do not use snow depth, appearance or a hand test as a roof-strength assessment.",
         "claims": [
           "E23",
-          "E25",
+          "E67",
+          "ED"
+        ]
+      },
+      {
+        "text": "Do not construct, enter or sleep beneath a roofed snow excavation on the basis of this guide. Neither tools nor training alone establish that a particular roof is safe.",
+        "claims": [
+          "E23",
           "ED"
         ]
       }
@@ -3739,15 +3733,14 @@
     "batch": "08-f07-z02-shelter",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Understand the collapse, drift-burial and exhaustion hazards of excavated snow trenches before attempting any digging.",
+    "objective": "Recognize the limits of this guide: it does not validate a roofed snow excavation or a snow shelter construction procedure.",
     "applies": "Winter snowpack environments; this card states hazard boundaries and is NOT an untrained construction specification.",
-    "equipment": "Formal winter training, avalanche check, snow shovel, dry reserve layers and rescue communication plan.",
+    "equipment": "Dry reserve layers, suitable surface shelter and a rescue communication plan; no equipment list validates a snow roof.",
     "failure": {
-      "text": "Digging a roofed snow trench with bare gloves in sugary unconsolidated snow, soaking clothing with sweat and risking sudden slab collapse.",
+      "text": "Treating snow depth or a diagram as proof that an excavated roof can support itself while digging so hard that clothing becomes wet with sweat.",
       "claims": [
         "E10",
-        "E23",
-        "E25"
+        "ED"
       ]
     },
     "verify": {
@@ -3760,45 +3753,45 @@
       ]
     },
     "stop": {
-      "text": "Leave if an excavation shows movement, drift affects exit, or exposure worsens. Get to safer ground without entering runout terrain and seek help.",
+      "text": "Leave an excavation if movement, exit obstruction or worsening exposure is observed. Avoid avalanche runout terrain, protect against further cooling and seek emergency help when communication is available.",
       "claims": [
         "E23",
-        "E25",
-        "T06"
+        "E06",
+        "T06",
+        "ED"
       ]
     },
-    "diagram": "Depth ≠ roof strength | Sweat & collapse hazards | Unroofed windwall or rated refuge",
-    "visual": "Cutaway hazard schematic of a snow trench illustrating unvalidated roof loading, drift-blocked exit risk and mandatory escape clearance. Conceptual, not to scale.",
+    "diagram": "Depth does not prove roof strength | Avoid exhausting excavation | Choose appropriate reachable refuge",
+    "visual": "Conceptual decision schematic rejecting construction or entry into a roofed snow excavation on the basis of this guide. It provides no roof test, construction method, escape clearance or occupancy approval. Conceptual, not to scale.",
     "reviewer": "Cold-weather shelter and snow-safety specialist"
   },
   {
     "id": "Z02-P42",
     "zone": "Z02",
-    "title": "Recognize why snow caves and quinzhees carry collapse and air hazards",
-    "origin": "B012 P16 snow cave / quinzhee; adapted historical material",
+    "title": "Recognize the limits of unverified snow-cave and quinzhee guidance",
+    "origin": "B012 P16 preserved as historical context; no approved construction or occupancy procedure",
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Treat snow caves and quinzhees as structural systems requiring specialized training, proper snow sintering evaluation and supervised practice—never as a no-gear emergency shortcut.",
+        "text": "Avoid avalanche terrain and seek appropriate reachable refuge. This guide provides no validated snow-cave or quinzhee construction, roof-stability or occupancy criteria; do not use the drawing to build or enter one.",
         "claims": [
           "E23",
-          "E25",
+          "E05",
           "ED"
         ]
       },
       {
-        "text": "Recognize four acute hazards inside snow enclosures: unverified ceiling collapse (especially during warming or rain-on-snow), blocked ventilation holes, snow-drifted exits and rapid lethal CO from any stove or candle.",
+        "text": "An exit or ventilation opening does not establish safe occupancy. Never operate fuel-burning camping equipment inside a snow enclosure.",
         "claims": [
           "C05",
           "C16",
-          "E25"
+          "ED"
         ]
       },
       {
-        "text": "Avoid avalanche runouts, unstable snow and cornices. Treat this as hazard recognition; do not enter, excavate or test an overhead snow cavity using the diagram.",
+        "text": "Avoid avalanche runouts, unstable snow and cornices. Do not enter, excavate or test an overhead snow cavity using the diagram.",
         "claims": [
           "E23",
-          "E25",
           "ED"
         ]
       }
@@ -3806,19 +3799,19 @@
     "batch": "08-f07-z02-shelter",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Identify fatal collapse, suffocation, drifting-exit and carbon monoxide boundaries that make excavated snow caves advanced-only.",
+    "objective": "Recognize an unverified shelter proposal and preserve the prohibition on construction or entry based on this guide.",
     "applies": "Deep-snow backcountry zones; strictly an informational hazard boundary, NOT an approved improvised survival procedure.",
-    "equipment": "Qualified winter instructor supervision, avalanche evaluation, dedicated shovels, snow probe/markers and CO-free heat rules.",
+    "equipment": "Appropriate surface shelter, dry insulation and rescue communication; no listed equipment establishes safe occupancy.",
     "failure": {
-      "text": "Attempting an unsupervised quinzhee in wet warming snow or lighting a small camp stove inside a snow cave to warm the air.",
+      "text": "Treating an unverified snow enclosure as approved shelter, or lighting a camping stove inside it.",
       "claims": [
         "C05",
         "C16",
-        "E25"
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm that without qualified training and suitable snowpack, the group chooses existing refuge, rated winter tent or surface windbreak and rescue signaling instead.",
+      "text": "Confirm that the group has a safely reachable refuge or appropriate surface shelter. Training, tools and a ventilation hole do not qualify a snow enclosure under this guide.",
       "claims": [
         "E05",
         "E14",
@@ -3834,7 +3827,7 @@
         "T03"
       ]
     },
-    "diagram": "Roof can fail without warning | Drift can block exit and air | Use stable surface refuge",
+    "diagram": "No roof validation | No occupancy or ventilation approval | Choose appropriate reachable refuge",
     "visual": "Hazard schematic. Layout gives no construction, ventilation or occupancy criteria.",
     "reviewer": "Cold-weather shelter, avalanche and carbon monoxide safety"
   },
@@ -3984,7 +3977,6 @@
       {
         "text": "A change in the roof contour, binding door or damaged pole is a reason to leave while a safe route remains. Do not work beneath a deformed roof.",
         "claims": [
-          "E25",
           "E55",
           "ED"
         ]
@@ -4005,9 +3997,8 @@
     "applies": "Occupied manufactured tents and tarps during wet snow, sleet or heavy overnight snowfall.",
     "equipment": "Light, suitable cold-weather clothing and a preplanned substantial refuge.",
     "failure": {
-      "text": "A sagging roof and obstructed exit can worsen while an occupied tent continues to collect snow.",
+      "text": "Remaining beneath a deformed tent roof because the snow depth appears small or the doorway still opens.",
       "claims": [
-        "E25",
         "E55",
         "ED"
       ]
@@ -4015,17 +4006,16 @@
     "verify": {
       "text": "Identify the changed profile and an open exit. Move to substantial shelter if conditions or equipment are uncertain.",
       "claims": [
-        "E25",
         "E55",
         "ED"
       ]
     },
     "stop": {
-      "text": "If wet snow loads faster than you can safely clear it, poles bend sharply or fabric tears, exit immediately while routes remain passable and move to substantial shelter.",
+      "text": "Leave while a safe exit remains if the roof deforms, a pole is damaged, a door binds or conditions exceed the model’s limits. Move to safer reachable shelter; do not delay below a deformed roof to remove snow.",
       "claims": [
-        "E25",
-        "E14",
-        "E05"
+        "E55",
+        "E20",
+        "ED"
       ]
     },
     "diagram": "Notice added weight | Compare the roof profile | Leave before an exit is blocked",
@@ -4226,29 +4216,30 @@
   {
     "id": "Z02-P49",
     "zone": "Z02",
-    "title": "Prevent drifting snow from sealing shelter exits and high vents overnight",
-    "origin": "Ready.gov winter weather and B012 P18; new manuscript",
-    "category": "Adapted historical material",
+    "title": "Check winter shelter exits and designed vents as snow drifts",
+    "origin": "NWS ground blizzards, MSR condensation limits and conservative exit planning",
+    "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that wind-driven snow drifts rapidly in the lee of shelters and vehicles, quietly burying lower vents, zippers and doors even after snowfall stops.",
+        "text": "Wind can move existing snow even after snowfall stops. Recheck whether snow obstructs the actual doorway or the model’s ventilation openings.",
         "claims": [
-          "E25",
-          "E15"
-        ]
-      },
-      {
-        "text": "Schedule periodic awake checks during overnight storms to clear drifted snow from doorways, high vents and—for vehicles—exhaust areas, ensuring unobstructed breathing air and egress.",
-        "claims": [
-          "E25",
-          "C05",
+          "D33",
+          "E62",
           "ED"
         ]
       },
       {
-        "text": "Keep a small scoop or snow clearing tool reachable inside the shelter entrance so occupants are never trapped behind a wind-packed drift slab.",
+        "text": "Keep a passable exit and follow the model’s ventilation instructions. Do not interpret a clear vent, fresh smell or periodic check as proof of safe air.",
         "claims": [
-          "E25",
+          "E62",
+          "C07",
+          "ED"
+        ]
+      },
+      {
+        "text": "Keep necessary light and suitable clearing equipment reachable, but do not rely on a tool as a guarantee that a buried exit can be opened.",
+        "claims": [
+          "E02",
           "ED"
         ]
       }
@@ -4256,32 +4247,32 @@
     "batch": "08-f07-z02-shelter",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Keep winter shelter doorways and ventilation openings clear during blowing snow so air exchange and escape stay intact.",
+    "objective": "Keep an actual exit usable and follow model-specific ventilation instructions; neither check proves safe air or guarantees escape.",
     "applies": "Tents, vehicles, cabins and winter camps during snowstorms or strong ground-blizzard drifting.",
-    "equipment": "Small scoop or gloved hand, headlamp, interior exit marker and dry spare layers.",
+    "equipment": "Headlamp, suitable clearing equipment, dry layers and an identified safer refuge.",
     "failure": {
-      "text": "Waking to a wind-packed snow wall blocking the sole tent door and sealing perimeter vents airtight.",
+      "text": "Assuming a staged shovel or a scheduled check guarantees that a drifting doorway will remain usable.",
       "claims": [
-        "E25"
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm both air vents and primary doorway open cleanly to outside air and a clearing tool stays staged just inside the exit.",
+      "text": "Check that occupants can open the actual exit and that designed vents are unobstructed. Do not occupy a shelter whose exit or ventilation cannot be maintained.",
       "claims": [
-        "E25",
+        "E62",
         "ED"
       ]
     },
     "stop": {
-      "text": "If drifting snow continuously seals the shelter or interior air feels stale and humid, vacate to substantial shelter when safely reachable or call for rescue assistance.",
+      "text": "Leave for safer reachable refuge before the exit becomes unusable. For suspected CO exposure, escape to fresh air immediately and call 911 when communication works; do not wait to clear snow or investigate.",
       "claims": [
-        "E25",
         "C07",
-        "T06"
+        "T06",
+        "ED"
       ]
     },
-    "diagram": "Wind drifts snow in lee | Vents & door risk burial | Check & clear periodically",
-    "visual": "Cutaway view of a winter shelter showing leeward snow-drift accumulation against doorway and vent openings with staged inside clearing tool. Conceptual, not to scale.",
+    "diagram": "Wind can move existing snow | Check the actual exit and vents | Leave before access is lost",
+    "visual": "Conceptual manufactured surface tent with an actual open doorway, an outward exit arrow, a model-defined vent and drifting snow outside. The vent position varies by model. Check or clear only from safe access and leave before access is lost; the drawing gives no air-quality or escape guarantee. No snow cavity, construction dimensions or combustion equipment are shown. Conceptual, not to scale.",
     "reviewer": "Cold-weather shelter and winter response"
   },
   {
@@ -4359,9 +4350,7 @@
       {
         "text": "Use dry layers and blankets while sheltering in a vehicle. Engine heat is not a substitute for a winter emergency kit.",
         "claims": [
-          "E14",
-          "E05",
-          "E25"
+          "E61"
         ]
       },
       {
@@ -4387,18 +4376,16 @@
     "applies": "Vehicle immobilized in snowdrifts, blizzards or storm closures where staying with the vehicle is safer than walking into poor visibility.",
     "equipment": "Dry blankets/layers, shovel or snow scraper, phone/radio, visibility marker and working CO awareness.",
     "failure": {
-      "text": "Falling asleep with an idling car while blowing snow packs around the rear bumper and channels odorless carbon monoxide into the cabin.",
+      "text": "Sleeping in an idling vehicle while snow obstructs the exhaust and odorless carbon monoxide enters the cabin.",
       "claims": [
-        "E14",
-        "E25",
-        "C16",
+        "E61",
         "C07"
       ]
     },
     "verify": {
-      "text": "Confirm tailpipe clearance visually before any brief engine run, stay awake while running and keep everyone alert for headache or dizziness.",
+      "text": "Before any brief engine use, verify that the exhaust outlet is clear and stay awake. If clearance cannot be safely checked, keep the engine off. A clear outlet or absent symptoms does not prove safe cabin air.",
       "claims": [
-        "E25",
+        "E61",
         "C07",
         "ED"
       ]
@@ -4423,11 +4410,12 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Keep shelter air pathways unobstructed by gear, snow or improvised plastic seals; verify battery-backed CO alarms work on every level and outside sleeping areas in cabins and homes.",
+        "text": "Follow the shelter’s ventilation instructions and keep its designed openings unobstructed. In cabins and homes, maintain CO alarms on every level and outside sleeping areas. Ventilation and alarms do not authorize indoor camping stoves or other prohibited fuel-burning equipment.",
         "claims": [
+          "E62",
           "C09",
-          "E25",
-          "E24"
+          "C16",
+          "ED"
         ]
       },
       {
@@ -4449,7 +4437,7 @@
     "batch": "08-f07-z02-shelter",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Ensure continuous fresh-air circulation in any occupied shelter and spot early carbon monoxide poisoning cues before incapacitation.",
+    "objective": "Recognize CO alarms or suspected exposure and leave promptly. Ventilation, absent odor and absent symptoms cannot establish safe air.",
     "applies": "Tents, cabins, campers, vehicles and household rooms during winter storms or power outages.",
     "equipment": "Battery-backed CO alarm (for cabins, campers and homes), unobstructed vents and pre-agreed outdoor fresh-air rally point.",
     "failure": {
@@ -4460,10 +4448,11 @@
       ]
     },
     "verify": {
-      "text": "Confirm fresh-air vents are open, zero unvented fuel appliances run indoors and every occupant knows the immediate exit route to fresh air.",
+      "text": "Confirm that prohibited fuel-burning camping appliances are absent, the shelter’s intended ventilation is maintained and occupants know the exit to fresh air.",
       "claims": [
         "C09",
         "C16",
+        "E62",
         "ED"
       ]
     },
@@ -4517,10 +4506,9 @@
     "applies": "Every overnight tent, tarp, cabin, camper or stranded vehicle across all seasons.",
     "equipment": "Reachable headlamp per occupant, easy-access footwear and warm jacket, and unobstructed doorway path.",
     "failure": {
-      "text": "Blocking a tent's only door with wet packs and tangled cords while burying the headlamp at the bottom of a sleeping bag.",
+      "text": "Blocking a tent’s door with packs and cords while keeping the light out of reach.",
       "claims": [
         "E02",
-        "E25",
         "ED"
       ]
     },
@@ -10196,18 +10184,15 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Reject any jug, drum or bottle that previously stored fuel, pesticides, motor oil, pool chemicals, paint or industrial cleaners—trace residues cannot be washed out reliably.",
+        "text": "Reject any vessel that previously held fuel, pesticides, bleach or other toxic chemicals. Washing does not qualify such a vessel for drinking-water storage.",
         "claims": [
-          "W06",
-          "W13",
-          "W01"
+          "W46"
         ]
       },
       {
-        "text": "Avoid glass containers for emergency water storage or transport because breakage causes sudden water loss and injury; reject degraded brittle plastic jugs.",
+        "text": "Use durable, unbreakable containers that close tightly. Do not use glass or damaged vessels for emergency water storage.",
         "claims": [
-          "W06",
-          "W13"
+          "W46"
         ]
       },
       {
@@ -30157,7 +30142,8 @@
         "text": "Use dedicated, sanitized, food-grade vessels with known clean history for drinking and cooking water. Never use a former fuel, pesticide or chemical jug.",
         "claims": [
           "W06",
-          "W13",
+          "W35",
+          "W46",
           "W01"
         ]
       },
@@ -30188,7 +30174,7 @@
       "claims": [
         "W01",
         "W06",
-        "W13"
+        "W46"
       ]
     },
     "verify": {
@@ -38386,19 +38372,19 @@
         ]
       },
       {
-        "text": "Watch large lakes (such as Lake Superior and large Upper Midwest basins) where cold air crossing warmer open water generates sudden localized lake-effect snow squalls that erase visibility within minutes.",
+        "text": "Around the Great Lakes, cold air crossing relatively warm open water can produce narrow bands of heavy lake-effect snow. Nearby places can have very different conditions; monitor forecasts before entering exposed routes.",
         "claims": [
-          "N06",
-          "N07",
-          "E25"
+          "E63",
+          "E01"
         ]
       },
       {
-        "text": "Inspect downwind shorelines and forested ridges closely for snapping limbs and steep choppy waves before stepping onto exposed bluffs or launching craft.",
+        "text": "Before entering exposed ground or launching, assess wind, tree and wave hazards from a protected position and check applicable warnings.",
         "claims": [
           "E13",
           "E16",
-          "X06"
+          "X29",
+          "ED"
         ]
       }
     ],
@@ -38431,8 +38417,8 @@
         "E13"
       ]
     },
-    "diagram": "Pass/gorge accelerates gusts | Large lake triggers squalls | Retreat to sheltered low ground",
-    "visual": "Environmental airflow diagram illustrating Venturi wind funneling through terrain passes and sudden lake-effect squall visibility collapse. Conceptual, not to scale.",
+    "diagram": "Check local wind hazards | Great Lakes lake-effect snow bands | Choose appropriate reachable refuge",
+    "visual": "Conceptual comparison of wind exposure and localized Great Lakes lake-effect snowfall. The figure gives no wind-speed or elevation threshold and does not treat a sheltered valley as automatically safe. Conceptual, not to scale.",
     "reviewer": "Meteorology and outdoor safety"
   },
   {
@@ -38475,7 +38461,7 @@
       "text": "Launching an evening paddle or late valley crossing under clear dusk skies just before dense fog hides the shoreline completely.",
       "claims": [
         "N07",
-        "X06"
+        "X39"
       ]
     },
     "verify": {
@@ -38694,10 +38680,10 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Plan winter routes around drastically shorter daylight (often dark before 4:30–5:00 p.m. in northern latitudes) and much slower pace when breaking fresh snow or wearing snowshoes.",
+        "text": "Plan for shorter winter daylight and snow-covered trails that can slow travel. Check local sunset time and set a conservative turnaround time for the actual route and group.",
         "claims": [
+          "E64",
           "E01",
-          "E25",
           "ED"
         ]
       },
@@ -38740,11 +38726,11 @@
       ]
     },
     "stop": {
-      "text": "Turn back immediately if snow-breaking effort drops pace below your daylight return margin or if trail markers disappear in drifting snow.",
+      "text": "Stop advancing if snow, pace or lost route markers undermine the return plan. Turn back on an established safe route; if you cannot identify one, shelter in a safe place and signal for help.",
       "claims": [
-        "E01",
-        "N07",
-        "E25"
+        "E64",
+        "T06",
+        "ED"
       ]
     },
     "diagram": "Short daylight + deep snow | Buried signs & false tracks | Verify map & turn back early",
@@ -40234,27 +40220,28 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Scan downwind across open fields and lake edges for lifting snow plumes—strong winds can erase trails and create near-zero visibility without a single new snowflake falling.",
+        "text": "Strong winds can lift snow already on the ground and create whiteout conditions with little or no new snowfall. Seek reachable appropriate shelter before landmarks disappear.",
         "claims": [
-          "E15",
-          "N07",
-          "E25"
+          "D33",
+          "E05",
+          "ED"
         ]
       },
       {
-        "text": "Inspect terrain edges for snow-hidden creek channels, slush overflow and drifted drop-offs rather than assuming a smooth white surface means firm ground.",
+        "text": "Do not assume a smooth snow surface is solid ground. Stay out of drainages where flowing water can leave hidden voids beneath snow, and keep off uncertain ice.",
         "claims": [
+          "E67",
+          "E12"
+        ]
+      },
+      {
+        "text": "Move early to appropriate reachable shelter, avoiding damaged trees, unstable terrain and uncertain ice. Do not continue across exposed ground after you lose the safe route.",
+        "claims": [
+          "D33",
+          "E13",
           "E12",
-          "E25",
-          "N07"
-        ]
-      },
-      {
-        "text": "Move early into sound upland timber or substantial shelter before blowing snow erases landmarks and wind chill spikes.",
-        "claims": [
-          "E15",
-          "N07",
-          "E05"
+          "T06",
+          "ED"
         ]
       }
     ],
@@ -40265,11 +40252,9 @@
     "applies": "Upper Midwest plains, frozen lake margins, open corridors and winter woodland travel.",
     "equipment": "Windproof outer layers, goggles/eye protection, map, compass and weather alerts.",
     "failure": {
-      "text": "Stepping onto an open snow-swept corridor because snowfall ended, then losing all landmark contrast in blowing drift ten minutes later.",
+      "text": "Entering an exposed corridor because snowfall stopped, then losing visibility as wind lifts the snow already on the ground.",
       "claims": [
-        "N07",
-        "E15",
-        "E25"
+        "D33"
       ]
     },
     "verify": {
@@ -40618,11 +40603,9 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "In deep loose snow, boots sink into a narrow hole. Snowshoes or skis distribute the load over a larger area and can make travel easier.",
+        "text": "Snowshoe decking provides a broader support area than a boot and can reduce post-holing. Deep snow can still make travel tiring; allow for the actual route and group.",
         "claims": [
-          "E10",
-          "E01",
-          "E25"
+          "E66"
         ]
       },
       {
@@ -40743,11 +40726,10 @@
     "category": "Adapted historical material",
     "action": [
       {
-        "text": "Pack winter survival layers INSIDE the passenger cabin (not locked in an unreachable iced trunk) before winter travel, keeping fuel tanks at least half full during cold snaps.",
+        "text": "Prepare a winter vehicle kit and keep needed warm clothing and blankets accessible in the passenger area. Before travel, keep the fuel tank near full.",
         "claims": [
-          "E14",
-          "E25",
-          "T12"
+          "E61",
+          "E68"
         ]
       },
       {
@@ -40759,46 +40741,48 @@
         ]
       },
       {
-        "text": "Run the engine only about 10 minutes each hour for heat, after clearing snow from the exhaust pipe and with a window open a little; never run a vehicle in a garage or with a blocked tailpipe, and shut it off immediately if exhaust odor or dizziness occurs.",
+        "text": "For emergency heat only, use the NWS precaution: run about 10 minutes per hour with a window open a little and exhaust verified clear from safe access. Otherwise keep the engine off. Stay awake. These precautions do not certify safe air. Never run an engine in a garage.",
         "claims": [
           "E28",
+          "E61",
           "C16",
-          "C07"
+          "ED"
         ]
       }
     ],
     "batch": "12-p11-z12-environments",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Keep winter road travelers warm, visible and carbon-monoxide-safe if immobilized by a blizzard or drift.",
+    "objective": "Reduce exposure and CO risk while keeping stranded winter travelers visible.",
     "applies": "Winter highway, rural road and trailhead driving across northern climates.",
     "equipment": "Winter vehicle kit (warm sleeping bags/blankets, dry boots/mittens, shovel, scraper, flashlight, phone charger, safe water/snacks, bright cloth, traction grit).",
     "failure": {
-      "text": "Abandoning a stalled car in a rural blizzard to walk \"just a mile\" to town, or sleeping with the engine idling while blowing snow plugs the tailpipe.",
+      "text": "Leaving a stranded vehicle to search through a blizzard, or sleeping with its engine running while snow blocks the exhaust.",
       "claims": [
         "E14",
-        "E25",
+        "E61",
         "C07"
       ]
     },
     "verify": {
-      "text": "Confirm winter cabin kit is accessible, phone/contacts are notified if signal works, bright visibility cloth is ready and tailpipe clearance is physically checked before any brief engine use.",
+      "text": "Check that the kit is accessible, location and needs have been reported when signal works, and the exhaust outlet can be safely verified clear before any engine use. Otherwise keep the engine off.",
       "claims": [
-        "E14",
-        "E25",
+        "E61",
+        "T06",
         "ED"
       ]
     },
     "stop": {
-      "text": "If the vehicle sits in an active traffic lane, floodwater, fire risk or suspected CO buildup, exit immediately to the safest off-road clear refuge, call 911 when signal works and stay out of the hazard even if offline.",
+      "text": "For suspected CO, escape to fresh air immediately; do not delay for equipment checks or shutdown. Exit active traffic, flood or fire hazards to the safest reachable refuge. Call 911 if communication works and stay out of the hazard.",
       "claims": [
         "E14",
         "C07",
-        "T01"
+        "T01",
+        "ED"
       ]
     },
-    "diagram": "Cabin blankets, shovel & light | Stay w/ safe vehicle; 911 if signal | Keep tailpipe clear; zero CO sleep",
-    "visual": "A car stranded in snow: occupants stay inside with the kit in the cabin, a bright cloth on the antenna, the exhaust pipe dug clear, a window open a little and the engine run about 10 minutes each hour; a snow-blocked tailpipe sending exhaust into the cabin is crossed out. Conceptual, not to scale.",
+    "diagram": "Cabin blankets, shovel and light | Stay with vehicle unless unsafe | Check exhaust safely; stay awake",
+    "visual": "Conceptual stranded-vehicle diagram showing accessible warm supplies, bounded NWS emergency heating precautions and the snow-blocked exhaust hazard. Clearance and a partly open window do not certify safe air. Suspected CO exposure requires immediate escape, and no routine charging authorization is shown. Conceptual, not to scale.",
     "reviewer": "Winter response and carbon monoxide safety"
   },
   {
@@ -40809,11 +40793,10 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Delay travel and stay inside substantial shelter during freezing rain—heavy glaze ice coats roads, steps and tree canopies rapidly, snapping thick live branches and power lines without warning.",
+        "text": "Delay nonessential travel during ice storms. Ice can make roads and walking surfaces dangerous and can bring down trees and utility lines.",
         "claims": [
           "E30",
-          "E25",
-          "E13"
+          "E60"
         ]
       },
       {
@@ -40825,11 +40808,11 @@
         ]
       },
       {
-        "text": "Recognize that freezing rain wets clothing fast at 31°F–33°F—prime rapid hypothermia conditions—requiring waterproof outer protection and traction cleats if short essential movement cannot wait.",
+        "text": "Wet clothing and wind can cause dangerous cooling even above freezing. Keep dry layers protected and use appropriate rain protection; traction equipment does not make ice or overhead hazards safe.",
         "claims": [
           "E06",
-          "E10",
-          "E25"
+          "E60",
+          "ED"
         ]
       }
     ],
@@ -40840,32 +40823,31 @@
     "applies": "Freezing rain advisories, ice storm warnings and post-glaze thaw periods in towns, camps and forests.",
     "equipment": "Sturdy ice traction cleats if walking is unavoidable, waterproof outer shell, dry insulation and indoor refuge.",
     "failure": {
-      "text": "Hiking beneath ice-crusted hardwoods after a freezing-rain storm to admire the scenery while limbs crack overhead and icy trails cause head falls.",
+      "text": "Walking beneath ice-loaded branches and near utility lines while also exposed to slippery ground.",
       "claims": [
-        "E13",
-        "E25",
-        "T01"
+        "E30",
+        "E31",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm travel is postponed until glaze melts or clears, overhead trees/wires are avoided and indoor backup warmth stays strictly CO-free.",
+      "text": "Confirm that travel can wait, that you can stay clear of overhead and wire hazards, and that the shelter’s heat source is used only as permitted by its instructions. Never use prohibited camping appliances indoors.",
       "claims": [
-        "E25",
-        "E13",
+        "E30",
+        "E31",
         "C16",
         "ED"
       ]
     },
     "stop": {
-      "text": "Snapping ice-loaded branches, downed power lines, unwalkable glare ice or wet shivering chills require staying inside substantial shelter immediately and never attempting to clear or move downed wires even when utilities cannot be reached.",
+      "text": "Stop exposed travel if ice, falling branches or downed wires block a safe route. Use reachable substantial shelter. Never touch or move a downed wire, even when utilities cannot be contacted.",
       "claims": [
-        "E13",
-        "E25",
-        "T01",
-        "E06"
+        "E30",
+        "E31",
+        "ED"
       ]
     },
-    "diagram": "Glaze loads limbs & wires | Wet 32°F rain speeds hypothermia | Stay indoors; zero downed-wire touch",
+    "diagram": "Ice loads limbs and wires | Keep clothing dry | Avoid travel and downed lines",
     "visual": "Glaze coating a tree and a power line until a limb breaks and the line comes down; nobody goes near the downed line, icy steps are avoided and people wait indoors through an outage that can last days. Conceptual, not to scale.",
     "reviewer": "Emergency management and winter safety"
   },
@@ -42886,52 +42868,58 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Treat five classic red flags as immediate alarms of unstable snow: (1) recent avalanche debris on nearby slopes, (2) shooting cracks racing outward from skis/boots, (3) loud hollow \"whumpfing\" collapses underfoot.",
+        "text": "Treat recent avalanches, shooting cracks, hollow-feeling snow and whumpfing as warning signs of unstable snow.",
         "claims": [
-          "E23"
+          "E65"
         ]
       },
       {
-        "text": "Watch for the other two major red flags: (4) rapid heavy new snowfall, rain-on-snow or strong drifting winds loading leeward slopes, and (5) rapid daytime warming or wet rollerballs/pinwheels rolling down steep faces.",
+        "text": "Also treat recent heavy snowfall or rain, rapid warming and evidence of wind-deposited snow as warning signs. Do not use the absence of a warning sign to certify stability.",
         "claims": [
+          "E65",
+          "ED"
+        ]
+      },
+      {
+        "text": "A whumpf can indicate settling snow and possible slab release. Do not test the slope or assume a flat position is safe from steep snow above.",
+        "claims": [
+          "E65",
           "E23",
-          "E25"
-        ]
-      },
-      {
-        "text": "Recognize that a single \"whumpf\" on a flat meadow proves a weak layer just collapsed underneath—if connected to a steeper slope above, it can trigger a slide remotely from below.",
-        "claims": [
-          "E23"
+          "ED"
         ]
       }
     ],
     "batch": "12-p11-z12-environments",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Spot unmistakable live snowpack instability cues immediately and back away to safe low-angle ground.",
+    "objective": "Recognize avalanche warning signs and withdraw by a safe route that avoids steep snow slopes and their runout areas.",
     "applies": "Winter and spring travel anywhere near snow-covered hills, bluffs or mountain slopes.",
     "equipment": "Visual and auditory terrain awareness plus pre-trip avalanche forecast.",
     "failure": {
-      "text": "Hearing a hollow whumpf and seeing cracks shoot out from snowshoes, then shrugging and stepping onto the steeper slope ahead.",
+      "text": "Continuing toward a steep snow slope after hearing a whumpf or seeing cracks.",
       "claims": [
-        "E23"
+        "E65",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Pause immediately upon seeing ANY red flag and re-verify that your route stays completely disconnected from steep overhead snow.",
+      "text": "Identify a safe retreat that avoids avalanche slopes and runout areas. An absence of visible warning signs is not a stability test.",
       "claims": [
+        "E65",
         "E23",
         "ED"
       ]
     },
     "stop": {
-      "text": "Any observed avalanche red flag triggers immediate retreat onto low-angle disconnected terrain—never \"test\" a suspicious slope by jumping on it.",
+      "text": "Retreat by a safe route away from avalanche slopes and runout areas when warning signs appear. Never jump on a suspicious slope to test it.",
       "claims": [
-        "E23"
+        "E65",
+        "E23",
+        "ED"
       ]
     },
     "diagram": "Recent slides, cracks or whumpf | Heavy snow/wind or fast warm-up | Retreat immediately off connected slopes",
-    "visual": "Failure-mode overview pairing live snowpack instability signals (cracking, whumpfing, pinwheels, wind loading) with immediate low-angle retreat. Conceptual, not to scale.",
+    "visual": "Conceptual warning-sign overview showing recent avalanche debris, cracks, whumpfing, heavy precipitation, warming and wind-deposited snow. It is not a stability test, terrain clearance or rescue procedure. Conceptual, not to scale.",
     "reviewer": "Avalanche safety specialist"
   },
   {
@@ -43648,28 +43636,27 @@
   {
     "id": "Z12-P54",
     "zone": "Z12",
-    "title": "Check local tide tables and king-tide surges before entering beaches or headlands",
-    "origin": "NOAA tides and coastal hazards; new manuscript",
+    "title": "Check local tide heights, coastal route restrictions and storm conditions",
+    "origin": "NPS coastal route guidance and NOAA tides; new manuscript",
     "category": "New manuscript",
     "action": [
       {
-        "text": "Check exact local low-tide and high-tide times AND heights before stepping onto any narrow beach or rocky point—tides vary dramatically between neap tides and extreme \"king tides,\" and timing shifts roughly 50 minutes later each day.",
+        "text": "Check local tide heights and times against the restrictions for each headland. Some headlands cannot be passed on the beach even at the lowest tide.",
         "claims": [
-          "X15"
+          "X40"
         ]
       },
       {
-        "text": "Add generous safety margin for wind-driven storm surge, heavy ocean swell and onshore gales, which push breaking waves far higher up the beach than calm tide charts predict.",
+        "text": "Check the marine forecast and local warnings. Storms and strong winds can raise water above predicted tide levels and make a normally passable route impassable.",
         "claims": [
-          "X15",
-          "X06",
+          "X40",
           "X17"
         ]
       },
       {
-        "text": "Time headland crossings on an OUTGOING (falling) tide well before the low window—never start a narrow cliff-base stretch on a fast-rising incoming tide.",
+        "text": "Use the site-specific route map and tide limits to plan the passage. A falling tide alone does not establish a safe crossing; use the designated overland route where required.",
         "claims": [
-          "X15",
+          "X40",
           "ED"
         ]
       }
@@ -43677,33 +43664,31 @@
     "batch": "12-p11-z12-environments",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Plan coastal walks around exact local high/low tide timing and wind-driven storm surges.",
+    "objective": "Check tide height, route restrictions and marine weather before entering a coastal route that can be cut off.",
     "applies": "Ocean beaches, rocky headlands, tidal flats, sea-stack coves and coastal trails.",
-    "equipment": "Current local NOAA tide table for the exact beach/date, watch and marine weather forecast.",
+    "equipment": "Local tide predictions for the travel date, a route map showing tidal restrictions, a watch and the marine forecast.",
     "failure": {
-      "text": "Consulting a tide chart for a bay 60 miles away or ignoring heavy storm swell pushing waist-high surf over a rocky point two hours before printed high tide.",
+      "text": "Applying another headland's tide limit to a route with a different cutoff, or treating a calm-weather tide prediction as a storm forecast.",
       "claims": [
-        "X15",
-        "X06"
+        "X40"
       ]
     },
     "verify": {
-      "text": "State exact local high-tide time, swell height and the latest clock time you must clear every narrow coastal headland.",
+      "text": "Confirm the local tide height and time, route-specific cutoff and an exit that remains accessible.",
       "claims": [
-        "X15",
-        "X06",
+        "X40",
         "ED"
       ]
     },
     "stop": {
-      "text": "Rising incoming tides, heavy storm surf or missing local tide data stops headland travel—use the high inland bluff trail instead.",
+      "text": "Do not enter if route restrictions, tides or current conditions leave safe passage uncertain. Retreat by a known safe route before access is cut off.",
       "claims": [
-        "X15",
-        "X06"
+        "X40",
+        "ED"
       ]
     },
-    "diagram": "Exact local tide table + watch | Storm swell pushes higher | Cross headlands on falling tide",
-    "visual": "Environmental coastal profile illustrating normal low/high tide range versus wind-driven storm swell flooding narrow headland routes. Conceptual, not to scale.",
+    "diagram": "Check local tide heights and times | Apply the specific route restriction | Storms can close the route",
+    "visual": "A coastal cross-section shows a headland route subject to a site-specific tidal restriction, a designated overland route and storm-driven water above the predicted level. Tide stage alone is not a clearance. Conceptual, not to scale.",
     "reviewer": "Coastal navigation and marine safety"
   },
   {
@@ -43836,11 +43821,10 @@
         ]
       },
       {
-        "text": "Stay off dark wet algae- or kelp-slick coastal boulders, steep surf-washed drift logs (which roll violently in shallow wash with crushing weight) and storm-swept piers or concrete jetties.",
+        "text": "Keep clear of wet coastal rocks, mobile beach logs and surf-washed structures. Waves can lift or roll heavy logs; wet rocks and logs can be slippery and unstable.",
         "claims": [
-          "X06",
-          "X15",
-          "T01"
+          "X22",
+          "X40"
         ]
       },
       {
@@ -43855,32 +43839,29 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Prevent sudden sweep-offs into cold pounding surf along rocky shores, steep beaches and piers.",
     "applies": "Pacific, Atlantic and Great Lakes rocky shores, steep beaches, sea walls and concrete breakwaters.",
-    "equipment": "High dry observation stance, sturdy gripping footwear and never turning your back to surf.",
+    "equipment": "Local surf and tide information, a known exit and an observation position well back from the surf.",
     "failure": {
-      "text": "Standing on a wet black rocky ledge or climbing onto a large beach driftwood log with your back to the surf for a photo when a sneaker set sweeps over.",
+      "text": "Turning away from the surf or standing beside a beach log that a larger wave can move.",
       "claims": [
-        "X06",
-        "X02",
-        "T01"
+        "X22"
       ]
     },
     "verify": {
-      "text": "Confirm your standing spot lies dry above the highest recent wave-wash stain and keep eyes angled toward incoming wave sets.",
+      "text": "Keep watching the surf, maintain a known escape route and follow local warnings. Dry sand or a previous wave-wash line does not establish safety.",
       "claims": [
-        "X06",
-        "X15",
+        "X22",
         "ED"
       ]
     },
     "stop": {
-      "text": "Heavy swell advisories, breaking waves washing over jetties or slick dark tidal rock demand moving well back onto high dry shore immediately.",
+      "text": "Leave the exposed shoreline when surf or warnings make the position unsafe. Use a known safe exit and stay clear of wave-washed rocks and mobile logs.",
       "claims": [
-        "X06",
-        "X15"
+        "X22",
+        "ED"
       ]
     },
-    "diagram": "Irregular giant sneaker set | Slick kelp rock & rolling logs | Stay dry above wash; face surf",
-    "visual": "Failure-mode shoreline cross-section contrasting dry safe vantage above high wave-wash stains against wet kelp ledge and rolling drift-log hazards. Conceptual, not to scale.",
+    "diagram": "Larger waves can follow quiet water | Keep clear of mobile logs and wet rocks | Prior wash lines do not mark safety",
+    "visual": "Conceptual shoreline-hazard schematic labels wave reach beyond earlier surf, mobile logs and positions well back. Prior wash lines are not safety boundaries. It does not draw a site-specific escape route or clearance line. Conceptual, not to scale.",
     "reviewer": "Coastal safety and marine safety"
   },
   {
@@ -44064,11 +44045,12 @@
       ]
     },
     "stop": {
-      "text": "When dense coastal fog and high surf combine on rocky headlands, halt shoreline travel on high dry land until visibility and tide safety return.",
+      "text": "If fog, surf or tide conditions make the coastal route uncertain, halt the crossing and use a known safe exit away from the exposed shore.",
       "claims": [
         "N07",
-        "X15",
-        "X06"
+        "X40",
+        "X22",
+        "ED"
       ]
     },
     "diagram": "Salt spray & blowing sand | Jams zippers & pits metal fast | Seal gear, rinse fresh & watch fog",
@@ -44283,20 +44265,19 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Respect official marine warning tiers: on the Great Lakes a **Small Craft Advisory** means sustained winds or frequent gusts of 22–33 knots or waves over 4 ft, a **Gale Warning** 34–47 knots, a **Storm Warning** 48–63 knots and a **Hurricane Force Wind Warning** 64 knots or more, while a **Special Marine Warning** covers short-lived thunderstorm gusts of 34 knots or more, large hail or waterspouts; coastal thresholds differ by region, and small craft stay in port or off the water.",
+        "text": "Apply the marine advisories for the actual forecast area. The cited NWS Grand Rapids guidance uses 22–33 knots or waves over 4 feet for a Small Craft Advisory, 34–47 knots for a Gale Warning, 48–63 knots for a Storm Warning and at least 64 knots for a Hurricane Force Wind Warning. Thresholds and products vary by region; an advisory is not a universal operating limit for every craft.",
         "claims": [
           "X29",
-          "X30",
           "X05"
         ]
       },
       {
-        "text": "Check local nearshore forecasts, coastal bar advisories, and tide/current tables before crossing inlets or river mouths—local depth, shoreline shape, and opposing currents can build far rougher, steeper local waves than broad offshore averages suggest.",
+        "text": "Check local marine forecasts and tide/current information before approaching an inlet or river mouth. Increasing wind against a strong tidal current can form steep waves capable of turning a boat broadside. A calm launch does not establish inlet safety.",
         "claims": [
-          "X31",
+          "X38",
           "X29",
           "X15",
-          "X05"
+          "ED"
         ]
       },
       {
@@ -44338,7 +44319,7 @@
       ]
     },
     "diagram": "Small Craft 22–33 kt, then Gale, Storm | Waves grow with wind, time and fetch | Calm launch, rough far shore",
-    "visual": "The Great Lakes warning tiers on a proportional knots scale (Small Craft 22–33, Gale 34–47, Storm 48–63, Hurricane Force 64+) above waves growing across the fetch from a sheltered launch. Conceptual, not to scale apart from the knots scale.",
+    "visual": "NWS Grand Rapids warning tiers appear on a proportional knots scale above waves growing across the fetch from a sheltered launch. Advisory criteria vary by forecast area and do not establish a safe operating limit for a particular craft. Conceptual, not to scale apart from the knots scale.",
     "reviewer": "Marine meteorology and maritime safety"
   },
   {
@@ -44553,7 +44534,7 @@
         "claims": [
           "N07",
           "X05",
-          "X06"
+          "X39"
         ]
       },
       {
@@ -44568,7 +44549,7 @@
         "text": "Postpone open-water crossings in poor visibility. A shoreline can also have hazards; choose a known safe landing only if it can be reached safely.",
         "claims": [
           "N07",
-          "X06"
+          "X39"
         ]
       }
     ],
@@ -44746,11 +44727,12 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Prepare for **both wet rain AND freezing cold on the same day** during spring and autumn—35°F–45°F sleet and freezing rain are prime hypothermia conditions because travelers pack too lightly for \"almost summer\" or \"not yet winter.\"",
+        "text": "Prepare dry insulation and rain protection for changing spring and autumn weather. Wet conditions can cause dangerous cooling even above freezing; a warm start does not establish safe conditions for the return.",
         "claims": [
           "E06",
-          "E10",
-          "E25"
+          "E60",
+          "X36",
+          "ED"
         ]
       },
       {
@@ -44800,8 +44782,8 @@
         "X01"
       ]
     },
-    "diagram": "Warm day -> freezing rain night | Rotten spring ice & high creeks | Pack full wet-cold layers always",
-    "visual": "Environmental seasonal-transition profile pairing shoulder-season rain/freeze swings with snowmelt creek surges and rotten ice decay. Conceptual, not to scale.",
+    "diagram": "Warm start does not predict return | Wet clothing can cause dangerous cooling | Carry dry layers and rain protection",
+    "visual": "Conceptual seasonal-weather schematic showing a warm start, later cold rain and the need for dry insulation and rain protection. It specifies no temperature threshold or cooling rate. Conceptual, not to scale.",
     "reviewer": "Cold-weather safety and meteorology"
   },
   {
@@ -44828,11 +44810,11 @@
         ]
       },
       {
-        "text": "Recognize that wet snow transitioning to subfreezing dusk turns slushy trails into solid glare ice and freezes wet boots and tent zippers rock-hard overnight.",
+        "text": "Wet surfaces and snowmelt can refreeze as temperatures fall. Reassess footing, dry clothing and the route before continuing; do not assume wet gear or a clear-looking path remains usable.",
         "claims": [
-          "E25",
-          "E10",
-          "E20"
+          "E30",
+          "E60",
+          "ED"
         ]
       }
     ],
@@ -44866,8 +44848,8 @@
         "E10"
       ]
     },
-    "diagram": "Valley rain -> alpine wet snow | Layer up early while hands work | Descend before dusk freezes glaze",
-    "visual": "Environmental elevation/frontal transition cross-section showing valley rain shifting to wind-driven alpine snow and evening freeze-up. Conceptual, not to scale.",
+    "diagram": "Conditions can change along route | Reassess clothing and footing | Wet surfaces can refreeze",
+    "visual": "Conceptual route-weather schematic showing changing wet and cold conditions, reassessment of clothing and footing, and possible refreezing. It specifies no dusk deadline, elevation threshold or guaranteed safe descent. Conceptual, not to scale.",
     "reviewer": "Mountain safety and meteorology"
   },
   {
@@ -44949,12 +44931,13 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Set FOUR objective abort limits before starting: (1) **Resource limit** (half water in deserts, fuel reserve in winter, half battery/daylight), (2) **Weather/Water limit** (active Warnings, lightning, whiteout, Gale/Small Craft Advisory, rising tide/creek).",
+        "text": "Set the first two abort categories before departure: (1) resource reserves appropriate to the route and group, and (2) weather/water limits based on local warnings, marine advisories and the route's tide or water hazards.",
         "claims": [
           "X07",
           "T16",
-          "X06",
-          "X15"
+          "X29",
+          "X40",
+          "ED"
         ]
       },
       {
@@ -45006,7 +44989,7 @@
       ]
     },
     "diagram": "Resource or weather limit hit? | Terrain or medical red flag? | Abort early BEFORE no-return",
-    "visual": "Decision tree synthesizing universal extreme-environment abort triggers (resource, weather, terrain, medical) into immediate early exit or rescue. Conceptual, not to scale.",
+    "visual": "Conceptual decision tree checks planned resource margins and local hazards and calls for early retreat if a limit is crossed. No fixed percentage establishes safe passage. Conceptual, not to scale.",
     "reviewer": "Search and rescue, emergency management and wilderness medicine"
   },
   {
@@ -45861,63 +45844,66 @@
   {
     "id": "Z13-P14",
     "zone": "Z13",
-    "title": "Observe strict outdoor-air boundaries when using vehicles to charge phones",
-    "origin": "CPSC Carbon Monoxide and NWS Winter Storm; new manuscript",
+    "title": "Use a parked vehicle’s approved charging outlet with the engine off",
+    "origin": "CDC automobile CO prevention and conservative routine-charging boundary",
     "category": "New manuscript",
     "action": [
       {
-        "text": "Move the vehicle completely OUT of any attached or detached garage into completely open outdoor air before starting the engine—NEVER idle a car inside a garage even with the overhead door wide open, as lethal CO floods adjoining rooms rapidly.",
+        "text": "Use only a vehicle already safely parked fully outdoors with the engine off. Never idle in an attached garage, even with its door open. If charging requires starting the engine, use another stored-power option.",
         "claims": [
-          "C16",
-          "C07",
-          "E14"
-        ]
-      },
-      {
-        "text": "During snowstorms, physically inspect and clear snowdrifts away from the ENTIRE tailpipe and underbody BEFORE starting the engine, and keep a downwind window slightly cracked while remaining awake.",
-        "claims": [
-          "E14",
-          "E25",
-          "C05"
-        ]
-      },
-      {
-        "text": "Recognize that vehicle 12V outlets and small plug-in inverters are intended strictly for phones, radios, and low-watt battery banks—not household appliances—and avoid running down the starter battery with the engine off.",
-        "claims": [
+          "C29",
           "U01",
-          "U09"
+          "ED"
+        ]
+      },
+      {
+        "text": "Keep the engine off throughout this routine charging task. Stranded-vehicle heating is a separate emergency decision; snow clearance or an open window does not authorize idling to charge devices.",
+        "claims": [
+          "E28",
+          "C29",
+          "ED"
+        ]
+      },
+      {
+        "text": "Use charging equipment compatible with the device. Check the actual vehicle instructions for outlet load, accessory mode and battery limits; if those limits are unknown, do not connect the load.",
+        "claims": [
+          "U09",
+          "ED"
         ]
       }
     ],
     "batch": "14-p13-z13-utilities",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Prevent fatal garage or snow-trapped carbon monoxide poisoning when using an automobile as a temporary device charger or warming shelter.",
-    "applies": "Outages where households charge phones/power banks or warm up briefly using a parked vehicle.",
-    "equipment": "12V car USB charger, clear snow shovel for exhaust pipe, and open outdoor driveway well away from house doors/windows.",
+    "objective": "Charge a small communication device only within the actual vehicle and charger instructions, with the vehicle already safely parked outdoors and its engine off.",
+    "applies": "Routine phone or power-bank charging during an outage; stranded-vehicle heating requires its separate emergency guidance.",
+    "equipment": "Vehicle and charger instructions, approved compatible charging equipment and another charged power source if the vehicle cannot supply power with its engine off.",
     "failure": {
-      "text": "Starting a car inside an attached garage with the main door open to charge cell phones while CO silently fills the upstairs kitchen.",
+      "text": "Starting or leaving a car running in an attached garage to charge a phone, assuming the open door prevents CO buildup.",
       "claims": [
-        "C16",
+        "C29",
         "C07"
       ]
     },
     "verify": {
-      "text": "Confirm vehicle sits fully outdoors away from building intakes, tailpipe is 100% snow-free, and occupants stay alert.",
+      "text": "Confirm that the vehicle is already safely parked outdoors, its engine remains off and the proposed load meets the actual outlet and charger instructions. A slight window opening does not establish safe air.",
       "claims": [
-        "E14",
-        "C16"
+        "C29",
+        "U09",
+        "ED"
       ]
     },
     "stop": {
-      "text": "Exhaust odor, headache, drowsiness, or drifting snow closing around the vehicle requires shutting off the engine and moving into clean air immediately.",
+      "text": "For suspected CO exposure, leave immediately to fresh air and call 911 when communication works. Do not delay escape to disconnect a charger or shut down equipment. Stop charging if it requires engine use or exceeds the documented electrical limits.",
       "claims": [
         "C07",
-        "E14"
+        "C29",
+        "U09",
+        "ED"
       ]
     },
-    "diagram": "Pull vehicle fully outdoors — NEVER garage | Shovel snow clear of tailpipe first | Charge small comms only; stay awake",
-    "visual": "System boundary diagram contrasting an open-air driveway with cleared exhaust against lethal attached-garage CO backflow into living spaces. Conceptual, not to scale.",
+    "diagram": "Already parked outdoors | Keep engine off | Follow actual outlet and charger limits",
+    "visual": "Conceptual boundary schematic separating engine-off charging in an already parked outdoor vehicle from the prohibition on idling in an attached garage. Actual vehicle and charger limits apply; no moving procedure, air clearance or universal outlet rating is supplied. Conceptual, not to scale.",
     "reviewer": "Carbon monoxide safety and winter emergency management"
   },
   {
@@ -46481,61 +46467,63 @@
   {
     "id": "Z13-P24",
     "zone": "Z13",
-    "title": "Keep exterior furnace, dryer, and water-heater vents clear of snowdrifts",
-    "origin": "CPSC Carbon Monoxide and FEMA Winter Weather; new manuscript",
+    "title": "Check snow-blocked furnace vents only from safe access",
+    "origin": "NWS winter guidance and CDC qualified furnace service; no generic clearing procedure",
     "category": "New manuscript",
     "action": [
       {
-        "text": "Locate ALL exterior sidewall exhaust and combustion-air intake pipes around your home foundation in autumn—high-efficiency white PVC vents often exit just 1 to 3 feet above grade and disappear rapidly beneath Upper Midwest snowdrifts.",
+        "text": "Before winter, have the furnace and its vent checked by a qualified technician. Identify the vent locations from the equipment instructions; this guide gives no universal installation height or clearance.",
         "claims": [
-          "U12",
-          "E25"
+          "E68",
+          "ED"
         ]
       },
       {
-        "text": "After every heavy snowfall, blizzard, or high-wind drifting event, walk the exterior perimeter and clear snow and hanging icicles away from every furnace, water-heater, and dryer vent gently without cracking cold plastic pipes.",
+        "text": "Check for snow blocking a gas-furnace vent only when it is safe to go outside. Do not climb onto a roof, work below falling ice or approach damaged equipment to clear a vent. Use qualified help when safe access or the correct method is uncertain.",
         "claims": [
-          "U12",
-          "E25"
+          "D34",
+          "ED"
         ]
       },
       {
-        "text": "Remember that blocked intake/exhaust pipes can force lethal carbon monoxide indoors or trigger repeated furnace safety shutoffs right during the coldest night of the storm.",
+        "text": "For any appliance, follow its own intake, exhaust and service instructions. Do not restart damaged or repeatedly malfunctioning equipment by guessing at the cause.",
         "claims": [
-          "U12",
-          "C07"
+          "E68",
+          "ED"
         ]
       }
     ],
     "batch": "14-p13-z13-utilities",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Prevent deadly indoor CO backup and furnace lockouts caused by drifting snow burying low exterior PVC intake/exhaust pipes.",
-    "applies": "Modern high-efficiency condensing furnaces, tankless water heaters, direct-vent fireplaces, and clothes dryers in snow-belt climates like Minnesota.",
-    "equipment": "Plastic snow shovel or broom (avoid striking brittle cold PVC), warm outerwear, and indoor CO alarms.",
+    "objective": "Check for snow obstruction without entering an access hazard, and obtain qualified help for uncertain or damaged equipment.",
+    "applies": "Gas-furnace vents during winter snow and drifting; other appliances require their own instructions and qualified advice.",
+    "equipment": "Appliance instructions, qualified service contact, warm clothing and working CO alarms; no roof-access or repair tools are specified.",
     "failure": {
-      "text": "Assuming a modern basement gas furnace is \"sealed and automatic\" while a waist-deep snowdrift plugs its exterior sidewall exhaust pipe.",
+      "text": "Assuming a furnace needs no vent check after drifting snow, or entering a roof or falling-ice hazard to perform that check.",
       "claims": [
-        "U12",
-        "E25"
+        "D34",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm every sidewall exhaust and intake pipe has clear airflow and zero icicle blockages after snowstorms, and indoor CO alarms are active.",
+      "text": "Verify safe access before an outside check. If a vent cannot be checked safely, use qualified help and arrange safer warmth; maintain CO alarms indoors.",
       "claims": [
-        "U12",
-        "C09"
+        "D34",
+        "C09",
+        "ED"
       ]
     },
     "stop": {
-      "text": "Repeated furnace lockouts, odd exhaust odors indoors, or ANY CO alarm requires exiting immediately to fresh air and calling 911/qualified HVAC service.",
+      "text": "For a CO alarm or suspected exposure, leave immediately for fresh air and call 911 when communication works. Do not delay escape to inspect, clear or repair a vent. Keep malfunctioning equipment out of use pending qualified advice.",
       "claims": [
-        "U12",
-        "C07"
+        "C07",
+        "E68",
+        "ED"
       ]
     },
-    "diagram": "Map all low sidewall PVC vents early | Clear snowdrifts & icicles every storm | Blocked vents cause CO backup & lockout",
-    "visual": "Cutaway exterior foundation wall showing snowdrift burying low sidewall PVC furnace intake/exhaust pipes and cleared airflow path. Conceptual, not to scale.",
+    "diagram": "Identify the actual furnace vent | Check only from safe access | Seek qualified help for uncertainty",
+    "visual": "Conceptual decision schematic for observing an identified furnace vent only from safe access and obtaining qualified help when uncertain. It gives no installation clearance, snow-clearing method or permission to climb. Suspected CO exposure requires immediate escape before any check. Conceptual, not to scale.",
     "reviewer": "Licensed HVAC technician and carbon monoxide safety"
   },
   {
@@ -47103,55 +47091,54 @@
     "category": "New manuscript",
     "action": [
       {
-        "text": "Use ONLY factory-sealed commercial bottled water OR dedicated, clean, tight-closing food-grade containers (such as HDPE #2 water jugs)—NEVER reuse milk jugs (protein residue degrades and breaks seals), glass jars (shatter risk), or ANY container that ever held fuel, bleach, detergent, or chemicals.",
+        "text": "Prefer sealed commercial water or a food-grade water-storage container. Choose a durable, unbreakable vessel with a tight lid; never reuse a vessel that held toxic chemicals. A recycling code alone does not establish suitability.",
         "claims": [
-          "W06",
-          "W13"
+          "W46",
+          "ED"
         ]
       },
       {
-        "text": "Before filling reusable containers with safe water, wash with dish soap and warm water, rinse cleanly, sanitize interior walls per CDC's labeled dilute-bleach rinse protocol (at least 30 seconds contact), and rinse cleanly with safe water before filling and sealing tight.",
+        "text": "Wash with soap and rinse completely. For sanitizing, mix 1 teaspoon of unscented 5%–9% bleach into 1 quart of water. Cap and shake so all inside surfaces are wetted. After at least 30 seconds, pour out the solution and let the empty container air-dry before filling.",
         "claims": [
-          "W13"
+          "W35"
         ]
       },
       {
         "text": "Mark every self-filled container clearly with **DRINKING WATER** and the fill date, and rotate self-filled tap water every 6 months (and commercial water per manufacturer date).",
         "claims": [
           "W14",
-          "W13"
+          "W35"
         ]
       }
     ],
     "batch": "14-p13-z13-utilities",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Prevent bacterial regrowth and plastic-leaching contamination inside reusable home water storage jugs and drums.",
+    "objective": "Select a suitable drinking-water container and follow the CDC cleaning, sanitizing and storage sequence.",
     "applies": "Households filling reusable water jugs, Jerrycans, or 55-gallon food-grade drums from safe municipal or tested well taps.",
-    "equipment": "Unbroken food-grade HDPE/BPA-free water containers, dish soap, unscented household chlorine bleach (per CDC label), and permanent date marker.",
+    "equipment": "A durable water-storage container with a tight lid, soap, unscented household bleach labeled 5%–9% sodium hypochlorite, measuring tools and a date marker.",
     "failure": {
-      "text": "Filling reused plastic milk jugs with tap water and storing them unlabeled in a sunny garage for three years.",
+      "text": "Filling an unsuitable or previously chemical-used vessel, or storing water without a date and rotation plan.",
       "claims": [
-        "W06",
-        "W14"
+        "W35",
+        "W46"
       ]
     },
     "verify": {
-      "text": "Confirm food-grade container integrity, completed wash-sanitize-rinse steps, clear fill-date label, and 6-month calendar rotation reminder.",
+      "text": "Confirm container suitability, complete soap rinsing, sanitizer contact, air-drying, fill-date labeling and the six-month rotation reminder.",
       "claims": [
-        "W13",
-        "W14"
+        "W35",
+        "W46"
       ]
     },
     "stop": {
-      "text": "Discard cracked, yellowed, foul-smelling, or previously chemical-contact containers immediately—washing cannot remove absorbed toxins.",
+      "text": "Reject damaged vessels or any vessel with a toxic-chemical history. If food-grade status is uncertain, check with its manufacturer before use.",
       "claims": [
-        "W06",
-        "W13"
+        "W46"
       ]
     },
-    "diagram": "Dedicated food-grade HDPE jugs only | Wash, sanitize 30 s per CDC & rinse | Label date clearly; rotate every 6 mo",
-    "visual": "Four-step home water-container sanitization plate covering food-grade selection, soap wash, CDC 30-second sanitize/rinse, and dated 6-month rotation. Conceptual, not to scale.",
+    "diagram": "Choose a suitable container | Wash and rinse; sanitize then air-dry | Fill, label and rotate",
+    "visual": "A home water-container sequence separates the soap-wash rinse from sanitizing. The sanitizing solution contacts all inside surfaces for at least 30 seconds, is poured out, and the empty vessel air-dries before filling. Label the water and storage date. Conceptual, not to scale.",
     "reviewer": "Drinking-water safety and public health"
   },
   {
@@ -50150,8 +50137,8 @@
         "text": "Pair crops for fresh meals with storage crops such as winter squash, potatoes and dry beans. Different crops need different storage conditions.",
         "claims": [
           "P01",
-          "P04",
-          "P05"
+          "P40",
+          "P39"
         ]
       },
       {
@@ -50162,10 +50149,11 @@
         ]
       },
       {
-        "text": "Estimate usable shelf, refrigerator or freezer space before planting. Plan for peak harvest volumes.",
+        "text": "Estimate available storage and preservation capacity before choosing the planting quantity. Plan for the peak harvest.",
         "claims": [
-          "P04",
-          "P06"
+          "P39",
+          "P06",
+          "ED"
         ]
       }
     ],
@@ -50176,17 +50164,17 @@
     "applies": "Households growing supplemental food for autumn/winter resilience in short-season climates.",
     "equipment": "Storage-crop seed plan matched to household dietary preferences and available cellar/canning/drying capacity.",
     "failure": {
-      "text": "Planting 60 tomato plants with no canning equipment and zero storage staples, losing half the harvest to September rot.",
+      "text": "Growing more perishable produce than the household can use, store or preserve.",
       "claims": [
-        "P04",
-        "P06"
+        "ED"
       ]
     },
     "verify": {
       "text": "Confirm crop mix matches household meals, northern maturity dates, and available curing/cellar/preservation capacity.",
       "claims": [
         "P01",
-        "P04",
+        "P40",
+        "P39",
         "P15"
       ]
     },
@@ -50302,10 +50290,12 @@
       ]
     },
     "stop": {
-      "text": "Harvest usable produce ahead of a freeze beyond the protection of the cover.",
+      "text": "Follow crop-specific harvest timing when frost threatens. Do not assume every vegetable has the same cold tolerance.",
       "claims": [
         "P19",
-        "P04"
+        "P39",
+        "P40",
+        "ED"
       ]
     },
     "diagram": "Support fabric above leaves | Secure edges | Vent in warming sun",
@@ -50502,10 +50492,10 @@
         ]
       },
       {
-        "text": "Harvest ripe tomatoes, berries, and squash promptly and pick up fallen rotting fruit daily so food odors do not train raccoons, rodents, or bears to raid home yards.",
+        "text": "Harvest sound produce at the crop's appropriate maturity and remove rotten produce from the food supply.",
         "claims": [
-          "P04",
-          "E27"
+          "P40",
+          "P46"
         ]
       }
     ],
@@ -50534,8 +50524,8 @@
         "M15"
       ]
     },
-    "diagram": "Small-mesh fence buried/aproned 4–6 in | Mow perimeter & clear rodent brush cover | Pick ripe fruit promptly; zero bed poisons",
-    "visual": "Cutaway garden fence perimeter showing 1-inch mesh height, buried outward L-apron stopping burrowers, and clean mowed border. Conceptual, not to scale.",
+    "diagram": "Small-mesh fence buried/aproned 4–6 in | Mow perimeter and clear rodent cover | Keep rotten produce out of food",
+    "visual": "Conceptual fence-boundary schematic labels mesh size, fence height, a buried outward apron and a clear border. Dimensions belong to the cited fence example; the drawing does not guarantee pest exclusion. Conceptual, not to scale.",
     "reviewer": "Extension wildlife-damage and horticulture specialist"
   },
   {
@@ -50598,113 +50588,118 @@
   {
     "id": "Z14-P22",
     "zone": "Z14",
-    "title": "Harvest garden crops at proper maturity in cool morning hours",
+    "title": "Harvest at crop-specific maturity and prevent handling damage",
     "origin": "UMN Extension Harvesting and Storing Vegetables; new manuscript",
     "category": "New manuscript",
     "action": [
       {
-        "text": "Harvest most vegetables in cool early morning hours after heavy dew dries—plants hold peak turgor and lowest field heat in the morning, slashing post-harvest wilting and spoilage rates sharply.",
+        "text": "Use the harvest signs for the particular crop rather than a universal time of day.",
         "claims": [
-          "P04"
+          "P40",
+          "ED"
         ]
       },
       {
-        "text": "Cut stems cleanly with sharp sanitized shears or knives (leaving a 1-to-2-inch woody stem intact on winter squash and pumpkins so rot cannot enter the top scar) and handle roots and tubers gently without dropping or tossing them into crates.",
-        "claims": [
-          "P04"
-        ]
-      },
-      {
-        "text": "Move harvested produce out of direct hot sun immediately into shade or cool storage so rapid respiration does not drain sugars and shorten storage life.",
-        "claims": [
-          "P04",
-          "P16"
-        ]
-      }
-    ],
-    "batch": "15-p14-z14-preservation",
-    "publication": "HOLD",
-    "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Maximize crispness, nutrient density, and post-harvest storage lifespan by picking cleanly before midday heat stress.",
-    "applies": "Harvesting greens, roots, beans, tomatoes, onions, and winter squash for fresh use, preservation, or cellar storage.",
-    "equipment": "Sharp clean harvest knife or shears, ventilated clean food-grade crates, shade cover, and cool wash station.",
-    "failure": {
-      "text": "Ripping stems straight out of winter squash tops and dumping potatoes hard into bins in 88°F midday sun, causing rapid storage rot.",
-      "claims": [
-        "P04"
-      ]
-    },
-    "verify": {
-      "text": "Confirm morning harvest timing, intact squash stems, gentle zero-bruise handling, and immediate shade cooling.",
-      "claims": [
-        "P04"
-      ]
-    },
-    "stop": {
-      "text": "Do NOT harvest wet bean or tomato foliage while rain/dew drips heavily—brushing wet leaves spreads fungal spores across the entire row.",
-      "claims": [
-        "P03",
-        "P04"
-      ]
-    },
-    "diagram": "Harvest in cool dry morning hours | Cut cleanly; leave 1–2 in squash stem | Move fast to shade; zero crate tossing",
-    "visual": "Four-step clean harvest plate mapping cool morning timing, sharp clean stem cuts, gentle crate placement, and rapid field-heat shading. Conceptual, not to scale.",
-    "reviewer": "Post-harvest horticulture specialist"
-  },
-  {
-    "id": "Z14-P23",
-    "zone": "Z14",
-    "title": "Cull bruised, nicked, or blemished produce before long-term storage",
-    "origin": "UMN Extension Harvesting and Storing Vegetables; new manuscript",
-    "category": "New manuscript",
-    "action": [
-      {
-        "text": "Inspect EVERY storage vegetable carefully before curing or binning: sort out any item with shovel nicks, insect holes, soft spots, frost-bite glassiness, split skins, or missing squash stems into a separate **USE FIRST** basket for immediate cooking or preservation.",
+        "text": "Avoid breaking, nicking or bruising produce; keep handling gentle and limited.",
         "claims": [
           "P40"
         ]
       },
       {
-        "text": "Handle storage crops as gently and as little as possible without breaking, nicking, or bruising skins—the less vegetables are handled the longer they keep; wash produce thoroughly under cool running potable water right before eating, cutting, or cooking.",
+        "text": "Select the storage conditions for that crop and prepare storage space before harvest.",
         "claims": [
-          "P40",
-          "P16"
-        ]
-      },
-      {
-        "text": "Store ONLY sound, firm, mature, blemish-free produce in long-term winter crates, labeling each bin with harvest date and variety.",
-        "claims": [
-          "P40",
-          "P39"
+          "P39",
+          "ED"
         ]
       }
     ],
     "batch": "15-p14-z14-preservation",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Prevent a single damaged root or squash from rotting an entire winter storage crate.",
-    "applies": "Sorting potatoes, carrots, onions, garlic, apples, and winter squash prior to curing and cold storage.",
-    "equipment": "Clean sorting table and two distinct crate sets (\"Eat/Preserve Now\" vs \"Long-Term Storage\").",
+    "objective": "Select sound produce at the appropriate maturity and reduce damage during harvest.",
+    "applies": "Harvesting greens, roots, beans, tomatoes, onions, and winter squash for fresh use, preservation, or cellar storage.",
+    "equipment": "Crop-specific harvest guidance, suitable harvest tools and clean containers.",
     "failure": {
-      "text": "Tossing two shovel-sliced potatoes and one bruised apple into the bottom of a winter cellar bin where soft rot spoils surrounding crops.",
+      "text": "Bruising or cutting produce during harvest and then treating it as sound long-term storage stock.",
       "claims": [
         "P40"
       ]
     },
     "verify": {
-      "text": "Confirm strict two-bin sorting (sound storage vs immediate use), gentle minimal handling, and dated crate labels.",
+      "text": "Check maturity, sound condition and the crop-specific storage plan.",
       "claims": [
+        "P40",
+        "P39"
+      ]
+    },
+    "stop": {
+      "text": "Discard rotten produce. Keep damaged items out of long-term storage and assess them separately before food preparation.",
+      "claims": [
+        "P46",
+        "P40",
+        "ED"
+      ]
+    },
+    "diagram": "Check crop-specific maturity | Handle gently | Match storage conditions",
+    "visual": "A harvest sequence shows a crop maturity check, gentle handling into a clean container and selection of the crop's storage conditions. No universal morning-harvest rule or squash-stem length is specified. Conceptual, not to scale.",
+    "reviewer": "Post-harvest horticulture specialist"
+  },
+  {
+    "id": "Z14-P23",
+    "zone": "Z14",
+    "title": "Separate sound storage produce, minor damage and rot",
+    "origin": "UMN Extension storage guidance and FDA produce safety; new manuscript",
+    "category": "New manuscript",
+    "action": [
+      {
+        "text": "Separate sound storage produce from damaged items. Discard anything that looks rotten; do not send it for cooking, canning or other preservation.",
+        "claims": [
+          "P40",
+          "P46"
+        ]
+      },
+      {
+        "text": "For otherwise sound produce with minor bruising or damage, cut away the affected area before preparing or eating. Wash produce under running water before preparation; washing does not make rotten produce acceptable.",
+        "claims": [
+          "P46"
+        ]
+      },
+      {
+        "text": "Place sound, firm, unblemished produce in the crop's storage conditions. Keep the discard stream separate from food.",
+        "claims": [
+          "P40",
+          "P39",
+          "P46"
+        ]
+      }
+    ],
+    "batch": "15-p14-z14-preservation",
+    "publication": "HOLD",
+    "technical_review": "AI editorial check; qualified reviewer pending",
+    "objective": "Keep rotten produce out of the food supply and reserve sound produce for long-term storage.",
+    "applies": "Sorting potatoes, carrots, onions, garlic, apples, and winter squash prior to curing and cold storage.",
+    "equipment": "Clean sorting surface and separate clearly labeled containers for storage, assessment before prompt use, and discard.",
+    "failure": {
+      "text": "Putting rotten produce in a use-first food container or preserving it to avoid waste.",
+      "claims": [
+        "P46"
+      ]
+    },
+    "verify": {
+      "text": "Confirm that rotten produce is discarded, minor damage is assessed separately and storage stock is sound.",
+      "claims": [
+        "P46",
         "P40"
       ]
     },
     "stop": {
-      "text": "Any produce showing slimy bacterial soft rot, sour odor, or mold must be culled immediately away from sound bins.",
+      "text": "If produce looks rotten, discard it. Do not treat cooking or preservation as a recovery method.",
       "claims": [
-        "P40"
+        "P46"
       ]
     },
-    "diagram": "Sort strictly: sound vs nicked/bruised | Handle gently and as little as possible | Eat/preserve culls first; bin sound only",
-    "visual": "A sorting table feeding two crates: sound, firm, unblemished produce labelled for storage versus nicked, bruised, split or rotting produce for immediate use. Conceptual, not to scale.",
+    "diagram": "Store sound produce | Assess minor damage separately | Discard rot; keep it out of food",
+    "visual": "Sound produce goes to long-term storage. Rotten produce goes to a separate discard container, never a use-first food crate. Minor damage on otherwise sound produce is assessed separately and trimmed before preparation. Conceptual, not to scale.",
     "reviewer": "Post-harvest horticulture specialist"
   },
   {
@@ -50743,10 +50738,9 @@
     "applies": "Newly harvested onions, garlic, winter squash, pumpkins, and main-crop storage potatoes.",
     "equipment": "Ventilated slatted trays or mesh racks, thermometer, dry shaded airflow and the curing steps for each crop.",
     "failure": {
-      "text": "Throwing freshly dug thin-skinned potatoes and green-necked onions straight into a cold damp cellar without curing, rotting both within three weeks.",
+      "text": "Putting uncured onions or potatoes directly into long-term storage.",
       "claims": [
-        "P40",
-        "P04"
+        "P40"
       ]
     },
     "verify": {
@@ -50757,10 +50751,10 @@
       ]
     },
     "stop": {
-      "text": "Mold growth or damp condensation during curing requires boosting airflow immediately and culling affected items.",
+      "text": "Separate deteriorating items from sound produce and discard anything that looks rotten.",
       "claims": [
-        "P40",
-        "P04"
+        "P46",
+        "P40"
       ]
     },
     "diagram": "Onions: room temperature 2–4 weeks | Potatoes: 50–60°F for 14 days | Winter squash: no curing needed",
@@ -50943,7 +50937,7 @@
       {
         "text": "Store sound potatoes in a cool, dark place with airflow using crop-specific Extension guidance. Light exposure can cause greening, which flags possible glycoalkaloid risk.",
         "claims": [
-          "P05",
+          "P39",
           "P21"
         ]
       },
@@ -50965,18 +50959,17 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Maintain firm, tasty winter potatoes while preventing light-induced glycoalkaloid (solanine) toxicity and cold-induced sweetening.",
     "applies": "Home-grown and bulk-purchased potatoes stored for weeks to months.",
-    "equipment": "Breathable opaque containers (burlap sacks, slatted dark wooden crates, paper bags), dark cool room (45–50°F), and thermometer.",
+    "equipment": "Opaque ventilated containers, a dark storage area and a thermometer; select temperature and humidity for the intended potato use.",
     "failure": {
-      "text": "Storing a bulk sack of potatoes in clear plastic bags beside a sunny basement window, turning half the tubers bright green and toxic.",
+      "text": "Keeping green or strongly sprouting potatoes for meals despite the discard boundary.",
       "claims": [
-        "P05",
-        "M15"
+        "P21"
       ]
     },
     "verify": {
       "text": "Confirm darkness, suitable airflow and periodic inspection for deterioration.",
       "claims": [
-        "P05",
+        "P39",
         "P21"
       ]
     },
@@ -50987,63 +50980,65 @@
       ]
     },
     "diagram": "Store sound potatoes dark | Check for greening or strong sprouting | Discard suspect tubers",
-    "visual": "Correct versus incorrect potato storage contrasting dark breathable sacks at 45–50°F against sunlit clear plastic bags generating toxic green solanine. Conceptual, not to scale.",
+    "visual": "Sound potatoes sit in a dark ventilated storage container with a thermometer. Green or strongly sprouted tubers are removed from food stock. Greening is a warning cue, not a measurement of toxin concentration. Conceptual, not to scale.",
     "reviewer": "Post-harvest horticulture and food toxicology"
   },
   {
     "id": "Z14-P29",
     "zone": "Z14",
-    "title": "Store carrots, beets, parsnips, and cabbage in cold-moist media cleanly",
-    "origin": "UMN Extension Harvesting and Storing Vegetables; new manuscript",
+    "title": "Match carrots, beets, parsnips and cabbage to cold-moist storage",
+    "origin": "UMN Extension crop storage guidance; new manuscript",
     "category": "New manuscript",
     "action": [
       {
-        "text": "Twist or trim leafy green tops cleanly roughly ½ inch above the crown of carrots, beets, turnips, and parsnips immediately after harvest—leaving tops attached pulls moisture straight out of roots and shrivels them within days.",
+        "text": "Remove carrot greens and clean the roots before storage. Follow the preparation instructions for each other crop.",
         "claims": [
-          "P04",
-          "P05"
+          "P44",
+          "ED"
         ]
       },
       {
-        "text": "Pack dry-brushed sound roots in slightly damp (wrung-out, NEVER dripping wet) clean coarse sand, peat moss, or untreated hardwood sawdust—or in loosely perforated food-grade bags—inside a 32–40°F space so roots stay crisp without waterlogging.",
+        "text": "Carrots, beets, parsnips and cabbage use cold-moist storage. In a refrigerator, perforated bags provide moist conditions for moderate storage periods.",
         "claims": [
-          "P05"
+          "P39"
         ]
       },
       {
-        "text": "Wrap firm, dry, sound winter-storage cabbage heads individually in newspaper or perforated bags on slatted shelves (keeping cabbage away from house heating return ducts because cabbage odor migrates readily upstairs).",
+        "text": "Keep the storage area ventilated and protected from rodents. Use clean insulation where required; insulation is not a universal packing-medium recipe.",
         "claims": [
-          "P05"
+          "P39",
+          "ED"
         ]
       }
     ],
     "batch": "15-p14-z14-preservation",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Keep crisp root crops and dense storage cabbage fresh all winter at 32–40°F and high humidity without slimy rot.",
+    "objective": "Use crop-specific cold-moist storage while monitoring condition and avoiding condensation.",
     "applies": "Root cellars, cool basement cold rooms, and dedicated spare produce refrigerators.",
-    "equipment": "Clean food-grade totes/boxes, slightly damp clean sand/peat/sawdust OR perforated produce bags, and thermometer.",
+    "equipment": "Suitable food containers or perforated produce bags, a thermometer and crop-specific storage guidance.",
     "failure": {
-      "text": "Sealing wet washed carrots inside airtight unperforated plastic bags at 55°F where anaerobic bacterial slime liquefies the crop in a week.",
+      "text": "Using sealed bags that trap condensation or assuming one packing method suits every crop.",
       "claims": [
-        "P05"
+        "P39",
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm tops trimmed ½ inch above crown, storage temp 32–40°F, packing medium barely damp (never soggy), and zero airflow blockage.",
+      "text": "Check the crop, its required conditions and the condition of stored produce.",
       "claims": [
-        "P04",
-        "P05"
+        "P39",
+        "ED"
       ]
     },
     "stop": {
-      "text": "Slimy film, sour smell, or spreading soft spots require dumping damp medium, culling damaged roots, and sanitizing bins.",
+      "text": "Separate deteriorating produce and discard anything that looks rotten.",
       "claims": [
-        "P05"
+        "P46"
       ]
     },
-    "diagram": "Trim greens ½ in above root crown | Barely damp sand/peat or perforated bags | Hold 32–40°F; wrap dense cabbage dry",
-    "visual": "Cutaway layered root-storage bin showing sound topped carrots spaced inside barely damp sand/sawdust at 32–40°F with ventilated lid. Conceptual, not to scale.",
+    "diagram": "Prepare the particular crop | Use cold-moist conditions | Avoid trapped condensation",
+    "visual": "Conceptual sequence links sound produce, a perforated bag and crop-specific cold-moist storage. It marks ventilation, rodent protection and the discard boundary. It gives no trimming length or sand, peat or sawdust packing recipe. Conceptual, not to scale.",
     "reviewer": "Post-harvest horticulture specialist"
   },
   {
@@ -51225,28 +51220,27 @@
   {
     "id": "Z14-P33",
     "zone": "Z14",
-    "title": "Run weekly winter storage inspections to halt cascading produce spoilage",
-    "origin": "UMN Extension Harvesting and Storing Vegetables; new manuscript",
+    "title": "Inspect winter storage and remove spoiled produce",
+    "origin": "UMN Extension storage guidance and FDA produce safety; new manuscript",
     "category": "New manuscript",
     "action": [
       {
-        "text": "Inspect stored vegetables regularly, including layers below the top. Look for decay, excessive shriveling or sprouting.",
+        "text": "Include stored vegetables in routine household checks. Look below the top layer and record deterioration.",
         "claims": [
-          "P04",
-          "P05"
+          "P40",
+          "ED"
         ]
       },
       {
-        "text": "Remove decaying produce promptly and check nearby items. Use sound produce before its storage quality deteriorates.",
+        "text": "Remove and discard rotten produce; assess nearby items separately.",
         "claims": [
-          "P04",
-          "P15"
+          "P46"
         ]
       },
       {
-        "text": "Preserve sound surplus with a tested crop-specific method before storage conditions deteriorate.",
+        "text": "Use only sound surplus in a tested crop-specific preservation method.",
         "claims": [
-          "P05",
+          "P40",
           "P06"
         ]
       }
@@ -51256,26 +51250,26 @@
     "technical_review": "AI editorial check; qualified reviewer pending",
     "objective": "Catch early soft spots, sprouting, or mold before one spoiled item destroys an entire crate of winter food.",
     "applies": "Active root cellars, basement cold rooms, and pantry shelves throughout autumn, winter, and spring.",
-    "equipment": "Weekly inspection checklist, flashlight, clean cull basket, and min-max thermometer log.",
+    "equipment": "Inspection checklist, flashlight, separate discard container and a storage-condition log.",
     "failure": {
-      "text": "Closing a root-cellar door in October and not checking the bins again until February, discovering half the cabbage and squash liquefied.",
+      "text": "Leaving rotten produce among sound storage stock.",
       "claims": [
-        "P04",
-        "P05"
+        "P40",
+        "P46"
       ]
     },
     "verify": {
-      "text": "Confirm the inspection log records storage conditions and any items removed.",
+      "text": "Record storage conditions and any items removed.",
       "claims": [
-        "P04",
-        "P05"
+        "P39",
+        "ED"
       ]
     },
     "stop": {
-      "text": "Widespread foul bacterial rot or mold across a bin requires emptying, washing/sanitizing the crate thoroughly, and drying completely before reuse.",
+      "text": "Discard rotten produce and clean affected storage equipment before reuse. Do not preserve spoiled stock.",
       "claims": [
-        "P04",
-        "P16"
+        "P46",
+        "ED"
       ]
     },
     "diagram": "Inspect each layer | Remove decay promptly | Keep bins clean",
@@ -51285,58 +51279,61 @@
   {
     "id": "Z14-P34",
     "zone": "Z14",
-    "title": "Recognize safe outdoor mulch-storage limits for hardy roots in northern climates",
-    "origin": "UMN Extension Harvesting and Storing Vegetables; new manuscript",
+    "title": "Respect crop-specific limits when leaving roots in the ground",
+    "origin": "UMN Extension carrots and parsnips; new manuscript",
     "category": "New manuscript",
     "action": [
       {
-        "text": "Recognize that light autumn frosts sweeten hardy parsnips and carrots—a thick 10-to-12-inch blanket of clean dry straw placed over well-drained rows before the soil freezes solid can extend outdoor harvest a few weeks into late autumn (and parsnips often overwinter cleanly for early spring digging after thaw).",
+        "text": "Harvest carrots when they reach a usable size. Remove the greens and clean roots before storage; refrigerate a supply intended for immediate use.",
         "claims": [
-          "P05",
-          "P19"
+          "P44"
         ]
       },
       {
-        "text": "Respect strict Upper Midwest reality: once Minnesota ground freezes rock-hard beneath deep snow in December–February, digging frozen garden rows becomes nearly impossible and hungry voles/mice tunnel beneath thick straw blankets to eat buried roots.",
+        "text": "Parsnips may remain in the ground into late fall or early spring. Harvest before spring flower-stalk growth, when flavor declines.",
         "claims": [
-          "P05",
-          "P19"
+          "P44"
         ]
       },
       {
-        "text": "Harvest the bulk of winter storage carrots, beets, and potatoes cleanly into controlled indoor cold storage BEFORE hard ground-freeze arrives rather than gambling winter calories on buried garden beds.",
+        "text": "Maintain food stocks that remain accessible when a garden bed cannot be reached or dug. The parsnip guidance does not guarantee winter access or establish a method for other roots.",
         "claims": [
-          "P04",
-          "P05"
+          "P44",
+          "P15",
+          "ED"
         ]
       }
     ],
     "batch": "15-p14-z14-preservation",
     "publication": "HOLD",
     "technical_review": "AI editorial check; qualified reviewer pending",
-    "objective": "Understand when deep straw mulch keeps parsnips or carrots usable outdoors in late autumn and where Minnesota deep-freeze/rodent limits stop it.",
-    "applies": "Hardy root crops (parsnips, late carrots, leeks) left briefly in well-drained garden beds past light autumn frosts.",
-    "equipment": "Thick 10–12+ inch clean straw/leaf mulch, garden stake markers, and indoor cold-storage backup.",
+    "objective": "Separate a crop-specific late-harvest option from an assured household food reserve.",
+    "applies": "Carrots and parsnips in Minnesota home gardens; other crops require separate guidance.",
+    "equipment": "Crop identification, suitable digging tools and a plan for accessible indoor food stocks.",
     "failure": {
-      "text": "Leaving the entire winter carrot harvest buried outdoors in northern Minnesota expecting to dig fresh carrots in minus 10°F January ground.",
+      "text": "Treating a crop-specific overwintering option as guaranteed access to all winter food.",
       "claims": [
-        "P05"
+        "ED"
       ]
     },
     "verify": {
-      "text": "Confirm well-drained soil, stake markers visible above snow, and primary winter root supplies stored safely indoors before hard freeze.",
+      "text": "Confirm the crop, harvest plan, storage conditions and an accessible food reserve.",
       "claims": [
-        "P05"
+        "P44",
+        "P39",
+        "P15",
+        "ED"
       ]
     },
     "stop": {
-      "text": "Waterlogged clay beds or heavy vole activity prohibit outdoor winter root mulching—dig and move roots indoors early.",
+      "text": "When crop condition or storage suitability is uncertain, seek Extension advice. Discard rotten produce.",
       "claims": [
-        "P05"
+        "P46",
+        "ED"
       ]
     },
-    "diagram": "Thick straw extends late-fall harvest | Hard MN freeze + voles limit mid-winter | Dig primary root stock indoors pre-freeze",
-    "visual": "Environmental soil-frost cutaway showing straw-mulched root row, advancing winter frost line, vole tunneling risk, and indoor cellar backup. Conceptual, not to scale.",
+    "diagram": "Use the crop's harvest guidance | Parsnips differ from carrots | Keep accessible stored food",
+    "visual": "Conceptual harvest schematic separates crop-specific carrot and parsnip instructions from an accessible stored food reserve. No universal mulch depth, guaranteed winter access or regional calendar cutoff is supplied. Conceptual, not to scale.",
     "reviewer": "University Extension horticulture specialist"
   },
   {
@@ -51704,16 +51701,14 @@
       {
         "text": "Use the per-food refrigerated discard chart after an outage. An unopened refrigerator gives about four hours of cold holding. Discard vulnerable foods at the applicable time and temperature limit or when the cold history is unknown.",
         "claims": [
-          "F04",
-          "P17"
+          "F04"
         ]
       },
       {
         "text": "For frozen items, use the separate freezer chart row for each food. Ice crystals or a measured 40°F or below allow refreezing only where that row says so; ice cream and frozen yogurt are discarded even with ice crystals.",
         "claims": [
           "F08",
-          "F05",
-          "P17"
+          "F05"
         ]
       },
       {
@@ -51747,8 +51742,7 @@
     "stop": {
       "text": "If you cannot establish which chart row applies or whether temperature control held, discard the suspect food. Do not taste it.",
       "claims": [
-        "F04",
-        "P17"
+        "F04"
       ]
     },
     "diagram": "Refrigerator: 40°F+ over 2 h or 4 h without power -> chart row | Freezer: ice crystals or ≤40°F -> chart row (ice cream: discard) | Unknown row or history: discard; never taste",
@@ -53069,10 +53063,9 @@
         ]
       },
       {
-        "text": "Freeze packages in a single spaced layer against cold freezer walls/shelves at **0°F or below**—avoid overloading a freezer with more than roughly 2 to 3 pounds of unfrozen food per cubic foot in 24 hours so cores freeze rapidly instead of lingering in the Danger Zone.",
+        "text": "Freeze packages promptly at 0°F or below with room for air circulation. Add only the amount the freezer can freeze within 24 hours, usually 2 to 3 pounds per cubic foot. Overloading slows freezing and can reduce quality.",
         "claims": [
-          "P12",
-          "F03"
+          "P45"
         ]
       }
     ],
@@ -53093,14 +53086,16 @@
       "text": "Confirm freezer-rated packaging, air pressed out, liquid headspace left, date/content labeled clearly, and freezer holds ≤0°F.",
       "claims": [
         "P12",
-        "P17"
+        "P45"
       ]
     },
     "stop": {
-      "text": "Freezer temperatures rising above 0°F during heavy loading require pausing new warm additions until existing loads freeze solid.",
+      "text": "Reduce the planned load if the freezer cannot freeze it within 24 hours, and follow appliance directions. After an outage or warming event, use the appropriate food-safety chart; 0°F is not a universal discard threshold.",
       "claims": [
-        "P12",
-        "P17"
+        "P45",
+        "F04",
+        "F08",
+        "ED"
       ]
     },
     "diagram": "Thick vapor-barrier wrap; press air out | Leave ½–1½ in liquid expansion headspace | Freeze fast spaced at ≤0°F (2–3 lb/cu ft)",
@@ -53936,7 +53931,7 @@
         "text": "In spring, match the planting plan to available storage and arrange the annual dial-gauge check. In summer and fall, follow crop-specific harvest, storage and tested preservation instructions. In winter, inspect stored produce and rotate pantry stock.",
         "claims": [
           "P01",
-          "P04",
+          "P40",
           "P14",
           "P15"
         ]
@@ -53951,7 +53946,7 @@
       {
         "text": "Keep notes on harvest, storage losses and which foods the household used. Refer to these when planning the next season.",
         "claims": [
-          "P05",
+          "P39",
           "P15",
           "ED"
         ]
@@ -56551,7 +56546,7 @@
     "id": "Z15-P42",
     "zone": "Z15",
     "title": "Anticipate cascading infrastructure failures during prolonged grid blackouts",
-    "origin": "FEMA Ready.gov Power Outages; new manuscript",
+    "origin": "FEMA Ready.gov Power Outages and Xcel Energy; new manuscript",
     "category": "New manuscript",
     "action": [
       {
@@ -56571,9 +56566,11 @@
         ]
       },
       {
-        "text": "Understand utility restoration order realistically: crews clear life-threatening downed wires first, then restore high-voltage transmission lines, substations, hospitals/water plants, main feeders, and finally isolated residential tap lines—so individual rural or side-street homes can wait days longer than downtown corridors.",
+        "text": "Use incident-specific utility updates if communication works. Xcel Minnesota first addresses public-safety hazards, then jobs serving many customers. This gives no household deadline. Without updates, maintain supplies and relocate before heat, cooling or medical-power support becomes unsafe.",
         "claims": [
-          "D11"
+          "D36",
+          "D30",
+          "ED"
         ]
       }
     ],
@@ -56605,8 +56602,8 @@
         "D30"
       ]
     },
-    "diagram": "Grid loss hits fuel, ATMs, comms & water | Stage 1/2 tank, cash, H2O & paper list | Utilities restore hospitals & mains before taps",
-    "visual": "Two-panel blackout cascade plate tracing wide-area grid loss across fuel pumps, card/ATM networks, limited cellular backup, and water pressure alongside household planning buffers and utility restoration priority order. Conceptual, not to scale.",
+    "diagram": "Grid loss can affect fuel, payments, comms & water | Stage fuel, cash, water & paper contacts | Restoration estimates are not household guarantees",
+    "visual": "Blackout services and household supply buffers. Xcel Minnesota's public-safety and broad-service priorities are a utility-specific example, with no fixed repair sequence or household deadline. Conceptual, not to scale.",
     "reviewer": "Critical infrastructure and emergency management"
   },
   {
@@ -56757,7 +56754,8 @@
         "text": "Monitor county radio/211 for official municipal bulk-water tanker or bottled-water distribution sites, bringing clean, sanitized, clearly labeled **DRINKING WATER** food-grade containers (never dirty utility buckets or old chemical jugs) to refill early before home stocks run dry.",
         "claims": [
           "W06",
-          "W13",
+          "W35",
+          "W46",
           "D18"
         ]
       },
@@ -56787,7 +56785,7 @@
       "claims": [
         "W14",
         "U13",
-        "W13"
+        "W35"
       ]
     },
     "stop": {

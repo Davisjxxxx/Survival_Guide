@@ -1,0 +1,33 @@
+{
+  "scope": "M22 final source and instruction-surface regression run",
+  "publication": "HOLD",
+  "suites": {
+    "test_foundation_controls.py": {
+      "exit": 0,
+      "tests": 52,
+      "script_sha256": "235945cf6c9ef644ec8b8c0977762a83514f6763e1e233e819457484342ba2a5",
+      "output": "....................................................\n----------------------------------------------------------------------\nRan 52 tests in 2.117s\n\nOK\n"
+    },
+    "test_grid_down_adversarial.py": {
+      "exit": 0,
+      "tests": 23,
+      "script_sha256": "a7a18df841f885a5627975f7b80b67403edd72b7741ec5a58651ddd28db8636c",
+      "output": ".......................\n----------------------------------------------------------------------\nRan 23 tests in 0.249s\n\nOK\n"
+    },
+    "test_m8_safety_controls.py": {
+      "exit": 0,
+      "tests": 13,
+      "script_sha256": "f7d15b20075306ced8404c2e724a3e859d98a891248823457c64d97e72ef7604",
+      "output": ".............\n----------------------------------------------------------------------\nRan 13 tests in 1.078s\n\nOK\n"
+    },
+    "test_m22_safety_controls.py": {
+      "exit": 0,
+      "tests": 12,
+      "script_sha256": "cc45977f58a98eda8bc9a39ad409a904bb7e6d88fb4785ab919879e2e9e18dd3",
+      "output": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.713s\n\nOK\n"
+    }
+  },
+  "specialist_approval": false,
+  "tests": 100,
+  "pass": true
+}

@@ -244,7 +244,10 @@ def run(args, recovery):
         for pid in args.pages:
             if (
                 pid not in tasks
-                or tasks[pid]["state"] == "completed_editorial_candidate"
+                or (
+                    tasks[pid]["state"] == "completed_editorial_candidate"
+                    and not (args.action == "record" and args.state == "reviewed")
+                )
             ):
                 raise SystemExit(f"{pid} unavailable")
             if args.action == "reserve" and (
@@ -333,6 +336,7 @@ def run(args, recovery):
             "test_foundation_controls.py",
             "test_grid_down_adversarial.py",
             "test_m8_safety_controls.py",
+            "test_m22_safety_controls.py",
             "check_a04.py",
             "check_rt01.py",
             "w2c_specialist_packets.py",

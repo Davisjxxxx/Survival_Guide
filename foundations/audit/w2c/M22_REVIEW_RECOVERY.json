@@ -1,0 +1,248 @@
+{
+  "reviewer": "recover_local independent QA agent",
+  "observed_at_utc": "2026-12-02T01:26:53.845737+00:00",
+  "status": "PASS for the assigned seven-batch capture and visual review scope",
+  "scope": {
+    "batches": 7,
+    "pages": 38,
+    "screen_widths": [
+      390,
+      1280
+    ],
+    "screen_page_captures": 76,
+    "axe_page_scans": 38,
+    "pdf_files": 14,
+    "pdf_card_pages": 76,
+    "changed_pages_inspected_at_full_print_resolution": [
+      "Z12-P07",
+      "Z12-P68",
+      "Z04-P46",
+      "Z09-P39",
+      "Z02-P20",
+      "Z02-P53",
+      "Z02-P51",
+      "Z02-P52",
+      "Z02-P45",
+      "Z02-P49"
+    ],
+    "screen_contacts": "All seven desktop and all seven phone contacts inspected",
+    "print_contacts": "All seven A4-grayscale/Letter print contact sheets inspected",
+    "print_samples_directory": "/workspace/scratch/961975e6f190/work/recovery/print-samples",
+    "full_resolution_limit": "Full-resolution print review covers all ten changed cards. Remaining batch cards were inspected in screen and print contact sheets; this is not a fresh specialist content approval of every card."
+  },
+  "environment": {
+    "chromium": "158.0.8127.0",
+    "path_prefix": "/workspace/scratch/961975e6f190/browser-runtime/bin",
+    "pythonpath": "/workspace/scratch/961975e6f190/work/deps",
+    "axe": "/workspace/scratch/961975e6f190/work/jsdeps/node_modules/axe-core/axe.min.js"
+  },
+  "batches": [
+    {
+      "batch": "W2C-B25",
+      "pages": [
+        "Z12-P04",
+        "Z12-P07",
+        "Z12-P08"
+      ],
+      "changed_pages": [
+        "Z12-P07"
+      ],
+      "verify_exit_code": 0,
+      "log": "/workspace/scratch/961975e6f190/work/recovery/W2C-B25-verify.log",
+      "receipt": "/workspace/scratch/961975e6f190/Survival_Guide/foundations/visual/w2c_technical/qa/W2C-B25-VISUAL-QA.json",
+      "receipt_sha256": "4ca33614b81447e85407e3d7c2725d8e2f1be2b7a5a9c0966f080ec00f26efe1",
+      "network_requests": 0,
+      "javascript_errors": 0,
+      "axe_violations": 0,
+      "axe_incomplete": 0,
+      "current_rendered_output_and_predecessor_hashes_match": true,
+      "desktop_phone_and_print_contacts_inspected": true,
+      "changed_pages_full_resolution_letter_and_a4_inspected": true,
+      "visual_blockers": []
+    },
+    {
+      "batch": "W2C-B26",
+      "pages": [
+        "Z12-P35",
+        "Z12-P55",
+        "Z12-P68",
+        "Z12-P69"
+      ],
+      "changed_pages": [
+        "Z12-P68"
+      ],
+      "verify_exit_code": 0,
+      "log": "/workspace/scratch/961975e6f190/work/recovery/W2C-B26-verify.log",
+      "receipt": "/workspace/scratch/961975e6f190/Survival_Guide/foundations/visual/w2c_technical/qa/W2C-B26-VISUAL-QA.json",
+      "receipt_sha256": "e735bf963d9522f85ee4327614a9144c1a451485a778fcebcef541163da5f56f",
+      "network_requests": 0,
+      "javascript_errors": 0,
+      "axe_violations": 0,
+      "axe_incomplete": 0,
+      "current_rendered_output_and_predecessor_hashes_match": true,
+      "desktop_phone_and_print_contacts_inspected": true,
+      "changed_pages_full_resolution_letter_and_a4_inspected": true,
+      "visual_blockers": []
+    },
+    {
+      "batch": "W2C-B37",
+      "pages": [
+        "Z04-P24",
+        "Z04-P26",
+        "Z04-P46",
+        "Z04-P53",
+        "Z04-P54",
+        "Z08-P53",
+        "Z09-P39"
+      ],
+      "changed_pages": [
+        "Z04-P46",
+        "Z09-P39"
+      ],
+      "verify_exit_code": 0,
+      "log": "/workspace/scratch/961975e6f190/work/recovery/W2C-B37-verify.log",
+      "receipt": "/workspace/scratch/961975e6f190/Survival_Guide/foundations/visual/w2c_technical/qa/W2C-B37-VISUAL-QA.json",
+      "receipt_sha256": "57d06b2c1e4eac5191e92510524dde3b6452c11431e83314397962ed3672721c",
+      "network_requests": 0,
+      "javascript_errors": 0,
+      "axe_violations": 0,
+      "axe_incomplete": 0,
+      "current_rendered_output_and_predecessor_hashes_match": true,
+      "desktop_phone_and_print_contacts_inspected": true,
+      "changed_pages_full_resolution_letter_and_a4_inspected": true,
+      "visual_blockers": []
+    },
+    {
+      "batch": "W2C-B39",
+      "pages": [
+        "Z02-P13",
+        "Z02-P20",
+        "Z02-P21",
+        "Z02-P29",
+        "Z02-P30",
+        "Z02-P48",
+        "Z02-P53",
+        "Z02-P54",
+        "Z02-P55"
+      ],
+      "changed_pages": [
+        "Z02-P20",
+        "Z02-P53"
+      ],
+      "verify_exit_code": 0,
+      "log": "/workspace/scratch/961975e6f190/work/recovery/W2C-B39-verify.log",
+      "receipt": "/workspace/scratch/961975e6f190/Survival_Guide/foundations/visual/w2c_technical/qa/W2C-B39-VISUAL-QA.json",
+      "receipt_sha256": "5b03d8a71740a5588fab4a6e829018592591d99e23ec3d246b1ea6240b5f125e",
+      "network_requests": 0,
+      "javascript_errors": 0,
+      "axe_violations": 0,
+      "axe_incomplete": 0,
+      "current_rendered_output_and_predecessor_hashes_match": true,
+      "desktop_phone_and_print_contacts_inspected": true,
+      "changed_pages_full_resolution_letter_and_a4_inspected": true,
+      "visual_blockers": []
+    },
+    {
+      "batch": "W2C-B40",
+      "pages": [
+        "Z02-P51",
+        "Z02-P52",
+        "Z03-P31",
+        "Z03-P32",
+        "Z03-P39",
+        "Z03-P41",
+        "Z03-P42",
+        "Z03-P43"
+      ],
+      "changed_pages": [
+        "Z02-P51",
+        "Z02-P52"
+      ],
+      "verify_exit_code": 0,
+      "log": "/workspace/scratch/961975e6f190/work/recovery/W2C-B40-verify.log",
+      "receipt": "/workspace/scratch/961975e6f190/Survival_Guide/foundations/visual/w2c_technical/qa/W2C-B40-VISUAL-QA.json",
+      "receipt_sha256": "18272610e446bbb523a65849342fdadb3c2e9b9ff04aa5ad06d1df3c80893438",
+      "network_requests": 0,
+      "javascript_errors": 0,
+      "axe_violations": 0,
+      "axe_incomplete": 0,
+      "current_rendered_output_and_predecessor_hashes_match": true,
+      "desktop_phone_and_print_contacts_inspected": true,
+      "changed_pages_full_resolution_letter_and_a4_inspected": true,
+      "visual_blockers": []
+    },
+    {
+      "batch": "W2C-B51",
+      "pages": [
+        "Z02-P27",
+        "Z02-P28",
+        "Z02-P31",
+        "Z02-P33",
+        "Z02-P44",
+        "Z02-P45"
+      ],
+      "changed_pages": [
+        "Z02-P45"
+      ],
+      "verify_exit_code": 0,
+      "log": "/workspace/scratch/961975e6f190/work/recovery/W2C-B51-verify.log",
+      "receipt": "/workspace/scratch/961975e6f190/Survival_Guide/foundations/visual/w2c_technical/qa/W2C-B51-VISUAL-QA.json",
+      "receipt_sha256": "8588553817021dcaa3a2e0752847a1d924c5a950fd5752002f6d65f81ad75b64",
+      "network_requests": 0,
+      "javascript_errors": 0,
+      "axe_violations": 0,
+      "axe_incomplete": 0,
+      "current_rendered_output_and_predecessor_hashes_match": true,
+      "desktop_phone_and_print_contacts_inspected": true,
+      "changed_pages_full_resolution_letter_and_a4_inspected": true,
+      "visual_blockers": []
+    },
+    {
+      "batch": "W2C-R3",
+      "pages": [
+        "Z02-P49"
+      ],
+      "changed_pages": [
+        "Z02-P49"
+      ],
+      "verify_exit_code": 0,
+      "log": "/workspace/scratch/961975e6f190/work/recovery/W2C-R3-verify.log",
+      "receipt": "/workspace/scratch/961975e6f190/Survival_Guide/foundations/visual/w2c_technical/qa/W2C-R3-VISUAL-QA.json",
+      "receipt_sha256": "99e9e5b20ea4ccb6af789d99f7a427310b7164bb823560f7490d43328238831f",
+      "network_requests": 0,
+      "javascript_errors": 0,
+      "axe_violations": 0,
+      "axe_incomplete": 0,
+      "current_rendered_output_and_predecessor_hashes_match": true,
+      "desktop_phone_and_print_contacts_inspected": true,
+      "changed_pages_full_resolution_letter_and_a4_inspected": true,
+      "visual_blockers": []
+    }
+  ],
+  "r3": {
+    "page": "Z02-P49",
+    "final_svg_sha256": "53a56f94856176108ec77a21d582687ba4f88801faed4284a2bc0306d2eec4eb",
+    "full_image_and_grayscale_comparison_inspected": true,
+    "findings": [
+      "Manufactured surface tent replaces snow-cavity geometry; no excavation, snow roof, raised bed or ventilation shaft is depicted.",
+      "Actual doorway interrupts the shell outline and the exit arrow passes through that opening.",
+      "Model-specific vent label is separated and readable after pitch correction; no fixed clearance, interval or air-safety guarantee is added.",
+      "Visible no-combustion and immediate CO-escape instruction agree with the revised caption and card.",
+      "No clipping, label collisions, lost stop instruction or print overflow observed."
+    ]
+  },
+  "visual_findings": [
+    "No blocking visual defects observed in the assigned current captures.",
+    "Changed captions, actions, verification and stop boxes remain readable and in section order in Letter and A4.",
+    "Phone layouts wrap body content without horizontal page overflow; small vector labels retain the established responsive presentation, with full textual explanation beneath.",
+    "Publication HOLD and pending qualified review markings remain present."
+  ],
+  "authority_boundary": {
+    "publication_hold": "unchanged",
+    "specialist_reviews": "pending; not granted by this visual QA",
+    "controller_records": "not modified",
+    "source_manuscripts_scripts_ledgers_registers": "not modified during this capture task"
+  },
+  "parent_next_step": "Record reviewed for every page in each recaptured batch before checkpoint; receipt hashes changed for the full batch. Continue parent-owned atlas, main-proof, packet and packaging checks.",
+  "blockers": []
+}

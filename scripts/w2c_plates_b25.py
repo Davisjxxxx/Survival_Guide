@@ -43,7 +43,7 @@ def flotation():
     p = Plate(
         "Z12-P07",
         "Spread the same load across more snow",
-        "Two side sections compare the same traveler in loose snow over land. A bare boot sinks into a narrow hole. A boot attached to a longer snowshoe deck spreads the weight over more snow and sinks less. Depths are illustrative. Conceptual, not to scale.",
+        "Two side sections compare the same traveler in loose snow over land. A bare boot sinks into a narrow hole. A boot attached to a longer snowshoe deck spreads the weight over a broader area and can reduce sinking. Depths are illustrative, not a flotation or speed guarantee. Snowshoe travel can still be tiring. Conceptual, not to scale.",
     )
     for x, title in [(25, "Boot alone"), (460, "Boot on a snowshoe deck")]:
         p.panel(x, 48, 414, 278, "neutral", title)
@@ -67,7 +67,7 @@ def flotation():
             305,
             "Narrow contact • deeper hole"
             if not wide
-            else "Broader contact • less sinking",
+            else "Broader support area",
         )
     p.band(
         "Allow for slower travel in loose snow. Turn back before exhaustion or loss of daylight."

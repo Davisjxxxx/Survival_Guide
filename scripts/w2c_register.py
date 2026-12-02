@@ -48,6 +48,7 @@ BUILDERS = {'build_w2c_knots.py': ('Z09-P14', 'Z09-P15'), 'build_w2c_navigation.
             'w2c_plates_b19.py': ('Z12-P11', 'Z12-P37', 'Z12-P44', 'Z12-P46', 'Z12-P58', 'Z12-P59'),
             'w2c_plates_b20.py': ('Z13-P31', 'Z15-P09', 'Z15-P12', 'Z15-P15'),
             'w2c_plates_r2.py': ('Z13-P26',),
+            'w2c_plates_r3.py': ('Z02-P49',),
             'w2c_plates_b21.py': ('Z14-P30', 'Z14-P31', 'Z14-P32', 'Z14-P51', 'Z14-P66', 'Z14-P70'),
             'w2c_plates_b22.py': ('Z15-P07', 'Z15-P30', 'Z15-P55'),
             'w2c_plates_b23.py': ('Z14-P07', 'Z14-P08', 'Z14-P10', 'Z14-P12', 'Z14-P16', 'Z14-P17'),

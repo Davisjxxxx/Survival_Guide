@@ -10,6 +10,7 @@ on:
       - review/astra-a03-v01-20261125
       - review/neon-v02-v03-visual-20261125
       - review/astra-a04-visual-qualification-20261125
+      - review/opus-wave-2c-production-20261125
   pull_request:
     branches:
       - review/s02-s03-historical-recovery-20261124
@@ -20,6 +21,8 @@ on:
       - review/neon-p16-p20-20261125
       - review/astra-a03-v01-20261125
       - review/neon-v02-v03-visual-20261125
+      - review/astra-a04-visual-qualification-20261125
+      - review/opus-wave-2c-production-20261125
 permissions:
   contents: read
 jobs:
@@ -32,6 +35,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+      - name: Install W2C artifact verification dependencies
+        if: github.ref_name == 'review/opus-wave-2c-production-20261125' || github.head_ref == 'review/opus-wave-2c-production-20261125' || github.base_ref == 'review/opus-wave-2c-production-20261125'
+        run: python -m pip install beautifulsoup4==4.15.0 PyMuPDF==1.26.6 Pillow==13.0.0 playwright==1.62.0
       - run: python scripts/test_foundation_controls.py
       - run: python scripts/check_foundations.py
       - if: github.ref_name == 'review/astra-a02-technical-audit-20261125' || github.head_ref == 'review/astra-a02-technical-audit-20261125'
@@ -40,3 +46,13 @@ jobs:
         run: python scripts/check_a03_v01.py
       - if: github.ref_name == 'review/astra-a04-visual-qualification-20261125' || github.head_ref == 'review/astra-a04-visual-qualification-20261125'
         run: python scripts/check_a04.py
+      - name: Verify W2C custody, safety controls and review packets
+        if: github.ref_name == 'review/opus-wave-2c-production-20261125' || github.head_ref == 'review/opus-wave-2c-production-20261125' || github.base_ref == 'review/opus-wave-2c-production-20261125'
+        run: |
+          python scripts/test_grid_down_adversarial.py
+          python scripts/test_m8_safety_controls.py
+          python scripts/test_m22_safety_controls.py
+          python scripts/check_w2c.py
+          python scripts/check_a04.py
+          python scripts/check_rt01.py
+          python scripts/w2c_specialist_packets.py

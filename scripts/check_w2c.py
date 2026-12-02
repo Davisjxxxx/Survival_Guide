@@ -18,6 +18,7 @@ import subprocess
 import sys
 
 from build_foundations import FOUND, ROOT, require
+from w2c_register import rendered_inputs
 
 CHECKPOINT = '500f11ea28acead942fc0d89d9420e135f2d5316'
 W2C = FOUND / 'visual/w2c_technical'
@@ -96,6 +97,9 @@ def check_receipts(provisional):
         require(receipt['pages'] == pages and not any(receipt['axe_violations'].values())
                 and not receipt['network_requests'] and not receipt['javascript_errors'],
                 f"Visual QA receipt incomplete for {batch['batch']}")
+        if 'rendered_inputs' in receipt:
+            require(receipt['rendered_inputs'] == {page: rendered_inputs(page) for page in pages},
+                    f"Visual QA inputs are stale for {batch['batch']}; recapture current reader pages")
         for p in batch['plates']:
             if p.get('intermediate_commit'):
                 page = p['page_id']

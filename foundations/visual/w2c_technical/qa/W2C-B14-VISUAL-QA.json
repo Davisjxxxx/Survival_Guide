@@ -28,7 +28,7 @@
     "Z14-P27": []
   },
   "figure_alt": {
-    "Z14-P23": "Freshly harvested produce on a sorting table is divided into two crates. Sound, firm, unblemished produce goes into long-term storage, labelled with crop and date. Anything nicked, bruised, split, soft or showing rot goes into a use-first crate for cooking or preserving now, because rotting produce does not keep and can spread disease to other stored vegetables. Handle produce as little and as gently as possible: the less it is handled, the longer it lasts. Conceptual, not to scale.",
+    "Z14-P23": "Freshly harvested produce on a sorting table is divided into two separate containers. Sound, firm, unblemished produce goes into long-term storage, labelled with crop and date. Rotten, slimy or moldy produce goes to discard and stays out of food preparation and preservation. Minor bruising on otherwise sound produce is assessed separately and trimmed before use. Handle produce gently and as little as possible. Conceptual, not to scale.",
     "Z14-P24": "Curing steps from the University of Minnesota Extension on a proportional scale of days. Onions, harvested when the necks are tight and the scales dry, cure at room temperature for 2 to 4 weeks, then store cold and dry. Potatoes cure at 50 to 60 degrees F for 14 days, then store cold, moist and dark. Winter squash, harvested when the shells are hard and before a frost, needs no curing, and the Table Queen variety should not be cured; it stores cool and dry. Conceptual, not to scale apart from the day scale.",
     "Z14-P25": "A chart of storage temperature (30 to 65 degrees F) against relative humidity (50 to 100 percent) with the three long-term conditions the University of Minnesota Extension gives: cold and moist, 32 to 40 F at 95 percent, for carrots, beets, cabbage, parsnips, turnips and potatoes; cold and dry, 32 to 40 F at 65 percent, for onions and garlic; and cool and dry, 50 to 60 F at 60 percent, for winter squash and pumpkins. Cucumbers, peppers and tomatoes need about 55 F with moisture and keep only briefly. 32 F is ideal for the cold conditions, and shelf life can shorten up to 25 percent for every 10 degrees warmer. Pumpkins are sensitive below 45 F, and potatoes for frying keep at 40 to 50 F. Conceptual, not to scale apart from the chart.",
     "Z14-P26": "A storage room cut away: a thermometer-hygrometer hangs at crate height so readings reflect the produce; vents let air through because stored vegetables still breathe and need oxygen; clean straw, hay or wood shavings (free of pesticides) insulate; and crates are protected from rodents. Basements are usually cool and dry and root cellars cold and moist; a home refrigerator is cold and dry, which suits onions and garlic, and perforated plastic bags give cold, moist conditions for a moderate time. Read and record temperature and humidity and move or preserve produce when they drift out of range. Conceptual, not to scale.",
@@ -45,7 +45,7 @@
         "bookmarks": 5,
         "extracted_section_order": true
       },
-      "sha256": "140783af2c00695aa41d031797f21fe20c511076f6c9c0afac4b7f5abd2cbf10"
+      "sha256": "b62dcb7837fda8b04a65d124ef4fb02dd15a110b6028238d3caf6d13713f2aed"
     },
     "visual/w2c_context/W2C-B14/W2C-B14-a4.pdf": {
       "inspection": {
@@ -57,43 +57,102 @@
         "bookmarks": 5,
         "extracted_section_order": true
       },
-      "sha256": "8138c3f2f37cf5b25e25d1894c3739f02fc8f978ca73fcf21c1a8c1c20a66301"
+      "sha256": "a236a211603107c8e440c5f61d1ab7f1654ace5e18757d4b77c73a9d1d2568c1"
     },
     "visual/w2c_context/W2C-B14/W2C-B14-compare.jpg": {
-      "sha256": "dd04f463a260657d66db5a5d12d7157ad26544bbcb8d9ef646d3480be6aa23d2",
+      "sha256": "07f27e908cd047c51cb90360f2c98ce9e3e307b186f58a073998597039cf81e2",
       "size": [
         1230,
         1490
       ]
     },
     "visual/w2c_context/W2C-B14/W2C-B14-compare-gray.jpg": {
-      "sha256": "5103ad219c7347a3388469ca4732d6bfd06919158638f2c964ef3d4804e1521d",
+      "sha256": "47b6b7b1fcf0f1c5fe38a408a4c7f6ead880d3c3bce27b0e8ae209e7a9c999dc",
       "size": [
         1230,
         1490
       ]
     },
     "visual/w2c_context/W2C-B14/W2C-B14-phone.jpg": {
-      "sha256": "38532d3d2d5b1b557d504bd856aceae4a4253af8b456dac7c18d142e7ddb18f4",
+      "sha256": "bf605369da4083fa231987dfe58f23e3ad7412404f3f5d3b08a99475877136fb",
       "size": [
         1482,
         1732
       ]
     },
     "visual/w2c_context/W2C-B14/W2C-B14-desktop.jpg": {
-      "sha256": "95951cd0481029c1cb7a3f7f70c3fee884e779ce5e460f1fa2618985b31f7a0e",
+      "sha256": "fa174fab83783147848f0a87932ec5c9deb4b217e6e687a18120b8cf7eaaa822",
       "size": [
         1310,
         2017
       ]
     },
     "visual/w2c_context/W2C-B14/W2C-B14-print.jpg": {
-      "sha256": "288dfe6588c9478716c0c32755fbd3ad4f1287fa59b73108e8e51669c0fd2656",
+      "sha256": "6b35aeeae6dd866b107057acfec7e89bab5502cb7afbfa1243df22b20bde55d5",
       "size": [
         1570,
         1675
       ]
     }
   },
-  "chromium": "155.0.8059.79"
+  "comparison_inputs": {
+    "Z14-P23": {
+      "path": "original/Z14-P23.svg",
+      "sha256": "dc7fc1845058df6a57f4971d57fe5419986b656128cd88d9bd572d24107622bb"
+    },
+    "Z14-P24": {
+      "path": "original/Z14-P24.svg",
+      "sha256": "1851015b250c141b5c57720b05b2dc6b5656d5a5243d75bc8db8cdff4f8f984b"
+    },
+    "Z14-P25": {
+      "path": "original/Z14-P25.svg",
+      "sha256": "a01c0c47636d10096808c6b38cd68827255372ca7013d44aef61cca1b89505be"
+    },
+    "Z14-P26": {
+      "path": "original/Z14-P26.svg",
+      "sha256": "4eae97081c5c1f13be3045420e3f8b4271b50f454cbbfd471ce32d14d88f31dd"
+    },
+    "Z14-P27": {
+      "path": "original/Z14-P27.svg",
+      "sha256": "33cfd07ed45bb34a2c2b8527787b34e3b55f1155e0d8b849158df9e9b93a7f2a"
+    }
+  },
+  "rendered_inputs": {
+    "Z14-P23": {
+      "reader/Z14-P23.html": "425ee63e009f7eb877296997185af2778936a667f40d774764dbe5ecbc6c9f4d",
+      "reader/visuals/Z14-P23.svg": "34071b01946c2237533384da07ee303d4b6341a9616f5ddd703288b6417d1e68",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
+    },
+    "Z14-P24": {
+      "reader/Z14-P24.html": "a31d48b927417877e83b2eb687e8e993546a74c1f1592d11c118695ca13477da",
+      "reader/visuals/Z14-P24.svg": "48dd0b589158721cfcbc4ab7d6b438bed1d4324ed18442b4a117029ec24a104e",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
+    },
+    "Z14-P25": {
+      "reader/Z14-P25.html": "d6185f6d403fefea28d46938802feaefc4fe2ae24b50f3b2424abdedf5667157",
+      "reader/visuals/Z14-P25.svg": "b8f348f9c083aa6dd6b130836d67e0550d329fc0ee02ffc699f78c77fd02c420",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
+    },
+    "Z14-P26": {
+      "reader/Z14-P26.html": "6488fedc3f8f7807a0b404582acbb36e75a888d2c4f4b3d4f9b1fe23267509a9",
+      "reader/visuals/Z14-P26.svg": "3ad353b94b063e783ac5d58ab4a5ce5710c85c9e19ddfa3bcbb6ecea7e3502c1",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
+    },
+    "Z14-P27": {
+      "reader/Z14-P27.html": "8911df813018aca8fdb418e338bc9389f2b8b4fc4e4722cc318792f6f1c9303d",
+      "reader/visuals/Z14-P27.svg": "2a3d6b9bbb024b54b92f890d321d3be591addf375fb9c482a1e51c004e56cba4",
+      "reader/edition.css": "b2661d9bb6cda6f7b8c43708528814573448b20f7f6c2d965b5461797dc28372",
+      "reader/library.css": "b3b10441425cce4e9c25b26d7e9a97003e3c8141a84463cc93de0ce5c93e98c5",
+      "reader/search.js": "a9663294dd7199359311998a069255ac6a8d575ec7e9fbd9b18ccbee9688b397"
+    }
+  },
+  "chromium": "158.0.8127.0"
 }

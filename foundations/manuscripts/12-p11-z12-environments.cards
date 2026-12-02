@@ -2,10 +2,10 @@ Z12-P01 | Read wind, blowing snow and ground-blizzard visibility loss | B012-P03
 objective: Spot sudden ground-blizzard whiteouts and drifting hazards even under clear blue skies after snowfall stops.
 applies: Upper Midwest plains, frozen lake margins, open corridors and winter woodland travel.
 equipment: Windproof outer layers, goggles/eye protection, map, compass and weather alerts.
-action: Scan downwind across open fields and lake edges for lifting snow plumes—strong winds can erase trails and create near-zero visibility without a single new snowflake falling. @E15,N07,E25
-action: Inspect terrain edges for snow-hidden creek channels, slush overflow and drifted drop-offs rather than assuming a smooth white surface means firm ground. @E12,E25,N07
-action: Move early into sound upland timber or substantial shelter before blowing snow erases landmarks and wind chill spikes. @E15,N07,E05
-failure: Stepping onto an open snow-swept corridor because snowfall ended, then losing all landmark contrast in blowing drift ten minutes later. @N07,E15,E25
+action: Strong winds can lift snow already on the ground and create whiteout conditions with little or no new snowfall. Seek reachable appropriate shelter before landmarks disappear. @D33,E05,ED
+action: Do not assume a smooth snow surface is solid ground. Stay out of drainages where flowing water can leave hidden voids beneath snow, and keep off uncertain ice. @E67,E12
+action: Move early to appropriate reachable shelter, avoiding damaged trees, unstable terrain and uncertain ice. Do not continue across exposed ground after you lose the safe route. @D33,E13,E12,T06,ED
+failure: Entering an exposed corridor because snowfall stopped, then losing visibility as wind lifts the snow already on the ground. @D33
 verify: Confirm current visibility distance, wind direction and immediate wind-protected timber or building refuge before crossing open winter terrain. @N07,E15,ED
 stop: When blowing snow drops visibility or erases trail contrast, halt exposed travel on stable land, shelter from wind and avoid crossing frozen water. @N07,E12,E05
 diagram: Clear sky + wind lifts snow | Drifts hide creeks & edges | Shelter early on stable land
@@ -86,7 +86,7 @@ Z12-P07 | Manage snowshoe, ski and post-holing fatigue in deep winter snowpack |
 objective: Conserve calories, prevent sweat soak and preserve return margins when breaking trail in deep winter snow.
 applies: Deep snow travel on trails, meadows and northern forests using boots, snowshoes or backcountry skis.
 equipment: Matched snowshoes/skis with inspected bindings, trekking poles with snow baskets, extra calories and water.
-action: In deep loose snow, boots sink into a narrow hole. Snowshoes or skis distribute the load over a larger area and can make travel easier. @E10,E01,E25
+action: Snowshoe decking provides a broader support area than a boot and can reduce post-holing. Deep snow can still make travel tiring; allow for the actual route and group. @E66
 action: Share trail breaking according to the group’s condition, keeping a pace that limits sweating and preserves the return margin. @E11,E10,ED
 action: Check bindings, straps and pole baskets before travel and if gear starts slipping. @K07,E02,ED
 failure: Pushing a tired single trail-breaker two miles through waist-deep drifts until they overheat, collapse and leave the group short of daylight. @E10,E11,E01
@@ -111,30 +111,30 @@ visual: One ray travels directly from sunlight toward the eye. Another reaches t
 reviewer: Wilderness medicine and winter travel safety
 
 Z12-P09 | Stage a winter vehicle emergency kit and stranded-blizzard response | B012-P02, NWS winter storms and Ready.gov winter; adapted historical material
-objective: Keep winter road travelers warm, visible and carbon-monoxide-safe if immobilized by a blizzard or drift.
+objective: Reduce exposure and CO risk while keeping stranded winter travelers visible.
 applies: Winter highway, rural road and trailhead driving across northern climates.
 equipment: Winter vehicle kit (warm sleeping bags/blankets, dry boots/mittens, shovel, scraper, flashlight, phone charger, safe water/snacks, bright cloth, traction grit).
-action: Pack winter survival layers INSIDE the passenger cabin (not locked in an unreachable iced trunk) before winter travel, keeping fuel tanks at least half full during cold snaps. @E14,E25,T12
+action: Prepare a winter vehicle kit and keep needed warm clothing and blankets accessible in the passenger area. Before travel, keep the fuel tank near full. @E61,E68
 action: If stranded in a blizzard with no immediately visible safe building, STAY WITH THE VEHICLE, call 911 or an emergency contact with mile marker or road name when signal works, tie a bright cloth to the antenna or door when wind permits and rely on dry layers first; if no signal works, stay inside with visible markers until the storm clears or responders arrive rather than walking into whiteout blindness. @E14,E28,T06
-action: Run the engine only about 10 minutes each hour for heat, after clearing snow from the exhaust pipe and with a window open a little; never run a vehicle in a garage or with a blocked tailpipe, and shut it off immediately if exhaust odor or dizziness occurs. @E28,C16,C07
-failure: Abandoning a stalled car in a rural blizzard to walk "just a mile" to town, or sleeping with the engine idling while blowing snow plugs the tailpipe. @E14,E25,C07
-verify: Confirm winter cabin kit is accessible, phone/contacts are notified if signal works, bright visibility cloth is ready and tailpipe clearance is physically checked before any brief engine use. @E14,E25,ED
-stop: If the vehicle sits in an active traffic lane, floodwater, fire risk or suspected CO buildup, exit immediately to the safest off-road clear refuge, call 911 when signal works and stay out of the hazard even if offline. @E14,C07,T01
-diagram: Cabin blankets, shovel & light | Stay w/ safe vehicle; 911 if signal | Keep tailpipe clear; zero CO sleep
-visual: A car stranded in snow: occupants stay inside with the kit in the cabin, a bright cloth on the antenna, the exhaust pipe dug clear, a window open a little and the engine run about 10 minutes each hour; a snow-blocked tailpipe sending exhaust into the cabin is crossed out. Conceptual, not to scale.
+action: For emergency heat only, use the NWS precaution: run about 10 minutes per hour with a window open a little and exhaust verified clear from safe access. Otherwise keep the engine off. Stay awake. These precautions do not certify safe air. Never run an engine in a garage. @E28,E61,C16,ED
+failure: Leaving a stranded vehicle to search through a blizzard, or sleeping with its engine running while snow blocks the exhaust. @E14,E61,C07
+verify: Check that the kit is accessible, location and needs have been reported when signal works, and the exhaust outlet can be safely verified clear before any engine use. Otherwise keep the engine off. @E61,T06,ED
+stop: For suspected CO, escape to fresh air immediately; do not delay for equipment checks or shutdown. Exit active traffic, flood or fire hazards to the safest reachable refuge. Call 911 if communication works and stay out of the hazard. @E14,C07,T01,ED
+diagram: Cabin blankets, shovel and light | Stay with vehicle unless unsafe | Check exhaust safely; stay awake
+visual: Conceptual stranded-vehicle diagram showing accessible warm supplies, bounded NWS emergency heating precautions and the snow-blocked exhaust hazard. Clearance and a partly open window do not certify safe air. Suspected CO exposure requires immediate escape, and no routine charging authorization is shown. Conceptual, not to scale.
 reviewer: Winter response and carbon monoxide safety
 
 Z12-P10 | Manage freezing rain, sleet and glare-ice glaze storms safely | NWS winter weather and Ready.gov winter; new manuscript
 objective: Avoid severe fall trauma, snapping ice-laden tree limbs and downed energized power lines during ice storms.
 applies: Freezing rain advisories, ice storm warnings and post-glaze thaw periods in towns, camps and forests.
 equipment: Sturdy ice traction cleats if walking is unavoidable, waterproof outer shell, dry insulation and indoor refuge.
-action: Delay travel and stay inside substantial shelter during freezing rain—heavy glaze ice coats roads, steps and tree canopies rapidly, snapping thick live branches and power lines without warning. @E30,E25,E13
+action: Delay nonessential travel during ice storms. Ice can make roads and walking surfaces dangerous and can bring down trees and utility lines. @E30,E60
 action: Stay out of timbered woods and away from ice-loaded trees and lines; never go near a downed power line, report it to police, 911 or the utility when phones work, and if phones are down warn others back and never touch, move or drive over a downed wire. @E31,E30,E13
-action: Recognize that freezing rain wets clothing fast at 31°F–33°F—prime rapid hypothermia conditions—requiring waterproof outer protection and traction cleats if short essential movement cannot wait. @E06,E10,E25
-failure: Hiking beneath ice-crusted hardwoods after a freezing-rain storm to admire the scenery while limbs crack overhead and icy trails cause head falls. @E13,E25,T01
-verify: Confirm travel is postponed until glaze melts or clears, overhead trees/wires are avoided and indoor backup warmth stays strictly CO-free. @E25,E13,C16,ED
-stop: Snapping ice-loaded branches, downed power lines, unwalkable glare ice or wet shivering chills require staying inside substantial shelter immediately and never attempting to clear or move downed wires even when utilities cannot be reached. @E13,E25,T01,E06
-diagram: Glaze loads limbs & wires | Wet 32°F rain speeds hypothermia | Stay indoors; zero downed-wire touch
+action: Wet clothing and wind can cause dangerous cooling even above freezing. Keep dry layers protected and use appropriate rain protection; traction equipment does not make ice or overhead hazards safe. @E06,E60,ED
+failure: Walking beneath ice-loaded branches and near utility lines while also exposed to slippery ground. @E30,E31,ED
+verify: Confirm that travel can wait, that you can stay clear of overhead and wire hazards, and that the shelter’s heat source is used only as permitted by its instructions. Never use prohibited camping appliances indoors. @E30,E31,C16,ED
+stop: Stop exposed travel if ice, falling branches or downed wires block a safe route. Use reachable substantial shelter. Never touch or move a downed wire, even when utilities cannot be contacted. @E30,E31,ED
+diagram: Ice loads limbs and wires | Keep clothing dry | Avoid travel and downed lines
 visual: Glaze coating a tree and a power line until a limb breaks and the line comes down; nobody goes near the downed line, icy steps are avoided and people wait indoors through an outage that can last days. Conceptual, not to scale.
 reviewer: Emergency management and winter safety
 
@@ -573,17 +573,17 @@ visual: Environmental mountain-slope profile mapping 30–45° start zones, over
 reviewer: Avalanche safety and winter mountaineering
 
 Z12-P42 | Recognize red-flag snowpack signs: recent slides, cracking and hollow whumpfing | National Avalanche Center encyclopedia; new manuscript
-objective: Spot unmistakable live snowpack instability cues immediately and back away to safe low-angle ground.
+objective: Recognize avalanche warning signs and withdraw by a safe route that avoids steep snow slopes and their runout areas.
 applies: Winter and spring travel anywhere near snow-covered hills, bluffs or mountain slopes.
 equipment: Visual and auditory terrain awareness plus pre-trip avalanche forecast.
-action: Treat five classic red flags as immediate alarms of unstable snow: (1) recent avalanche debris on nearby slopes, (2) shooting cracks racing outward from skis/boots, (3) loud hollow "whumpfing" collapses underfoot. @E23
-action: Watch for the other two major red flags: (4) rapid heavy new snowfall, rain-on-snow or strong drifting winds loading leeward slopes, and (5) rapid daytime warming or wet rollerballs/pinwheels rolling down steep faces. @E23,E25
-action: Recognize that a single "whumpf" on a flat meadow proves a weak layer just collapsed underneath—if connected to a steeper slope above, it can trigger a slide remotely from below. @E23
-failure: Hearing a hollow whumpf and seeing cracks shoot out from snowshoes, then shrugging and stepping onto the steeper slope ahead. @E23
-verify: Pause immediately upon seeing ANY red flag and re-verify that your route stays completely disconnected from steep overhead snow. @E23,ED
-stop: Any observed avalanche red flag triggers immediate retreat onto low-angle disconnected terrain—never "test" a suspicious slope by jumping on it. @E23
+action: Treat recent avalanches, shooting cracks, hollow-feeling snow and whumpfing as warning signs of unstable snow. @E65
+action: Also treat recent heavy snowfall or rain, rapid warming and evidence of wind-deposited snow as warning signs. Do not use the absence of a warning sign to certify stability. @E65,ED
+action: A whumpf can indicate settling snow and possible slab release. Do not test the slope or assume a flat position is safe from steep snow above. @E65,E23,ED
+failure: Continuing toward a steep snow slope after hearing a whumpf or seeing cracks. @E65,ED
+verify: Identify a safe retreat that avoids avalanche slopes and runout areas. An absence of visible warning signs is not a stability test. @E65,E23,ED
+stop: Retreat by a safe route away from avalanche slopes and runout areas when warning signs appear. Never jump on a suspicious slope to test it. @E65,E23,ED
 diagram: Recent slides, cracks or whumpf | Heavy snow/wind or fast warm-up | Retreat immediately off connected slopes
-visual: Failure-mode overview pairing live snowpack instability signals (cracking, whumpfing, pinwheels, wind loading) with immediate low-angle retreat. Conceptual, not to scale.
+visual: Conceptual warning-sign overview showing recent avalanche debris, cracks, whumpfing, heavy precipitation, warming and wind-deposited snow. It is not a stability test, terrain clearance or rescue procedure. Conceptual, not to scale.
 reviewer: Avalanche safety specialist
 
 Z12-P43 | Manage steep talus, loose scree and wet granite footing without triggering rockfall | NPS mountain safety and land management; new manuscript
@@ -740,18 +740,18 @@ diagram: Marsh floor floods & mists | Elevated upland mineral knoll | Verify dry
 visual: Environmental wetland-to-upland cross-section contrasting soggy flood-prone marsh margins against elevated dry mineral camp benches. Conceptual, not to scale.
 reviewer: Land management and wilderness shelter
 
-Z12-P54 | Check local tide tables and king-tide surges before entering beaches or headlands | NOAA tides and coastal hazards; new manuscript
-objective: Plan coastal walks around exact local high/low tide timing and wind-driven storm surges.
+Z12-P54 | Check local tide heights, coastal route restrictions and storm conditions | NPS coastal route guidance and NOAA tides; new manuscript
+objective: Check tide height, route restrictions and marine weather before entering a coastal route that can be cut off.
 applies: Ocean beaches, rocky headlands, tidal flats, sea-stack coves and coastal trails.
-equipment: Current local NOAA tide table for the exact beach/date, watch and marine weather forecast.
-action: Check exact local low-tide and high-tide times AND heights before stepping onto any narrow beach or rocky point—tides vary dramatically between neap tides and extreme "king tides," and timing shifts roughly 50 minutes later each day. @X15
-action: Add generous safety margin for wind-driven storm surge, heavy ocean swell and onshore gales, which push breaking waves far higher up the beach than calm tide charts predict. @X15,X06,X17
-action: Time headland crossings on an OUTGOING (falling) tide well before the low window—never start a narrow cliff-base stretch on a fast-rising incoming tide. @X15,ED
-failure: Consulting a tide chart for a bay 60 miles away or ignoring heavy storm swell pushing waist-high surf over a rocky point two hours before printed high tide. @X15,X06
-verify: State exact local high-tide time, swell height and the latest clock time you must clear every narrow coastal headland. @X15,X06,ED
-stop: Rising incoming tides, heavy storm surf or missing local tide data stops headland travel—use the high inland bluff trail instead. @X15,X06
-diagram: Exact local tide table + watch | Storm swell pushes higher | Cross headlands on falling tide
-visual: Environmental coastal profile illustrating normal low/high tide range versus wind-driven storm swell flooding narrow headland routes. Conceptual, not to scale.
+equipment: Local tide predictions for the travel date, a route map showing tidal restrictions, a watch and the marine forecast.
+action: Check local tide heights and times against the restrictions for each headland. Some headlands cannot be passed on the beach even at the lowest tide. @X40
+action: Check the marine forecast and local warnings. Storms and strong winds can raise water above predicted tide levels and make a normally passable route impassable. @X40,X17
+action: Use the site-specific route map and tide limits to plan the passage. A falling tide alone does not establish a safe crossing; use the designated overland route where required. @X40,ED
+failure: Applying another headland's tide limit to a route with a different cutoff, or treating a calm-weather tide prediction as a storm forecast. @X40
+verify: Confirm the local tide height and time, route-specific cutoff and an exit that remains accessible. @X40,ED
+stop: Do not enter if route restrictions, tides or current conditions leave safe passage uncertain. Retreat by a known safe route before access is cut off. @X40,ED
+diagram: Check local tide heights and times | Apply the specific route restriction | Storms can close the route
+visual: A coastal cross-section shows a headland route subject to a site-specific tidal restriction, a designated overland route and storm-driven water above the predicted level. Tide stage alone is not a clearance. Conceptual, not to scale.
 reviewer: Coastal navigation and marine safety
 
 Z12-P55 | Avoid tidal cutoffs along sea caves, narrow pocket coves and rocky points | NOAA tides and coastal safety; new manuscript
@@ -785,15 +785,15 @@ reviewer: Coastal rescue and water safety
 Z12-P57 | Respect sneaker waves, slippery wet kelp ledges and surging breakwater jetties | NWS coastal/marine safety and NOAA NOS; new manuscript
 objective: Prevent sudden sweep-offs into cold pounding surf along rocky shores, steep beaches and piers.
 applies: Pacific, Atlantic and Great Lakes rocky shores, steep beaches, sea walls and concrete breakwaters.
-equipment: High dry observation stance, sturdy gripping footwear and never turning your back to surf.
+equipment: Local surf and tide information, a known exit and an observation position well back from the surf.
 action: Sneaker waves can surge well beyond prior waves after a quiet interval. A count of calm waves gives no safe interval. @X22
-action: Stay off dark wet algae- or kelp-slick coastal boulders, steep surf-washed drift logs (which roll violently in shallow wash with crushing weight) and storm-swept piers or concrete jetties. @X06,X15,T01
+action: Keep clear of wet coastal rocks, mobile beach logs and surf-washed structures. Waves can lift or roll heavy logs; wet rocks and logs can be slippery and unstable. @X22,X40
 action: Remain well back from surf-washed rock, beaches and mobile logs. Follow local closures and warnings rather than relying on the most recent wet line. @X22
-failure: Standing on a wet black rocky ledge or climbing onto a large beach driftwood log with your back to the surf for a photo when a sneaker set sweeps over. @X06,X02,T01
-verify: Confirm your standing spot lies dry above the highest recent wave-wash stain and keep eyes angled toward incoming wave sets. @X06,X15,ED
-stop: Heavy swell advisories, breaking waves washing over jetties or slick dark tidal rock demand moving well back onto high dry shore immediately. @X06,X15
-diagram: Irregular giant sneaker set | Slick kelp rock & rolling logs | Stay dry above wash; face surf
-visual: Failure-mode shoreline cross-section contrasting dry safe vantage above high wave-wash stains against wet kelp ledge and rolling drift-log hazards. Conceptual, not to scale.
+failure: Turning away from the surf or standing beside a beach log that a larger wave can move. @X22
+verify: Keep watching the surf, maintain a known escape route and follow local warnings. Dry sand or a previous wave-wash line does not establish safety. @X22,ED
+stop: Leave the exposed shoreline when surf or warnings make the position unsafe. Use a known safe exit and stay clear of wave-washed rocks and mobile logs. @X22,ED
+diagram: Larger waves can follow quiet water | Keep clear of mobile logs and wet rocks | Prior wash lines do not mark safety
+visual: Conceptual shoreline-hazard schematic labels wave reach beyond earlier surf, mobile logs and positions well back. Prior wash lines are not safety boundaries. It does not draw a site-specific escape route or clearance line. Conceptual, not to scale.
 reviewer: Coastal safety and marine safety
 
 Z12-P58 | Recognize natural tsunami warning signs and evacuate immediately to high ground | NWS tsunami safety and Ready.gov tsunamis; new manuscript
@@ -833,7 +833,7 @@ action: Rinse salt and sand out of tent zippers, fishing/camp hardware and metal
 action: Expect coastal marine fog to roll inland rapidly, erasing headland landmarks and chilling damp skin—stage compass, tide table and windproof dry shell at the top of your pack. @N07,E15,X15
 failure: Pitching a tent directly in blowing dune sand with open zippers and leaving an un-oiled carbon knife exposed to night sea mist until rusted shut. @K04,E20,E16
 verify: Confirm electronics/tools ride in sealed bags, zippers stay brushed clean of grit and wind/fog navigation tools stay reachable. @K04,E02,N07,ED
-stop: When dense coastal fog and high surf combine on rocky headlands, halt shoreline travel on high dry land until visibility and tide safety return. @N07,X15,X06
+stop: If fog, surf or tide conditions make the coastal route uncertain, halt the crossing and use a known safe exit away from the exposed shore. @N07,X40,X22,ED
 diagram: Salt spray & blowing sand | Jams zippers & pits metal fast | Seal gear, rinse fresh & watch fog
 visual: Failure-mode diagram mapping coastal salt corrosion, sand-jammed zippers and rapid sea fog to sealed storage and freshwater-rinse controls. Conceptual, not to scale.
 reviewer: Coastal safety and field equipment maintenance
@@ -884,14 +884,14 @@ Z12-P64 | Interpret Small Craft Advisories, Gale Warnings and wind-against-tide 
 objective: Recognize marine wind/wave warning thresholds and dangerous localized sea-state amplification before launching or crossing open water.
 applies: Great Lakes, large reservoirs, coastal bays, inlets and open marine waters.
 equipment: Official NOAA Marine Zone Forecast, local tide/current tables and sheltered shore bailout chart.
-action: Respect official marine warning tiers: on the Great Lakes a **Small Craft Advisory** means sustained winds or frequent gusts of 22–33 knots or waves over 4 ft, a **Gale Warning** 34–47 knots, a **Storm Warning** 48–63 knots and a **Hurricane Force Wind Warning** 64 knots or more, while a **Special Marine Warning** covers short-lived thunderstorm gusts of 34 knots or more, large hail or waterspouts; coastal thresholds differ by region, and small craft stay in port or off the water. @X29,X30,X05
-action: Check local nearshore forecasts, coastal bar advisories, and tide/current tables before crossing inlets or river mouths—local depth, shoreline shape, and opposing currents can build far rougher, steeper local waves than broad offshore averages suggest. @X31,X29,X15,X05
+action: Apply the marine advisories for the actual forecast area. The cited NWS Grand Rapids guidance uses 22–33 knots or waves over 4 feet for a Small Craft Advisory, 34–47 knots for a Gale Warning, 48–63 knots for a Storm Warning and at least 64 knots for a Hurricane Force Wind Warning. Thresholds and products vary by region; an advisory is not a universal operating limit for every craft. @X29,X05
+action: Check local marine forecasts and tide/current information before approaching an inlet or river mouth. Increasing wind against a strong tidal current can form steep waves capable of turning a boat broadside. A calm launch does not establish inlet safety. @X38,X29,X15,ED
 action: Account for **fetch** (the uninterrupted distance wind blows across open water): waves grow with wind speed, duration and fetch, so the downwind side of a large lake can carry far larger waves than the calm, sheltered upwind launch. @X31,E16
 failure: Launching a canoe from a glassy sheltered upwind bay without realizing 25-knot offshore gusts are building 4-foot whitecaps across the open crossing. @X29,X31,E16
 verify: Check marine zone advisories, wind direction relative to fetch/tides and sheltered shoreline bailouts before pushing off shore. @X29,X05,ED
 stop: Active Small Craft Advisories for light paddlecraft, building whitecaps, darkening squall lines or steep breaking inlet bars require staying ashore or landing immediately at the nearest safe lee shore. @X29,E18,X05
 diagram: Small Craft 22–33 kt, then Gale, Storm | Waves grow with wind, time and fetch | Calm launch, rough far shore
-visual: The Great Lakes warning tiers on a proportional knots scale (Small Craft 22–33, Gale 34–47, Storm 48–63, Hurricane Force 64+) above waves growing across the fetch from a sheltered launch. Conceptual, not to scale apart from the knots scale.
+visual: NWS Grand Rapids warning tiers appear on a proportional knots scale above waves growing across the fetch from a sheltered launch. Advisory criteria vary by forecast area and do not establish a safe operating limit for a particular craft. Conceptual, not to scale apart from the knots scale.
 reviewer: Marine meteorology and maritime safety
 
 Z12-P65 | Stay with a swamped buoyant hull rather than attempting long cold-water swims | USCG boating safety and NWS cold water; new manuscript
@@ -940,9 +940,9 @@ Z12-P68 | Recognize sea-fog disorientation, shipping lanes and low-visibility ve
 objective: Prevent small craft from getting lost offshore or run down by large commercial vessels in sudden coastal or lake fog.
 applies: Kayaks, canoes and small powerboats on coastal waters, harbors, estuaries and Great Lakes.
 equipment: Marine compass, waterproof chart, sound-producing horn/whistle, radar reflector/bright deck colors and VHF radio.
-action: In fog, reduced visibility and the time vessels need to stop increase collision risk. Keep clear of shipping lanes and monitor the marine forecast. @N07,X05,X06
+action: In fog, reduced visibility and the time vessels need to stop increase collision risk. Keep clear of shipping lanes and monitor the marine forecast. @N07,X05,X39
 action: Identify your position with a chart and appropriate navigation equipment. Listen for vessels and navigation signals, and carry the sound device appropriate to your craft. @N07,N08,X05
-action: Postpone open-water crossings in poor visibility. A shoreline can also have hazards; choose a known safe landing only if it can be reached safely. @N07,X06
+action: Postpone open-water crossings in poor visibility. A shoreline can also have hazards; choose a known safe landing only if it can be reached safely. @N07,X39
 failure: Paddling across a busy harbor entrance as coastal fog rolls in without a compass bearing, radar reflector or horn. @N07,X05
 verify: Confirm compass heading to safe shore, bright visibility gear, working whistle/horn and clear separation from commercial shipping lanes. @N07,N08,X05,ED
 stop: If disoriented in fog, stop the crossing. Hold only where safe and clear of traffic, monitor marine communications and seek assistance if needed. @N07,X05
@@ -982,14 +982,14 @@ Z12-P71 | Manage rapid spring and autumn shoulder-season freeze-thaw transitions
 objective: Navigate unpredictable shoulder-season conditions where warm sunny days turn swiftly into freezing nights, rotten ice and flooded streams.
 applies: March–May and October–November travel across the Upper Midwest, northern forests and mountains.
 equipment: Full cold-wet rain/insulation kit, waterproof traction footwear and flood/ice awareness.
-action: Prepare for **both wet rain AND freezing cold on the same day** during spring and autumn—35°F–45°F sleet and freezing rain are prime hypothermia conditions because travelers pack too lightly for "almost summer" or "not yet winter." @E06,E10,E25
+action: Prepare dry insulation and rain protection for changing spring and autumn weather. Wet conditions can cause dangerous cooling even above freezing; a warm start does not establish safe conditions for the return. @E06,E60,X36,ED
 action: Treat spring thaw rivers, flooded lowland trails and rotting honeycomb lake ice as peak seasonal hazards—snowmelt runoff swells creeks rapidly while melting ice becomes completely unpredictable. @W25,X01,E04
 action: Expect autumn daylight to shrink rapidly week by week and wet fallen leaves to hide roots, slick mud and faded trail treads. @E01,N01,ED
 failure: Hiking in late October wearing cotton fleece under sunny 58°F afternoon skies, then getting drenched by an unexpected 36°F evening rain front. @E06,E10
 verify: Confirm waterproof rain shell, dry synthetic/wool insulating layer, headlamp and shore-only ice/flood detour discipline on every shoulder-season trip. @E06,E10,E12,ED
 stop: Wet chilled clothing, rising snowmelt crossings or softening thaw ice end travel immediately—retreat to dry ground and warm shelter. @E06,N10,X01
-diagram: Warm day -> freezing rain night | Rotten spring ice & high creeks | Pack full wet-cold layers always
-visual: Environmental seasonal-transition profile pairing shoulder-season rain/freeze swings with snowmelt creek surges and rotten ice decay. Conceptual, not to scale.
+diagram: Warm start does not predict return | Wet clothing can cause dangerous cooling | Carry dry layers and rain protection
+visual: Conceptual seasonal-weather schematic showing a warm start, later cold rain and the need for dry insulation and rain protection. It specifies no temperature threshold or cooling rate. Conceptual, not to scale.
 reviewer: Cold-weather safety and meteorology
 
 Z12-P72 | Manage rain-to-snow and mountain-to-valley environmental transitions mid-trip | NWS winter/weather and NPS mountain safety; new manuscript
@@ -998,12 +998,12 @@ applies: Routes crossing major elevation bands, lake-effect shoreline zones or f
 equipment: Accessible layered shells, dry spare gloves/hat, traction/poles if forecast and mapped intermediate bailout exits.
 action: Reassess clothing, footing and shelter margins EVERY time you cross a major transition—such as climbing above treeline into snow, dropping from a windy pass into a fog-filled valley or watching warm rain turn into wet heavy snow. @X36,E15,E10
 action: Put on waterproof shells and warm gloves EARLY at the first sign of sleet or dropping wind chill while hands still have full dexterity to work zippers and straps cleanly. @E10,E06,E15
-action: Recognize that wet snow transitioning to subfreezing dusk turns slushy trails into solid glare ice and freezes wet boots and tent zippers rock-hard overnight. @E25,E10,E20
+action: Wet surfaces and snowmelt can refreeze as temperatures fall. Reassess footing, dry clothing and the route before continuing; do not assume wet gear or a clear-looking path remains usable. @E30,E60,ED
 failure: Waiting until soaked through by cold mountain rain turning to snow before digging a rain jacket out of the bottom of the pack with numb fingers. @E10,E06,X36
 verify: Stage rain/wind shell, warm hat and gloves at the top of the pack and define an exact elevation or weather-change turnaround point. @E10,E02,ED
 stop: Rain turning to heavy wet snow, sudden freezing gusts or glazing trail surfaces without winter traction/shelter demands descending to lower sheltered terrain immediately. @X36,E06,E10
-diagram: Valley rain -> alpine wet snow | Layer up early while hands work | Descend before dusk freezes glaze
-visual: Environmental elevation/frontal transition cross-section showing valley rain shifting to wind-driven alpine snow and evening freeze-up. Conceptual, not to scale.
+diagram: Conditions can change along route | Reassess clothing and footing | Wet surfaces can refreeze
+visual: Conceptual route-weather schematic showing changing wet and cold conditions, reassessment of clothing and footing, and possible refreezing. It specifies no dusk deadline, elevation threshold or guaranteed safe descent. Conceptual, not to scale.
 reviewer: Mountain safety and meteorology
 
 Z12-P73 | Manage dry-to-flooded and drought-to-wildfire abrupt landscape shifts | NWS drought/wildfire/flood and Ready.gov; new manuscript
@@ -1024,14 +1024,14 @@ Z12-P74 | Apply universal extreme-environment abort thresholds before reaching p
 objective: Enforce clear pre-committed go/no-go limits across winter, desert, mountain, wetland, coastal and maritime trips.
 applies: Any trip entering an extreme environment where delayed turnaround rapidly turns minor errors into rescue emergencies.
 equipment: Written pre-trip turnaround thresholds shared with the entire group before launching or stepping off.
-action: Set FOUR objective abort limits before starting: (1) **Resource limit** (half water in deserts, fuel reserve in winter, half battery/daylight), (2) **Weather/Water limit** (active Warnings, lightning, whiteout, Gale/Small Craft Advisory, rising tide/creek). @X07,T16,X06,X15
+action: Set the first two abort categories before departure: (1) resource reserves appropriate to the route and group, and (2) weather/water limits based on local warnings, marine advisories and the route's tide or water hazards. @X07,T16,X29,X40,ED
 action: Set (3) **Terrain/Hazard limit** (avalanche red flags, unverified ice, quaking bog, burn-scar storm, sneaker surf), and (4) **Human limit** (any signs of hypothermia, frostbite, heat stroke, HAPE/HACE, cold shock or group separation). @E23,E12,T03,T09,X09
 action: Treat ANY single crossed limit as an automatic group turnaround or shelter/evacuation trigger—never vote to "push just a little farther" past an objective life-safety threshold. @E11,T13,T06
 failure: Reaching the half-water mark or hearing afternoon thunder above treeline and deciding to push twenty more minutes for the summit view. @X07,X33,E07
 verify: Every group member can recite the four abort categories and has full authority to call an immediate safety stop without pushback. @E11,ED
 stop: Crossing ANY resource, weather, terrain or human medical threshold terminates the original objective immediately—pivot to safe exit, stabilization or rescue activation. @T06,T13,T02
 diagram: Resource or weather limit hit? | Terrain or medical red flag? | Abort early BEFORE no-return
-visual: Decision tree synthesizing universal extreme-environment abort triggers (resource, weather, terrain, medical) into immediate early exit or rescue. Conceptual, not to scale.
+visual: Conceptual decision tree checks planned resource margins and local hazards and calls for early retreat if a limit is crossed. No fixed percentage establishes safe passage. Conceptual, not to scale.
 reviewer: Search and rescue, emergency management and wilderness medicine
 
 Z12-P75 | Maintain qualified rescue, clinical and environmental review holds on all Z12 drafts | Editorial governance, WMS and agency safety limits; new manuscript

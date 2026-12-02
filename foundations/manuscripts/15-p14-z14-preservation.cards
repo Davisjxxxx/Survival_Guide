@@ -170,11 +170,11 @@ Z14-P14 | Prioritize calorie-dense, storage-friendly staples for northern resili
 objective: Allocate limited garden space toward crops that store reliably through northern winters rather than perishable salad-only plots.
 applies: Households growing supplemental food for autumn/winter resilience in short-season climates.
 equipment: Storage-crop seed plan matched to household dietary preferences and available cellar/canning/drying capacity.
-action: Pair crops for fresh meals with storage crops such as winter squash, potatoes and dry beans. Different crops need different storage conditions. @P01,P04,P05
+action: Pair crops for fresh meals with storage crops such as winter squash, potatoes and dry beans. Different crops need different storage conditions. @P01,P40,P39
 action: Choose foods the household uses and can store or preserve. @P15,P01
-action: Estimate usable shelf, refrigerator or freezer space before planting. Plan for peak harvest volumes. @P04,P06
-failure: Planting 60 tomato plants with no canning equipment and zero storage staples, losing half the harvest to September rot. @P04,P06
-verify: Confirm crop mix matches household meals, northern maturity dates, and available curing/cellar/preservation capacity. @P01,P04,P15
+action: Estimate available storage and preservation capacity before choosing the planting quantity. Plan for the peak harvest. @P39,P06,ED
+failure: Growing more perishable produce than the household can use, store or preserve. @ED
+verify: Confirm crop mix matches household meals, northern maturity dates, and available curing/cellar/preservation capacity. @P01,P40,P39,P15
 stop: Do not assume a backyard residential plot alone replaces full household nutrition; treat home production as a high-value supplement paired with rotated pantry reserves. @P15,P01
 diagram: Plan fresh meals | Count storage space | Match each crop to suitable conditions
 visual: A meal basket holds fresh greens. A ventilated shelf holds spaced winter squash, with only one empty place left. Match the planting plan to household use and crop-specific storage. Conceptual, not to scale.
@@ -203,7 +203,7 @@ action: Allow room above foliage and open or remove the cover when sunny conditi
 action: Match the fabric weight and expected conditions. Protection varies with weather and cover material. @P19
 failure: Wrapping tender pepper plants tightly in clear plastic bags and forgetting to uncover them during a sunny 55°F morning, boiling the leaves. @P19
 verify: Confirm breathable cloth supported off foliage before sunset, edges weighted down, and morning uncovering timed promptly. @P19
-stop: Harvest usable produce ahead of a freeze beyond the protection of the cover. @P19,P04
+stop: Follow crop-specific harvest timing when frost threatens. Do not assume every vegetable has the same cold tolerance. @P19,P39,P40,ED
 diagram: Support fabric above leaves | Secure edges | Vent in warming sun
 visual: A hoop holds frost cloth above the leaves. Both edges meet the soil and are anchored. Protection varies with the fabric and weather. Conceptual, not to scale.
 reviewer: University Extension horticulture specialist
@@ -256,12 +256,12 @@ applies: Suburban and rural gardens facing rabbits, woodchucks, deer, squirrels,
 equipment: Galvanized wire mesh fencing (1-inch hex/hardware cloth for rabbits), sturdy stakes, and clean perimeter mowing.
 action: Install physical fencing BEFORE seedlings sprout—a 2-to-3-foot small-mesh fence buried 4 to 6 inches into the ground (or bent outward as an L-apron) blocks burrowing rabbits and woodchucks far more reliably than scent repellents that wash off in rain. @P03
 action: Keep grass trimmed short around garden edges and remove brush piles or stacked boards right beside beds to eliminate hiding cover for voles, mice, and slugs. @P03
-action: Harvest ripe tomatoes, berries, and squash promptly and pick up fallen rotting fruit daily so food odors do not train raccoons, rodents, or bears to raid home yards. @P04,E27
+action: Harvest sound produce at the crop's appropriate maturity and remove rotten produce from the food supply. @P40,P46
 failure: Spending two months nursing tender bush beans and cabbages with zero wire fence until rabbits eat every stem down to the dirt in one night. @P03
 verify: Confirm mesh openings small enough for young rabbits, lower fence edge anchored/buried cleanly, and perimeter brush kept mowed. @P03
 stop: Never scatter open toxic rodent baits in or around edible vegetable beds where pets, children, wildlife, or produce soil can contact poison. @P03,M15
-diagram: Small-mesh fence buried/aproned 4–6 in | Mow perimeter & clear rodent brush cover | Pick ripe fruit promptly; zero bed poisons
-visual: Cutaway garden fence perimeter showing 1-inch mesh height, buried outward L-apron stopping burrowers, and clean mowed border. Conceptual, not to scale.
+diagram: Small-mesh fence buried/aproned 4–6 in | Mow perimeter and clear rodent cover | Keep rotten produce out of food
+visual: Conceptual fence-boundary schematic labels mesh size, fence height, a buried outward apron and a clear border. Dimensions belong to the cited fence example; the drawing does not guarantee pest exclusion. Conceptual, not to scale.
 reviewer: Extension wildlife-damage and horticulture specialist
 
 Z14-P21 | Practice autumn garden sanitation and tool hygiene to curb next-year blight | UMN Extension Vegetable Crop Management; new manuscript
@@ -278,32 +278,32 @@ diagram: Pull & remove diseased vines off-site | Clean & sanitize harvest/prunin
 visual: Four-step autumn garden sanitation plate covering diseased-vine removal, clean tool care, dedicated food harvest totes, and overwintered-tuber clearing. Conceptual, not to scale.
 reviewer: Extension plant pathology specialist
 
-Z14-P22 | Harvest garden crops at proper maturity in cool morning hours | UMN Extension Harvesting and Storing Vegetables; new manuscript
-objective: Maximize crispness, nutrient density, and post-harvest storage lifespan by picking cleanly before midday heat stress.
+Z14-P22 | Harvest at crop-specific maturity and prevent handling damage | UMN Extension Harvesting and Storing Vegetables; new manuscript
+objective: Select sound produce at the appropriate maturity and reduce damage during harvest.
 applies: Harvesting greens, roots, beans, tomatoes, onions, and winter squash for fresh use, preservation, or cellar storage.
-equipment: Sharp clean harvest knife or shears, ventilated clean food-grade crates, shade cover, and cool wash station.
-action: Harvest most vegetables in cool early morning hours after heavy dew dries—plants hold peak turgor and lowest field heat in the morning, slashing post-harvest wilting and spoilage rates sharply. @P04
-action: Cut stems cleanly with sharp sanitized shears or knives (leaving a 1-to-2-inch woody stem intact on winter squash and pumpkins so rot cannot enter the top scar) and handle roots and tubers gently without dropping or tossing them into crates. @P04
-action: Move harvested produce out of direct hot sun immediately into shade or cool storage so rapid respiration does not drain sugars and shorten storage life. @P04,P16
-failure: Ripping stems straight out of winter squash tops and dumping potatoes hard into bins in 88°F midday sun, causing rapid storage rot. @P04
-verify: Confirm morning harvest timing, intact squash stems, gentle zero-bruise handling, and immediate shade cooling. @P04
-stop: Do NOT harvest wet bean or tomato foliage while rain/dew drips heavily—brushing wet leaves spreads fungal spores across the entire row. @P03,P04
-diagram: Harvest in cool dry morning hours | Cut cleanly; leave 1–2 in squash stem | Move fast to shade; zero crate tossing
-visual: Four-step clean harvest plate mapping cool morning timing, sharp clean stem cuts, gentle crate placement, and rapid field-heat shading. Conceptual, not to scale.
+equipment: Crop-specific harvest guidance, suitable harvest tools and clean containers.
+action: Use the harvest signs for the particular crop rather than a universal time of day. @P40,ED
+action: Avoid breaking, nicking or bruising produce; keep handling gentle and limited. @P40
+action: Select the storage conditions for that crop and prepare storage space before harvest. @P39,ED
+failure: Bruising or cutting produce during harvest and then treating it as sound long-term storage stock. @P40
+verify: Check maturity, sound condition and the crop-specific storage plan. @P40,P39
+stop: Discard rotten produce. Keep damaged items out of long-term storage and assess them separately before food preparation. @P46,P40,ED
+diagram: Check crop-specific maturity | Handle gently | Match storage conditions
+visual: A harvest sequence shows a crop maturity check, gentle handling into a clean container and selection of the crop's storage conditions. No universal morning-harvest rule or squash-stem length is specified. Conceptual, not to scale.
 reviewer: Post-harvest horticulture specialist
 
-Z14-P23 | Cull bruised, nicked, or blemished produce before long-term storage | UMN Extension Harvesting and Storing Vegetables; new manuscript
-objective: Prevent a single damaged root or squash from rotting an entire winter storage crate.
+Z14-P23 | Separate sound storage produce, minor damage and rot | UMN Extension storage guidance and FDA produce safety; new manuscript
+objective: Keep rotten produce out of the food supply and reserve sound produce for long-term storage.
 applies: Sorting potatoes, carrots, onions, garlic, apples, and winter squash prior to curing and cold storage.
-equipment: Clean sorting table and two distinct crate sets ("Eat/Preserve Now" vs "Long-Term Storage").
-action: Inspect EVERY storage vegetable carefully before curing or binning: sort out any item with shovel nicks, insect holes, soft spots, frost-bite glassiness, split skins, or missing squash stems into a separate **USE FIRST** basket for immediate cooking or preservation. @P40
-action: Handle storage crops as gently and as little as possible without breaking, nicking, or bruising skins—the less vegetables are handled the longer they keep; wash produce thoroughly under cool running potable water right before eating, cutting, or cooking. @P40,P16
-action: Store ONLY sound, firm, mature, blemish-free produce in long-term winter crates, labeling each bin with harvest date and variety. @P40,P39
-failure: Tossing two shovel-sliced potatoes and one bruised apple into the bottom of a winter cellar bin where soft rot spoils surrounding crops. @P40
-verify: Confirm strict two-bin sorting (sound storage vs immediate use), gentle minimal handling, and dated crate labels. @P40
-stop: Any produce showing slimy bacterial soft rot, sour odor, or mold must be culled immediately away from sound bins. @P40
-diagram: Sort strictly: sound vs nicked/bruised | Handle gently and as little as possible | Eat/preserve culls first; bin sound only
-visual: A sorting table feeding two crates: sound, firm, unblemished produce labelled for storage versus nicked, bruised, split or rotting produce for immediate use. Conceptual, not to scale.
+equipment: Clean sorting surface and separate clearly labeled containers for storage, assessment before prompt use, and discard.
+action: Separate sound storage produce from damaged items. Discard anything that looks rotten; do not send it for cooking, canning or other preservation. @P40,P46
+action: For otherwise sound produce with minor bruising or damage, cut away the affected area before preparing or eating. Wash produce under running water before preparation; washing does not make rotten produce acceptable. @P46
+action: Place sound, firm, unblemished produce in the crop's storage conditions. Keep the discard stream separate from food. @P40,P39,P46
+failure: Putting rotten produce in a use-first food container or preserving it to avoid waste. @P46
+verify: Confirm that rotten produce is discarded, minor damage is assessed separately and storage stock is sound. @P46,P40
+stop: If produce looks rotten, discard it. Do not treat cooking or preservation as a recovery method. @P46
+diagram: Store sound produce | Assess minor damage separately | Discard rot; keep it out of food
+visual: Sound produce goes to long-term storage. Rotten produce goes to a separate discard container, never a use-first food crate. Minor damage on otherwise sound produce is assessed separately and trimmed before preparation. Conceptual, not to scale.
 reviewer: Post-harvest horticulture specialist
 
 Z14-P24 | Cure onions and potatoes before storage; winter squash needs no curing | UMN Extension Harvesting and Storing Vegetables; new manuscript
@@ -313,9 +313,9 @@ equipment: Ventilated slatted trays or mesh racks, thermometer, dry shaded airfl
 action: Harvest **onions** when the necks are tight and the scales dry, then cure them at room temperature for 2 to 4 weeks before cold, dry storage. @P40,P39
 action: **Winter squash** needs no curing, and the Table Queen variety should not be cured: harvest when the shell is hard and before a frost and store it cool and dry (50–60°F), as for **pumpkins**, which are very sensitive below 45°F. @P40,P39
 action: Cure **storage potatoes** at 50–60°F for 14 days, then store them dark, cold and moist (32–40°F, about 95% RH); keep potatoes meant for frying at 40–50°F to avoid cold-induced sweetening. @P40,P39
-failure: Throwing freshly dug thin-skinned potatoes and green-necked onions straight into a cold damp cellar without curing, rotting both within three weeks. @P40,P04
+failure: Putting uncured onions or potatoes directly into long-term storage. @P40
 verify: Confirm onions cured 2–4 weeks at room temperature and potatoes 14 days at 50–60°F before long-term storage, and that winter squash went straight to cool, dry storage. @P40,P39
-stop: Mold growth or damp condensation during curing requires boosting airflow immediately and culling affected items. @P40,P04
+stop: Separate deteriorating items from sound produce and discard anything that looks rotten. @P46,P40
 diagram: Onions: room temperature 2–4 weeks | Potatoes: 50–60°F for 14 days | Winter squash: no curing needed
 visual: Curing steps on a proportional day scale: onions 2 to 4 weeks at room temperature, potatoes 14 days at 50 to 60°F, and winter squash with no curing. Conceptual, not to scale apart from the day scale.
 reviewer: Post-harvest horticulture specialist
@@ -365,29 +365,29 @@ reviewer: Post-harvest horticulture specialist
 Z14-P28 | Keep stored potatoes dark and discard green or bitter potatoes | UMN Extension Harvesting and Storing Vegetables; new manuscript
 objective: Maintain firm, tasty winter potatoes while preventing light-induced glycoalkaloid (solanine) toxicity and cold-induced sweetening.
 applies: Home-grown and bulk-purchased potatoes stored for weeks to months.
-equipment: Breathable opaque containers (burlap sacks, slatted dark wooden crates, paper bags), dark cool room (45–50°F), and thermometer.
-action: Store sound potatoes in a cool, dark place with airflow using crop-specific Extension guidance. Light exposure can cause greening, which flags possible glycoalkaloid risk. @P05,P21
+equipment: Opaque ventilated containers, a dark storage area and a thermometer; select temperature and humidity for the intended potato use.
+action: Store sound potatoes in a cool, dark place with airflow using crop-specific Extension guidance. Light exposure can cause greening, which flags possible glycoalkaloid risk. @P39,P21
 action: Discard green, bitter or heavily sprouted potatoes. Color is a warning cue rather than a measurement of toxin concentration. Do not taste a suspect potato to test it. @P21
 action: Check stored potatoes periodically and remove deteriorated ones. Discard green, bitter or strongly sprouted tubers without tasting them. @P21
-failure: Storing a bulk sack of potatoes in clear plastic bags beside a sunny basement window, turning half the tubers bright green and toxic. @P05,M15
-verify: Confirm darkness, suitable airflow and periodic inspection for deterioration. @P05,P21
+failure: Keeping green or strongly sprouting potatoes for meals despite the discard boundary. @P21
+verify: Confirm darkness, suitable airflow and periodic inspection for deterioration. @P39,P21
 stop: Discard green, bitter, rotten or strongly sprouted potatoes. Do not assess safety by tasting. @P21
 diagram: Store sound potatoes dark | Check for greening or strong sprouting | Discard suspect tubers
-visual: Correct versus incorrect potato storage contrasting dark breathable sacks at 45–50°F against sunlit clear plastic bags generating toxic green solanine. Conceptual, not to scale.
+visual: Sound potatoes sit in a dark ventilated storage container with a thermometer. Green or strongly sprouted tubers are removed from food stock. Greening is a warning cue, not a measurement of toxin concentration. Conceptual, not to scale.
 reviewer: Post-harvest horticulture and food toxicology
 
-Z14-P29 | Store carrots, beets, parsnips, and cabbage in cold-moist media cleanly | UMN Extension Harvesting and Storing Vegetables; new manuscript
-objective: Keep crisp root crops and dense storage cabbage fresh all winter at 32–40°F and high humidity without slimy rot.
+Z14-P29 | Match carrots, beets, parsnips and cabbage to cold-moist storage | UMN Extension crop storage guidance; new manuscript
+objective: Use crop-specific cold-moist storage while monitoring condition and avoiding condensation.
 applies: Root cellars, cool basement cold rooms, and dedicated spare produce refrigerators.
-equipment: Clean food-grade totes/boxes, slightly damp clean sand/peat/sawdust OR perforated produce bags, and thermometer.
-action: Twist or trim leafy green tops cleanly roughly ½ inch above the crown of carrots, beets, turnips, and parsnips immediately after harvest—leaving tops attached pulls moisture straight out of roots and shrivels them within days. @P04,P05
-action: Pack dry-brushed sound roots in slightly damp (wrung-out, NEVER dripping wet) clean coarse sand, peat moss, or untreated hardwood sawdust—or in loosely perforated food-grade bags—inside a 32–40°F space so roots stay crisp without waterlogging. @P05
-action: Wrap firm, dry, sound winter-storage cabbage heads individually in newspaper or perforated bags on slatted shelves (keeping cabbage away from house heating return ducts because cabbage odor migrates readily upstairs). @P05
-failure: Sealing wet washed carrots inside airtight unperforated plastic bags at 55°F where anaerobic bacterial slime liquefies the crop in a week. @P05
-verify: Confirm tops trimmed ½ inch above crown, storage temp 32–40°F, packing medium barely damp (never soggy), and zero airflow blockage. @P04,P05
-stop: Slimy film, sour smell, or spreading soft spots require dumping damp medium, culling damaged roots, and sanitizing bins. @P05
-diagram: Trim greens ½ in above root crown | Barely damp sand/peat or perforated bags | Hold 32–40°F; wrap dense cabbage dry
-visual: Cutaway layered root-storage bin showing sound topped carrots spaced inside barely damp sand/sawdust at 32–40°F with ventilated lid. Conceptual, not to scale.
+equipment: Suitable food containers or perforated produce bags, a thermometer and crop-specific storage guidance.
+action: Remove carrot greens and clean the roots before storage. Follow the preparation instructions for each other crop. @P44,ED
+action: Carrots, beets, parsnips and cabbage use cold-moist storage. In a refrigerator, perforated bags provide moist conditions for moderate storage periods. @P39
+action: Keep the storage area ventilated and protected from rodents. Use clean insulation where required; insulation is not a universal packing-medium recipe. @P39,ED
+failure: Using sealed bags that trap condensation or assuming one packing method suits every crop. @P39,ED
+verify: Check the crop, its required conditions and the condition of stored produce. @P39,ED
+stop: Separate deteriorating produce and discard anything that looks rotten. @P46
+diagram: Prepare the particular crop | Use cold-moist conditions | Avoid trapped condensation
+visual: Conceptual sequence links sound produce, a perforated bag and crop-specific cold-moist storage. It marks ventilation, rodent protection and the discard boundary. It gives no trimming length or sand, peat or sawdust packing recipe. Conceptual, not to scale.
 reviewer: Post-harvest horticulture specialist
 
 Z14-P30 | Store winter squash and pumpkins in cool-dry single-layer airflow | UMN Extension Harvesting and Storing Vegetables; new manuscript
@@ -432,32 +432,32 @@ diagram: Screen vents with ¼-in hardware cloth | Keep glass jars & roots strict
 visual: System boundary diagram guarding home storage against sub-zero freeze bursts and rodent entry via ¼-inch mesh, frost-free zones, and rigid containers. Conceptual, not to scale.
 reviewer: Environmental health and food storage specialist
 
-Z14-P33 | Run weekly winter storage inspections to halt cascading produce spoilage | UMN Extension Harvesting and Storing Vegetables; new manuscript
+Z14-P33 | Inspect winter storage and remove spoiled produce | UMN Extension storage guidance and FDA produce safety; new manuscript
 objective: Catch early soft spots, sprouting, or mold before one spoiled item destroys an entire crate of winter food.
 applies: Active root cellars, basement cold rooms, and pantry shelves throughout autumn, winter, and spring.
-equipment: Weekly inspection checklist, flashlight, clean cull basket, and min-max thermometer log.
-action: Inspect stored vegetables regularly, including layers below the top. Look for decay, excessive shriveling or sprouting. @P04,P05
-action: Remove decaying produce promptly and check nearby items. Use sound produce before its storage quality deteriorates. @P04,P15
-action: Preserve sound surplus with a tested crop-specific method before storage conditions deteriorate. @P05,P06
-failure: Closing a root-cellar door in October and not checking the bins again until February, discovering half the cabbage and squash liquefied. @P04,P05
-verify: Confirm the inspection log records storage conditions and any items removed. @P04,P05
-stop: Widespread foul bacterial rot or mold across a bin requires emptying, washing/sanitizing the crate thoroughly, and drying completely before reuse. @P04,P16
+equipment: Inspection checklist, flashlight, separate discard container and a storage-condition log.
+action: Include stored vegetables in routine household checks. Look below the top layer and record deterioration. @P40,ED
+action: Remove and discard rotten produce; assess nearby items separately. @P46
+action: Use only sound surplus in a tested crop-specific preservation method. @P40,P06
+failure: Leaving rotten produce among sound storage stock. @P40,P46
+verify: Record storage conditions and any items removed. @P39,ED
+stop: Discard rotten produce and clean affected storage equipment before reuse. Do not preserve spoiled stock. @P46,ED
 diagram: Inspect each layer | Remove decay promptly | Keep bins clean
 visual: An open slatted crate makes individual roots visible. One damaged root is lifted out while the remaining sound roots stay separate. Inspect lower layers as well as the top. Conceptual, not to scale.
 reviewer: Post-harvest horticulture specialist
 
-Z14-P34 | Recognize safe outdoor mulch-storage limits for hardy roots in northern climates | UMN Extension Harvesting and Storing Vegetables; new manuscript
-objective: Understand when deep straw mulch keeps parsnips or carrots usable outdoors in late autumn and where Minnesota deep-freeze/rodent limits stop it.
-applies: Hardy root crops (parsnips, late carrots, leeks) left briefly in well-drained garden beds past light autumn frosts.
-equipment: Thick 10–12+ inch clean straw/leaf mulch, garden stake markers, and indoor cold-storage backup.
-action: Recognize that light autumn frosts sweeten hardy parsnips and carrots—a thick 10-to-12-inch blanket of clean dry straw placed over well-drained rows before the soil freezes solid can extend outdoor harvest a few weeks into late autumn (and parsnips often overwinter cleanly for early spring digging after thaw). @P05,P19
-action: Respect strict Upper Midwest reality: once Minnesota ground freezes rock-hard beneath deep snow in December–February, digging frozen garden rows becomes nearly impossible and hungry voles/mice tunnel beneath thick straw blankets to eat buried roots. @P05,P19
-action: Harvest the bulk of winter storage carrots, beets, and potatoes cleanly into controlled indoor cold storage BEFORE hard ground-freeze arrives rather than gambling winter calories on buried garden beds. @P04,P05
-failure: Leaving the entire winter carrot harvest buried outdoors in northern Minnesota expecting to dig fresh carrots in minus 10°F January ground. @P05
-verify: Confirm well-drained soil, stake markers visible above snow, and primary winter root supplies stored safely indoors before hard freeze. @P05
-stop: Waterlogged clay beds or heavy vole activity prohibit outdoor winter root mulching—dig and move roots indoors early. @P05
-diagram: Thick straw extends late-fall harvest | Hard MN freeze + voles limit mid-winter | Dig primary root stock indoors pre-freeze
-visual: Environmental soil-frost cutaway showing straw-mulched root row, advancing winter frost line, vole tunneling risk, and indoor cellar backup. Conceptual, not to scale.
+Z14-P34 | Respect crop-specific limits when leaving roots in the ground | UMN Extension carrots and parsnips; new manuscript
+objective: Separate a crop-specific late-harvest option from an assured household food reserve.
+applies: Carrots and parsnips in Minnesota home gardens; other crops require separate guidance.
+equipment: Crop identification, suitable digging tools and a plan for accessible indoor food stocks.
+action: Harvest carrots when they reach a usable size. Remove the greens and clean roots before storage; refrigerate a supply intended for immediate use. @P44
+action: Parsnips may remain in the ground into late fall or early spring. Harvest before spring flower-stalk growth, when flavor declines. @P44
+action: Maintain food stocks that remain accessible when a garden bed cannot be reached or dug. The parsnip guidance does not guarantee winter access or establish a method for other roots. @P44,P15,ED
+failure: Treating a crop-specific overwintering option as guaranteed access to all winter food. @ED
+verify: Confirm the crop, harvest plan, storage conditions and an accessible food reserve. @P44,P39,P15,ED
+stop: When crop condition or storage suitability is uncertain, seek Extension advice. Discard rotten produce. @P46,ED
+diagram: Use the crop's harvest guidance | Parsnips differ from carrots | Keep accessible stored food
+visual: Conceptual harvest schematic separates crop-specific carrot and parsnip instructions from an accessible stored food reserve. No universal mulch depth, guaranteed winter access or regional calendar cutoff is supplied. Conceptual, not to scale.
 reviewer: University Extension horticulture specialist
 
 Z14-P35 | Apply the four food-safety pillars (Clean, Separate, Cook, Chill) in every kitchen | USDA/FDA/CDC FoodSafety.gov; new manuscript
@@ -548,12 +548,12 @@ Z14-P41 | Apply official per-item keep, refreeze, or discard charts after outage
 objective: Save safe food categories accurately while discarding high-risk spoiled perishables cleanly when power returns.
 applies: Evaluating refrigerated and frozen household food stocks after power restoration or appliance breakdown.
 equipment: Printed offline copy of the official FoodSafety.gov Power Outage Chart and appliance thermometers.
-action: Use the per-food refrigerated discard chart after an outage. An unopened refrigerator gives about four hours of cold holding. Discard vulnerable foods at the applicable time and temperature limit or when the cold history is unknown. @F04,P17
-action: For frozen items, use the separate freezer chart row for each food. Ice crystals or a measured 40°F or below allow refreezing only where that row says so; ice cream and frozen yogurt are discarded even with ice crystals. @F08,F05,P17
+action: Use the per-food refrigerated discard chart after an outage. An unopened refrigerator gives about four hours of cold holding. Discard vulnerable foods at the applicable time and temperature limit or when the cold history is unknown. @F04
+action: For frozen items, use the separate freezer chart row for each food. Ice crystals or a measured 40°F or below allow refreezing only where that row says so; ice cream and frozen yogurt are discarded even with ice crystals. @F08,F05
 action: Log every keep/discard decision objectively using thermometer readings and printed chart rows—NEVER rely on appearance or smell alone. @F04,F05
 failure: Refreezing completely thawed 52°F chicken breasts and soft cream cheese after a 3-day summer blackout because they "still smell okay." @F04,F05
 verify: Confirm printed FoodSafety.gov chart applied per food category alongside measured temperature and ice-crystal checks. @F04,F05
-stop: If you cannot establish which chart row applies or whether temperature control held, discard the suspect food. Do not taste it. @F04,P17
+stop: If you cannot establish which chart row applies or whether temperature control held, discard the suspect food. Do not taste it. @F04
 diagram: Refrigerator: 40°F+ over 2 h or 4 h without power -> chart row | Freezer: ice crystals or ≤40°F -> chart row (ice cream: discard) | Unknown row or history: discard; never taste
 visual: Two separate paths: refrigerated food is checked by thermometer and hours, frozen food by ice crystals or thermometer, and each item then goes to its own chart row before it is kept, refrozen or discarded. Conceptual, not to scale.
 reviewer: Food safety and public health
@@ -872,10 +872,10 @@ applies: Freezing home-grown produce, meats, broths, soups, and prepared emergen
 equipment: Moisture-vapor-resistant freezer bags/wrap or rigid freezer containers, permanent marker, and freezer thermometer verifying ≤0°F.
 action: Pack foods strictly in thick **moisture-vapor-resistant** freezer bags, freezer paper, or rigid freezer-grade containers (NOT thin bread bags, milk cartons, or flimsy deli tubs that leak air and cause dry leathery freezer burn), pressing excess air cleanly out before sealing. @P12
 action: Leave proper liquid **expansion headspace** (typically ½ to 1½ inches depending on container width and liquid content) so freezing soups, stocks, and sauces expand cleanly without bursting rigid containers or shattering wide-mouth straight-sided freezer jars (never freeze liquids in narrow-shoulder canning jars!). @P12
-action: Freeze packages in a single spaced layer against cold freezer walls/shelves at **0°F or below**—avoid overloading a freezer with more than roughly 2 to 3 pounds of unfrozen food per cubic foot in 24 hours so cores freeze rapidly instead of lingering in the Danger Zone. @P12,F03
+action: Freeze packages promptly at 0°F or below with room for air circulation. Add only the amount the freezer can freeze within 24 hours, usually 2 to 3 pounds per cubic foot. Overloading slows freezing and can reduce quality. @P45
 failure: Stacking 40 pounds of warm soup quarts tight together inside a chest freezer, taking three days to freeze while centers sour. @P12,F03
-verify: Confirm freezer-rated packaging, air pressed out, liquid headspace left, date/content labeled clearly, and freezer holds ≤0°F. @P12,P17
-stop: Freezer temperatures rising above 0°F during heavy loading require pausing new warm additions until existing loads freeze solid. @P12,P17
+verify: Confirm freezer-rated packaging, air pressed out, liquid headspace left, date/content labeled clearly, and freezer holds ≤0°F. @P12,P45
+stop: Reduce the planned load if the freezer cannot freeze it within 24 hours, and follow appliance directions. After an outage or warming event, use the appropriate food-safety chart; 0°F is not a universal discard threshold. @P45,F04,F08,ED
 diagram: Thick vapor-barrier wrap; press air out | Leave ½–1½ in liquid expansion headspace | Freeze fast spaced at ≤0°F (2–3 lb/cu ft)
 visual: Cutaway freezer-loading schematic showing single-layer fast-freeze airflow at ≤0°F, liquid expansion headspace, and vapor-tight sealing. Conceptual, not to scale.
 reviewer: Food preservation specialist
@@ -1080,9 +1080,9 @@ Z14-P79 | Integrate seasonal gardening, tested preservation, and rotated pantry 
 objective: Coordinate spring planting, summer/autumn tested preservation, winter cellar monitoring, and grocery FIFO rotation into one sustainable annual household rhythm.
 applies: Households building practical long-term food resilience in Upper Midwest and seasonal climates.
 equipment: One-page 12-month food-resilience calendar, garden bed map, USDA canning guide, and FIFO pantry list.
-action: In spring, match the planting plan to available storage and arrange the annual dial-gauge check. In summer and fall, follow crop-specific harvest, storage and tested preservation instructions. In winter, inspect stored produce and rotate pantry stock. @P01,P04,P14,P15
+action: In spring, match the planting plan to available storage and arrange the annual dial-gauge check. In summer and fall, follow crop-specific harvest, storage and tested preservation instructions. In winter, inspect stored produce and rotate pantry stock. @P01,P40,P14,P15
 action: Combine home harvests with rotated pantry supplies so the household has alternatives after a poor garden season. @P01,P15
-action: Keep notes on harvest, storage losses and which foods the household used. Refer to these when planning the next season. @P05,P15,ED
+action: Keep notes on harvest, storage losses and which foods the household used. Refer to these when planning the next season. @P39,P15,ED
 failure: Trying to preserve an entire winter's food supply from scratch in one chaotic September weekend without calibrated gear, tested recipes, or dry cellar space. @P06,P14
 verify: Confirm 12-month calendar ties together spring gauge checks, seasonal harvests, cellar temperature monitoring, and year-round FIFO pantry rotation. @P01,P14,P15
 stop: Overwhelming harvest volumes exceeding safe tested processing time should be shared fresh with neighbors/food shelves or frozen cleanly rather than cutting canning corners. @P06,P12

@@ -1079,7 +1079,7 @@ def _render_fungal_anatomy(spec):
 
 
 def _render_lookalike_diagnostic(spec):
-    """Side-by-side target vs toxic-lookalike contrast plate with explicit HOLD exclusion bar."""
+    """Subject and exclusion comparison; a protected bird is not a toxic lookalike."""
     variant = spec['variant']
     parts = [f'<g id="lookalike-diagnostic-{variant}-artwork">']
     # Left panel: Target specimen traits (solid dark border)
@@ -1091,10 +1091,11 @@ def _render_lookalike_diagnostic(spec):
     # Center contrast divider badge
     parts.append('<circle cx="360" cy="86" r="15" fill="#fffdf7" stroke="#642e1e" stroke-width="2.2"/>')
     parts.append(_lbl('VS', 360, 90, 10.5, '#642e1e'))
-    # Right panel: Toxic lookalike warning (dashed rust border)
+    # Right panel: Exclusion warning (dashed rust border)
     parts.append('<rect x="374" y="38" width="318" height="96" rx="7" fill="#f9eae3" stroke="#8f381c" stroke-width="2.6" stroke-dasharray="7 4"/>')
     parts.append('<rect x="374" y="38" width="318" height="23" rx="5" fill="#8f381c"/>')
-    parts.append(_lbl('TOXIC LOOKALIKE · ' + spec['toxic_name'], 533, 54, 10.8, '#fffdf7'))
+    warning_label = 'EXCLUSION' if variant == 'bird_pair' else 'TOXIC LOOKALIKE'
+    parts.append(_lbl(warning_label + ' · ' + spec['toxic_name'], 533, 54, 10.8, '#fffdf7'))
     for idx, line in enumerate(spec['toxic_traits']):
         parts.append(text(wrap(f'! {line}', 36)[:2], 386, 77 + idx * 29, 13, 10.5, 650, '#642e1e', 'start'))
     parts.append('<rect x="28" y="139" width="664" height="18" rx="4" fill="#f7dfd6" stroke="#8f381c" stroke-width="1.6"/>')
@@ -1206,6 +1207,9 @@ def render_diagram(card):
         return v02_source_path(card_id).read_text(encoding='utf-8')
     if spec and spec['type'] == 'w2c_artwork':
         return w2c_source_path(card_id).read_text(encoding='utf-8')
+    kind_label = KIND_LABELS.get(spec['type'], '') if spec else ''
+    if spec and spec['type'] == 'lookalike_diagnostic' and spec.get('variant') == 'bird_pair':
+        kind_label = 'BIRD PROTECTION BOUNDARY'
     if card_id in CROSS_SECTIONS:
         artwork = CROSS_SECTIONS[card_id]
         header_tag = f'{card_id} · FIELD SCHEMATIC'
@@ -1215,7 +1219,7 @@ def render_diagram(card):
         if kind not in RENDERERS:
             raise ValueError(f'Unknown diagram type {kind} for {card_id}')
         artwork = RENDERERS[kind](spec)
-        header_tag = f'{card_id} · {KIND_LABELS[kind]} (CONCEPTUAL, NOT TO SCALE)'
+        header_tag = f'{card_id} · {kind_label} (CONCEPTUAL, NOT TO SCALE)'
         start_y, total, panel_y = 182, 242, 162
     else:
         artwork = None
@@ -1237,7 +1241,7 @@ def render_diagram(card):
             )
     desc_text = card['diagram']
     if spec:
-        desc_text = f"{KIND_LABELS[spec['type']]}: {card['diagram']} — Conceptual illustration, not to scale."
+        desc_text = f"{kind_label}: {card['diagram']} — Conceptual illustration, not to scale."
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 {total}" role="img" '
         'aria-labelledby="title desc">\n'

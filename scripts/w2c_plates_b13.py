@@ -1,7 +1,7 @@
 """Wave 2C batch W2C-B13: life jackets, float plans and radio, marine warning tiers and distress signals.
 
 Plates draw the life-jacket fit, wear, inflatable and child rules; the float plan left ashore
-with the radio watch and forecasts; the Great Lakes warning tiers on a proportional knots
+with the radio watch and forecasts; the NWS Grand Rapids warning tiers on a proportional knots
 scale with waves growing over the fetch; and the order and lawful use of distress signals.
 Checks: tier edges sit at 22, 34, 48 and 64 knots on the scale; drawn wave height grows with
 fetch; the distress steps run in order.
@@ -113,16 +113,17 @@ def amplitude(x):
 
 
 def z12_p64():
-    p = Plate('Z12-P64', 'Great Lakes marine warning tiers, and waves that grow over the fetch',
-              'Top: National Weather Service warning tiers for the Great Lakes on a proportional wind scale in knots: Small '
+    p = Plate('Z12-P64', 'NWS Grand Rapids marine warning tiers, and waves that grow over the fetch',
+              'Top: National Weather Service Grand Rapids warning tiers on a proportional wind scale in knots: Small '
               'Craft Advisory for sustained winds or frequent gusts of 22 to 33 knots (or waves over 4 feet), Gale Warning '
               '34 to 47 knots, Storm Warning 48 to 63 knots and Hurricane Force Wind Warning 64 knots or more; a Special '
               'Marine Warning covers thunderstorm gusts of 34 knots or more, hail three-quarters of an inch or larger, or '
-              'waterspouts. Bottom: wind blowing across a lake from a sheltered launch; waves grow with wind speed, '
+              'waterspouts. Advisory criteria vary by forecast area and do not establish a safe limit for every craft. '
+              'Bottom: wind blowing across a lake from a sheltered launch; waves grow with wind speed, '
               'duration and fetch, the open distance the wind blows across, so the far side can be much rougher than the '
               'launch. Conceptual, not to scale apart from the knots scale.', scale_note='NOT TO SCALE EXCEPT KNOTS SCALE')
     k = KT
-    p.panel(24, 46, 852, 160, 'neutral', 'GREAT LAKES WARNING TIERS (NWS)')
+    p.panel(24, 46, 852, 160, 'neutral', 'MARINE WARNING TIERS (NWS GRAND RAPIDS)')
     p.add(f'<rect x="{k["x0"]}" y="{k["y"]}" width="{k["x1"] - k["x0"]}" height="{k["h"]}" fill="#e9e3cf" stroke="{INK}" stroke-width="1.2"/>')
     for name, lo, hi, color in TIERS:
         p.add(f'<rect data-tier="{name}" data-lo="{lo}" x="{kx(lo):.2f}" y="{k["y"]}" width="{kx(hi) - kx(lo):.2f}" height="{k["h"]}" fill="{color}"/>')
@@ -135,7 +136,7 @@ def z12_p64():
     p.text((kx(48) + kx(64)) / 2, 108, 'Storm 48-63', 'tiny', anchor='middle')
     p.text(860, 108, 'Hurricane force 64+', 'tiny', anchor='end')
     p.lines(40, 180, ['Small Craft Advisory also for waves over 4 ft. Special Marine Warning: thunderstorm gusts 34 kt+,',
-                      'hail 3/4 in+ or waterspouts. Coastal thresholds differ by region.'], 'tiny mute')
+                      'hail 3/4 in+ or waterspouts. Check the criteria for the actual forecast area.'], 'tiny mute')
     f = FETCH
     p.panel(24, 214, 852, 122, 'ok', 'WAVES GROW WITH WIND, TIME AND FETCH')
     p.add(f'<path d="M24 {f["y"] - 8}h{f["x0"] - 34}l20 46H24z" fill="#c9b48a" stroke="#8a7350" stroke-width="1.4"/>')
@@ -204,7 +205,9 @@ def checks():
     edges_ok = all(abs(x - kx(lo)) < 0.01 for lo, x in tiers.values()) and [v[0] for v in tiers.values()] == [22, 34, 48, 64]
     amp = [e for e in root.iter(ns + 'path') if e.get('data-amp-start')][0]
     grows = float(amp.get('data-amp-end')) > float(amp.get('data-amp-start'))
-    out['Z12-P64'] = dict(edges=[v[0] for v in tiers.values()], wave_grows=grows, accepted=edges_ok and grows)
+    region_ok = 'NWS GRAND RAPIDS' in z12_p64() and 'actual forecast area' in z12_p64()
+    out['Z12-P64'] = dict(edges=[v[0] for v in tiers.values()], wave_grows=grows,
+                         regional_scope=region_ok, accepted=edges_ok and grows and region_ok)
     root = ElementTree.fromstring(z12_p67())
     steps = sorted((float(e.get('x')), e.get('data-step')) for e in root.iter(ns + 'text') if e.get('data-step'))
     out['Z12-P67'] = dict(order=[s for _, s in steps], accepted=[s for _, s in steps] == ['1', '2', '3'] and '33 CFR 175' in z12_p67())
