@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "page_id": "Z08-P45",
+  "review_date": "2026-12-01",
+  "date_timezone": "America/Chicago",
+  "existing_state": "source_blocked",
+  "recommended_state": "source_blocked",
+  "finding": "No qualifying primary study was identified in this bounded check. Retain the existing evidence gap.",
+  "question": "Does a primary study isolate measured resin condition in matched pine material and observe the relevant friction-surface, wear-dust or ember/ignition endpoint?",
+  "search_limit": {
+    "queries_run": 4,
+    "engine": "system1_search_query",
+    "queries": [
+      "\"S0301679X16000232\"",
+      "pine resin fatwood friction fire ignition experimental study resin content hearth dust",
+      "\"pine\" \"resin\" \"friction\" \"ignition\" experiment wood drilling",
+      "\"pine\" \"extractives\" \"friction welding\" resin extracted experiment"
+    ],
+    "scope": "Primary experimental papers. Practitioner lore, lesson pages and unqualified demonstrations were not treated as supporting evidence."
+  },
+  "sources_checked": [
+    {
+      "title": "Making fire by drilling different wood materials: a revisit to an old story",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0301679X16000232",
+      "identifier": "PII S0301679X16000232",
+      "web_refs": [
+        "turn488412170search0",
+        "turn627336000view0"
+      ],
+      "access": "Publisher-indexed methods, results and conclusions retrieved in search; direct article open returned HTTP 403.",
+      "locator": "Indexed sections 2.1, 2.2, 3 and 4.",
+      "supports": "A controlled drilling comparison involving pine, platane and fir, with reported contact-temperature and friction behavior.",
+      "does_not_support": "The retrieved material does not establish a measured resin contrast within matched pine samples. A between-material comparison cannot isolate resin as the cause of immediate glazing or failed dust/ember formation. The full article was not accessible during this check.",
+      "qualifies": false
+    },
+    {
+      "title": "Initial Ignition Time and Calorific Value Enhancement of Briquette with Added Pine Resin",
+      "url": "https://www.woodj.org/archive/view_article?pid=wood-51-3-207",
+      "identifier": "DOI 10.5658/WOOD.2023.51.3.207",
+      "publication_date": "2023-05-25",
+      "web_refs": [
+        "turn540470929view0",
+        "turn540470929view1",
+        "turn627336000view1"
+      ],
+      "access": "Publisher full text.",
+      "locator": "Section 2.2.2 and Table 1.",
+      "supports": "Known pine-resin additions from 0% to 30% to coconut-shell charcoal with starch, followed by reported briquette combustion measurements.",
+      "does_not_support": "The substrate is a manufactured charcoal/starch briquette, not matched pine wood. It does not test spindle/hearth friction, socket glazing, friction dust or ember formation.",
+      "qualifies": false
+    },
+    {
+      "title": "Flammability and explosion characteristics of softwood dust",
+      "url": "https://link.springer.com/article/10.1007/s10973-023-12453-1",
+      "identifier": "DOI 10.1007/s10973-023-12453-1",
+      "web_refs": [
+        "turn627336000view2",
+        "turn540470929view2",
+        "turn922641257view6"
+      ],
+      "access": "Publisher full text.",
+      "locator": "Experimental overview; calorimetry discussion around Table 1; conclusions.",
+      "supports": "Measured ignition, heat-release and explosion behavior of prepared pine, spruce and alder dust under specified external test conditions.",
+      "does_not_support": "It compares different wood species and proposes resin as an explanation; it does not isolate resin content within matched pine. External radiation, spark and furnace endpoints do not establish friction-interface glazing or inability to produce an ember.",
+      "qualifies": false
+    },
+    {
+      "title": "Characterisation of Rotary Friction Welding Process and Mechanism of Heat-Treated Scotch Pine",
+      "url": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2024/04/BioRes_19_2_3793_Zhang_FZ_Rotary_Friction_Welding_Mechan_Heat_Scotch_Pine_23384.pdf",
+      "identifier": "DOI 10.15376/biores.19.2.3793-3807",
+      "publication_year": 2024,
+      "web_refs": [
+        "turn922641257view0",
+        "turn540470929view3"
+      ],
+      "access": "Journal-hosted full PDF.",
+      "locator": "Experimental section and conclusions.",
+      "supports": "A same-species comparison of heat-treated and untreated pine in rotary friction welding, with joint-strength and microscopic endpoints.",
+      "does_not_support": "The intervention is heat treatment, not an isolated measured resin contrast. Pull-out strength and weld structure do not test hearth-dust generation, resin-specific socket glazing or friction-fire ignition.",
+      "qualifies": false
+    },
+    {
+      "title": "Development of an integrated platform to assess the physicochemical and toxicological properties of wood combustion particulate matter",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9491341/",
+      "identifier": "PMCID PMC9491341",
+      "web_refs": [
+        "turn488412170search4",
+        "turn922641257view1",
+        "turn540470929view4"
+      ],
+      "access": "Full research article in PubMed Central.",
+      "locator": "Wood characterization methods; Table 1; sections 2.2 and 2.3.",
+      "supports": "Commercial pine fatwood was used in controlled furnace combustion, with moisture, combustion conditions and emissions measured.",
+      "does_not_support": "The comparison varies moisture and furnace/oxygen conditions, not resin-rich versus low-resin matched pine. It has no spindle/hearth wear or glazing endpoint.",
+      "qualifies": false
+    },
+    {
+      "title": "Surviving the Winter in Northern Forests: An Experimental Study of Fuelwood Consumption and Living Space in a Sami Tent Hut",
+      "url": "https://www.tandfonline.com/doi/pdf/10.1657/1938-4246-45.3.372",
+      "identifier": "DOI 10.1657/1938-4246-45.3.372",
+      "publication_year": 2013,
+      "web_refs": [
+        "turn922641257view2",
+        "turn540470929view5"
+      ],
+      "access": "Publisher PDF retrieved; publisher HTML returned HTTP 403.",
+      "locator": "Fuel sampling methods; Table 2; Figure 4; indoor-climate discussion.",
+      "supports": "Ordinary and designated resin-rich pine pieces have reported moisture and calorimetric fuel values; a resin-rich burning interval has temperature and qualitative soot observations.",
+      "does_not_support": "Resin richness is a specimen designation rather than the required isolated measured resin contrast. Fuel burning in a hut is not friction-fire testing, and it does not establish immediate socket glazing or suppression of hearth dust.",
+      "qualifies": false
+    }
+  ],
+  "exact_gap": [
+    "Quantified or otherwise experimentally verified resin condition in identified, comparable pine specimens.",
+    "A matched comparison that separates resin from moisture, density, grain, decay, material preparation and mechanical test settings.",
+    "An observed relevant endpoint: interface film/glazing, wear-dust production and condition, or self-sustaining ember/ignition after the friction process.",
+    "Evidence for the asserted causal and timing language in the existing card, especially immediate glazing and the categorical separation of resinous pine from friction-dust production."
+  ],
+  "conclusion_limit": "Four focused queries and the inspected primary sources did not supply the required combination. This is not proof that no qualifying study exists.",
+  "bounded_related_finding": "The resin-rich pine fuel experiment is relevant to a narrower discussion of fuel properties and soot. It cannot clear the existing friction comparison, and any content correction would be a separate explicitly authorized change.",
+  "actions_taken": "Read current task/card/claim records, searched and inspected primary sources, and wrote this new review file only. No manuscript, claims, task state, publication hold or remote was changed.",
+  "local_source_snapshot": {
+    "completion_path": "/workspace/scratch/961975e6f190/Survival_Guide/foundations/audit/w2c/W2C_COMPLETION.json",
+    "completion_sha256": "0a5394048a769bfab0969dd64fe4d0edb57de5e5e1221739210a49780d4e5dc9",
+    "page_manifest_sha256": "d498c8a76008e24a4908c7856abfbf0b6eb6cb3f903e2cdd44028f66041507cb",
+    "source_basis": "R15 regional wood information and C03 fuel classes do not support a resin-specific comparison of pine fatwood and hearth dust. The controlled drill-material experiment at https://www.sciencedirect.com/science/article/abs/pii/S0301679X16000232 does not isolate resin content in matched pine samples. Need measured resin condition, matched substrate and an observed endpoint, or a primary-source correction of the comparison. No improvised specimen or outcome."
+  }
+}

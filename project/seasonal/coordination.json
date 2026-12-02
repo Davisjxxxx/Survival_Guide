@@ -1,0 +1,79 @@
+{
+  "status": "PREPARED_SETUP_NOT_APPLIED",
+  "user_winter_preparation_rule": "Winter preparation belongs in the edition before winter. Primary preparation cards are Three-Season. A mixed card with substantive advance readiness may remain winter-owned while its complete unchanged text is also included in Three-Season.",
+  "merge_contract": {
+    "approvals": "All publication, specialist, clinical, diagnostic-image, rights, frozen-atlas and proof-accessibility holds continue. A completed editorial candidate is not a qualified approval.",
+    "constraints": "Any system limit that would require content, file structure, delivery method or asset changes must be explained with the exact proposed change and approved before implementation. No chunk/reconstruction workflow is part of this plan.",
+    "derived_outputs": "After separate approval for edition generation, write new seasonal reader/proof outputs in distinct seasonal paths. Existing finished M22 proof and asset bytes remain the preserved baseline.",
+    "global_records": "One coordinator reserves all new page, claim, source, asset and assessment identifiers. Existing identifiers are unchanged. Evidence tables, review records, validators and common templates are coordinated shared changes.",
+    "mixed_files": "Current .cards files contain multiple ownership classes. Review diffs by page ID as well as file path. Do not split or rename those files just to simplify ownership.",
+    "page_owner": "One workstream edits each page. Review permission is separate from content ownership. Decisions stay unassigned until resolved.",
+    "physical_layout": "Retain current source paths and baseline context in both work repositories. The initial split is editorial ownership and edition manifests, not deleting the other season from Git history. Repository storage will not necessarily become smaller.",
+    "shared_owner": "Davisjxxxx/Survival_Guide owns the Three-Season workstream and authoritative shared core through one coordinated shared-core branch. Davisjxxxx/winter-survival-guide receives exact approved shared commits before accepting dependent changes.",
+    "starting_point": "Approved M22 checkpoint eeeb79e5e1655808b4b5fe2443b9abccd8fb08c6 has tree 1283e3314cbf3c1349751a71f430a74e044a65c1 and sole parent a4d44d04963aab87c594ddfa7f81b53f49c0dc89. The original source checkout remains staged and unchanged. A native incremental bundle is verified; local import and remote repository seeding have not been performed.",
+    "sync": "Sync exact shared commits at approved milestones. Trial-integrate both workstreams in an isolated integration branch in Davisjxxxx/Survival_Guide before the final owner-approved merge there. Conflicts require review; shared ancestry is not a guarantee of no conflicts."
+  },
+  "implementation_blockers": [
+    {
+      "evidence": "The native incremental bundle survival-guide-M22.bundle is verified: 81957977 bytes, SHA-256 64b6d1c67caf1b7d1eeadfd126c76ca29035724ba49665648b7686880feb74ad. It carries checkpoint eeeb79e5e1655808b4b5fe2443b9abccd8fb08c6 and requires parent a4d44d04963aab87c594ddfa7f81b53f49c0dc89 at the destination. This is not a self-contained full-history bundle. Local import and GitHub seeding remain pending.",
+      "kind": "history_transfer",
+      "required_next_capability": "Import and verify the bundle in an existing local repository containing the required parent and baseline objects; then use authenticated standard Git transport for the two confirmed repositories.",
+      "state": "VERIFIED_BUNDLE_AWAITING_LOCAL_IMPORT"
+    },
+    {
+      "evidence": "The earlier connector create_blob request for encyclopedia-a4.pdf returned HTTP 400 with a 16 MiB request-body limit. The verified native incremental Git bundle carries the original changed binary blobs without asset modification. Remote transfer has not been performed.",
+      "kind": "large_binary_transfer",
+      "required_next_capability": "Transfer the verified native bundle unchanged and use authenticated standard Git transport. Preserve all original artifact bytes.",
+      "state": "NATIVE_BUNDLE_READY_AWAITING_TRANSFER"
+    },
+    {
+      "evidence": "The user confirmed Davisjxxxx/Survival_Guide for Three-Season, authoritative shared core, and final integration, and Davisjxxxx/winter-survival-guide for Winter.",
+      "kind": "repository_destinations",
+      "required_next_capability": "Use these two existing repositories and preserve their common approved M22 checkpoint.",
+      "state": "RESOLVED_BY_USER"
+    }
+  ],
+  "review_state": {
+    "assessments": 273,
+    "claims": 542,
+    "note": "Edition task counts can overlap because shared and dependency pages are included in both. Unique global task count remains 382.",
+    "page_count": 1016,
+    "publication": "HOLD",
+    "sources": 422,
+    "specialist_assignments": 25,
+    "task_counts": {
+      "completed_editorial_candidate": 329,
+      "external_asset_blocked": 2,
+      "source_blocked": 1,
+      "specialist_blocked": 50
+    },
+    "task_counts_by_primary_class": {
+      "decision": {},
+      "shared_core": {
+        "completed_editorial_candidate": 264,
+        "external_asset_blocked": 2,
+        "source_blocked": 1,
+        "specialist_blocked": 40
+      },
+      "three_season": {
+        "completed_editorial_candidate": 37,
+        "specialist_blocked": 6
+      },
+      "winter": {
+        "completed_editorial_candidate": 28,
+        "specialist_blocked": 4
+      }
+    },
+    "tasks": 382
+  },
+  "repositories": {
+    "three_season": {
+      "repository": "Davisjxxxx/Survival_Guide",
+      "role": "Three-Season workstream, authoritative shared core, and final integration repository"
+    },
+    "winter": {
+      "repository": "Davisjxxxx/winter-survival-guide",
+      "role": "Winter workstream sharing the exact approved M22 checkpoint and common ancestry"
+    }
+  }
+}

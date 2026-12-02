@@ -1,0 +1,147 @@
+{
+  "status": "PASS",
+  "scope": "Prepared setup and read-only M22 baseline preflight. No actual seasonal build, import, Git merge or publication performed.",
+  "preflight": {
+    "status": "PASS",
+    "scope": "Read-only prepared-allocation baseline preflight; no seasonal build or Git merge executed.",
+    "pages": 1016,
+    "manuscript_blocks": 1016,
+    "files_checked": 2285,
+    "primary_counts": {
+      "shared_core": 767,
+      "winter": 63,
+      "three_season": 186
+    },
+    "edition_pages": {
+      "three_season": 983,
+      "winter": 850
+    },
+    "errors": []
+  },
+  "negative_cases": [
+    {
+      "case": "duplicate_page_id",
+      "rejected": true,
+      "errors": [
+        "Duplicate page IDs in ownership data.",
+        "Ownership page count does not match expected count."
+      ]
+    },
+    {
+      "case": "missing_shared_page",
+      "rejected": true,
+      "errors": [
+        "Required whole page omitted: winter / Z01-P01",
+        "Unresolved edition dependency: winter / Z16-P75 -> Z01-P01",
+        "Unresolved edition dependency: winter / Z16-P68 -> Z01-P01",
+        "Unresolved edition dependency: winter / Z16-P01 -> Z01-P01"
+      ]
+    },
+    {
+      "case": "winter_preparation_missing_before_winter",
+      "rejected": true,
+      "errors": [
+        "Required whole page omitted: three_season / Z02-P16"
+      ]
+    },
+    {
+      "case": "cross_season_response_control_missing",
+      "rejected": true,
+      "errors": [
+        "Required whole page omitted: winter / Z10-P49"
+      ]
+    },
+    {
+      "case": "wrong_page_editing_owner",
+      "rejected": true,
+      "errors": [
+        "Owner does not match the agreed workstream: Z01-P11"
+      ]
+    },
+    {
+      "case": "unknown_edition_page",
+      "rejected": true,
+      "errors": [
+        "Unknown page in edition: winter",
+        "At least one page is absent from both edition plans."
+      ]
+    },
+    {
+      "case": "dangling_dependency",
+      "rejected": true,
+      "errors": [
+        "Unresolved edition dependency: three_season / Z01-P01 -> Z99-P99",
+        "Unresolved edition dependency: winter / Z01-P01 -> Z99-P99"
+      ]
+    }
+  ],
+  "source_repo_changed": false,
+  "report_ui_check": {
+    "status": "PASS",
+    "report_sha256": "384b6d43ebb8fa46d93ca7c1ca5379cffb80bb877779ed43f9d1406b8d6c3dd4",
+    "initial_rows": 50,
+    "search_exact_page": "PASS",
+    "winter_filter": "PASS",
+    "all_1016_rows": "PASS",
+    "mobile_horizontal_overflow": false,
+    "javascript_errors": [],
+    "axe": {
+      "violations": [],
+      "passes": 25
+    }
+  },
+  "report_sha256": "384b6d43ebb8fa46d93ca7c1ca5379cffb80bb877779ed43f9d1406b8d6c3dd4",
+  "allocation_json_sha256": "38abd36422aa678c51cbd590270f688cd1924acc8c3bc0d896881a87c57c478d",
+  "file_hashes": [
+    {
+      "path": "README.txt",
+      "bytes": 3420,
+      "sha256": "9d3f18627b9552143ea847da30166f54abf58fbd3a109d7f960dd486bffb741c"
+    },
+    {
+      "path": "editions/three-season/manifest.json",
+      "bytes": 15570,
+      "sha256": "46d765c425c8cf239b206db170a803023e64b909463988d5e291739b613989a7"
+    },
+    {
+      "path": "editions/winter/manifest.json",
+      "bytes": 13446,
+      "sha256": "372f3b8f0e39059f9a2fc1672c9a0b4b09f812bc5509b3bd7954af25d3d64d2a"
+    },
+    {
+      "path": "project/seasonal/baseline.json",
+      "bytes": 343830,
+      "sha256": "62cc5a26d9f1c2aa6ce72077b151b132ad4e4bf4fc9dfe27335425be076bf17c"
+    },
+    {
+      "path": "project/seasonal/coordination.json",
+      "bytes": 4856,
+      "sha256": "cef57aa0c2b7e47328376e213729ebb3c4a98888237b18a870c6cfe5dffa65f6"
+    },
+    {
+      "path": "project/seasonal/page-dependencies.json",
+      "bytes": 69063,
+      "sha256": "69befd135dd8c7b220b6048941e335ac8b465fa7cc1e41fcd6fd38c15f17bacb"
+    },
+    {
+      "path": "project/seasonal/page-ownership.json",
+      "bytes": 540830,
+      "sha256": "a9e768aef9900bf97b6b0aafc4ef9344ddfff2519362c0b6949b31f5956d73d6"
+    },
+    {
+      "path": "project/seasonal/remaining-work.json",
+      "bytes": 273917,
+      "sha256": "5a545fc2a47e6d988aec1ff3a787a9438d97df979598135666706f13145d8e36"
+    },
+    {
+      "path": "project/seasonal/source-blocker-review.json",
+      "bytes": 8899,
+      "sha256": "a5ab9988fb1dff74dc4dbdec9cbbac68fbfb86b00e9d46059ff36b6dacf15755"
+    },
+    {
+      "path": "scripts/check_seasonal_allocation.py",
+      "bytes": 7138,
+      "sha256": "ba321c476fa3ace9b0d40e1df60085ba2fe113da1c05ea95657ebe70b2cb79f0"
+    }
+  ]
+}
