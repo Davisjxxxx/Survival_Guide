@@ -72,6 +72,9 @@ def main():
     check(not git(root, "status", "--porcelain=v1"), "Working tree is not clean")
     if args.vehicle_revision:
         check(subprocess.run(["git", "merge-base", "--is-ancestor", REPAIR, "HEAD"], cwd=root).returncode == 0, "Repair commit is not an ancestor")
+        for rel in ("project/seasonal/baseline.json", "project/seasonal/page-ownership.json", "project/seasonal/page-dependencies.json", "editions/three-season/manifest.json", "editions/winter/manifest.json"):
+            expected = subprocess.check_output(["git", "show", SETUP + ":" + rel], cwd=root)
+            check((root / rel).read_bytes() == expected, "Approved setup metadata changed " + rel)
         svg = root / "foundations/visual/v02_technical/revised/Z15-P13.svg"
         check(svg.is_file() and sha(svg.read_bytes()) == REVISED_SVG, "Revised SVG does not match authorized correction")
 
