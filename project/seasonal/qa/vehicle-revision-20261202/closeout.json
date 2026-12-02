@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "repair_commit": "a9a1ae9de1ed110f87835a8199bc6fb362bcb9a7",
+  "publication": "HOLD",
+  "specialist_review": "HOLD",
+  "human_screen_reader_review": "NOT_PERFORMED",
+  "browser_axe_version": "4.11.4",
+  "browser_widths": [
+    390,
+    1280
+  ],
+  "axe_scope": "all cards and zones; index and directory excluding catalog",
+  "visual_review": "agent-rendered Z12-P09 and Z15-P13 in both editions and paper sizes; overlap absent",
+  "prior_output_inventory": "PASS; files hashed before and after build",
+  "editions": {
+    "winter": {
+      "reader": "/home/jd/survival-seasonal-outputs/winter-revised-review-20261202/reader",
+      "reader_files": 1724,
+      "browser": {
+        "390": 850,
+        "1280": 850
+      },
+      "proofs": {
+        "encyclopedia-a4.pdf": {
+          "sha256": "4d805e3087c0e3b3f192e98f5f9de3e867104e60535df886d748cc5892a0fa19",
+          "sheets": 850,
+          "format": "A4",
+          "structure": true,
+          "language": "en",
+          "figure_alt_entries": 850,
+          "bookmarks": 850,
+          "extracted_section_order": true
+        },
+        "encyclopedia-letter.pdf": {
+          "sha256": "f3e185291a846ef080b09d8ea81154d808ec709ca7d20d51d7712ba9f690c272",
+          "sheets": 850,
+          "format": "Letter",
+          "structure": true,
+          "language": "en",
+          "figure_alt_entries": 850,
+          "bookmarks": 850,
+          "extracted_section_order": true
+        }
+      }
+    },
+    "three-season": {
+      "reader": "/home/jd/survival-seasonal-outputs/three-season-revised-review-20261202/reader",
+      "reader_files": 1990,
+      "browser": {
+        "390": 983,
+        "1280": 983
+      },
+      "proofs": {
+        "encyclopedia-a4.pdf": {
+          "sha256": "4defe357cc02112fae9139dfc3306b46ec44f8a4acf9eb37bbad48f20d470fbf",
+          "sheets": 983,
+          "format": "A4",
+          "structure": true,
+          "language": "en",
+          "figure_alt_entries": 983,
+          "bookmarks": 983,
+          "extracted_section_order": true
+        },
+        "encyclopedia-letter.pdf": {
+          "sha256": "90b75596c2ef6a57fb06dd8aae351696a8920fe95c8e385a4804d237901393d2",
+          "sheets": 983,
+          "format": "Letter",
+          "structure": true,
+          "language": "en",
+          "figure_alt_entries": 983,
+          "bookmarks": 983,
+          "extracted_section_order": true
+        }
+      }
+    }
+  }
+}
