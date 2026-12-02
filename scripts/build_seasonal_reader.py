@@ -13,6 +13,7 @@ import json
 from pathlib import Path
 import shutil
 import sys
+import subprocess
 
 sys.dont_write_bytecode = True
 from build_foundations import (
@@ -72,7 +73,10 @@ def main():
     parser.add_argument("--edition", required=True, choices=tuple(KINDS))
     parser.add_argument("--output", required=True, type=Path,
                         help="New external output root. Must NOT exist.")
+    parser.add_argument("--vehicle-revision", action="store_true")
     args = parser.parse_args()
+    if args.vehicle_revision:
+        subprocess.run([sys.executable, str(ROOT / "scripts/check_seasonal_branch.py"), "--root", str(ROOT), "--edition", args.edition, "--vehicle-revision"], check=True)
     kind, slug = args.edition, KINDS[args.edition]
     manifest = read_json(ROOT / "editions" / slug / "manifest.json")
     require(manifest["edition"] == kind and manifest["publication"] == "HOLD",
@@ -142,8 +146,15 @@ def main():
         write_card(card, keys[i-1] if i else None,
                    keys[i+1] if i + 1 < len(keys) else None,
                    claims, sources, reader, active, pilot=pilot, assessments=assessments)
-        asset = assets[cid]
-        shutil.copyfile(FOUND / "reader" / asset["file"], reader / asset["file"])
+        asset = dict(assets[cid])
+        if args.vehicle_revision and cid == "Z15-P13":
+            from foundation_diagrams import render_diagram
+            data = render_diagram(card).encode("utf-8")
+            (reader / asset["file"]).write_bytes(data)
+            asset["sha256"] = sha256(data).hexdigest()
+            asset["provenance"] = "a9a1ae9de1ed110f87835a8199bc6fb362bcb9a7; foundations/visual/v02_technical/revised/Z15-P13.svg; subsequent label correction"
+        else:
+            shutil.copyfile(FOUND / "reader" / asset["file"], reader / asset["file"])
         manifest_assets.append(asset)
 
     write_index(cards, reader)
@@ -160,6 +171,8 @@ def main():
         "edition": kind, "pages": len(cards), "original_svg_hashes_verified": len(manifest_assets),
         "m22_common_commit": CHECKPOINT, "publication": "HOLD",
         "proofs": "NOT_BUILT", "standalone_html": str(reader.resolve()),
+        "vehicle_revision": args.vehicle_revision,
+        "revised_asset_sha256": next((a["sha256"] for a in manifest_assets if a["page"] == "Z15-P13"), None) if args.vehicle_revision else None,
         "note": "Navigation/browser and PDF inspection still required; historical archive deliberately excluded."
     }
     (output / "BUILD_RECEIPT.json").write_text(

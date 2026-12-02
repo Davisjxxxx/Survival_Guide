@@ -18,6 +18,9 @@ M22 = "eeeb79e5e1655808b4b5fe2443b9abccd8fb08c6"
 SETUP = "6fa601ab83d61d52f72c93bec5208bf8c683ed1a"
 TREE = "1283e3314cbf3c1349751a71f430a74e044a65c1"
 PARENT = "a4d44d04963aab87c594ddfa7f81b53f49c0dc89"
+REPAIR = "a9a1ae9de1ed110f87835a8199bc6fb362bcb9a7"
+REVISED_SVG = "d314ac378e6a083cf57db570dcca57b8b3e9d07453a309eefbfc652c50f4bf0e"
+REVISED_FILES = {"foundations/manuscripts/12-p11-z12-environments.cards", "foundations/manuscripts/16-p15-z15-disasters.cards"}
 
 def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -35,6 +38,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     ap.add_argument("--edition", required=True, choices=["three_season", "winter"])
+    ap.add_argument("--vehicle-revision", action="store_true")
     args = ap.parse_args()
     root = args.root.resolve()
     errors = []
@@ -66,6 +70,10 @@ def main():
         errors.append("Current HEAD is not a descendant of the approved setup commit")
     head = git(root, "rev-parse", "HEAD")
     check(not git(root, "status", "--porcelain=v1"), "Working tree is not clean")
+    if args.vehicle_revision:
+        check(subprocess.run(["git", "merge-base", "--is-ancestor", REPAIR, "HEAD"], cwd=root).returncode == 0, "Repair commit is not an ancestor")
+        svg = root / "foundations/visual/v02_technical/revised/Z15-P13.svg"
+        check(svg.is_file() and sha(svg.read_bytes()) == REVISED_SVG, "Revised SVG does not match authorized correction")
 
     pages = load(root / "foundations/reader/page-manifest.json")
     ids = [p["id"] for p in pages]
@@ -84,8 +92,19 @@ def main():
                 errors.append("Duplicate manuscript block " + pid)
             end = matches[i+1].start() if i+1 < len(matches) else len(raw)
             blocks[pid] = sha(raw[match.start():end])
+    revised_blocks = {}
+    if args.vehicle_revision:
+        for rel in REVISED_FILES:
+            raw = subprocess.check_output(["git", "show", REPAIR + ":" + rel], cwd=root)
+            matches = list(re.finditer(rb"(?m)^(Z\d{2}-[PR]\d{2,3}) \|", raw))
+            for i, match in enumerate(matches):
+                pid = match[1].decode("ascii")
+                if pid in {"Z12-P09", "Z15-P13"}:
+                    revised_blocks[pid] = sha(raw[match.start():matches[i+1].start() if i+1 < len(matches) else len(raw)])
+        check(set(revised_blocks) == {"Z12-P09", "Z15-P13"}, "Repair blocks not found")
     for row in ownership["pages"]:
-        if blocks.get(row["page_id"]) != row["baseline_manuscript_block_sha256"]:
+        expected = revised_blocks.get(row["page_id"], row["baseline_manuscript_block_sha256"])
+        if blocks.get(row["page_id"]) != expected:
             errors.append("Manuscript changed " + row["page_id"])
 
     checked = 0
@@ -95,7 +114,10 @@ def main():
             errors.append("Unsafe baseline path " + item["path"])
             continue
         path = root / rel
-        if not path.is_file() or path.is_symlink() or sha(path.read_bytes()) != item["sha256"]:
+        expected = item["sha256"]
+        if args.vehicle_revision and item["path"] in REVISED_FILES:
+            expected = sha(subprocess.check_output(["git", "show", REPAIR + ":" + item["path"]], cwd=root))
+        if not path.is_file() or path.is_symlink() or sha(path.read_bytes()) != expected:
             errors.append("Frozen file missing/changed " + item["path"])
         checked += 1
 
