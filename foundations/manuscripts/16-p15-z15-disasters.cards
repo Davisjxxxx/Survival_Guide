@@ -156,14 +156,14 @@ Z15-P13 | Shelter safely inside a stranded winter vehicle and guard against exha
 objective: Survive being snowbound in a vehicle without wandering to death in whiteouts or dying silently from snow-blocked tailpipe CO.
 applies: Vehicles stuck in ditches, highway closures, or rural snowdrifts during blizzards and extreme cold.
 equipment: Vehicle winter kit, shovel, bright signal cloth, phone/911, and strict tailpipe inspection routine.
-action: **STAY WITH YOUR VEHICLE** if stranded in a winter storm unless a clearly visible, open, heated building is a few steps away—leaving on foot in wind-driven snow disorients people quickly and risks fatal hypothermia. @E14,D32,D29
-action: When safely stranded outside, NWS describes running the engine for about ten minutes each hour if the tailpipe is clear and a window is open slightly. Check conditions first. Do not run with blocked exhaust or suspected CO. @D19,C07
-action: Before running the engine for brief 10-minute-per-hour warming cycles, step out ONLY if safe to **PHYSICALLY CLEAR SNOW FROM THE ENTIRE TAILPIPE AND UNDERBODY**, crack a downwind window slightly for fresh air, and NEVER let everyone sleep while the engine idles (snowdrifts plug tailpipes silently and fill cabins with lethal CO!). @E14,C05,C07
+action: **STAY WITH YOUR VEHICLE** if it is safe, unless a clearly visible, open, heated building is safely reachable. Use dry layers and blankets. Call 911 with your location when signal works; do not delay protection if the call fails. @E14,D32,D29,E61,T06
+action: For emergency heat only when stranded in the open, NWS describes about ten minutes of engine operation per hour if the exhaust is clear and a window is open slightly. Do not run with blocked exhaust or suspected CO. @D19,C07
+action: Before any engine use, check the exhaust outlet from safe access. Clear snow only if safe; do not leave the vehicle in dangerous conditions just to check it. If you cannot verify that the outlet is clear, keep the engine off. Open a window slightly during brief engine use and stay awake. These precautions do not certify safe air. @E14,D19,E61,C07,ED
 failure: Leaving a stranded car's engine running continuously all night while occupants sleep as drifting snow seals the exhaust pipe beneath the bumper. @E14,C05
-verify: Confirm 911 notified, tailpipe confirmed 100% snow-free before any brief engine cycle, downwind window cracked, and bright marker visible. @E14
-stop: If the exhaust cannot be kept clear, do not run the engine. If CO is suspected, turn it off only if this does not delay reaching fresh air and contacting 911. Tell dispatch about any unsafe conditions outside the vehicle. @D19,C07
-diagram: STAY with vehicle (never walk in whiteout) | Clear ENTIRE tailpipe before 10-m heat run | Crack downwind window; NEVER sleep idling
-visual: Cutaway stranded winter vehicle showing snow-cleared tailpipe, slightly cracked downwind window, bright antenna marker, and layered occupants. Conceptual, not to scale.
+verify: Keep a bright marker visible if safe. Attempt emergency contact when signal works. Independently check the exhaust before engine use; keep the engine off if clearance cannot be verified safely. @E14,D19,E61,T06,ED
+stop: If the exhaust cannot be kept clear, do not run the engine. If CO is suspected, escape to fresh air immediately; do not delay for shutdown or a call. Call 911 when signal works. Leave immediate traffic, flood or fire danger for the safest reachable refuge. @D19,C07,E61,T06
+diagram: Stay with vehicle unless unsafe | Check exhaust only from safe access | Stay awake; suspected CO: escape now
+visual: Side elevation of a stranded winter vehicle showing the exhaust outlet, visibility marker, slightly open window and limits on emergency heating. Exhaust clearance and a partly open window do not establish safe air. Conceptual, not to scale.
 reviewer: Winter emergency response and carbon monoxide safety
 
 Z15-P14 | Avoid snow-shoveling cardiac strain and manage post-blizzard exterior hazards | FEMA Winter Weather and AHA/Red Cross Heart Safety; new manuscript
