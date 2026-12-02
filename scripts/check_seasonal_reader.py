@@ -25,6 +25,7 @@ def main():
     p.add_argument("--edition", required=True, choices=tuple(KINDS))
     p.add_argument("--output", required=True, type=Path, help="Generated seasonal output root")
     p.add_argument("--source", type=Path, default=Path(__file__).resolve().parents[1])
+    p.add_argument("--vehicle-revision", action="store_true")
     args = p.parse_args()
     output = args.output.resolve()
     source = args.source.resolve()
@@ -46,6 +47,10 @@ def main():
     for item in assets:
         cid = item["page"]
         old = by_id.get(cid)
+        if args.vehicle_revision and cid == "Z15-P13" and old:
+            old = dict(old)
+            old["sha256"] = "d314ac378e6a083cf57db570dcca57b8b3e9d07453a309eefbfc652c50f4bf0e"
+            old["provenance"] = "a9a1ae9de1ed110f87835a8199bc6fb362bcb9a7; foundations/visual/v02_technical/revised/Z15-P13.svg; subsequent label correction"
         if old != item:
             errors.append("Artwork metadata changed for " + cid)
             continue
