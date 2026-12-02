@@ -9,6 +9,9 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+
+# Importing the existing validator must not create untracked __pycache__ files.
+sys.dont_write_bytecode = True
 from check_seasonal_allocation import verify_model
 
 M22 = "eeeb79e5e1655808b4b5fe2443b9abccd8fb08c6"
