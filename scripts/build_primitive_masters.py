@@ -411,7 +411,7 @@ def print_groups(browser, reader, cards, markup):
     return groups
 
 
-def build_edition(browser, base, kind):
+def build_edition(browser, base, kind, *, corrected=False):
     name = EDITION_NAMES[kind]
     output = base / kind
     reference = output / "reference-library/reader"
@@ -438,7 +438,12 @@ def build_edition(browser, base, kind):
     require(ids == set(approved["page_ids"]) and len(cards) == approved["expected_page_count"],
             f"{name}: membership differs from seasonal manifest")
     all_cards = cards
-    cards = [card for card in all_cards if not reference_only(card)]
+    seasonal = None
+    if corrected:
+        require(kind == "three-season", "The visual remediation is specific to Three-Season")
+        import three_season_visuals as seasonal
+    extra = seasonal.additional() if seasonal else {}
+    cards = [card for card in all_cards if not reference_only(card) or card["id"] in extra]
     states = read_json(K / "audit/w2c/W2C_COMPLETION.json")["tasks"]
     artwork = {item["page"]: item for item in read_json(reference / "asset-manifest.json")}
     graphics = {}
@@ -482,11 +487,20 @@ def build_edition(browser, base, kind):
     sheet_titles.update({key: article.h2.get_text() for key, article in pilot_articles.items()})
     sheet_titles.update({card["id"]: print_label(guidance.get(card["id"], {}).get("title", card["title"]))
                          for card in read_json(K / "reader/page-manifest.json")})
+    if seasonal:
+        sheet_titles.update({key: entry[0] for key, entry in seasonal.SAFE_STORAGE.items()})
     by_zone = {zone: [card for card in cards if card["zone"] == zone] for zone in ZONES}
     by_zone = {zone: zone_cards for zone, zone_cards in by_zone.items() if zone_cards}
     proof_cards = {c["id"]: render_card(c, guidance.get(c["id"], {}), number[c["id"]], name, graphics, number, sheet_titles)
                    for c in cards}
-    groups = print_groups(browser, reader, cards, proof_cards)
+    if seasonal:
+        groups = []
+        for key in (*FIELD_ORDER, *(card["id"] for card in cards)):
+            groups.append((key,))
+            if key in extra:
+                groups.append((key + "-views",))
+    else:
+        groups = print_groups(browser, reader, cards, proof_cards)
     number = {key: i for i, group in enumerate(groups, 2) for key in group}
     index, cover = guide_index(name, kind, FIELD_ORDER, by_zone, number, sheet_titles)
     write(reader / "index.html", index)
@@ -511,6 +525,12 @@ def build_edition(browser, base, kind):
     for card in cards:
         key = card["id"]
         articles[key] = render_card(card, guidance.get(key, {}), number[key], name, graphics, number, sheet_titles)
+
+    if seasonal:
+        seasonal.apply_three_season_visuals(articles, reader)
+        seasonal.insert_view_sheets(articles, sheet_titles, number, name, extra, folio)
+        seasonal.add_reader_routes(articles, number, sheet_titles)
+        articles = {group[0]: articles[group[0]] for group in groups}
 
     # Print the full technical directory, split into readable, linked folio lists.
     index_keys = []
@@ -548,6 +568,8 @@ def build_edition(browser, base, kind):
             field_sources.append(dict(id=key, title=sheet_titles[key],
                                       refs=[], sources=PILOT_TOPICS[key][1:]))
     references(output, name, field_sources, sources)
+    if seasonal:
+        seasonal.write_visual_references(output)
     for filename in ("claims.tsv", "sources.tsv", "assessments.tsv", "photo-requirements.tsv"):
         shutil.copyfile(K / "evidence" / filename, records / filename)
     shutil.copyfile(K / "audit/w2c/W2C_COMPLETION.json", records / "W2C_COMPLETION.json")
@@ -589,6 +611,8 @@ def build_edition(browser, base, kind):
                 for position, key in enumerate(group):
                     outline.append([1 if position == 0 else 2, sheet_titles[key], number[key]])
             pdf.set_toc(outline)
+            if seasonal:
+                seasonal.finish_pdf(pdf, output)
             pdf.saveIncr()
             require([row[:3] for row in pdf.get_toc()] == outline, "Incomplete topic bookmarks")
         result["topic_bookmarks"] = len(outline)
@@ -604,6 +628,8 @@ def build_edition(browser, base, kind):
                    [PILOT / "index.html", PILOT / "reader.css", MASTER / "lessons.json", MASTER / "card-guidance.json",
                     MASTER / "sources.json", MASTER / "reader.css", MASTER / "field-art.md", *sorted((MASTER / "assets").iterdir()), ROOT / "scripts/master_field_edit.py", ROOT / "scripts/build_primitive_masters.py", ROOT / "editions" / kind / "manifest.json"]},
     }
+    if seasonal:
+        receipt["visual_inputs"] = {str(p.relative_to(ROOT)): digest(p) for p in [ROOT / "scripts/three_season_visuals.py", *sorted(seasonal.SOURCE.glob("*.json"))]}
     write(output / "MASTER-RECEIPT.json", json.dumps(receipt, ensure_ascii=False, indent=2))
     print(json.dumps({key: value for key, value in receipt.items() if key != "folios"}), flush=True)
 
@@ -612,6 +638,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path)
     parser.add_argument("--pilot", action="store_true")
+    parser.add_argument("--corrected", action="store_true", help="Apply the Three-Season visual and instructional edit")
     parser.add_argument("--edition", choices=tuple(EDITION_NAMES), action="append", default=[])
     args = parser.parse_args()
     require(args.pilot or args.edition, "Select --pilot or an --edition")
@@ -623,7 +650,7 @@ def main():
             if args.pilot:
                 build_pilot(browser)
             for kind in args.edition:
-                build_edition(browser, args.output.resolve(), kind)
+                build_edition(browser, args.output.resolve(), kind, corrected=args.corrected)
         finally:
             browser.close()
 
