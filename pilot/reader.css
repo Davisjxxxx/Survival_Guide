@@ -138,3 +138,12 @@ figcaption p, .advice p { margin: 0; }
   .advice { margin-top: .15in; padding: .085in .12in; break-inside: avoid; }
   .folio { margin-top: auto; padding-top: .07in; font-size: 8.2pt; }
 }
+
+.panel img.technical {
+  object-fit: contain;
+  background: #f5f1e5;
+}
+
+@media print {
+  #fire .lead .panel:first-child img { height: 3.03in; }
+}

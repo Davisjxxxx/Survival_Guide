@@ -1,0 +1,43 @@
+.master-nav { margin-top: .6rem; }
+.master-nav a { display: inline-block; padding: .2rem 0; }
+.master-nav a + a { margin-inline-start: 1rem; }
+.contents { list-style: none; padding: 0; columns: 2; column-gap: 2rem; }
+.contents li { break-inside: avoid; margin-bottom: .3rem; }
+.contents a { color: #294d39; }
+.topic-index { margin-top: 1.6rem; }
+.detail .procedure { padding-inline-start: 1.6em; }
+.procedure li { padding-inline-start: .35em; margin-block: .4em; break-inside: avoid; }
+.procedure li::marker { color: var(--accent); font-weight: bold; }
+.procedure p { margin: .08em 0; }
+.detail .figure-plate img {
+  display: block;
+  width: 100%;
+  max-height: 23rem;
+  object-fit: contain;
+  border-block: 1px solid var(--line);
+  background: #faf6ee;
+}
+.figure-plate figcaption { font-size: .92em; color: var(--muted); }
+.detail .conditions { margin: .3em 0; }
+.prerequisite { margin: .48em 0; border-left: 3px solid var(--accent); padding: .3em .65em; background: #ecefe6; }
+.cover .scope { max-width: 65ch; }
+.cover .contents { gap: 2rem; }
+.status { font-size: .92em; color: var(--muted); }
+.folio a { margin-right: .75em; }
+@media screen and (max-width: 630px) { .contents { columns: 1; } }
+@media print {
+  .master-nav, .screen-only, .folio a { display: none !important; }
+  .detail > header > h2 { font-size: 23pt; }
+  .detail > header .lede { font-size: 10.7pt; margin: .07in 0 .09in; line-height: 1.27; }
+  .detail .conditions, .detail .prerequisite { font-size: 9.3pt; line-height: 1.26; }
+  .detail .prerequisite { margin: .07in 0; }
+  .detail .figure-plate img { height: 2.27in; }
+  .detail .figure-plate figcaption { font-size: 8.8pt; line-height: 1.23; }
+  .detail .procedure { margin: .07in 0; font-size: 10pt; line-height: 1.27; }
+  .detail .procedure li { margin: .07in 0; }
+  .detail .advice { font-size: 9.5pt; margin: .09in 0 .04in; }
+  .detail .advice h3 { font-size: 9.8pt; }
+  .detail .advice p { line-height: 1.23; }
+  .cover .contents { font-size: 10.4pt; }
+  .cover h3 { font-size: 12pt; margin: .16in 0 .03in; }
+}

@@ -1,8 +1,17 @@
 # Pilot asset inventory
 
-The offline reader uses 34 image files. The original documentary photograph shows an anchoring task. The remaining images are staged instructional illustrations. They are visual references for owner review.
+The approved baseline used 34 image files. The corrected reader keeps 34 illustrated panel positions and reuses the accepted crops where they fit the revised sequence. The original files below remain in the asset set, including the documentary anchoring photograph and earlier ignition and tarp-runoff crops.
 
-## Reused real image
+## Primitive-first correction
+
+| Panel | Reused figure | Source | SHA-256 |
+| --- | --- | --- | --- |
+| 3 · Step 1 | [site-runoff.svg](assets/site-runoff.svg) | M22 reader `foundations/reader/visuals/Z02-P01.svg` | `da1dae7494e9d670ded5201939d76a74755d579333c65649c5075b24aaa5f950` |
+| 4 · Step 3 | [friction-hearth.svg](assets/friction-hearth.svg) | M22 reader `foundations/reader/visuals/Z03-P27.svg` | `e73fecb05f419d30844f06d7fdcc0f62d2a5fcef6e4d5dfd34355211e8d873a8` |
+
+Page 3 uses the earlier leaf-bed and tarp photos after the runoff figure. Page 7 shows the first bubbles before the rolling boil. Page 8 shows the insulated occupant before the vehicle marker. The reused SVGs illustrate site geometry and the hearth, spindle and catch relationship. They do not document a field trial.
+
+## Original documentary image
 
 - **Page 3, [tent-anchor.jpg](assets/tent-anchor.jpg).** Cropped to emphasize the stake, guyline and hands. Audra Flanagan, U.S. Air National Guard, DVIDS photo 8203189. The repository provenance record marks it public domain. Source file `production/photos/dvids-8203189.jpg`. [DVIDS source and credit](https://www.dvidshub.net/image/8203189/air-national-guard-security-forces-hosts-cold-weather-operations-course)
 

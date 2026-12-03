@@ -1,40 +1,23 @@
 # Survival Field Guide pilot
 
-One 10-page pilot for both seasonal workstreams. Open [the offline reader](index.html) in a browser or [the tagged US Letter PDF](survival-field-guide-pilot.pdf). Keep the reader, stylesheet and `assets/` together. The PDF has bookmarks for every page. Image custody and generation prompts are in the [asset inventory](ASSET_INVENTORY.md).
+Open the [offline reader](index.html) or [tagged US Letter PDF](survival-field-guide-pilot.pdf). Keep the reader, stylesheet and assets together. The corrected pilot uses the accepted ten-sheet layout with numbered captions, topic colors, image panels and bottom safety callouts. The original PDF and HTML are recoverable from the pilot commits listed below. [Image custody](ASSET_INVENTORY.md)
 
-## Pages built
+| Sheets | Correction |
+| --- | --- |
+| 1–3 | Use stable existing cover, then a low side windbreak made from local deadfall and a dry bed gathered by hand. Salvaged cover and carried gear are conditional. Heavy or unverified overhead loads remain outside the procedure. |
+| 4–5 | Gather and prepare graded fuel by hand. Use wood friction only with practice, usable dry materials and the prerequisites for lawful outdoor fire. Show steadiness, failure, and complete extinction. |
+| 6–7 | Select a source from safe ground, make a raw-water chute, clarify, then use verified disinfection. Without a safe vessel and heat or a suitable treatment product, seek known-safe water. |
+| 8–10 | Start with engine-off insulation. Keep visible and contact rescue where possible. Preserve bounded emergency vehicle heat, safe-access exhaust checks and immediate fresh air on suspected carbon monoxide. |
 
-| Pages | Topic | What the reader can see and do |
-| --- | --- | --- |
-| 1–3 | Shelter | Set the supports for a low brush windbreak, inspect the connection, fill wind gaps, build and check a dry bed, pitch a tarp, secure an edge, and spot runoff from a sagging cover. |
-| 4–5 | Fire | Sort dry fuel, build an airy lay, light at the tinder, add fuel gradually, recognize a smothered fire and extinguish the coals. |
-| 6–7 | Water | Collect from stable ground or improvise a rain collector, settle or strain cloudy water, distinguish first bubbles from a rolling boil, and store treated water. |
-| 8–10 | Winter vehicle and cold emergency | Insulate the cabin occupant, mark the vehicle, recognize whiteout, check exhaust from safe access, use the limited emergency heat procedure, and leave immediately for fresh air if carbon monoxide is suspected. |
+The expanded tools, material preparation and field decision procedures are in the seasonal masters. The existing diagram on sheet 4 shows the hearth and spindle, with the full bow-drill sequence in the masters. The illustrations are staged or conceptual. Windbreak load capacity, full no-tool friction-set fabrication in adverse conditions and waterproof natural roofs are unresolved. Qualified review of vehicle, medical, diagnostic, firecraft and structural instructions remains pending.
 
-## Editorial sources
+- Shelter and fire. [NPS site selection](https://www.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm), [U.S. Army ATP 3-50.21, §§5-46–5-53](https://rdl.train.army.mil/catalog-ws/view/100.ATSC/13BC7D8D-AD46-433D-9C0B-F3A1D1405259-1537466238381/atp3_50x21.pdf#page=129), [NPS campfire safety](https://www.nps.gov/orgs/1207/plan-like-a-park-ranger-2.htm)
+- Water. [CDC emergency drinking water](https://www.cdc.gov/water-emergency/about/)
+- Winter. [NWS response](https://www.weather.gov/arx/wintersafety), [CDC carbon monoxide](https://www.cdc.gov/carbon-monoxide/about/index.html), [CDC hypothermia](https://www.cdc.gov/winter-weather/prevention/)
 
-- **Shelter, pages 1–3.** Adapted the ground-insulation and shelter guidance in `foundations/manuscripts/01-pilot.cards`, `02-core.cards` and `08-f07-z02-shelter.cards` (including Z02-P32, Z02-P39 and Z02-P40). The branch frame functions as a low directional windbreak. Its connection illustration establishes placement only. [NPS campsite selection](https://www.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm), [NPS camping equipment](https://home.nps.gov/subjects/camping/what-to-bring.htm).
-- **Fire, pages 4–5.** Adapted the tinder and fire-through-extinction sequence in `foundations/manuscripts/01-pilot.cards` and `09-f08-z03-fire.cards`. Water and an attendant are prerequisites. [Smokey Bear campfire safety](https://smokeybear.com/campfire-safety).
-- **Water, pages 6–7.** Adapted the collection and clarification sequence from Track B 009 and foundations Z04-P01, Z04-P10, and Z04-P13 through Z04-P16. CDC guidance supplies treatment timing, contaminated-source exclusions and storage. [CDC emergency drinking water](https://www.cdc.gov/water-emergency/about/index.html).
-- **Winter, pages 8–10.** Compared against corrected Z12-P09 and Z15-P13 from repair `a9a1ae9de1ed110f87835a8199bc6fb362bcb9a7` and `project/seasonal/WINTER_VEHICLE_QA_REPAIR.md`. Protection starts even without signal. Safe exhaust verification is a separate requirement before engine use. The engine stays off if the outlet cannot be safely verified or kept clear. Brief outdoor use is for emergency heat with a slightly open window and an awake occupant. Those precautions give no guarantee of safe cabin air. Suspected carbon monoxide requires immediate fresh air before any shutdown or call. [NWS winter storm guidance](https://www.weather.gov/safety/winter-during), [CDC winter storm guidance](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html), [CDC carbon monoxide guidance](https://www.cdc.gov/niosh/carbon-monoxide/about/index.html), [CDC hypothermia guidance](https://www.cdc.gov/winter-weather/prevention/index.html).
+| Accepted baseline | Commit |
+| --- | --- |
+| Three-Season pilot | `273c9a93852a6246570142aa2b0c762c265d66b9` |
+| Winter pilot | `f907e6a15df489b2048d38c5ca1d0782a4fd3cd1` |
 
-## Verification
-
-- Opened the HTML over `file://` in Chrome at 320, 390, 768 and 1440 CSS pixels. All 34 images decoded with descriptive alt text, the four topic links worked at each width, and there were zero external runtime requests. Checked section boundaries and label intersections at every width. Reviewed the phone layout and rendered all 10 PDF pages for visual comparison.
-- Verified 10 US Letter sheets, one topic page per sheet, tagged structure, one top-level bookmark per page, matching extracted HTML and PDF text, and in-bounds text on every print page. Scanned the reader and print text for legacy evidence codes, claim IDs and review or publication headers.
-- Compared against the rendered revised Winter card Z15-P13. The pilot uses large sequential images and short captions immediately below them. The blocked and clear outlets appear together. Instructions and labels sit outside the image area. The evidence record is here, with source and image custody in Markdown.
-- Reprint from Chrome at Letter size. Enable background graphics and disable browser headers and footers. The supplied PDF was exported from the same index and stylesheet with tagged output and outline enabled.
-
-## Known gaps and limits
-
-- Staged visuals depict hand placement, material arrangement and contrasts. The pilot contains one documentary photograph. The staged scenes have not been replicated or measured in the field. No shelter load ratings, snow-roof construction, friction-fire procedure, chemical dosing table or complete medical protocol is included.
-- Qualified winter response and carbon monoxide review remains pending, along with independent field, accessibility and image-rights review. This pilot is for owner review of the format. Its print checks cover US Letter and inspection via software.
-
-## Branch custody
-
-The same pilot package is installed on both local review branches for review in either checkout. Only the `pilot/` tree was added on each branch.
-
-| Workstream | Local review branch | Verified base |
-| --- | --- | --- |
-| Three-Season | `review/pilot-three-season-20261203` | `785490ec838edce26d2a219af7a344e3790599a0` |
-| Winter | `review/pilot-winter-20261203` | `ebfe040f96637110fcbf100e9dfd4d089b34ffcf` |
+Accepted baseline PDF SHA-256 `e3a458205ff48dde6107617d023e7da651dde09d5d088de6a8b9f186590bf0ba`. The downloaded baseline and Git blobs retain their original bytes.
