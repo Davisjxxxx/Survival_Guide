@@ -15,6 +15,8 @@ from bs4 import BeautifulSoup
 import pymupdf
 from playwright.sync_api import sync_playwright
 
+from master_field_edit import (APPROVED_TYPES, CARD_VIEW, archive_images, clean_plate, illustrated_sequence,
+                               print_label, reference_only, source_pointer)
 from build_foundations import ROOT, ZONES, inline_emphasis, require
 
 PILOT = ROOT / "pilot"
@@ -22,7 +24,7 @@ MASTER = ROOT / "master"
 EDITION_NAMES = {"three-season": "Three-Season", "winter": "Winter"}
 FIELD_ORDER = (
     "first-actions", "shelter", "bedding", "rain", "fiber-ties", "wood-working",
-    "fire", "friction-fire", "tend", "water", "raw-water", "boil", "snow-water",
+    "fire", "friction-fire", "fire-plow", "tend", "water", "raw-water", "boil", "snow-water",
     "known-food", "bleeding", "cold-care", "heat-care", "water-barriers",
     "sanitation", "equipment-limits", "winter", "exhaust", "fresh-air",
 )
@@ -139,11 +141,15 @@ def sheet(key, style, content):
 
 def render_lesson(lesson, number, name, graphics):
     key = lesson["id"]
+    sequence = illustrated_sequence(lesson, header, advice, folio, sheet, number, name)
+    if sequence:
+        return sequence
     if "photo" in lesson:
         filename, alt, caption = lesson["photo"]
         plate = figure(f"assets/{filename}", alt, caption)
     else:
-        plate = figure(*graphics[lesson["figure"]])
+        view = graphics.get(lesson["figure"])
+        plate = figure(*view) if view else ""
     steps = "".join(
         f'<li><strong>{escape(title)}</strong><p>{escape(body)}</p></li>'
         for title, body in lesson["steps"]
@@ -157,54 +163,70 @@ def render_lesson(lesson, number, name, graphics):
     ))
 
 
-def render_card(card, override, number, name, graphics, task, known, folios):
+def render_card(card, override, number, name, graphics, folios, titles):
     cid, zone = card["id"], card["zone"]
-    route, first = CARD_ROUTES.get(cid, TOPIC_ROUTES[zone])
-    holds = HOLD_MESSAGES.get(task.get("state"))
-    ref_url = f'../reference-library/reader/{cid}.html#evidence'
-    image = "" if override.get("hold") else figure(*graphics[cid])
-    action_rows = override.get("action", [row["text"] for row in card["action"]])
+
+    def rich(value):
+        markup = inline_emphasis(print_label(value))
+        return re.sub(r'\bZ\d{2}-[PR]\d{2,3}\b',
+                      lambda m: source_pointer(m[0], folios, titles), markup)
+
+    view = graphics.get(cid)
+    if cid in ("Z10-P50", "Z12-P30"):
+        view = ("assets/cooling-training.jpg", "A team applies cold water during a heat casualty exercise.",
+                "Training photograph. Wet the skin and keep the airway clear. U.S. Marine Corps, Kasey Peacock.")
+    if cid == "Z04-P39":
+        view = ("assets/bleach-liter.svg", "A one-liter dose for each water condition with the minimum contact time.",
+                "Measure both the water and the correct bleach. Use this illustration only for the product and conditions described below.")
+    if cid == "Z10-P03":
+        view = ("assets/direct-pressure-training.jpg", "A hand applies steady pressure to a simulated arm wound.",
+                "Training photograph. Press directly over the wound and hold. U.S. Air Force, Tambri Cason.")
+    if cid in CARD_VIEW:
+        pic, caption = CARD_VIEW[cid]
+        view = (f'assets/{pic}', caption, "Illustration. " + caption)
+    if view and cid not in CARD_VIEW:
+        src, alt, cap = view
+        cap = re.sub(r'\bZ\d{2}-[PR]\d{2,3}\b', lambda m: f"the topic on p. {folios[m[0]]}" if m[0] in folios else "the reference entry", cap)
+        view = (src, alt, cap.replace("an editorial record", "a checklist"))
+    image = figure(*view) if view and not override.get("hold") else ""
+    rows = override.get("action", [row["text"] for row in card["action"]])
     if "action_order" in override:
-        action_rows = [action_rows[i] for i in override["action_order"]]
-    steps = "".join(
-        '<li>' + linked_references(action, known) + '</li>' for action in action_rows
-    )
-    failure = card.get("failure")
-    limits = []
+        rows = [rows[i] for i in override["action_order"]]
+    steps = "".join(f'<li>{rich(action)}</li>' for action in rows)
+    if zone == "Z10" and re.search(r"\b(?:911|EMS)\b", " ".join(rows)) and not re.search(
+            r"signal|no phone|no service|relay|send (?:someone|a |for)|without.*contact", " ".join(rows), re.I):
+        steps += "<li>If the call fails, shout for assistance or send a companion by a known safe route. Continue the immediate care above while help is being sought.</li>"
+    checks = []
     if not override.get("hold"):
-        if failure:
-            limits.append(("Recognize failure", override.get("failure", failure["text"])))
-        limits.append(("Check the result", override.get("verify", card["verify"]["text"])))
-    limits.append(("Stop or change course", override.get("stop", card["stop"]["text"])))
-    checks = "".join(
-        f'<p class="conditions"><strong>{title}</strong> · {linked_references(body, known)}</p>'
-        for title, body in limits
-    )
-    qualification = advice("Review limitation", holds) if holds else ""
-    prerequisites = ""
-    if not override.get("hold"):
-        equipment = override.get("equipment", card["equipment"])
-        prerequisites = f'<p class="conditions"><strong>For this method</strong> · {escape(equipment)}</p>'
-    return sheet(cid, "detail", (
-        header(f'{ZONES[zone]} · {cid}', override.get("title", card["title"]),
-               override.get("objective", card["objective"]), cid)
-        + f'<p class="prerequisite"><strong>Start here</strong> · {escape(first)} '
-          f'<a href="{route}.html">See p. {folios[route]}.</a></p>'
-        + f'<p class="conditions"><strong>When it applies</strong> · {escape(override.get("applies", card["applies"]))}</p>'
-        + prerequisites + qualification + image
-        + f'<ol class="procedure" aria-label="Procedure">{steps}</ol>' + checks
-        + folio(number, name, f'<a href="{ref_url}">Sources and notes</a>')
+        if card.get("failure"):
+            checks.append(("Recognize failure", override.get("failure", card["failure"]["text"])))
+        checks.append(("Check the result", override.get("verify", card["verify"]["text"])))
+    checks.append(("Stop or change course", override.get("stop", card["stop"]["text"])))
+    end = "".join(f'<p class="conditions"><strong>{label}</strong> · {rich(body)}</p>' for label, body in checks)
+    route = CARD_ROUTES[cid][0] if cid in CARD_ROUTES else None
+    if not route:
+        groups = {
+            "friction-fire": "Z03-P10 Z03-P12 Z03-P21 Z03-P22 Z03-P23 Z03-P24 Z03-P25 Z03-P27 Z03-P37 Z08-P45",
+            "fiber-ties": "Z08-P36 Z08-P44 Z09-P10 Z09-P11 Z09-P12 Z09-P13 Z09-P14 Z09-P15 Z09-P16",
+            "wood-working": "Z08-P33 Z09-P01 Z09-P04 Z09-P22 Z09-P23 Z09-P24 Z09-P29",
+            "raw-water": "Z04-P22 Z04-P23 Z04-P24 Z04-P25 Z09-P40",
+            "boil": "Z04-P05 Z04-P06 Z04-P33 Z04-P34 Z04-P42",
+            "water-barriers": "Z12-P13 Z12-P15 Z12-P17 Z12-P19 Z12-P22 Z11-P12",
+            "shelter": "Z02-P02 Z02-P04 Z02-P32 Z02-P38 Z02-P39 Z02-P40 Z02-P41",
+            "cold-care": "Z10-P43 Z12-P05 Z12-P23", "heat-care": "Z12-P30",
+        }
+        route = next((key for key, members in groups.items() if cid in members.split()), None)
+    related = (f'<p class="related"><a href="{route}.html">{escape(titles[route])} · p. {folios[route]}</a></p>'
+               if route else "")
+    equipment = "" if override.get("hold") else (
+        '<p class="conditions"><strong>Materials and prerequisites</strong> · '
+        + rich(override.get("equipment", card["equipment"])) + '</p>')
+    return sheet(cid, "detail " + ("illustrated-card" if image else "text-card"), (
+        header(ZONES[zone], titles[cid], print_label(override.get("objective", card["objective"])), cid)
+        + '<p class="conditions"><strong>When it applies</strong> · ' + rich(override.get("applies", card["applies"])) + '</p>'
+        + equipment + image + f'<ol class="procedure" aria-label="Procedure">{steps}</ol>' + end + related
+        + folio(number, name, f'<a href="../reference-library/reader/{cid}.html#evidence">Sources and notes</a>')
     ))
-
-
-def linked_references(value, known):
-    def link(match):
-        cid = match[0]
-        if cid in known:
-            return f'<a href="{cid}.html">{cid}</a>'
-        return cid
-
-    return re.sub(r'\bZ\d{2}-[PR]\d{2,3}\b', link, inline_emphasis(value))
 
 
 def guide_index(name, kind, fields, by_zone, numbers, titles):
@@ -234,7 +256,7 @@ def guide_index(name, kind, fields, by_zone, numbers, titles):
           'When a method needs equipment, a confirmed identification, verified conditions or trained care, stop at that limit.</p>'
         + '<h3>Field procedures</h3><ol class="contents">' + field_list + '</ol>'
         + '<h3>Technical topics</h3><ul class="contents">' + zone_list + '</ul>'
-        + '<p class="status">Master candidate for qualified review. Publication on hold.</p>'
+        + '<p class="status">Field illustrations show procedures and material relationships. A documentary photograph is credited in its caption. Region-specific examples use Minnesota and the Upper Midwest.</p>'
         + folio(1, name)
     ))
     guide_nav = '<a href="../references.html">References</a> <a href="../survival-field-guide-' + kind + '.pdf">Print PDF</a>'
@@ -261,8 +283,14 @@ def references(output, name, lessons, sources):
         '<li><a href="records/sources.tsv">Source register</a></li>'
         '<li><a href="records/W2C_COMPLETION.json">Artwork and specialist status</a></li>'
         '<li><a href="records/technical-holds.json">Holds in this edition</a></li></ul>'
+        '<ul><li><a href="records/safety-sources.html">Safety guidance and illustration sources</a></li><li><a href="records/allocation.tsv">Original manuscript and seasonal folio crosswalk</a></li>'
+        '<li><a href="records/field-art.md">Illustration origins and limits</a></li>'
+        '<li><a href="records/MISSING_ARTIFACT_REGISTER.csv">Historical source gaps</a></li></ul>'
         '<h3>Updates to emergency communications</h3><p>'
         '<a href="' + escape(sources["911"][1]) + '">' + escape(sources["911"][0]) + '</a></p>'
+        '<h3>How to use the archive</h3><p>The original taxonomic profiles, atlas navigation and production records are available for comparison. '
+        'The bird, dried-stalk and resin plates do not establish species identity or ignition performance. Never use an archival plate to decide what to eat. '
+        'The allocation table records the location of each original topic. The archived topics are listed by name in the seasonal evidence directory.</p>'
         '<h3 id="field-sources">Field lesson source map</h3><dl>'
     )
     for lesson in lessons:
@@ -346,6 +374,43 @@ def build_pilot(browser):
     print(json.dumps({"pilot": result, "sha256": digest(dest)}), flush=True)
 
 
+def compact_topic(markup):
+    markup = markup.replace('class="sheet detail text-card"', 'class="detail compact-topic"', 1)
+    return re.sub(r'<footer class="folio">.*?</footer>', '', markup, flags=re.S)
+
+
+def print_groups(browser, reader, cards, markup):
+    """Pair consecutive text topics only when both fit at the actual print width."""
+    probe = reader / ".measure.html"
+    candidates = "".join(compact_topic(markup[c["id"]]) for c in cards if "detail text-card" in markup[c["id"]])
+    page = browser.new_page(offline=True)
+    try:
+        write(probe, document("Measure print topics", '<main style="width:7.54in">' + candidates + '</main>'))
+        page.goto(probe.as_uri())
+        page.emulate_media(media="print")
+        heights = page.evaluate("""async () => {
+            await document.fonts.ready;
+            return Object.fromEntries([...document.querySelectorAll('.compact-topic')]
+                .map(e => [e.id, e.getBoundingClientRect().height]));
+        }""")
+    finally:
+        page.close()
+        probe.unlink(missing_ok=True)
+    groups = [(key,) for key in FIELD_ORDER]
+    pos = 0
+    while pos < len(cards):
+        current = cards[pos]["id"]
+        group = (current,)
+        if pos + 1 < len(cards):
+            other = cards[pos+1]["id"]
+            if (current[:3] == other[:3] and current in heights and other in heights
+                    and heights[current] + heights[other] <= 875):
+                group = (current, other)
+        groups.append(group)
+        pos += len(group)
+    return groups
+
+
 def build_edition(browser, base, kind):
     name = EDITION_NAMES[kind]
     output = base / kind
@@ -359,6 +424,10 @@ def build_edition(browser, base, kind):
     shutil.copytree(PILOT / "assets", assets_dir)
     shutil.copyfile(PILOT / "reader.css", reader / "pilot.css")
     shutil.copyfile(MASTER / "reader.css", reader / "master.css")
+    shutil.copytree(MASTER / "assets", assets_dir, dirs_exist_ok=True)
+    archive_images(ROOT, assets_dir)
+    for path in assets_dir.glob("*.svg"):
+        clean_plate(path)
     topics = read_json(MASTER / "lessons.json")
     guidance = read_json(MASTER / "card-guidance.json")
     lessons = {topic["id"]: topic for topic in topics}
@@ -368,6 +437,9 @@ def build_edition(browser, base, kind):
     ids = {card["id"] for card in cards}
     require(ids == set(approved["page_ids"]) and len(cards) == approved["expected_page_count"],
             f"{name}: membership differs from seasonal manifest")
+    all_cards = cards
+    cards = [card for card in all_cards if not reference_only(card)]
+    states = read_json(K / "audit/w2c/W2C_COMPLETION.json")["tasks"]
     artwork = {item["page"]: item for item in read_json(reference / "asset-manifest.json")}
     graphics = {}
     for card in cards:
@@ -375,8 +447,12 @@ def build_edition(browser, base, kind):
         item = artwork[cid]
         path = reference / item["file"]
         require(path.is_file() and digest(path) == item["sha256"], f"Artwork mismatch {cid}")
+        if item["diagram_type"] not in APPROVED_TYPES or states.get(cid, {}).get("state") in HOLD_MESSAGES:
+            graphics[cid] = None
+            continue
         target = f"plate-{cid}.svg"
         shutil.copyfile(path, assets_dir / target)
+        clean_plate(assets_dir / target)
         article = BeautifulSoup((reference / f"{cid}.html").read_text(encoding="utf-8"), "html.parser")
         graphics[cid] = (f"assets/{target}", article.select_one("article > figure > img")["alt"], card["visual"])
 
@@ -389,7 +465,11 @@ def build_edition(browser, base, kind):
             source = K / "reader/visuals" / f"{cid}.svg"
             approved_art = next(row for row in read_json(K / "reader/asset-manifest.json") if row["page"] == cid)
             require(digest(source) == approved_art["sha256"], f"Auxiliary artwork mismatch {cid}")
+            if approved_art["diagram_type"] not in APPROVED_TYPES:
+                graphics[cid] = None
+                continue
             shutil.copyfile(source, assets_dir / target)
+            clean_plate(assets_dir / target)
             html = BeautifulSoup((K / "reader" / f"{cid}.html").read_text(encoding="utf-8"), "html.parser")
             art = html.select_one("article > figure")
             graphics[cid] = (f"assets/{target}", art.img["alt"], art.figcaption.get_text(" ", strip=True))
@@ -400,10 +480,14 @@ def build_edition(browser, base, kind):
     number = {key: i for i, key in enumerate((*FIELD_ORDER, *(card["id"] for card in cards)), 2)}
     sheet_titles = {key: item["title"] for key, item in lessons.items()}
     sheet_titles.update({key: article.h2.get_text() for key, article in pilot_articles.items()})
-    sheet_titles.update({card["id"]: guidance.get(card["id"], {}).get("title", card["title"])
-                         for card in cards})
+    sheet_titles.update({card["id"]: print_label(guidance.get(card["id"], {}).get("title", card["title"]))
+                         for card in read_json(K / "reader/page-manifest.json")})
     by_zone = {zone: [card for card in cards if card["zone"] == zone] for zone in ZONES}
     by_zone = {zone: zone_cards for zone, zone_cards in by_zone.items() if zone_cards}
+    proof_cards = {c["id"]: render_card(c, guidance.get(c["id"], {}), number[c["id"]], name, graphics, number, sheet_titles)
+                   for c in cards}
+    groups = print_groups(browser, reader, cards, proof_cards)
+    number = {key: i for i, group in enumerate(groups, 2) for key in group}
     index, cover = guide_index(name, kind, FIELD_ORDER, by_zone, number, sheet_titles)
     write(reader / "index.html", index)
     task_states = read_json(K / "audit/w2c/W2C_COMPLETION.json")["tasks"]
@@ -421,14 +505,31 @@ def build_edition(browser, base, kind):
             article.footer.replace_with(BeautifulSoup(
                 folio(number[key], name, '<a href="../references.html#field-sources">Lesson sources</a>'),
                 "html.parser"))
-            articles[key] = str(article)
+            articles[key] = print_label(str(article))
         else:
             articles[key] = render_lesson(lessons[key], number[key], name, graphics)
     for card in cards:
         key = card["id"]
-        articles[key] = render_card(card, guidance.get(key, {}), number[key], name, graphics,
-                                    technical_holds.get(key, {}), ids, number)
+        articles[key] = render_card(card, guidance.get(key, {}), number[key], name, graphics, number, sheet_titles)
 
+    # Print the full technical directory, split into readable, linked folio lists.
+    index_keys = []
+    for zone, members in by_zone.items():
+        for start in range(0, len(members), 22):
+            group = members[start:start+22]
+            key = f"directory-{zone}-{start // 22 + 1}"
+            number[key] = len(groups) + 2
+            groups.append((key,))
+            title = f"{ZONES[zone]} · topics {start+1}–{start+len(group)}"
+            sheet_titles[key] = title
+            items = "".join(f'<li><a href="{c["id"]}.html">{escape(sheet_titles[c["id"]])}</a><span>{number[c["id"]]}</span></li>' for c in group)
+            articles[key] = sheet(key, "directory", header("Subject directory", title, "", key) + '<ol class="directory-list">' + items + "</ol>" + folio(number[key], name))
+            if start == 0:
+                old = f'href="#{members[0]["id"]}">{escape(ZONES[zone])}</a> <span>{number[members[0]["id"]]}</span>'
+                new = f'href="#{key}">{escape(ZONES[zone])}</a> <span>{number[key]}</span>'
+                require(old in cover, f"Missing printed directory anchor for {zone}")
+                cover = cover.replace(old, new)
+            index_keys.append(key)
     keys = list(articles)
     for i, (key, article) in enumerate(articles.items()):
         nav = '<a href="index.html">Contents</a>'
@@ -454,26 +555,54 @@ def build_edition(browser, base, kind):
     write(records / "ASSET_INVENTORY.md", inventory.replace("(assets/", "(../reader/assets/"))
     write(records / "technical-holds.json", json.dumps(technical_holds, ensure_ascii=False, indent=2))
 
+    write(records / "safety-sources.html", document("Safety source notes", masthead(name, '<a href="../references.html">References</a>') +
+          '<main><section class="sheet"><h2>Safety source notes</h2><dl>'
+          + "".join(f'<dt>{escape(label)}</dt><dd><a href="{escape(url)}">{escape(url)}</a></dd>' for label, url in sources.values())
+          + '<dt>Direct pressure training photograph</dt><dd><a href="https://www.dvidshub.net/image/10086270/307th-oss-tccc-training">U.S. Air Force original and credit</a></dd>'
+          + '<dt>Utility cord connections</dt><dd><a href="https://prod-cms.scouts.org.uk/media/2732/a-knotty-challenge-what-knot.pdf">Scout Association illustrated knot guide</a></dd>'
+          + '</dl></section></main>', ("../reader/pilot.css","../reader/master.css")))
+    write(records / "allocation.tsv", "source_page\toriginal_title\treader_folio\tdisposition\torigin\n" +
+          "\n".join("\t".join((c["id"], c["title"], str(number.get(c["id"], "")),
+                              "field guide" if c["id"] in number else "separate reference library",
+                              c.get("origin", ""))) for c in all_cards))
+    shutil.copyfile(ROOT / "project/recovery/MISSING_ARTIFACT_REGISTER.csv", records / "MISSING_ARTIFACT_REGISTER.csv")
+    shutil.copyfile(MASTER / "field-art.md", records / "field-art.md")
     filename = f"survival-field-guide-{kind}.pdf"
     print_input = reader / ".master-print.html"
     staging = output / (filename + ".tmp")
     try:
-        body = '<main>' + cover + "".join(unwrap_print_links(a) for a in articles.values()) + '</main>'
+        printed = []
+        for group in groups:
+            if len(group) == 1:
+                printed.append(unwrap_print_links(articles[group[0]]))
+            else:
+                pair = "".join(compact_topic(articles[key]) for key in group)
+                printed.append('<section class="sheet paired">' + pair + folio(number[group[0]], name) + '</section>')
+        body = '<main>' + cover + "".join(printed) + '</main>' 
         body = re.sub(r'href="([a-zA-Z0-9-]+)\.html"', r'href="#\1"', body)
         write(print_input, document(f"Survival Field Guide | {name}", body))
-        titles = [name] + [sheet_titles[key] for key in keys]
+        titles = [name] + [sheet_titles[group[0]] for group in groups]
         result = print_document(browser, print_input, staging, titles, exact_bookmarks=True, install_bookmarks=True)
+        with pymupdf.open(staging) as pdf:
+            outline = [[1, name, 1]]
+            for group in groups:
+                for position, key in enumerate(group):
+                    outline.append([1 if position == 0 else 2, sheet_titles[key], number[key]])
+            pdf.set_toc(outline)
+            pdf.saveIncr()
+            require([row[:3] for row in pdf.get_toc()] == outline, "Incomplete topic bookmarks")
+        result["topic_bookmarks"] = len(outline)
         staging.replace(output / filename)
     finally:
         print_input.unlink(missing_ok=True)
         staging.unlink(missing_ok=True)
     receipt = {
         "edition": name, "publication": "HOLD", "field_sheets": len(FIELD_ORDER),
-        "seasonal_allocated_sheets": len(cards), "held_technical_sheets": len(technical_holds),
+        "seasonal_allocated_sheets": len(all_cards), "reference_only": len(all_cards)-len(cards), "paired_text_sheets": sum(len(g) == 2 for g in groups), "directory_sheets": len(index_keys), "operational_topics": len(cards), "held_technical_sheets": len(technical_holds),
         "PDF": result | {"sha256": digest(output / filename)}, "folios": number,
         "inputs": {str(path.relative_to(ROOT)): digest(path) for path in
                    [PILOT / "index.html", PILOT / "reader.css", MASTER / "lessons.json", MASTER / "card-guidance.json",
-                    MASTER / "sources.json", MASTER / "reader.css", ROOT / "editions" / kind / "manifest.json"]},
+                    MASTER / "sources.json", MASTER / "reader.css", MASTER / "field-art.md", *sorted((MASTER / "assets").iterdir()), ROOT / "scripts/master_field_edit.py", ROOT / "scripts/build_primitive_masters.py", ROOT / "editions" / kind / "manifest.json"]},
     }
     write(output / "MASTER-RECEIPT.json", json.dumps(receipt, ensure_ascii=False, indent=2))
     print(json.dumps({key: value for key, value in receipt.items() if key != "folios"}), flush=True)

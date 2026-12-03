@@ -41,3 +41,43 @@
   .cover .contents { font-size: 10.4pt; }
   .cover h3 { font-size: 12pt; margin: .16in 0 .03in; }
 }
+
+.related { font-size: .95em; color: var(--accent); }
+.directory-list { list-style: none; padding: 0; }
+.directory-list li { display:flex; justify-content:space-between; align-items:baseline; gap:1.2em; border-bottom:1px solid var(--line); padding:.25em 0; }
+.directory-list span { font-variant-numeric:tabular-nums; }
+@media print {
+  .directory h2 { font-size: 24pt; }
+  .directory-list { font-size:10.5pt; line-height:1.23; }
+  .text-card > header h2 { font-size:27pt; }
+  .text-card .conditions, .text-card .lede { font-size:11.5pt; line-height:1.4; }
+  .text-card .procedure { font-size:12pt; line-height:1.38; margin:.14in 0; }
+  .text-card .procedure li { margin:.1in 0; }
+  .related { font-size:9pt; }
+  .field-sequence .panel img { height:1.9in; object-fit:contain; background:#f1eee5; }
+  .field-sequence h2 { font-size:27pt; }
+  .field-sequence .panel p { font-size:10pt; line-height:1.24; }
+}
+@media print {
+  .detail:not(.illustrated-card):not(.text-card) .figure-plate img { height:2.75in; }
+  .detail:not(.illustrated-card):not(.text-card) .procedure { font-size:11.3pt; line-height:1.35; }
+  .detail:not(.illustrated-card):not(.text-card) .procedure li { margin:.10in 0; }
+}
+@media print {
+  .cover .contents li { margin-bottom:.09em; }
+  .cover .scope { margin:.1in 0; }
+  .cover .status { margin:.1in 0; }
+}
+
+@media print {
+  .compact-topic { display:flow-root; padding:.06in 0; }
+  .compact-topic > header h2 { font-size:18.8pt; line-height:1.07; }
+  .compact-topic > header .lede { font-size:10.6pt; margin:.045in 0 .06in; }
+  .compact-topic .conditions, .compact-topic .procedure { font-size:10.5pt; line-height:1.29; }
+  .compact-topic .procedure li { margin:.045in 0; }
+  .compact-topic .conditions { margin:.035in 0; }
+  .compact-topic .kicker { margin:0 0 .035in; }
+  .compact-topic .related { margin:.035in 0; }
+  .paired > article + article { margin-top:.17in; padding-top:.17in; border-top:2px solid #a3ad9d; }
+  .paired > .folio { margin-top:auto; }
+}

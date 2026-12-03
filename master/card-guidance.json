@@ -56,8 +56,8 @@
     ]
   },
   "Z06-P23": {
-    "title": "Unverified upland bird comparison",
-    "objective": "Keep this identification comparison out of harvest decisions until authenticated, matched views and expert review are available.",
+    "title": "Leave an uncertain bird alone",
+    "objective": "A silhouette, size or habitat cannot identify a bird well enough for harvest.",
     "applies": "Reference study of regional bird identification and protected-species exclusions.",
     "hold": true,
     "action": [
@@ -65,11 +65,11 @@
       "Any lawful activity requires independent positive identification, current species and season rules, and the applicable training and equipment.",
       "Use known safe food if identification or legal access is unresolved."
     ],
-    "stop": "Do not act on this comparison. See the separate evidence record for the missing visual requirements."
+    "stop": "Keep the bird out of the food supply when its identity or legal status is uncertain."
   },
   "Z08-P43": {
-    "title": "Unverified dried-stalk comparison",
-    "objective": "Avoid handling unidentified dried stalks. Matched and authenticated views for ruling out dangerous lookalikes are missing.",
+    "title": "Leave unidentified dried stalks in place",
+    "objective": "Dried stems can lose the features needed to rule out poisonous plants.",
     "applies": "Reference study of regional plant material and lookalikes.",
     "hold": true,
     "action": [
@@ -77,11 +77,11 @@
       "Use known, prepared wood stock for a practice drill where permitted, or switch to no-fire warmth.",
       "Have qualified field instruction verify the entire relevant plant and local lookalikes before collecting any stalk."
     ],
-    "stop": "Do not handle, cut, burn or taste unknown stalks."
+    "stop": "Use loose wood or fibers from a familiar, positively identified source. Avoid putting unknown stalks against skin or into a fire."
   },
   "Z08-P45": {
-    "title": "Resin and hearth selection evidence gap",
-    "objective": "Distinguish a conservative material choice for training from a claim about what resin does to ignition.",
+    "title": "Test the dry wood pair before relying on it",
+    "objective": "Select wood by known identity, dryness and performance in the actual set.",
     "applies": "Supervised wood-friction material selection on permitted sites.",
     "hold": true,
     "action": [
@@ -89,15 +89,17 @@
       "Check dryness, fit and dust production as conditions of the actual set. The current evidence cannot isolate resin as the cause of a particular glazing or failure outcome.",
       "Keep any authorized combustion well away from enclosed shelters. Do not cut into live trees to reproduce a training sample."
     ],
-    "stop": "Do not treat resin appearance or smell as a diagnostic test for friction ignition success."
+    "stop": "Smell, color and shine alone do not establish that a wood pair will produce an ember."
   },
   "Z09-P12": {
-    "equipment": "Use long pliable strands loosened from identified fallen bast material. Choose cloth strips or utility cord if you cannot get sound fibers. Use all of these only for light tasks.",
+    "equipment": "Identified loose inner-bark fibers. Hands are enough for a light binding. Dry cloth strips or sound utility cord also work.",
     "action": [
-      "Hand-gather loose fibers where permitted. Tease out long pliable strands and remove brittle pith. Make two similar bundles with offset ends.",
-      "Pinch the start. Twist one ply away and wrap it over the other toward you, keeping the twist and wrap opposite. Repeat with the new outer ply.",
-      "Overlap new fibers where one ply thins. Stagger the overlaps so both plies do not join at the same place."
-    ]
+      "Look for long pliable strands already loosening from identified fallen bast material, such as permitted basswood inner bark. Leave unknown, irritating, short, moldy or crumbly fibers. Collect loose material by hand only where allowed.",
+      "Tease long fibers free with fingers. Rub away brittle pith and woody chips. Align two similar bundles and offset their ends so the joins fall in different places.",
+      "Pinch the joined end. Twist the outer ply away from you, then pass it over and toward you across the other ply. Repeat with the new outer ply. Where a ply thins, overlap fresh fibers before twisting.",
+      "A usable string holds its twist when released and has an even diameter. If it opens, reverse the wrap direction. If fibers snap or joins slip, select longer pliable strands, use a cloth strip or use sound utility cord."
+    ],
+    "verify": "Use found twine and handmade cord only for low consequence tasks. Keep both out of anchors that support people, cookware, heavy loads or anything overhead."
   },
   "Z10-P03": {
     "equipment": "Hands first. Add a clean cloth, gauze or barrier if immediately available. Use a suitable tourniquet for life-threatening limb bleeding according to training or emergency guidance.",
@@ -137,7 +139,12 @@
   },
   "Z15-P13": {
     "equipment": "A safely situated vehicle, existing dry layers or insulation and a safely verifiable exhaust outlet if emergency engine heat is needed. Signaling and communication gear help if available.",
-    "action_order": [0, 2, 1]
+    "action_order": [
+      0,
+      2,
+      1
+    ],
+    "objective": "Use the cabin for shelter when it is safe and keep exhaust from entering the occupied space."
   },
   "Z15-P46": {
     "equipment": "Safe landmarks and reachable people or staffed facilities can provide a relay. Use a phone or battery radio if available.",
@@ -148,5 +155,303 @@
     ],
     "failure": "Waiting for a confirmed message before getting away from immediate danger, or taking a hazardous route just to recover a signal.",
     "verify": "The group knows where to shelter, whom to contact and how to relay a message if communications fail."
+  },
+  "Z08-P44": {
+    "equipment": "Identified loose inner-bark fibers. Hands are enough for a light binding. Dry cloth strips or sound utility cord also work.",
+    "action": [
+      "Look for long pliable strands already loosening from identified fallen bast material, such as permitted basswood inner bark. Leave unknown, irritating, short, moldy or crumbly fibers. Collect loose material by hand only where allowed.",
+      "Tease long fibers free with fingers. Rub away brittle pith and woody chips. Align two similar bundles and offset their ends so the joins fall in different places.",
+      "Pinch the joined end. Twist the outer ply away from you, then pass it over and toward you across the other ply. Repeat with the new outer ply. Where a ply thins, overlap fresh fibers before twisting.",
+      "A usable string holds its twist when released and has an even diameter. If it opens, reverse the wrap direction. If fibers snap or joins slip, select longer pliable strands, use a cloth strip or use sound utility cord."
+    ],
+    "verify": "Use found twine and handmade cord only for low consequence tasks. Keep both out of anchors that support people, cookware, heavy loads or anything overhead.",
+    "objective": "Make a light binding from positively identified loose bast. Keep any handmade tie out of load-bearing systems."
+  },
+  "Z03-P12": {
+    "equipment": "Dry compatible wood, a workable shaping edge, a bowstring that survives repeated strokes, dry tinder and extinguishing water.",
+    "action": [
+      "Choose dry, sound deadwood. Find a flat hearth blank, a straight spindle, a springy curved branch for the bow and a smooth handhold with a hollow that guides the spindle. Gather loose fine tinder and a bark catch.",
+      "Shape the lower spindle end broad and the upper end narrow by rubbing on rough stone. With a sound shaping edge, start a seat near the hearth edge. Spin to mark its circle, then open a V into the seat to feed dust onto the bark below.",
+      "Make a bowstring from long prepared fibers as on p. 6, or use a sound salvaged lace. Fasten it to both ends of the bow. Wrap the spindle once. Pin the hearth with a foot. Brace the bearing wrist against the shin. Start with level, even strokes.",
+      "Dark dust should pile up at the notch. Stop bowing and shield the pile from gusts. When it keeps smoldering on its own, lift the catch, tip the coal into loose tinder and blow gently. Set flaming tinder into the waiting fine kindling."
+    ],
+    "verify": "The dust pile continues to smolder after the spindle stops. Smoke from the moving spindle alone is insufficient."
+  },
+  "Z03-P27": {
+    "equipment": "Dry compatible wood, a workable shaping edge, a bowstring that survives repeated strokes, dry tinder and extinguishing water.",
+    "action": [
+      "Choose dry, sound deadwood. Find a flat hearth blank, a straight spindle, a springy curved branch for the bow and a smooth handhold with a hollow that guides the spindle. Gather loose fine tinder and a bark catch.",
+      "Shape the lower spindle end broad and the upper end narrow by rubbing on rough stone. With a sound shaping edge, start a seat near the hearth edge. Spin to mark its circle, then open a V into the seat to feed dust onto the bark below.",
+      "Make a bowstring from long prepared fibers as on p. 6, or use a sound salvaged lace. Fasten it to both ends of the bow. Wrap the spindle once. Pin the hearth with a foot. Brace the bearing wrist against the shin. Start with level, even strokes.",
+      "Dark dust should pile up at the notch. Stop bowing and shield the pile from gusts. When it keeps smoldering on its own, lift the catch, tip the coal into loose tinder and blow gently. Set flaming tinder into the waiting fine kindling."
+    ],
+    "verify": "The dust pile continues to smolder after the spindle stops. Smoke from the moving spindle alone is insufficient.",
+    "applies": "Practiced outdoor ignition with dry materials and a safe way to extinguish a small fire."
+  },
+  "Z03-P37": {
+    "action": [
+      "Work with the set cold. If the bow moves without turning the spindle, check the wrap and shorten or replace the slipping cord. Retire cord that frays or stretches.",
+      "If the spindle binds at the top, check the bearing socket and alignment. Keep the lower working end dry. If it polishes without shedding dark dust, try another dry wood pair. Appearance alone cannot identify the cause.",
+      "If dust scatters, steady the board, place the catch directly under the notch and protect it from wind. If the pile does not keep smoldering when you stop, it is not ready to transfer. Stop before fatigue or sweating compromises warmth."
+    ],
+    "verify": "The spindle turns without slipping and dry dust collects in a compact pile. Stop and watch the pile for continuing smolder before transferring it."
+  },
+  "Z03-P17": {
+    "equipment": "Fine dry material, dry twigs and both hands. A carving tool is optional.",
+    "action": [
+      "Look under sheltered deadfall for loose grass or dry fibrous bark. Pinch a small piece. Leave material that smears, crumbles to damp pulp or is moldy.",
+      "Rub and tease a handful into a loose nest. Leave space for air. Snap thin dead twigs to manageable lengths by hand, sort them by thickness and stage them beside the nest.",
+      "Use that nest before cutting shavings. If all fine material is damp, protect the group from wind and ground cold. Do not spend your remaining warmth trying to ignite it."
+    ]
+  },
+  "Z09-P40": {
+    "equipment": "Loose clean bark for moving dry material or untreated water. Known-history containers are alternatives.",
+    "action": [
+      "Pick up an intact loose sheet from identified fallen nonirritating bark. Reject brittle, moldy, dirty or sticky pieces. Keep it away from finished drinking water.",
+      "Curl the edges upward with both hands to form a shallow chute. Rest its sides on stable stones and point the low end into the raw receptacle. Test with a small flow.",
+      "If the fold leaks or splits, choose a more flexible piece or a clean salvaged food container. Keep the raw side separate through treatment. Never heat bark, unknown plastic or a sealed vessel."
+    ]
+  },
+  "Z02-P38": {
+    "equipment": "A stable natural barrier, loose short brush and dry fill. No roof or rope is needed.",
+    "action": [
+      "Feel the wind on both sides of a low, stable boulder or rise. Choose the quieter side only if the ground drains and the overhead space is clear.",
+      "Gather dry, loose leaves from sheltered ground. Build a bed there and sit down to check for drafts and compressed spots. Add fill under hips and shoulders.",
+      "Where a side gap lets wind through, lodge short light brush in a low fork beside the bed. Push gently from clear of the fall path. A moving support is a reason to take it down and relocate."
+    ]
+  },
+  "Z09-P23": {
+    "equipment": "Loose sound deadwood near the size and shape needed. A rough stable stone can smooth a blunt taper.",
+    "action": [
+      "Select a short straight piece for a peg, or a rounded stick that spans a light cord loop for a toggle. Reject cracked, rotten or splintering wood.",
+      "Rub the peg tip along a stable coarse stone, rotating to form a blunt taper. Seat it in workable ground by hand. For a toggle, smooth both ends and slip it across the slack loop.",
+      "Tension gradually from outside the recoil path. If the peg rotates or the toggle slides, release the load and choose another site or fitting. Use these only for light utility work. Keep hot cookware on a stable suitable support."
+    ]
+  },
+  "Z04-P05": {
+    "equipment": "Known heat-safe food-contact vessel, steady heat, a reliable way to time the boil and a clean place to cool it.",
+    "action": [
+      "Start with a source clear of suspected fuel, toxins and chemical runoff. Let sediment settle and transfer the clearer upper layer. Clean cloth can catch particles if available.",
+      "Heat in a stable, open, heat-safe pot outdoors. Start timing when bubbles keep breaking across the surface. Maintain a rolling boil for one minute, or three minutes above 6,500 feet.",
+      "Cool covered, away from raw gear. A trusted salvaged cooking pot can serve. If vessel, heat or timing is inadequate, seek known-safe water or use a suitable validated treatment as directed."
+    ]
+  },
+  "Z09-P04": {
+    "action": [
+      "Inspect downed wood for straight parallel grain versus twisted knots, checking cracks and spongy insect-ridden rot—decayed wood snaps unpredictably under carving or lever loads.",
+      "Look for a loose piece already close to the size and shape you need. Abrade a blunt end on a stable rough stone. If a blade is available, work with straight grain and away from hands.",
+      "Reject a piece that splits across the grain or bends at a dark soft patch. Choose another piece or abandon the job. Visual selection gives no strength rating."
+    ]
+  },
+  "Z09-P45": {
+    "applies": "Choosing equipment for a load whose failure could injure someone.",
+    "verify": "Identify a marked working load, the loading direction and sound attachment points on the actual equipment. A drawing gives none of these ratings."
+  },
+  "Z12-P21": {
+    "objective": "Protect your airway and spread your weight if you break through ice.",
+    "applies": "Accidental immersion. Reach solid shore and arrange urgent warming and medical help after getting out."
+  },
+  "Z07-P30": {
+    "applies": "Unknown wildlife equipment, land access or an injured animal.",
+    "action": [
+      "Stand back and keep children and pets with you. Do not touch equipment or try to free a distressed animal by hand.",
+      "Note a landmark from safe ground. If contact is possible, describe the location and animal to local wildlife authorities. With no signal, leave the area and relay the location from safety."
+    ],
+    "objective": "Get the correct authority involved without increasing the risk.",
+    "verify": "You can describe the location and the hazard from outside its reach."
+  },
+  "Z11-R01": {
+    "applies": "Planned day or overnight outings outside dependable cell coverage."
+  },
+  "Z11-R03": {
+    "applies": "Preparing and verifying USGS topographic maps or trail maps prior to route navigation."
+  },
+  "Z11-R04": {
+    "applies": "Pre-trip terrain study and dry-land map reading."
+  },
+  "Z11-R05": {
+    "applies": "Trailheads, junctions and open viewpoints when matching map symbols to visible features."
+  },
+  "Z11-R06": {
+    "applies": "Supervised dry-land training and routine trail-to-landmark checks."
+  },
+  "Z11-R07": {
+    "applies": "Planning and walking backcountry routes where terrain, snow or group pace can slow progress."
+  },
+  "Z11-R09": {
+    "applies": "Any moment a hiker cannot match surrounding terrain to the map."
+  },
+  "Z11-R10": {
+    "applies": "Group travel in forests, mountains or winter terrain."
+  },
+  "Z02-P30": {
+    "equipment": "Existing shade and open airflow. A dry salvaged sheet or rated tarp, sound supports and light ties are optional.",
+    "action": [
+      "Move into the shadow of stable natural cover. Check where the shadow falls on the ground and that air still moves past the resting place. Avoid dead limbs and cliff bases.",
+      "If the shadow is too small, relocate first. A sound salvaged sheet or tarp can extend shade when supports are stable. Leave the sides open so hot air can escape.",
+      "Recheck as the sun moves. A heat-exposed person who is confused or collapses needs immediate cooling and emergency help."
+    ]
+  },
+  "Z02-P32": {
+    "equipment": "Start behind safe existing cover. For a roof, use intact salvaged sheeting with secure attachment points or a purpose-made tarp with compatible ties.",
+    "action": [
+      "Choose dry ground above runoff and check overhead. Where safe existing cover is adequate, place the insulated bed there. Hand-gather loose dry material from under cover.",
+      "If a sheet is available, slope it so drips fall outside the bed. Secure only to sound supports. Keep exits open and keep cooking outside. Use reinforced attachment points on a manufactured tarp.",
+      "For light wind a single sloping face can shield the windward side. An A-frame sheds rain down both slopes. Lower the windward edge if spray enters, then check drainage, ties and the exit again. Leave if the sheet pools or supports move."
+    ]
+  },
+  "Z02-P51": {
+    "equipment": "Usable cabin and dry insulation. Safe footing and a clear exhaust outlet are essential before engine use. Dry layers, a marker or a phone help if available."
+  },
+  "Z03-P15": {
+    "equipment": "Loose dry deadfall small enough to snap by hand. Avoid large or loaded wood.",
+    "action": [
+      "Look beneath sheltered deadfall for thin dry twigs that snap cleanly. Reject soft, spongy and waterlogged pieces.",
+      "Snap a small stick away from faces. Feel the freshly exposed center. If it is dry, keep it off wet ground together with the prepared tinder. Skip wood that requires splitting if you lack suitable equipment.",
+      "If each new piece bends or steams, change the source. Do not start unless the fuel, safe site and extinguishing water are ready."
+    ]
+  },
+  "Z04-P22": {
+    "equipment": "Clean, suitable catch vessel. A natural bark chute can convey raw water. An intact known-history food-contact sheet can extend the catch area.",
+    "action": [
+      "Set the vessel on firm ground where it can receive rain directly. Keep it clear of roof runoff, overhanging perches and ground splash.",
+      "If direct catch is slow, fold an intact loose sheet of familiar bark into a chute, lower one end toward the raw vessel and steady the sides. If bark splits, use direct catch or a clean, known-history sheet.",
+      "Keep the catchment and raw vessel away from treated water. Discard water exposed to suspected fuel or chemical residues. Treat water from acceptable sources before drinking."
+    ]
+  },
+  "Z09-P24": {
+    "equipment": "A low natural fork and a sound matching stick for a light side screen. Cutting a new joint requires a suitable edge, stable support and skill.",
+    "action": [
+      "Choose a sound low fork that already fits the short rail. Clear loose bark with your fingers and set the rail into the crotch. Keep both ends supported and keep the span beside the bed.",
+      "Try gentle sideways pressure from outside the fall path. If the rail rolls, use a better-fitting fork or a stable natural wind barrier. Never use this fit to support a person, hanging pot or overhead roof.",
+      "For a deliberately cut joint, work on firm backing. Use a suitable saw for shallow stop-cuts and pare thin chips toward them with a suitable blade, keeping hands clear. Abandon split or rocking joints."
+    ]
+  },
+  "Z09-P31": {
+    "equipment": "Diggable suitable soil and a blunt stick, or a trowel. Check whether pack-out is required.",
+    "action": [
+      "Follow local pack-out or toilet rules. Where a cathole is allowed, find diggable soil at least 200 ft from water, camp and trails. Avoid streambanks, runoff paths, floodable ground and snow cover over frozen soil.",
+      "Use a short sturdy deadwood stick with a naturally broad end, or abrade a blunt digging edge on rough stone. Avoid fragile rock and splinters. Where the local rule allows, dig 6–8 in. deep in suitable soil. If the site or depth is inadequate, use a permitted pack-out option.",
+      "Cover the cathole with its original soil. Pack out wipes, hygiene products and toilet paper as required. Keep the tool and contaminated hands out of food and water work. No usable pack-out container or lawful soil means seek a designated facility.",
+      "Use soap and safe water whenever possible. Use suitable salvaged supplies or a carried hygiene kit if available. Keep visibly dirty hands away from mouths, safe vessel openings and wounds even when washing is temporarily impossible."
+    ]
+  },
+  "Z11-P61": {
+    "equipment": "Loose dark branches or stones on contrasting ground and a safe open clearing. A salvaged bright cloth, signal mirror or whistle is optional.",
+    "action": [
+      "Stay within sight of shelter on firm ground. Look across the clearing from the likely direction of approach. Choose dark fallen branches on pale ground or light stones against dark ground.",
+      "Lay out a large straight-sided mark with a clear outline. Step back from a safe side and check for contrast. If the mark blends in, change material or position. Never go onto ice to make it more visible.",
+      "Display a bright salvaged garment if available. Call out when you hear people nearby and pause to listen. Use carried signaling devices according to their directions."
+    ]
+  },
+  "Z04-P39": {
+    "equipment": "Fresh regular unscented liquid bleach labeled 5–9% sodium hypochlorite, a dropper, measured water volume, timer and clean covered container. This method is for microbial risk only.",
+    "action": [
+      "Prefer known-safe water or a full rolling boil. Reject water with suspected fuel, chemicals or algal toxins. For cloudy water from an otherwise acceptable source, settle it and pour off the clearer layer or strain through clean cloth.",
+      "If boiling is impossible and the bleach label has drinking-water instructions, follow them. Otherwise, for regular unscented 5–9% bleach only, add 2 drops per measured liter of clear water. Use 4 drops per liter if it remains cloudy, murky, colored or very cold. Do not use splashless, scented or additive-containing products.",
+      "Mix and wait at least 30 minutes before use. Store covered and clean. Chlorine is unreliable against some parasites, especially Cryptosporidium. If the concentration, volume or contact time is uncertain, seek another safe supply."
+    ],
+    "verify": "Correct product, volume, dose and full contact time are all required. Appearance and odor cannot confirm disinfection."
+  },
+  "Z05-P133": {
+    "equipment": "No tool is needed to stop further exposure. Use a phone or an in-person relay for expert help. Keep any already available information about the exposure."
+  },
+  "Z05-P134": {
+    "equipment": "No tool is needed to stop further exposure. Use a phone or an in-person relay for expert help. Keep any already available information about the exposure."
+  },
+  "Z05-P135": {
+    "equipment": "No tool is needed to stop further exposure. Use a phone or an in-person relay for expert help. Keep any already available information about the exposure."
+  },
+  "Z05-P01": {
+    "title": "Recognize the limits of wild-food identification",
+    "objective": "A familiar-looking plant may have a dangerous lookalike.",
+    "equipment": "Local knowledge of the complete species, edible part and safe preparation.",
+    "action": [
+      "Observe the whole live plant, its habitat and season. Compare multiple diagnostic features and harmful lookalikes with a current regional key and prior expert-confirmed experience. Leave wild mushrooms unless an expert identifies the specimen.",
+      "If a diagnostic feature is absent or inconsistent, leave the specimen untouched. Reject sources near spills, roads, pesticide exposure or animal waste. Never use taste, a skin test, color, an image match or signs of animal feeding as a test.",
+      "Use only a species, part and preparation you already know positively. Get expert identification for any wild mushroom before eating it. Cooking, peeling, sampling a tiny bite or watching animals feed cannot establish safety.",
+      "Use known safe food or defer foraging. After suspected ingestion, seek emergency or poison-center help promptly. Keep any remaining sample separate for identification if it can be done safely. Do not wait for symptoms or induce vomiting."
+    ],
+    "verify": "Someone qualified can confirm the actual specimen, edible part and preparation. Otherwise leave it out of the meal.",
+    "stop": "After a possible poisoning, get advice immediately, even if the person feels well. In the U.S., call Poison Control at 1-800-222-1222. For collapse, seizure, trouble breathing or inability to wake, seek emergency help immediately. Do not induce vomiting."
+  },
+  "Z05-P12": {
+    "title": "Skip taste tests for unknown plants and fungi",
+    "objective": "Confirm food independently before handling it as edible.",
+    "equipment": "A familiar safe food or reliable expert identification.",
+    "action": [
+      "Compare the whole plant in its current season. Missing leaves, flowers or fruits can make identification impossible.",
+      "Leave unidentified plants and mushrooms alone. Animals eating one, an agreeable smell or a tiny trial bite cannot establish safety. Heat does not destroy many dangerous toxins.",
+      "If someone has eaten a suspect specimen, keep the time and any existing identification information. Seek Poison Control advice promptly. Do not wait for symptoms or return into danger for a sample."
+    ],
+    "verify": "Keep uncertain foods separate and unused.",
+    "stop": "After a possible poisoning, get advice immediately, even if the person feels well. In the U.S., call Poison Control at 1-800-222-1222. For collapse, seizure, trouble breathing or inability to wake, seek emergency help immediately. Do not induce vomiting."
+  },
+  "Z08-P52": {
+    "applies": "Choosing wood for a light task or assessing an overhead or load-bearing job."
+  },
+  "Z08-P54": {
+    "action": [
+      "Leave an unknown sample where it lies. Keep away from loose fibrous rock, metallic crusts and suspect soil. Do not break, grind or sniff it.",
+      "Note the location from safe ground. A photograph is optional. Choose a familiar, suitable material for the task instead."
+    ],
+    "verify": "The unknown material stays out of fire, food, water and structural work.",
+    "stop": "Leave suspect material undisturbed. Seek appropriate professional identification before considering any use."
+  },
+  "Z07-P01": {
+    "objective": "Spot wildlife equipment before anyone steps close to it.",
+    "applies": "Walking through an area where equipment or warning signs are present.",
+    "equipment": "No equipment is needed to stop and move the group away.",
+    "action": [
+      "Stop when you see unfamiliar wire, equipment or raised markers. Keep children and pets close.",
+      "Back away on the route you know. Leave equipment and any restrained animal alone.",
+      "Use a landmark to describe the location. Relay the information to a warden or local wildlife authority if a person or animal is at risk."
+    ],
+    "verify": "Everyone is back on clear ground and accounted for.",
+    "stop": "Keep clear even if the equipment appears unused."
+  },
+  "Z13-P69": {
+    "applies": "Residential electrical, combustion-heating, fuel-piping, well and wastewater decisions."
+  },
+  "Z09-P53": {
+    "applies": "Accidental cuts, punctures, eye strikes and crush injuries during tool use."
+  },
+  "Z12-P22": {
+    "equipment": "Your voice and firm shore. A long sound fallen branch within reach can extend your reach. A throwable float or rescue line helps if present.",
+    "action": [
+      "Stay on solid shore. Shout to the person and call for help. Have someone call 911 or relay the location in person. Keep the person in sight.",
+      "If they are within reach from shore, extend a sound long branch or another suitable object. Keep your own weight back on stable ground. Let go if you are being pulled in.",
+      "If beyond reach, throw a buoyant object or a suitable line from shore if available. Never step onto the ice or tie yourself to a line. If you cannot reach safely, keep talking and direct trained help to the location.",
+      "Once out, help the person reach dry shelter, remove wet clothing when protected and insulate below and above. Seek urgent medical care after immersion."
+    ],
+    "title": "Help someone who has fallen through ice from shore",
+    "applies": "You are on firm shore and can see a person in the water. Stay on land throughout.",
+    "verify": "Keep the person in sight and yourself on stable ground. Tell approaching rescuers where the person fell through."
+  },
+  "Z01-P10": {
+    "action": [
+      "Check the scene before approaching. Look for responsiveness, normal breathing and life-threatening bleeding.",
+      "Shout for help. Assign someone to call 911 or go by a known safe route to summon responders. Give a precise landmark and the problem.",
+      "Start the indicated immediate care. Apply direct pressure to severe bleeding. If the person is unresponsive and not breathing normally, begin CPR according to training or dispatcher instructions and use an AED if available."
+    ]
+  },
+  "Z09-P16": {
+    "equipment": "Pliable light utility cord, a low sound post and enough free end to finish the hitch. See the fiber tie procedure for making cord.",
+    "action": [
+      "For a clove hitch, take a turn around the post. Cross the working end over the standing part, take a second turn in the same direction and tuck the end beneath the crossing turn.",
+      "For a round turn and two half hitches, take the cord around the post for one and a half turns. Pass the end around the standing part and back through its loop. Repeat in the same direction.",
+      "Dress the turns neatly and leave a generous tail. Tug gently, then slacken and retest. Stop if the hitch rolls, the post shifts or the cord frays. Use only for light utility work."
+    ]
+  },
+  "Z09-P18": {
+    "action": [
+      "To practice a sheet bend, form a U-shaped bight in the thicker cord. Bring the thinner working end up through the bight, around both legs of the U and back under itself. Both short tails should end on the same side.",
+      "Dress the crossing, leave generous tails and draw up gently. Unload and inspect it if it slips or the fibers separate. Use this only for light utility tasks.",
+      "A double fisherman’s bend is material-specific. Consult the correct illustrated instructions for compatible cords. Do not use either field connection to support a person or suspended load."
+    ]
+  },
+  "Z10-P46": {
+    "equipment": "Shelter from wind and a way to keep the area protected from pressure and refreezing. Use clean, loose, dry padding if available.",
+    "title": "Protect frozen tissue from pressure and refreezing"
   }
 }

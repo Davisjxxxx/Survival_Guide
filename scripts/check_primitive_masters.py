@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Check packaged primitive-first masters and exercise selected offline browser journeys."""
 import argparse
+import csv
+import re
+import unicodedata
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
@@ -103,22 +106,44 @@ def check_edition(browser, output, kind):
     expected = read_json(ROOT / "editions" / kind / "manifest.json")
     card_ids = set(expected["page_ids"])
     folios = receipt["folios"]
-    all_ids = set(FIELD_ORDER) | card_ids
+    with (folder / "records/allocation.tsv").open() as file:
+        rows = list(csv.DictReader(file, delimiter="\t"))
+    require({row["source_page"] for row in rows} == card_ids and len(rows) == len(card_ids),
+            "Allocation crosswalk differs from original seasonal manifest")
+    operational = {row["source_page"] for row in rows if row["reader_folio"]}
+    directories = {key for key in folios if key.startswith("directory-")}
+    all_ids = set(FIELD_ORDER) | operational | directories
     require(set(folios) == all_ids, "Reader folio or allocation coverage error")
     files = set(reader.glob("*.html"))
     require({path.stem for path in files} == all_ids | {"index"}, "Reader HTML membership error")
     files.add(folder / "references.html")
+    files.update((folder / "records").glob("*.html"))
     total_links = inspect_links(folder, sorted(files))
+    archive_files = sorted((folder / "reference-library").rglob("*.html"))
+    archive_links = inspect_links(folder, archive_files)
     require(sha256(pdf.read_bytes()).hexdigest() == receipt["PDF"]["sha256"], "PDF checksum mismatch")
-    with pymupdf.open(pdf) as document:
-        require(len(document) == len(all_ids) + 1 == receipt["PDF"]["pages"], "PDF page count drift")
-        require({link["page"] + 1 for link in document[0].get_links() if "page" in link}
-                >= {folios[key] for key in FIELD_ORDER}, "Print contents lack a field-guide destination")
-        for cid in card_ids:
-            require(cid in document[folios[cid] - 1].get_text(), f"Print page allocation mismatch {cid}")
-        for cid, target in (("Z15-P13", "exhaust"), ("Z10-P03", "bleeding"), ("Z04-P02", "snow-water")):
-            if cid in card_ids:
-                require(any(link.get("page") == folios[target] - 1 for link in document[folios[cid] - 1].get_links()),
+    def norm(value):
+        return re.sub(r"\s+", "", unicodedata.normalize("NFKC", value)).casefold()
+    with pymupdf.open(pdf) as doc:
+        require(len(doc) == len(set(folios.values())) + 1 == receipt["PDF"]["pages"], "PDF page count drift")
+        require({link["page"] + 1 for link in doc[0].get_links() if "page" in link}
+                >= {folios[key] for key in FIELD_ORDER} | {folios[k] for k in directories if k.endswith("-1")},
+                "Print contents lack a field or chapter directory destination")
+        bookmarks = doc.get_toc()
+        require(len(bookmarks) == len(all_ids) + 1, "Incomplete PDF outline")
+        title_by_key = {k: title for k, (_,title,_) in zip(sorted(folios, key=folios.get), bookmarks[1:], strict=True)}
+        deep_links = set()
+        for key, number in folios.items():
+            page = doc[number-1]
+            require(norm(title_by_key[key]) in norm(page.get_text()), f"Wrong printed title at {number}")
+            if key.startswith("directory-"):
+                deep_links.update(link.get("page", -1)+1 for link in page.get_links())
+            require(not any(link.get("uri","").startswith(("file:", "/tmp/")) for link in page.get_links()),
+                    f"Local build path in printed links on {number}")
+        require(deep_links >= {folios[key] for key in operational}, "Topic missing from printed index")
+        for cid, target in (("Z15-P13","exhaust"), ("Z10-P03","bleeding"), ("Z04-P02","snow-water")):
+            if cid in operational:
+                require(any(link.get("page") == folios[target]-1 for link in doc[folios[cid]-1].get_links()),
                         f"Broken PDF field route {cid} -> {target}")
     samples = ("index", "first-actions", "shelter", "friction-fire", "boil", "snow-water",
                "known-food", "bleeding", "exhaust", "fresh-air", "Z15-P13", "Z08-P45")
@@ -129,7 +154,8 @@ def check_edition(browser, output, kind):
     browser_case(browser, folder / "references.html", widths, ("reader/index.html",))
     return {
         "edition": EDITION_NAMES[kind], "html_files_checked": len(files),
-        "local_links_checked": total_links, "PDF_pages": receipt["PDF"]["pages"],
+        "local_links_checked": total_links, "reference_links_checked": archive_links,
+        "reference_html_files": len(archive_files), "PDF_pages": receipt["PDF"]["pages"],
         "browser_cases": len(samples) + 1, "viewport_widths": widths,
     }
 
