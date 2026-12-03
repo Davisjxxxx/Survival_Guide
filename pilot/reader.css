@@ -1,0 +1,140 @@
+:root {
+  color-scheme: light;
+  --paper: #fffcf6;
+  --ink: #202823;
+  --muted: #535c51;
+  --line: #d8d9cd;
+  --accent: #365540;
+  --danger: #8a3d28;
+  --soft: #f5ebdf;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--ink);
+  background: #eae9df;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: 0.22em; }
+a:focus-visible { outline: 3px solid #a15735; outline-offset: 4px; }
+.masthead { background: #253d30; color: #fffdf5; }
+.mast-inner, main { width: min(100% - 2.5rem, 59rem); margin-inline: auto; }
+.mast-inner { padding-block: 1.4rem 1.35rem; }
+.masthead h1 {
+  font: 600 clamp(2.3rem, 5vw, 3.7rem)/1 "Bitstream Charter", Georgia, serif;
+  margin: 0 0 .95rem;
+  letter-spacing: -.038em;
+}
+nav { display: flex; flex-wrap: wrap; gap: .45rem 1.4rem; font-size: .95rem; }
+main { padding-block: 1.6rem 2.5rem; }
+.sheet {
+  --accent: #365540;
+  background: var(--paper);
+  border-top: 4px solid var(--accent);
+  padding: clamp(1.15rem, 4vw, 2.8rem);
+  margin-block-end: 1.65rem;
+  box-shadow: 0 4px 24px #253d3010;
+  scroll-margin-top: 1rem;
+}
+.fire { --accent: #884129; }
+.water { --accent: #235d64; }
+.winter { --accent: #344e68; }
+.kicker {
+  font-size: .78rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin: 0 0 .4rem;
+}
+h2 {
+  font: 600 clamp(2rem, 4vw, 3.45rem)/1.02 "Bitstream Charter", Georgia, serif;
+  letter-spacing: -.032em;
+  margin: 0;
+}
+.lede { color: var(--muted); margin: .58rem 0 1.25rem; font-size: 1.12rem; max-width: 65ch; }
+.layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.05rem 1rem; }
+.trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lead .panel:first-child { grid-column: 1 / -1; }
+.panel { margin: 0; min-width: 0; }
+.panel img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.48;
+  object-fit: cover;
+  object-position: var(--position, center);
+  background: #e0dfd3;
+}
+.lead .panel:first-child img { aspect-ratio: 2.08; }
+.trio .panel img { aspect-ratio: 1.2; }
+figure { margin: 0; }
+figcaption { margin-top: .56rem; }
+figcaption h3, .advice h3 {
+  font-size: 1rem;
+  line-height: 1.2;
+  margin: 0 0 .2rem;
+}
+figcaption p, .advice p { margin: 0; }
+.step {
+  color: var(--accent);
+  font-size: .82em;
+  font-variant-numeric: tabular-nums;
+  margin-right: .32em;
+}
+.warning { color: var(--danger); }
+.advice {
+  margin-top: 1.2rem;
+  border-left: 3px solid var(--accent);
+  background: #ecefe6;
+  padding: .65rem .88rem;
+}
+.advice.danger { background: var(--soft); border-color: var(--danger); }
+.advice.danger h3 { color: var(--danger); }
+.folio {
+  display: flex;
+  justify-content: space-between;
+  gap: .6rem;
+  border-top: 1px solid var(--line);
+  margin-top: 1.25rem;
+  padding-top: .5rem;
+  color: var(--muted);
+  font-size: .78rem;
+}
+.folio span:last-child { font-variant-numeric: tabular-nums; }
+@media screen and (max-width: 630px) {
+  .mast-inner, main { width: min(100% - 1.25rem, 59rem); }
+  .layout, .trio { grid-template-columns: 1fr; }
+  .lead .panel:first-child img, .trio .panel img { aspect-ratio: 1.48; }
+  h2 { overflow-wrap: anywhere; }
+}
+@page { size: Letter; margin: .39in .48in .37in; }
+@media print {
+  :root, body { background: #fff; font-size: 10.5pt; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .masthead { display: none; }
+  main { padding: 0; width: auto; margin: 0; }
+  .sheet {
+    display: flex;
+    flex-direction: column;
+    min-height: 10.06in;
+    margin: 0;
+    padding: .18in 0 0;
+    box-shadow: none;
+    break-after: page;
+    background: #fff;
+  }
+  .sheet:last-child { break-after: auto; }
+  .kicker { font-size: 8.4pt; margin-bottom: .07in; }
+  h2 { font-size: 31pt; }
+  .lede { font-size: 11.8pt; margin: .11in 0 .19in; }
+  .layout { gap: .16in; }
+  .panel { break-inside: avoid; }
+  .panel img { height: 2.45in; aspect-ratio: auto; }
+  .lead .panel:first-child img { height: 3.25in; aspect-ratio: auto; }
+  .lead .panel:not(:first-child) img { height: 2.08in; }
+  .trio .panel img { height: 2.15in; aspect-ratio: auto; }
+  figcaption { margin-top: .07in; }
+  figcaption h3, .advice h3 { font-size: 11.4pt; }
+  figcaption p, .advice p { line-height: 1.34; }
+  .advice { margin-top: .15in; padding: .085in .12in; break-inside: avoid; }
+  .folio { margin-top: auto; padding-top: .07in; font-size: 8.2pt; }
+}
