@@ -222,7 +222,16 @@
     "prompt": "A detailed realistic black-and-white field manual illustration. Wide 2 by 2 sequential action panels. Correct anatomy and geometry, same recognizable materials across panels, generous white gutters. No lettering, badges or numerals. Detailed illustrated unpowered temporary HAND-SEWN repair of a small tear in non-load-bearing uncoated woven camp cloth. Equipment explicitly shown: needle and thread, matching scrap, torn fabric. Lay tear edges flat, hold patch extending beyond damage, sew spaced running stitches around patch perimeter through BOTH layers. Show distinct in/out stitch under the cloth and finished patch plus gentle inspection. No claims of waterproofing, no safety harness.",
     "asset_sha256": "9d407243492be27e88467dd96808db108ecad005439a8e6d9ac7ed6665dac208",
     "observed": "For a small tear in uncoated utility cloth, overlap a sound patch, stitch its perimeter through both layers and check the flat finished edge.",
-    "visual_limit": "A needle, thread and compatible patch are prerequisites. Coated waterproof or load-bearing fabric requires its specified repair."
+    "visual_limit": "A needle, thread and compatible patch are prerequisites. Coated waterproof or load-bearing fabric requires its specified repair.",
+    "detail": {
+      "file": "neon-patch-both-faces.jpg",
+      "medium": "Generated instructional illustration",
+      "source_topic": "Z09-P35",
+      "prompt": "Realistic detailed black-and-white instructional field illustration. Distinct chronological material, action, check and final result. No words or decorative detail. Four distinct close-up mechanical views of identical torn salvaged waterproof sheet lying flat on DRY table. Clean and dry both faces around straight tear, cut compatible adhesive repair patches with generously rounded corners, bring edges together without overlap and press patch on front, turn over and press second patch on reverse where product permits. Show separate hands smoothing from middle outward. No water, glue curing flames, or needle through glued patch.",
+      "asset_sha256": "4578c837e0ebf1a22a264ef41b53ff3a026287375537072c5e5736e7948ea489",
+      "observed": "Dry the intact faces around the tear, bring its edges together, round the patch corners and smooth the compatible adhesive patch from center outward. Apply the other face only if the instructions allow it.",
+      "visual_limit": "This requires suitable dry fabric and a compatible patch. A repaired sheet may still leak or tear under tension."
+    }
   },
   "Z09-P37": {
     "file": "neon-sequence-z09-p37.jpg",
@@ -456,7 +465,15 @@
     "original_url": "https://collapsesurvivalsite.com/wp-content/uploads/2022/09/FM_3-97.61_Military_Mountaineering.pdf",
     "source_pdf_sha256": "d768c8b6b1538045d22d382a49375b52994a14610278458b7e8619bdb07bf8d4",
     "asset_sha256": "7aa5b86d2f0b5ef4786e5c463e71452b17dc45104180046be0e75cef47656d62",
-    "permission": "U.S. federal manual figure. PDF embedded photograph extracted unchanged."
+    "permission": "U.S. federal manual figure. PDF embedded photograph extracted unchanged.",
+    "detail": {
+      "file": "fisherman-threading-public-domain.png",
+      "asset_sha256": "c67640adcc3b64f42ffc57bc6d04b3ec45d2b6a7d7d1d12a4155463eb0a937d8",
+      "medium": "Original public-domain manual illustration",
+      "source": "Mariana Ruiz Villarreal / LadyofHats. Double Fisherman’s knot, 2006. Original color retained.",
+      "original_url": "https://commons.wikimedia.org/wiki/File:Double_Fisherman%27s_knot.svg",
+      "original_sha256": "ba769c65ab61d0014dc01edb43d85d04deed75795b6b3eab4d9e1d1bc6479927"
+    }
   },
   "Z03-P27": {
     "file": "neon-sequence-z03-p27.jpg",
@@ -1882,7 +1899,14 @@
     "source": "USFWS, Moose and calf at Seedskadee National Wildlife Refuge.",
     "original_url": "https://www.fws.gov/media/moose-and-calf-seekskadee-national-wildlife-refuge",
     "credit": "Tom Koerner / USFWS, Public Domain.",
-    "asset_sha256": "fbdf97f73614adc84ac7780c07d9cb7b4b25105e0f74d59847b9d631ddedcde5"
+    "asset_sha256": "fbdf97f73614adc84ac7780c07d9cb7b4b25105e0f74d59847b9d631ddedcde5",
+    "detail": {
+      "file": "neon-moose-leave.jpg",
+      "asset_sha256": "65e5687c9eed0e0f9f558c8d2dc87e86424c9b22802b0251dfcbec0d2d8c7fe5",
+      "medium": "Generated instructional illustration",
+      "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. North American subalpine trail with moose cow and calf, humans stopped far away together on their original approach. They backtrack together with leashed dog away from both without passing between the animals, put large solid tree between themselves and approaching moose. Show roomy wide landscape, not approaching for photograph. No diagnostic reliance on ears.",
+      "observed": "Keep the group and leashed dog on the approach side. Leave the cow and calf space and use a large solid obstacle for cover if needed."
+    }
   },
   "Z11-P21": {
     "file": "nrcan-thunder-bay-scale.jpg",
@@ -1890,7 +1914,14 @@
     "source": "Natural Resources Canada, CanTopo 052A06, edition 08. Cropped map and distance legend, unchanged relative scale.",
     "original_url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/raster/topographic/50k/052/a/06/052a06_0800_cantopo_pdf.zip",
     "credit": "Contains information licensed under the Open Government Licence – Canada. https://open.canada.ca/en/open-government-licence-canada",
-    "asset_sha256": "4760c75d991f0abcf7588056751f5be4d3504a8af677af391c597d440533d306"
+    "asset_sha256": "4760c75d991f0abcf7588056751f5be4d3504a8af677af391c597d440533d306",
+    "detail": {
+      "file": "neon-measure-distance.jpg",
+      "asset_sha256": "e6140e472464879d25843c398e4bf522411fbd8ac59b9edaaf7886eba5460b3a",
+      "medium": "Generated instructional illustration",
+      "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Realistic hands measure the distance on a paper topographic map by using a plain paper strip. Match edge to two marked points; pinch or pencil two tiny marks, one per point, then without stretching slip same strip to map legend and align first mark with zero. Second touches the matching tick. For curved path, measure short successive straight segments. Magnified inset of correct alignment; no invented numbers or words.",
+      "observed": "Mark both map positions on paper, transfer the first tick to zero, then measure the second against this map’s bar. Break a curved route into short segments."
+    }
   },
   "Z12-P56": {
     "file": "nws-vero-beach-rip.jpg",
@@ -1898,7 +1929,14 @@
     "source": "National Weather Service, Rip Current Photos, Florida following Hurricane Jeanne.",
     "original_url": "https://www.weather.gov/safety/ripcurrent-photos",
     "credit": "Dennis Decker, Warning Coordination Meteorologist, NWS Melbourne, FL. https://www.weather.gov/images/safety/photo/hurrjeanne3.jpg",
-    "asset_sha256": "804c9e50309e437a95ac41427bfc39669f29aaaecdea77a371158a64d4af38c4"
+    "asset_sha256": "804c9e50309e437a95ac41427bfc39669f29aaaecdea77a371158a64d4af38c4",
+    "detail": {
+      "file": "neon-rip-float-signal.jpg",
+      "asset_sha256": "4b7002b03a9444ea6960403511ca7444f3a59ba4fa3fca988181dac8a6d7b5cc",
+      "medium": "Generated instructional illustration",
+      "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Realistic coastal swimmer caught beyond gap in breakers. First head above water floating on back conserving energy. While floating raise one arm to attract lifeguard on shore. Overhead view same person swimming parallel to shore across narrow current into adjacent whitewater if able; only there angles back toward coast. No rescue attempts from shore, no tracking arrows that point against the outgoing flow, no artificial victim pathology.",
+      "observed": "Float to conserve energy and raise an arm for help. If able, move across the flow into adjacent breaking waves before angling back to shore."
+    }
   },
   "Z12-P65": {
     "file": "neon-sequence-z12-p65.jpg",
@@ -2034,5 +2072,180 @@
     "asset_sha256": "952f6107e44d0f5110c334da4b34005b4654d852f315bb68ff4b8a4a2ee5c330",
     "observed": "Close sun-facing blinds, drink safe water while alert, use a cool damp cloth and go with a companion to a cooler occupied building.",
     "visual_limit": "A fan cannot make a dangerously hot room safe. New confusion, collapse or suspected heat stroke requires immediate cooling and emergency assistance."
+  },
+  "Z08-P22": {
+    "file": "neon-sequence-z08-p22.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z08-P22",
+    "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Unheated visually typical damp river stones, rough dry rocks and visibly fissured rock left undisturbed. Person rejects loose stones for heating entirely, sets known metal food-safe pot over stable outdoor heat source, watches a rolling boil. Never heat, drop, transfer, strike or use any stone. No fabricated rock classification by appearance.",
+    "asset_sha256": "4fd9ceb693491a60cd0d23e4124bbf819a778ff7170a8b52a25f5891bdcac192",
+    "observed": "The hiker leaves river and visibly cracked rocks where they lie, then boils water in an intact known heat-safe pot on a grate.",
+    "visual_limit": "A visually sound stone may still fracture under heat. No hot-stone treatment is established here."
+  },
+  "Z10-P55": {
+    "file": "neon-sequence-z10-p55.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z10-P55",
+    "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Outdoor emergency response training: severe allergy scenario with alert adult seated following their personal plan, points helper to their own clearly identifiable two-pack labeled epinephrine auto-injectors; companion telephones emergency care, another stays beside patient and monitors breathing and time while waiting for professional help. No operational injection mechanics, no prescribed dose or counterfeit device. No standing or walking about.",
+    "asset_sha256": "7bc7e28752aaacbc0cd22663a21a6b9ab760fe3a073bc90ceb30c47d5fce06c7",
+    "observed": "An alert person indicates the personal medicine case. Companions obtain the person's prescribed device, call for emergency care and monitor breathing and time.",
+    "visual_limit": "For suspected anaphylaxis use prescribed epinephrine promptly according to the personal plan and device directions. These pictures do not teach device operation."
+  },
+  "Z12-P51": {
+    "file": "neon-sequence-z12-p51.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z12-P51",
+    "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Bog walker with single boot caught in shallow mud near sturdy dry bank. Stop struggling, balance with companion on firm land for support; free one foot slowly without force then return cautiously by same shallow route to dry ground. No ropes, no deep quicksand, no person risking themselves in mud.",
+    "asset_sha256": "7b2a6f3f129a7b345296d86114417bda924731b70e3423d63aeb15bc32286121",
+    "observed": "The walker stops, steadies against a partner on firm ground, eases one boot free and retreats along the shallow approach.",
+    "visual_limit": "A helper must stay on sound ground. Deep entrapment or inability to release the foot safely requires specialist rescue."
+  },
+  "Z06-P23": {
+    "file": "neon-sequence-z06-p23.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z06-P23",
+    "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. A hiker sees an unknown living ground bird from afar, stops a child and leashed dog well back, bypasses it on the established trail, leaves bird and vegetation undisturbed. No handling or chasing and not an identification plate.",
+    "asset_sha256": "3bc7246e4d313a296ab8a81f5064dcdfab7b1dc978501c445607d7232d24501d",
+    "observed": "A family stops with its dog when a ground bird appears, gives it room and continues on the established trail.",
+    "visual_limit": "This staged illustration teaches distance. It cannot establish species or authorize handling."
+  },
+  "Z13-P11": {
+    "file": "neon-sequence-z13-p11.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z13-P11",
+    "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Closed visibly damaged stationary household backup battery enclosure in farm outbuilding. Family notices from outside and retreats, children and pets kept away, contact qualified trained service from a safe location. Never enter, no flames, no illustrated wiring or battery repair. Compare unrelated safe portable lighting in occupied room.",
+    "asset_sha256": "339669a9f4b01337ca67f04d63c53d01e916673a19ea3e53cea43b240a70399d",
+    "observed": "The family stays outside the damaged battery enclosure, holds children and the dog back and calls qualified service. Indoors they use a separate portable lamp.",
+    "visual_limit": "Do not enter a suspected fume or fire hazard or handle a leaking battery. A closed enclosure does not establish adequate ventilation."
+  },
+  "Z15-P48": {
+    "file": "neon-sequence-z15-p48.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z15-P48",
+    "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Official shelter-in-place order indicated by radio. Family takes pets indoors, closes windows and doors; adult turns off forced air at wall thermostat only if official directions say so. Move to designated room with radio and wait for official clearance. Show no outdoor sampling or handling hazardous chemicals; no universal guarantee of sealed room safety.",
+    "asset_sha256": "634435bdbbff8463b73e6ce174901c53987c252b800f6cafebde6eb26db5341a",
+    "observed": "The family brings people and pets inside, closes openings, follows ventilation instructions and listens together for updated orders.",
+    "visual_limit": "Use this sequence only when authorities direct sheltering. Required room and ventilation settings depend on the release."
+  },
+  "Z10-P72": {
+    "file": "neon-sequence-z10-p72.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z10-P72",
+    "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Non-diagnostic first aid education, adult on trail with ear pain asks a companion for help. Set cotton swab/tweezers aside with unmistakable stop gesture. Patient rests, keeps ear untouched and dry, helper arranges prompt clinical care. No insertion, drops, probing or ear irrigation. Fourth scene professional clinic entrance.",
+    "asset_sha256": "f2d9528a1f56feaf761588b4aca5767d69b41672f35a3e1803bba68b500dbee9",
+    "observed": "The patient stops a companion from using probes or drops, rests and seeks clinical evaluation.",
+    "visual_limit": "Do not probe the ear or nose or attempt blind removal. Button batteries, magnets and serious symptoms need immediate care."
+  },
+  "Z10-P35": {
+    "file": "neon-sequence-z10-p35.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z10-P35",
+    "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Emergency first aid: remotely injured adult already supine on dry sleeping pad. Helpers prevent unnecessary movement, maintain warmth with loose insulation, repeatedly check breathing and responsiveness while arranging professional transport. Person remains supine throughout; do not lift legs, force alignment, bind pelvis or stage improvised carry or assess specific fracture. No artificial pathology.",
+    "asset_sha256": "2e58c2e7f478fe25bce00524cb4c7ca32c2793e071646dba155c5af55cb8a542",
+    "observed": "Helpers avoid moving the injured person, watch breathing, insulate the body and arrange urgent transport while continuing observation.",
+    "visual_limit": "The pictures show immediate care for a breathing casualty. They cannot diagnose a fracture or teach a pelvis binder or carry."
+  },
+  "Z13-P22": {
+    "file": "neon-sequence-z13-p22.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z13-P22",
+    "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Wood stove in house starts making abnormal noise with smoke from chimney. Family gets out, closes door as they leave and waits outdoors for fire service; later in daytime certified chimney sweep inspects from safely supported position, family remains on ground. No firefighting, roof climbing or opening stove. No DIY flue maintenance.",
+    "asset_sha256": "47efa5b393e99515e31497198bd720ff39d3cdff05a0adf94053ca6ecab579aa",
+    "observed": "A family notices suspected chimney trouble, leaves, closes the door and waits outside for firefighters. A qualified person later inspects the chimney.",
+    "visual_limit": "Do not investigate smoke from inside or re-enter before clearance. Routine inspection requires appropriate training and equipment."
+  },
+  "Z08-P43": {
+    "file": "neon-sequence-z08-p43.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z08-P43",
+    "prompt": "Four to six detailed black-and-white realistic field manual panels, chronological, accurate posture and grip, no wording, labels or numerals. Person in woodland sees brittle dried unidentified plant stalk with seed head, stops before touching it, sets collecting bag aside; compares distant view from trail and leaves it standing. No fictional claims of botanical identification, no tasting or contact.",
+    "asset_sha256": "714dcb8d6bf8b567b0e2594203fe093c368684d6092ec4f509830cf549cbe27b",
+    "observed": "The hiker stops beside an unidentified dead stalk, leaves the collecting bag unused and walks away with the plant undisturbed.",
+    "visual_limit": "This illustration teaches leaving an unknown plant in place. Dead stems cannot establish edibility or material safety."
+  },
+  "Z02-P39": {
+    "file": "neon-sequence-z02-p39.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z02-P39",
+    "prompt": "Realistic detailed black-and-white instructional field illustration. Distinct chronological material, action, check and final result. No words or decorative detail. A realistic side by side of two small detached deadwood ridge poles on the ground: one crumbly with obvious rot, one cracked and splintered, and a separate intact short pole. Hands crumble decayed end and leave damaged poles out of the shelter; sound short pole rests securely in stable low natural forks, users manually check from outside low open frame without crawling underneath. Four distinct instructional frames. No strength rating.",
+    "asset_sha256": "e6a71246239b713bf72a08cfb532f48dd2cb9ff8d6692aeaf1d94ceeb146941e",
+    "observed": "Compare crumbly wood and deeply split wood with an intact short pole on the ground. Seat the intact pole in low supports and check from outside.",
+    "visual_limit": "Reject a damaged or shifting frame. A hand check cannot establish strength under wind, snow or a heavy roof."
+  },
+  "shelter-natural-leanto": {
+    "file": "neon-sequence-shelter-natural-leanto.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "shelter-natural-leanto",
+    "prompt": "Realistic detailed black-and-white instructional field illustration. Distinct chronological material, action, check and final result. No words or decorative detail. Field manual construction comparison, miniature realistic cutaway of low open-sided lean-to built using stable natural forked supports. Show short rafters leaning one way, first row of overlapped detached bark shingles along low drip edge, second higher row overlapping from above like roof tiles, side section with rain running down and off low edge beyond dry ground bedding; prevent gaps. No cutting live plants, no heavy logs overhead. Maintain open exit.",
+    "asset_sha256": "cf617bf830fb64a3da33907caa2b4c902d661458319eaa9587a48bcfd3d31b6f",
+    "observed": "Seat the rail in stable natural forks; lay short rafters and start overlapping loose bark at the lowest edge. The higher row laps over the lower. Water sheds beyond the bed.",
+    "visual_limit": "Leave a wide open exit. Do not cut live bark, add heavy overhead logs or assume the frame can take snow loads."
+  },
+  "rain": {
+    "file": "neon-sequence-rain.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "rain",
+    "prompt": "Realistic detailed black-and-white instructional field illustration. Distinct chronological material, action, check and final result. No words or decorative detail. One rain cover made of a salvaged sound waterproof sheet. First frame check high well-drained land out of gully. Next secure sheet at two heights on sound supports; hand draws taut, lower edge overhangs dry bedding by clear distance, dappled rain drips down-slope onto bare ground. Cross-section shows bed above runoff and drip falling OUTSIDE. No trench digging. Demonstrate geometry, no words.",
+    "asset_sha256": "048863c53f62f27acf4314a59b1c5f18f59d86f81c88982b152af10edcfe398a",
+    "observed": "Choose ground above runoff. Pitch the intact sheet sloping in one direction. Keep the lower edge beyond the dry bedding so drops land downhill outside it.",
+    "visual_limit": "The sheet and ties are salvaged or equipped options. Use the natural overlapping roof only where suitable supports and cover exist."
+  },
+  "food-primitive-preservation": {
+    "file": "neon-sequence-food-primitive-preservation.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "food-primitive-preservation",
+    "prompt": "Realistic detailed black-and-white instructional field illustration. Distinct chronological material, action, check and final result. No words or decorative detail. Detailed North American fruit drying demonstration for KNOWN washed edible apple slices, with clean identified food-contact slatted or screened rack held above ground on low stable supports and separate fine insect screen held above food. Show fabricating rack from clean food-safe materials, spreading equally thin slices singly without overlap, covering without touching fruit, taking rack under shelter at night, and cooling a piece before bending/checking for moisture. No meat, fish, jerky, smoke, dirty wood or guaranteed preservation. Emphasize weather dependency in pictures.",
+    "asset_sha256": "8b67b1d00b99f29c9eed84e715e8cd84335f5309d8d06775713086aa74beb8b0",
+    "observed": "Raise a clean food-safe drying screen on supports. Arrange thin known fruit slices in one layer, suspend insect screening above them and carry the rack indoors before night moisture. Cool a sample before checking it.",
+    "visual_limit": "The pictured screen, frame fasteners and slicing tool are equipped inputs. Use only a tested fruit-specific process in suitable hot dry weather. A bend test alone cannot establish shelf stability."
+  },
+  "wood-working": {
+    "file": "neon-sequence-wood-working.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "wood-working",
+    "prompt": "Realistic detailed black-and-white instructional field illustration. Distinct chronological material, action, check and final result. No words or decorative detail. No-metal hand fabrication of a blunt digging stick from hand-gathered sound loose wood. Sort solid tapered stick vs one with crumbling decay; sit on firm ground and gently rub the tip with small strokes against a stationary rough natural rock away from fingers, rotate and smooth, compare rounded blunt tip and probe loose garden soil without striking. Separate inset of another naturally forked stick for gathering light loose material, no sharp points, blades, carving knife, suspended hot loads, percussion or weapon use.",
+    "asset_sha256": "9cba77d0a0ad073a5bfc11f8b55cd5a9fe91dcdc32171ac25de7079c53e64201",
+    "observed": "Leave crumbling wood behind. Gently rub and turn an intact loose stick against a stable rough stone to smooth a blunt end. Use it lightly in soft soil; a natural fork gathers light material.",
+    "visual_limit": "Avoid generating dust. Stop if the wood splits or requires force. This light tool is unsuitable for striking, supporting people or carrying a hot load."
+  },
+  "shelter-snow-trench": {
+    "file": "neon-sequence-shelter-snow-trench.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "shelter-snow-trench",
+    "prompt": "Realistic detailed black-and-white instructional field illustration. Distinct chronological material, action, check and final result. No words or decorative detail. Side cross sections plus outdoor field illustration of open-top shallow snow wind shelter for an exhausted hiker. Choose level non-avalanche ground, clear a shallow sleeping place with gloved hands or found broad piece of sound wood, place snow on windward side making a low open bank, lay deep dry natural ground insulation, show low seated adults behind bank with sky and open exit visible. No roof, overhead snow, flame, or entry into snow cavity. Never use live-tree wells.",
+    "asset_sha256": "c502c58f8436b58575af013a39c843df6bce7e1e53e616e9d5930f451d017846",
+    "observed": "On level stable ground, move snow toward the windward side with gloved hands or a broad found piece of wood. Lay deep dry insulating material and keep the sky and exit open.",
+    "visual_limit": "Shallow open protection requires suitable terrain, insulation and adequate dexterity. Avoid tree wells, avalanche terrain, drifts that bury the opening and all unverified overhead snow."
+  },
+  "Z10-P23": {
+    "file": "neon-sequence-z10-p23.jpg",
+    "medium": "Generated instructional illustration",
+    "source_topic": "Z10-P23",
+    "prompt": "Realistic detailed black-and-white instructional field illustration. Distinct chronological material, action, check and final result. No words or decorative detail. First-aid training with no diagnostic image: a person with a previously cleaned covered shallow forearm wound checks the skin around dressing each day with clean hands; points out increasing pain to a partner, notes time and seeks clinic urgently when worsening or fever. Keep clean dressing, no incision, draining, antibiotics or simulated definitive pathology. No blood or cellular details.",
+    "asset_sha256": "0ac8a3db22f8df2cf12f43b959b4f067220084764f7b52003c5014d07fdf0f23",
+    "observed": "Check around the covered wound with clean hands, note changes over time and seek prompt professional assessment for increasing pain or illness.",
+    "visual_limit": "The drawing teaches observation and referral. It cannot identify infection severity or sepsis. Do not wait for another check when the person is worsening."
+  },
+  "Z08-P07": {
+    "file": "nps-tar-point-migmatite.jpg",
+    "asset_sha256": "12f10b034afce42e3445d380695f8102ff4a28591c9d5b42be5787b405d6a4ee",
+    "source": "National Park Service, Geology, Voyageurs National Park, Tar Point migmatite.",
+    "original_url": "https://www.nps.gov/voya/learn/nature/geology.htm",
+    "medium": "Documentary reference",
+    "credit": "NPS."
+  },
+  "Z06-P26": {
+    "file": "nps-moose-track-comparison.jpg",
+    "asset_sha256": "7579de094528d944602795e08d375d8347e5c326c71967811ce76a9cf9c3e3bf",
+    "source": "National Park Service, Guess the Animal Track.",
+    "original_url": "https://www.nps.gov/articles/000/animaltracks.htm",
+    "medium": "Documentary reference",
+    "credit": "NPS exhibit.",
+    "detail": {
+      "file": "nps-gait-walk-gallop-bound.jpg",
+      "asset_sha256": "ef2310985da3204e2e49fa002876b55cde40a6227f04fcb7e58c970e567c1fee",
+      "source": "NPS Track Makers Copy Page, p. 3",
+      "original_url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Track%20Makers%20Copy%20Page.pdf"
+    }
   }
 }

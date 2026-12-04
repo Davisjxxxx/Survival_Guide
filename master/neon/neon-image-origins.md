@@ -155,3 +155,11 @@ lake-ice-white-clear-core.jpg reproduces the photographic subpanel 1c from [Weyh
 * nrcan-thunder-bay-scale.jpg — Natural Resources Canada, CanTopo 052A06, edition 08. Cropped map and distance legend, unchanged relative scale. Contains information licensed under the Open Government Licence – Canada. https://open.canada.ca/en/open-government-licence-canada https://ftp.maps.canada.ca/pub/nrcan_rncan/raster/topographic/50k/052/a/06/052a06_0800_cantopo_pdf.zip
 
 * nws-vero-beach-rip.jpg — National Weather Service, Rip Current Photos, Florida following Hurricane Jeanne. Dennis Decker, Warning Coordination Meteorologist, NWS Melbourne, FL. https://www.weather.gov/images/safety/photo/hurrjeanne3.jpg https://www.weather.gov/safety/ripcurrent-photos
+
+* fisherman-threading-public-domain.png — Mariana Ruiz Villarreal (LadyofHats), Double Fisherman’s knot (2006), public domain. https://commons.wikimedia.org/wiki/File:Double_Fisherman%27s_knot.svg
+
+* nps-tar-point-migmatite.jpg — National Park Service, Geology, Voyageurs National Park, Tar Point migmatite. https://www.nps.gov/voya/learn/nature/geology.htm
+
+* nps-moose-track-comparison.jpg — National Park Service, Guess the Animal Track. https://www.nps.gov/articles/000/animaltracks.htm
+
+* nps-gait-walk-gallop-bound.jpg — NPS, Track Makers, page 3. https://www.nps.gov/common/uploads/teachers/lessonplans/Track%20Makers%20Copy%20Page.pdf

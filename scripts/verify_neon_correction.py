@@ -21,7 +21,18 @@ EXTRA_SCOPE = {
     "CR-013": ["water-source-options", "water-media-assembly", "water-optional-media",
                "water-clarifier-flow", "water-clean-zones", "Z04-P01", "Z04-P18", "Z04-P25", "Z04-P41"],
     "CR-014": ["water-primitive-vessels"],
-    "CR-018": ["shelter-quinzhee"],
+    "CR-018": ["shelter-quinzhee", "Z02-P39", "Z02-P41", "Z02-P42", "Z02-P43"],
+    "CR-007": ["Z10-P46", "Z12-P06"],
+    "CR-008": ["Z12-P14", "lake-ice-core-comparison"],
+    "CR-010": ["Z01-P06", "Z01-P07", "Z01-P12"],
+    "CR-012": ["Z05-P123-field", "winter-plant-photos"],
+    "CR-015": ["Z08-P38", "Z09-P12"],
+    "CR-019": ["Z11-P11", "Z11-P21", "Z11-P67"],
+    "CR-020": ["Z04-P44", "Z04-P03"],
+    "CR-021": ["Z02-P47", "Z09-P35"],
+    "CR-024": ["Z14-P23", "Z14-P28", "Z14-P29", "Z14-P60", "Z14-P73", "Z14-P76"],
+    "CR-031": ["Z07-P14", "Z07-P17", "Z07-P21", "Z07-P23", "Z07-P25"],
+    "CR-034": ["Z02-P09", "Z02-P27", "Z02-P37", "Z02-P55"],
     "CR-025": [],
     "CR-027": ["handwash-outdoor", "water-clean-zones"],
     "CR-035": ["utilities-without-power", "Z13-P06"],
@@ -179,7 +190,10 @@ def register_rows(receipts, baseline, cross_links, unillustrated):
             ids.update(k for k in old_topics["three-season"] if k.endswith("-views") and k.removesuffix("-views") in before)
         if key == "CR-035":
             ids.update(k for k in union if k.startswith(("Z13-", "Z15-")))
+        if key == "CR-036":
+            ids.add("winter-plant-photos")
         if key == "CR-041":
+            ids.update(read_json(DATA / "shared-action-details.json"))
             ids.update(item["technique_id"] for item in cross_links)
         if key == "CR-042":
             ids.update(item[0] for item in unillustrated["practical"])
@@ -299,6 +313,30 @@ def collect_visual_findings(evidence, delivery, receipts):
                 writer.writerow([kind, key, receipt["folios"][key], row["check"],
                                  row["visible_action"], row["remaining_visual_limit"], "; ".join(assets)])
                 seen += 1
+        plates = read_json(DATA / "procedure-plates.json")
+        with (DATA / "plate-visual-checks.csv").open(newline="", encoding="utf-8") as reviewed:
+            results = list(csv.DictReader(reviewed))
+        for kind, receipt in receipts.items():
+            for finding in results:
+                parent = finding["parent"]
+                if parent not in receipt["folios"]:
+                    continue
+                filename = plates[parent]["image"][0]
+                matches = []
+                for suffix in ("-views", "-sequence"):
+                    key = parent + suffix
+                    page = delivery / kind / "reader" / (key + ".html")
+                    if key not in receipt["folios"] or not page.exists():
+                        continue
+                    card = BeautifulSoup(page.read_text(), "html.parser").article
+                    if any(Path(img["src"]).name == filename for img in card.select("img")):
+                        matches.append(key)
+                if len(matches) != 1:
+                    raise ValueError(f"Ambiguous reviewed plate: {kind}/{parent}: {matches}")
+                key = matches[0]
+                writer.writerow([kind, key, receipt["folios"][key], finding["check"],
+                                 finding["visible_action"], finding["remaining_visual_limit"], filename])
+                seen += 1
     return seen
 
 
@@ -312,8 +350,9 @@ def collect_cross_references(evidence, delivery, receipts):
         writer = csv.writer(stream)
         writer.writerow(fields)
         for kind, receipt in receipts.items():
-            articles = html_index(delivery / kind, targets | set(reviews))
-            for source, review in reviews.items():
+            articles = html_index(delivery / kind, receipt["folios"])
+            for source in sorted(set(articles) | set(reviews)):
+                review = reviews.get(source, {"checkpoint_target_review": []})
                 article = articles.get(source)
                 for target, verdict, _ in review["checkpoint_target_review"]:
                     writer.writerow([kind, source, receipt["folios"].get(source), target, verdict, "", "", "", ""])
@@ -321,11 +360,11 @@ def collect_cross_references(evidence, delivery, receipts):
                     continue
                 for anchor in article.select(".related a[href]"):
                     label = anchor.get_text(" ", strip=True)
-                    if not label.startswith(("Illustrated action", "Background")):
+                    if not label.startswith(("Illustrated", "Background")):
                         continue
                     key = Path(anchor["href"]).stem
                     art = [Path(img["src"]).name for img in articles[key].select("img")] if key in articles else []
-                    if label.startswith("Illustrated action") and not art:
+                    if label.startswith("Illustrated") and not art:
                         raise ValueError(f"Illustrated action has no artwork: {kind}/{source} → {key}")
                     writer.writerow([kind, source, receipt["folios"][source], "", "", key,
                                      receipt["folios"].get(key), label, "; ".join(art)])
