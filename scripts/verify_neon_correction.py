@@ -193,7 +193,7 @@ def register_rows(receipts, baseline, cross_links, unillustrated):
                     if CALL_OR_RULE.search(tag.get_text(" ", strip=True)):
                         ids.add(topic)
         ids &= union | set.union(*(set(receipt["before_folios"]) for receipt in receipts.values()))
-        ids.update(k + "-views" for k in list(ids) if k + "-views" in union)
+        ids.update(k + suffix for k in list(ids) for suffix in ("-views", "-sequence", "-field") if k + suffix in union)
         row["affected_topic_inventory"] = "; ".join(sorted(ids))
         row["implementation"] = refs[key][0]
         row["remaining_limitations"] = refs[key][1]
@@ -351,8 +351,8 @@ def main():
         if args.checkpoint:
             old = read_json(source / "NEON-RECEIPT.json")
             expected = {
-                "three-season": ("f6c6abd01f2bb1affb49cebed02a9226850c2e0b", "e4265c8dff94572215ecbfe227aa5a2494c6bf0abf51d5a722d98705583df4b5"),
-                "winter": ("e61a34fcfc4e197652f5ecd6f9a781f44ac40451", "4fbf87e6214383bd25825b6dd4bc0c4393bed7c6372be8ebb7538a4acd358e46"),
+                "three-season": ("872a2a926482a438516514ea504f5f7e84b829d1", "10a72c40423109927ff0ea7728f158365777ef6b0d4b0d95575f6da275144104"),
+                "winter": ("71fb2b86b1f6cad29e02af8d0927621fcadbe12d", "c282c65a6f43c9945d58ee2808b7568bfe330e921609feff8763427c9af21b60"),
             }[key]
             if (old["source_commit"], digest(source / file_name(key))) != expected:
                 raise ValueError(f"Unexpected continuation checkpoint for {key}")

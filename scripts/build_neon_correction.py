@@ -125,7 +125,7 @@ def render_lesson(key, item):
 def field_photo_page(key, title, photos, winter, label):
     page = render_lesson(key, {
         "title": title, "topic": "Documented field photographs", "steps": [],
-        "stop": ("Compare the dormant structures with the growing-season evidence. Snow, broken stems "
+        "stop": ("Check the recorded seasons. Growing-season examples cannot identify a dormant plant. Snow, broken stems "
                  "and missing leaves can hide essential characters. Leave uncertain plants in place."
                  if winter else "Compare the whole plant, attachment, leaves and reproductive structures "
                  "with a regional key. A matching feature or photograph cannot establish edibility."),
@@ -605,7 +605,7 @@ def run(browser, kind, baseline, other, output):
     winter_galleries = []
     for parent, photos in documentary.items():
         dormant = [item for item in photos if item.get("winter")]
-        if kind == "winter" and parent not in order and not dormant:
+        if kind == "winter" and parent not in order and not dormant and parent != "Z05-P123":
             continue
         key = parent + "-field"
         origin = articles.get(parent) or other_articles.get(parent)
@@ -614,7 +614,7 @@ def run(browser, kind, baseline, other, output):
         title = origin.h2.get_text(" ", strip=True)
         selected = photos
         if kind == "winter":
-            selected = dormant + [item for item in photos if not item.get("winter")][:2]
+            selected = photos if parent == "Z05-P123" else dormant + [item for item in photos if not item.get("winter")][:2]
         if any(item["asset"] not in available for item in selected):
             raise ValueError(f"Missing documentary photograph for {parent}")
         articles[key] = field_photo_page(key, title, selected, kind == "winter", label)
@@ -675,7 +675,7 @@ def run(browser, kind, baseline, other, output):
             target = link["href"].removesuffix(".html")
             link.string = f'{link.get_text(" ", strip=True)} · p. {numbers[target]}'
     for parent, key in illustrated_steps.items():
-        append_related(articles[parent], key, f'Illustrated steps · {articles[key].h2.get_text(" ", strip=True)} · p. {numbers[key]}')
+        append_related(articles[parent], key, f'Illustrated steps · p. {numbers[key]}')
         append_related(articles[key], parent, f'Procedure · p. {numbers[parent]}')
     cover = parse((baseline / "reader/index.html").read_text(encoding="utf-8")).article
     field = cover.select_one("ol.contents")
