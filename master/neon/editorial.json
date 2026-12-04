@@ -105,9 +105,9 @@
       "If the setup tips, leaks or cannot reach a sustained rolling boil, stop. Use a known-safe supply or an appropriate separately verified treatment option."
     ],
     "Z12-P46": [
-      "Keep a stable heat-safe vessel outdoors, screened from dangerous wind and well away from anything that can burn. Wait until bubbles churn vigorously across the whole surface.",
-      "Maintain that full rolling boil for three minutes above 6,500 ft. Where elevation is uncertain and may exceed that limit, use the longer time if it can be measured.",
-      "Cool covered. Keep the untreated scoop and container separate from the treated water."
+      "Keep the known heat-safe vessel stable outdoors away from anything that can burn. Wait until bubbles surge across the whole surface.",
+      "Hold the rolling boil for at least one minute, or three minutes above 6,500 ft (about 2,000 m). If elevation is unknown and may exceed that level, choose the longer interval. Use a reliable time reference when available. If you cannot establish elapsed time or sustain the boil, do not assume treatment is complete.",
+      "Cool covered. Keep the raw scoop and untreated holding vessel away from the treated water."
     ],
     "Z09-P31": [
       "Isolate waste well away from drinking water, food, trails, camp and drainage paths. Choose pack-out where required or where soil is frozen, saturated, shallow or flood-prone.",
@@ -193,6 +193,16 @@
       "Pick a small loose, straight-grained log already showing a slight end split. Support it on stable level ground so it cannot roll. Make a thick hardwood wedge by choosing a naturally tapered piece, smoothing the tip on rough stone and rejecting cracks, deep knots or a chipped driving face.",
       "Seat the wedge lightly into the existing split by hand. Remove fingers and keep hands and feet clear of the line of the split and possible rebounds. Use a sound wooden mallet with light controlled blows.",
       "Stop if the wedge mushrooms, flakes, bounces or crosses the grain. Do not increase force on a loaded tree or hung-up branch. Use ready loose kindling or a proper rated tool when the small wedge is insufficient."
+    ],
+    "Z02-P46": [
+      "Get anyone out from under a sagging or stressed cover before checking a loose anchor. If conditions are already dangerous, move to shelter instead of repairing it in the storm.",
+      "In mild weather, check the line from a safe position and see whether the stake has moved. Use firm ground or a stable low natural anchor. Pad rough edges, keep loads light and the line clear of the walking route.",
+      "Pull gently while outside the shelter. If cord, seam or anchor moves or frays, relax the load and move to other cover. Do not rely on a tested-by-hand utility anchorage under high winds or heavy snow."
+    ],
+    "Z09-P23": [
+      "Look for sound, already loose straight-grained deadwood. Leave split, spongy or spring-loaded pieces. A rough flat stone can abrade a blunt taper without a knife.",
+      "Push a light peg into suitable soil by hand. For light bundling, trap a short sound toggle through a loose loop and test by hand. Keep it unloaded if the wood cracks or the loop slips.",
+      "Use a stable cooking support that is independently safe for its heat, vessel and load. Do not improvise an overhead pot hanger from an unidentified fork, utility tie or untested notch."
     ]
   },
   "related": {
@@ -304,6 +314,7 @@
       "heat-care"
     ],
     "Z04-P51": [
+      "water-clean-zones",
       "Z10-P27"
     ],
     "Z13-P50": [
@@ -411,6 +422,67 @@
     ],
     "Z12-P16": [
       "Z12-P18"
+    ],
+    "Z02-P15": [
+      "Z11-P41"
+    ],
+    "Z04-P30": [
+      "Z04-P48",
+      "snow-water"
+    ],
+    "Z04-P27": [
+      "snow-water",
+      "boil"
+    ],
+    "Z04-P28": [
+      "snow-water"
+    ],
+    "Z04-P26": [
+      "snow-water"
+    ],
+    "Z11-P11": [
+      "Z11-P20"
+    ],
+    "Z02-P42": [
+      "shelter-quinzhee",
+      "shelter-snow-trench"
+    ],
+    "Z09-P01": [
+      "wood-working"
+    ],
+    "Z09-P32": [
+      "Z09-P23"
+    ],
+    "Z12-P05": [
+      "cold-care"
+    ],
+    "Z02-P24": [
+      "rain",
+      "Z02-P46"
+    ],
+    "Z14-P17": [
+      "Z14-P16"
+    ],
+    "Z13-P32": [
+      "utilities-without-power"
+    ],
+    "Z15-P10": [
+      "utilities-without-power"
+    ],
+    "sanitation": [
+      "sanitation-cathole-check"
+    ],
+    "Z03-P35": [
+      "tend"
+    ],
+    "Z03-P43": [
+      "Z11-P61"
+    ],
+    "Z11-P37": [
+      "Z11-P38-views"
+    ],
+    "Z12-P37": [
+      "Z11-P38-views"
     ]
   },
   "copy": {
@@ -453,6 +525,16 @@
     },
     "Z02-P47": {
       ".lede": "A smooth support can bridge a small split in an unloaded pole for a short trial. Keep an exit open. Change shelters if the repair slips or the weather can overload it."
+    },
+    "fire-plow": {
+      ".lede": "Warmth and dry insulation come first. This method needs a blunt shaft, a dry base with a shallow groove, prepared tinder and a safe outdoor site. If rubbing a groove in soft wood with a rough stone fails, change methods."
+    },
+    "friction-fire": {
+      ".lede": "Set up only at a controllable outdoor site. Use dry loose materials, low hand pressure and extinguishing water. If you cannot assemble a dry hearth or sound plant-fiber tie, prioritize shelter and dry insulation.",
+      ".layout figure:nth-of-type(2) figcaption p": "Rub the spindle smooth and blunt below. Form a shallow hearth socket and an open notch with a suitable known edge or abrasive surface. Seat the bark catch under the notch. Stop if you cannot make the opening without unsafe stone work."
+    },
+    "Z11-P14": {
+      ".lede": "Start with the north reference printed in the map margin. True north, the grid axis and the local magnetic direction are separate. Use current local declination when setting an equipped compass."
     }
   },
   "inline_figures": {
@@ -532,10 +614,6 @@
       "neon-boil-support.jpg",
       "Reject the damaged coating. Center a sound heat-safe pot on a stable steel support over an outdoor fire. Wait until bubbles surge across the surface."
     ],
-    "Z04-P51": [
-      "neon-water-work-zones.jpg",
-      "Separate a raw-work rock from protected clean supplies. Keep the raw pot on the raw side, wash hands away from the stream, then close the clean pot without touching its interior."
-    ],
     "Z12-P18": [
       "neon-ice-shore-choice.jpg",
       "Open current and tracks on snow warn of hidden weakness. The party turns along firm shore and regroups out of reach of the edge."
@@ -551,6 +629,158 @@
     "Z12-P52": [
       "neon-wetland-clothing.jpg",
       "Choose breezy dry ground away from stagnant water. Fasten cuffs, tuck trousers, and check clothing and skin."
+    ],
+    "Z02-P53": [
+      "neon-clear-exit.jpg",
+      "Identify equipment in the doorway. Move it to one side from a safe position and keep the whole walking path clear."
+    ],
+    "Z04-P48": [
+      "neon-keep-water-liquid.jpg",
+      "Wrap a clean closed drinking-water bottle in dry insulation and keep it inside outer layers. Inspect the closure and any drinking tube for ice damage. Keep the clean rim away from raw water."
+    ],
+    "Z11-P41": [
+      "neon-valley-fog.jpg",
+      "From higher ground, see fog pool below. Choose a broad dry bench clear of a bank, tree fall, crest exposure and flood routes."
+    ],
+    "Z11-P20": [
+      "neon-lost-snow.jpg",
+      "Stop the group as blowing snow hides the trail. Keep insulated on recognizable ground, place a bright marker and stay together."
+    ],
+    "Z09-P23": [
+      "neon-loose-wood-tools.jpg",
+      "Select sound loose wood, abrade a blunt taper, place the unladen peg by hand, and use a separate short toggle only for a light bundle."
+    ],
+    "Z10-P20": [
+      "neon-minor-wound.jpg",
+      "Reserve safe water, rinse the simulated shallow scrape and cover it with a clean pad held by a broad loose wrap. Check the skin beyond the wrap."
+    ],
+    "Z02-P46": [
+      "neon-ground-anchor.jpg",
+      "Check a loose stake with light force. Use sound existing solid ground or rock when appropriate. Pad sharp contact, keep the line low and test from outside."
+    ],
+    "fire-plow": [
+      "neon-fire-plow.jpg",
+      "Dry base, blunt shaft and dry tinder. Prepare a shallow groove, push the shaft along it while braced, then move only a persistent ember into the tinder."
+    ],
+    "Z14-P48": [
+      "neon-reject-untested-canning.jpg",
+      "All three depicted proposals are rejected for shelf-stable canning: small pressure cooker, oven jars and open-kettle filling. Never use a seal as proof of safety."
+    ],
+    "Z02-P45": [
+      "neon-snow-roof.jpg",
+      "Wet snow builds up. Roof sag and pole movement can precede failure. Leave early and go to a safe refuge. Keep everyone away from the loaded roof."
+    ],
+    "Z14-P16": [
+      "neon-frost-row.jpg",
+      "Build low supports over the row. Lay the cloth over the supports rather than plants, secure every lower edge, and open the frame when conditions allow."
+    ],
+    "Z14-P17": [
+      "neon-cold-frame.jpg",
+      "Place trays in an unheated box, check warmth in sun, use a stable prop from outside and keep the open vent clear."
+    ],
+    "Z14-P18": [
+      "neon-seed-saving.jpg",
+      "Separate dry known pods from damaged ones, shell into a clean tray, spread and inspect seeds, and pack confirmed dry seed into its own identified packet."
+    ],
+    "Z02-P28": [
+      "neon-reflective-ground.jpg",
+      "Start with thick ground insulation. Put dry insulation around the casualty first. Use the reflective layer loosely on top, with the face clear. Check beneath it for condensation."
+    ],
+    "Z02-P24": [
+      "neon-rain-salvage.jpg",
+      "Site the cover on firm ground above runoff. Protect the low tie-out and vent or check the gap. A sagging water pocket requires unloading the cover from safety or leaving."
+    ],
+    "Z11-P14": [
+      "neon-north-relationship.svg",
+      "Compare grid north, true north and the local magnetic direction. The sketched angles are illustrative only."
+    ],
+    "Z11-P21": [
+      "neon-ely-scale.jpg",
+      "USGS Ely map margin with printed 1:24,000 scale. Use the original scale bar or verify scaling after printing. No route or current declination can be inferred."
+    ],
+    "Z14-P40": [
+      "neon-daylight-pantry.jpg",
+      "Keep the refrigerator closed. Choose known shelf-stable food and stored safe water in daylight, and share the outage meeting place with the household."
+    ],
+    "Z09-P12": [
+      "neon-cord-motion.jpg",
+      "Stagger two bast bundles, pinch the completed junction, twist one ply, and carry it across the other. The next turn locks the two plies with the reverse wrapping direction."
+    ],
+    "Z10-P38": [
+      "neon-eye-drain.jpg",
+      "Simulation of a chemical splash response. Tilt the affected eye lower. Pour a gentle stream at the bridge of the nose beside that eye, and let it flow outward away from the unaffected eye."
+    ],
+    "Z01-P08": [
+      "neon-gather-head-count.jpg",
+      "Stop together, look for and count each person face to face, keep children beside an adult, and check everyone again before leaving."
+    ],
+    "Z14-P33": [
+      "neon-root-trays.jpg",
+      "Sort sound dry produce, keep potatoes and carrots in their own suitable locations above a damp floor, and discard soft or spoiled produce. Use the crop-specific temperature and humidity limits before storage."
+    ],
+    "Z08-P28": [
+      "neon-cook-limit.jpg",
+      "Keep the raw bark collector off heat. Use only known heat-safe food-contact equipment over a stable outdoor setup and protect cooled water in separate clean storage."
+    ],
+    "Z12-P46": [
+      "neon-boil-time.svg",
+      "Wait for bubbles across the whole surface. Hold the rolling boil for one minute, or three minutes above 6,500 ft (about 2,000 m). If the boil breaks before the target, bring it back and restart the time."
+    ],
+    "Z03-P04": [
+      "neon-put-out-fire.jpg",
+      "Outdoor fire shutdown. Wet the entire ash bed, stir from the edge, wet again, and check for remaining warmth with a hand held above the ashes. Repeat until cold."
+    ],
+    "Z03-P35": [
+      "neon-snow-fire-failure.jpg",
+      "Fire sinks as snow melts around the base. Start only on a lawful stable surface. Leave the snow setup and use dry layers if a safe fire site is unavailable."
+    ],
+    "Z15-P16": [
+      "neon-tornado-interior.jpg",
+      "Move indoors and down to the lowest available safe interior room. Stay away from windows, get low and protect the head and neck."
+    ],
+    "Z02-P34": [
+      "neon-fabric-failure.jpg",
+      "Inspect fabric and edges before relying on the cover. Peeling backing, seepage and a sagging wet canopy are reasons to change sites or covers."
+    ],
+    "Z08-P35": [
+      "neon-wood-decay.jpg",
+      "Compare loose split pieces by hand, including dry solid grain, crumbly decay and a small piece that abrades without crumbling. Leave standing or loaded wood alone."
+    ],
+    "Z06-P44": [
+      "neon-bear-space.jpg",
+      "Stay together, increase distance from wildlife and move food and scented items into approved storage when available. Respect local site closures and storage rules."
+    ],
+    "Z02-P23": [
+      "neon-body-heat-loss.jpg",
+      "Put dry material underneath, block moving air, change wet layers when dry covering is ready, and protect warm dry insulation from the exposed surroundings."
+    ],
+    "Z04-P18": [
+      "neon-reject-runoff.jpg",
+      "Reject drains below crops, road runoff with an oil sheen and livestock access. Walk away and look for a less suspect source. A visual check cannot rule out chemicals."
+    ],
+    "Z10-P06": [
+      "neon-patient-trend.jpg",
+      "Staged observation before and after care. Keep the patient in sight, compare breathing and responsiveness, and pass changes to the next caregiver whether or not a written log exists."
+    ],
+    "Z04-P45": [
+      "neon-wash-safe-vessel.jpg",
+      "Reject prior chemical containers. Wash and rinse a known food-grade vessel before approved sanitation, then cap it. Use the directions for the sanitizer and its contact time."
+    ],
+    "Z08-P32": [
+      "neon-unstable-ground.jpg",
+      "Recognize a scoured bank, ground depression and split face from firm ground. Move inland to an established route before trying another crossing."
+    ],
+    "Z09-P26": [
+      "neon-spring-pole-avoid.jpg",
+      "Identify trapped, bowed or hanging wood from a distance. Back the group away and choose an established route around the hazard."
+    ],
+    "Z12-P43": [
+      "neon-avoid-loose-slope.jpg",
+      "Stop short of the loose slope, find the stable established alternative and keep clear of the debris runout. Turn back if a route is unsafe."
+    ],
+    "Z03-P43": [
+      "neon-signal-ground.jpg",
+      "Use natural contrast on firm, open ground. Gather conspicuous material, make the marker from a safe position and keep the group together. Use it when burning is hazardous."
     ]
   },
   "retire_per_asset": {
@@ -567,8 +797,7 @@
       "Z04-P32"
     ],
     "water-cloth.jpg": [
-      "water",
-      "Z04-P33"
+      "water"
     ],
     "bed-material.jpg": [
       "bedding"
@@ -650,12 +879,8 @@
     "produce-wash.jpg": [],
     "dvids-6402854.jpg": [],
     "action-high-water-mark.jpg": [],
-    "reverse-wrap.jpg": [
-      "fiber-ties-views"
-    ],
-    "overlap-fibers.jpg": [
-      "fiber-ties-views"
-    ],
+    "reverse-wrap.jpg": [],
+    "overlap-fibers.jpg": [],
     "bow-drill-assembly.jpg": [],
     "fire1.jpg": [
       "Z03-P12"
@@ -665,6 +890,54 @@
     ],
     "fire-plow.png": [
       "fire-plow"
+    ],
+    "fridge-thermometer.jpg": [
+      "Z14-P39"
+    ],
+    "winter-clear.jpg": [
+      "exhaust"
+    ],
+    "winter-marker.jpg": [
+      "winter"
+    ],
+    "forest-saw-offside.jpg": [
+      "Z09-P25-views"
+    ],
+    "field-tarp-tent.jpg": [
+      "Z02-P32-views"
+    ],
+    "cellar-bins.jpg": [
+      "Z14-P25"
+    ],
+    "fallen-rock.jpg": [
+      "Z02-P17-views"
+    ],
+    "dvids-5052297.jpg": [
+      "Z02-P50"
+    ],
+    "feather-stick.jpg": [
+      "Z03-P17-views"
+    ],
+    "dvids-1115990.jpg": [
+      "Z11-P61"
+    ],
+    "road-barrier.jpg": [
+      "Z15-P25"
+    ],
+    "particulate-respirator.jpg": [
+      "Z10-P74"
+    ],
+    "scorched-outlet.jpg": [
+      "Z13-P17"
+    ],
+    "Z11-P38-cumulonimbus-noaa.jpg": [
+      "Z11-P38-views"
+    ],
+    "field-cold-frame.jpg": [
+      "Z14-P09-views"
+    ],
+    "action-seedling.jpg": [
+      "Z14-P09-views"
     ]
   },
   "drop_related": {
@@ -685,6 +958,12 @@
     ],
     "Z02-P15": [
       "Z11-P41-views"
+    ],
+    "Z11-P11": [
+      "Z11-P41"
+    ],
+    "Z04-P46": [
+      "Z04-P49"
     ]
   },
   "first_actions": {
@@ -705,13 +984,49 @@
     "Z04-P38": "Use the cleanest known-safe supply first. A filter without a sound seal, verified integrity and the required treatment cannot serve as the only water plan.",
     "Z02-P08": "Reduce exertion and move into deep natural shade on firm ground. Loosen or remove excess layers and watch for altered alertness. Use safe drinking water when alert and swallowing normally.",
     "Z06-P36": "Keep the boat ashore if there is unsafe wind, waves, ice, or no properly fitted flotation. If going out is justified and equipped, fasten the vest before any boarding and keep your weight low.",
-    "Z12-P18": "Stay on land. Watch for open water near inlets, dark seams, snow-hidden channels or tracks that disappear toward open ice. No single cue or track proves safe ice."
+    "Z12-P18": "Stay on land. Watch for open water near inlets, dark seams, snow-hidden channels or tracks that disappear toward open ice. No single cue or track proves safe ice.",
+    "Z01-P14": "Walk the intended route and locate a safe stopping place, distinct landmarks and a simple signal point. Identify a hand-signal or check-in fallback before relying on a device.",
+    "Z02-P20": "Leave exposed ridges, open summits and water edges immediately when thunder threatens. Reach a substantial enclosed building or a hard-topped, enclosed vehicle when safely accessible. A tent or open shelter does not provide adequate lightning protection.",
+    "Z03-P28": "Preserve warmth with dry insulation and a windbreak if you have no suitable stove. For an equipped plan, check conditions, fuel and the temperature and elevation limits of the actual model. Observe any fire restrictions that apply.",
+    "Z03-P44": "Select a bare outdoor practice space with no access to dry surface or overhead fuels, where a trained observer can supervise and fully extinguish test embers. Cancel in unsafe weather or if control is unavailable, and confirm permission before lighting.",
+    "Z05-P114": "Leave unidentified mushrooms alone. A sponge, branching shape or absence of gills cannot establish edibility. Use the regional key and accession only for expert-led comparison of known specimens.",
+    "Z06-P42": "If you cannot keep fish clean and cold immediately, do not keep it for later. When a legally retained catch can be handled safely, cool it promptly with clean ice and keep it out of warm surface water.",
+    "Z07-P24": "Keep everyone clear of the hazard. From stable land, note the last confirmed landmark, direction and distance. If a coordinate device works, record its datum and format while remaining in that safe place.",
+    "Z08-P47": "Leave dusty, toxic-looking, unknown or contaminated material untouched. Inspect sound loose candidates for their physical suitability from a safe place. Before gathering, check whether the material may legally be collected.",
+    "Z08-P57": "Stop before entering a gravel pit, quarry or unstable bank. Stay clear of edges, loose faces and active equipment. On private land, confirm permission and remain outside posted or restricted areas.",
+    "Z09-P08": "Stop forcing the stuck item. Relieve the load or change position without hands in the release path. A knife or ordinary screwdriver can break or slip if used as a pry bar. Use an appropriate lever only when the load and support are safe.",
+    "Z10-P67": "Clear nearby hazards if safe and protect the head with soft material. Keep the person from falling where possible without restraining their limbs. Note when the seizure began or use a clock if one is available.",
+    "Z12-P55": "Choose an inland route. If the next dry escape or return is uncertain, turn back before entering a narrow cove, cave or tidal cut. A local forecast, chart and clock can inform route choice when available but do not clear a trapped exit.",
+    "Z13-P69": "Leave wet, damaged, energized or gas-smelling areas and keep others away. Use only familiar non-invasive homeowner actions on confirmed dry and undamaged equipment. Arrange qualified work for gas, electrical, well or septic systems.",
+    "Z13-P15": "Agree on a safe meeting place and an in-person check-in route before separation. Treat cordless phones and Wi-Fi as unavailable during an electrical outage unless known backup power is working. Use available mobile communications as a backup.",
+    "Z14-P65": "Use ready-to-eat stable food when safe thawing and cooking cannot be completed. For equipped thawing, keep raw foods separate and use a refrigerator at or below 40°F, a leakproof bag in cold water changed every 30 minutes, or microwave thawing with immediate cooking. Never thaw perishables on a counter.",
+    "Z15-P40": "Get an overheated person into the coolest safe place that is reachable now. Use shade and immediate cooling while arranging a cooler destination. When services are available, confirm open cooling sites and safe access early.",
+    "Z14-P40": "Keep the fridge and freezer shut. Set up a daylight work area with known shelf-stable food and stored safe water. Use temperature and time evidence separately to decide whether perishable food can be kept.",
+    "Z01-P16": "Observe changes in wind, visibility, water and temperature and leave exposed terrain before a known route deteriorates. Use available official alerts or a working radio to confirm reported conditions.",
+    "Z02-P45": "Leave the shelter early when wet snow begins to load the roof, the fabric sags, or poles shift. Warn others from outside. Move to a safe structure or wind shelter away from the loaded roof.",
+    "Z03-P35": "Watch for sagging, sinking and melt around a fire base on otherwise safe ground. Do not try to catch a tipping pot or burning material. Extinguish safely and abandon the setup if the snow base softens."
   },
   "conditions": {
     "Z10-P17": {
       "Materials and prerequisites": "Use continual force with a hand and the cleanest cloth available. A clean dressing and blood barrier can help when carried.",
       "Check the result": "Look for slowed or stopped visible bleeding. Keep effective pressure on the source, preserve breathing and watch for signs of shock.",
       "Stop or change course": "Do not release effective pressure prematurely. With another helper, exchange hands smoothly while keeping constant downward force."
+    },
+    "Z04-P51": {
+      "Stop or change course": "Use sealed ready-to-feed infant formula when appropriate if you lack safe water to mix powdered formula exactly as instructed. Use a known potable source for wounds and oral care. Seek prompt help through a safe relay or in-person care when necessary."
     }
+  },
+  "secondary_figures": {
+    "Z14-P12": [
+      "neon-mulch-section.jpg",
+      "Cross-section: a 2–4 in. mulch layer intercepts splash. Keep bare soil around the stem. Use an actual 2–4 in. reference if available."
+    ],
+    "Z11-P14": [
+      "neon-ely-north.jpg",
+      "USGS Ely 1965 sheet, 1986 magnetic reference. Read the printed symbols as an example. Obtain the current declination separately."
+    ]
+  },
+  "danger_frames": {
+    "Z14-P48": 3
   }
 }

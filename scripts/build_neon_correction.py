@@ -190,6 +190,16 @@ def update_article(key, article, edited, available):
     inline = edited.get("inline_figures", {}).get(key) or INLINE_FIGURES.get(key)
     if inline and inline[0] in available:
         attach_figure(article, inline)
+        if key in edited.get("secondary_figures", {}):
+            primary = article.select_one(".neon-plate")
+            extra = edited["secondary_figures"][key]
+            if extra[0] not in available:
+                raise ValueError(f"Missing supporting illustration {extra[0]}")
+            primary.insert_after(parse(field_figure(*extra, compact=True)).figure)
+        if count := edited.get("danger_frames", {}).get(key):
+            figure = article.select_one(".neon-plate")
+            symbols = '<span>×</span>' * count
+            add_fragment(figure, f'<div class="neon-caution-frames" aria-hidden="true">{symbols}</div>')
     for target in edited.get("drop_related", {}).get(key, []):
         for link in article.select(f'.related a[href="{target}.html"]'):
             link.decompose()
@@ -296,6 +306,44 @@ def append_related(article, target, label):
     p = parse('<p class="related neon-route"></p>').p
     p.append(link_for(target, label))
     article.footer.insert_before(p)
+
+
+def apply_cross_reference_review(article, review, available_articles, numbers):
+    if not review:
+        return
+    retained = {}
+    for target, verdict, _ in review["checkpoint_target_review"]:
+        retained[target] = verdict
+        if target.endswith("-views"):
+            retained.setdefault(target.removesuffix("-views"), verdict)
+    for paragraph in list(article.select(".related")):
+        for link in list(paragraph.select("a[href]")):
+            match = VIEW_LINK.match(link["href"])
+            if not match:
+                continue
+            verdict = retained.get(match[1])
+            if verdict in {"misleading or irrelevant", "superseded"}:
+                link.decompose()
+            elif verdict in {"background-only", "text-only context"}:
+                old = link.get_text(" ", strip=True)
+                if not old.startswith("Background"):
+                    link.string = f"Background · {old}"
+        if not paragraph.select("a[href]"):
+            paragraph.decompose()
+    action = review.get("supported_action")
+    if action:
+        target, summary = action
+        if target == article["id"] or target not in numbers:
+            return
+        if not available_articles[target].select("img"):
+            return
+        href = target + ".html"
+        label = f"Illustrated action · {summary} · p. {numbers[target]}"
+        existing = article.select_one(f'.related a[href="{href}"]')
+        if existing:
+            existing.string = label
+        else:
+            append_related(article, target, label)
 
 
 def select_views(kind, articles, other):
@@ -428,7 +476,7 @@ def update_references(output, lessons, sources):
             dd.append(f' · Specialist review remains open ({row["hold"]}).')
         dl.append(dd)
     add_fragment(section, '<ul><li><a href="records/neon-image-origins.md">Correction illustration origins</a></li>'
-                 '<li><a href="records/NEON_CORRECTION_REGISTER.csv">Neon correction register</a></li>'
+                 '<li><a href="records/NEON_CORRECTION_REGISTER.csv">Neon correction register</a></li><li><a href="records/cross-reference-review.json">Illustrated reference review</a></li>'
                  '<li><a href="reference-library/manuals/USDA-Complete-Guide-to-Home-Canning-Guide-1.pdf">USDA guide 1 PDF</a></li></ul>')
     page.write_text(str(soup), encoding="utf-8")
 
@@ -474,7 +522,7 @@ def run(browser, kind, baseline, other, output):
             if not (assets / name).exists():
                 shutil.copyfile(shared / "reader/assets" / name, assets / name)
     shutil.copytree(shared / "reference-library/manuals", output / "reference-library/manuals", dirs_exist_ok=True)
-    for name in ("NEON_CORRECTION_REGISTER.csv", "neon-image-origins.md"):
+    for name in ("NEON_CORRECTION_REGISTER.csv", "neon-image-origins.md", "cross-reference-review.json"):
         shutil.copyfile(DATA / name, record / name)
     # Keep documentary photo credits when bringing selected Three-Season plates into Winter.
     if kind == "winter":
@@ -486,6 +534,7 @@ def run(browser, kind, baseline, other, output):
 
     lessons = read_json(DATA / "lessons.json")
     edited = read_json(DATA / "editorial.json")
+    reviewed_routes = read_json(DATA / "cross-reference-review.json")
     available = {path.name for path in assets.iterdir()}
     label = receipt["edition"]
     dropped = set()
@@ -550,6 +599,8 @@ def run(browser, kind, baseline, other, output):
             ):
                 append_related(article, "utilities-without-power", f'Zero-power actions · p. {numbers["utilities-without-power"]}')
             for target in edited["related"].get(key, []):
+                if target not in numbers:
+                    continue
                 append_related(article, target, f'{articles[target].h2.get_text(" ", strip=True)} · p. {numbers[target]}')
             if is_canning(key):
                 append_related(article, "canning-print-reference", f'Canning process reference · p. {numbers["canning-print-reference"]}')
@@ -560,6 +611,7 @@ def run(browser, kind, baseline, other, output):
                     group.insert(0, "See also · ")
         if key in lessons and lessons[key]["topic"].startswith("Natural water"):
             append_related(article, "boil", f'Follow with microbial treatment · p. {numbers["boil"]}')
+        apply_cross_reference_review(article, reviewed_routes.get(key), articles, numbers)
         correct_links(article, numbers, dropped)
         footer = article.footer
         page_span = footer.find_all("span", recursive=False)[-1]

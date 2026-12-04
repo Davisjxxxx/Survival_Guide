@@ -79,3 +79,53 @@
   #Z10-P18 .neon-plate img, #Z09-P29 .neon-plate img, #Z12-P52 .neon-plate img { height:2.2in; }
   #friction-fire .neon-plate img { height:2.85in; }
 }
+.neon-caution-frames { display: grid; grid-template-columns: repeat(3,1fr); position:absolute; inset:0 0 auto; pointer-events:none; }
+.neon-caution-frames span { text-align:center; color:#9d2116; font:bold 7.5rem/.8 Arial,sans-serif; text-shadow:0 0 2px white; }
+.neon-plate:has(.neon-caution-frames) { position:relative; }
+@media print {
+  #Z04-P51 .neon-plate img { height:1.75in; }
+  #Z12-P52 .neon-plate img, #Z08-P21 .neon-plate img, #Z15-P30 .neon-plate img { height:1.72in; }
+  #Z02-P53 .neon-plate img, #Z04-P48 .neon-plate img, #Z02-P45 .neon-plate img,
+  #Z11-P41 .neon-plate img, #Z11-P20 .neon-plate img, #Z10-P20 .neon-plate img,
+  #Z02-P46 .neon-plate img, #Z09-P23 .neon-plate img { height:2.05in; }
+  #Z14-P48 .neon-plate img { height:1.77in; }
+  .neon-caution-frames span { font-size:80pt; }
+  #Z14-P12 .neon-plate:not(.compact-plate) img, #sanitation .neon-plate:not(.compact-plate) img { height:2.2in; }
+}
+@media print {
+  #Z14-P16 .neon-plate img, #Z14-P17 .neon-plate img, #Z14-P18 .neon-plate img,
+  #Z02-P28 .neon-plate img, #Z02-P24 .neon-plate img, #Z14-P40 .neon-plate img, #Z09-P12 .neon-plate img,
+  #Z06-P02 .neon-plate img, #Z12-P19 .neon-plate img, #Z13-P32 .neon-plate img, #Z15-P10 .neon-plate img { height:2.05in; }
+  #Z11-P14 .neon-plate:not(.compact-plate) img { height:1.65in; }
+  #Z11-P21 .neon-plate img { height:1.3in; }
+}
+@media print {
+  #fire-plow .neon-plate img { height:2.5in; }
+  #Z15-P10 .neon-plate img, #Z14-P12 .neon-plate:not(.compact-plate) img { height:1.75in; }
+  #Z14-P12 .neon-plate.compact-plate img { height:1.15in; }
+  #Z01-P08 .neon-plate img, #Z14-P33 .neon-plate img, #Z08-P28 .neon-plate img, #Z10-P38 .neon-plate img,
+  #Z04-P26 .neon-plate img { height:2in; }
+}
+@media print {
+  #Z12-P46 .neon-plate img { height:1.9in; }
+  #Z04-P38 .conditions, #Z12-P46 .conditions { margin-block:.045in; }
+}
+
+@media print {
+#Z03-P04 .neon-plate img,
+#Z03-P35 .neon-plate img,
+#Z15-P16 .neon-plate img,
+#Z02-P34 .neon-plate img,
+#Z08-P35 .neon-plate img,
+#Z06-P44 .neon-plate img,
+#Z02-P23 .neon-plate img,
+#Z04-P18 .neon-plate img,
+#Z10-P06 .neon-plate img,
+#Z04-P45 .neon-plate img,
+#Z01-P08 .neon-plate img,
+#Z08-P32 .neon-plate img,
+#Z09-P26 .neon-plate img,
+#Z12-P43 .neon-plate img,
+#Z03-P43 .neon-plate img,
+#Z10-P38 .neon-plate img { height: 1.72in; }
+}

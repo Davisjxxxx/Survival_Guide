@@ -3,7 +3,6 @@
 import argparse
 from collections import Counter
 import csv
-from hashlib import sha256
 import json
 from pathlib import Path
 import shutil
@@ -58,6 +57,11 @@ def proof_links(pdf):
     return links, unresolved
 
 
+def raster_repetition(pdf):
+    images = Counter(image["digest"] for page in pdf for image in page.get_image_info(hashes=True))
+    return sum(images.values()), sum(images.values()) - len(images)
+
+
 def html_missing(base):
     missing = []
     for page in [base / "references.html", *sorted((base / "reader").glob("*.html"))]:
@@ -68,9 +72,9 @@ def html_missing(base):
     return missing
 
 
-def check(edition, base, before):
+def check(edition, base, before, previous_folios=None):
     receipt = read_json(base / "NEON-RECEIPT.json")
-    previous = html_index(before, receipt["before_folios"])
+    previous = html_index(before, previous_folios or receipt["before_folios"])
     current = html_index(base, receipt["folios"])
     assets = base / "reader/assets"
     retired = []
@@ -110,9 +114,7 @@ def check(edition, base, before):
                 repeated_pairs.append(key)
     missing = html_missing(base)
     with pymupdf.open(base / file_name(edition)) as pdf:
-        images = Counter(sha256(image["digest"]).hexdigest() for page in pdf
-                         for image in page.get_image_info(hashes=True))
-        placements = sum(images.values())
+        placements, repeats = raster_repetition(pdf)
         dead_reference = sum("(offline reference)" in page.get_text() for page in pdf)
         links, unresolved = proof_links(pdf)
         cover = pdf[0].get_text()
@@ -135,13 +137,17 @@ def check(edition, base, before):
             f"{edition}: missing={missing[:10]}, retired={retired[:10]}, duplicates={repeated_pairs[:10]}, "
             f"dead print={dead_reference}, broken print={unresolved}, folios={folio_mismatch[:10]}"
         )
+    with pymupdf.open(before / file_name(edition)) as pdf:
+        checkpoint_placements, checkpoint_repeats = raster_repetition(pdf)
     return receipt, changed, {
         "pdf_pages": receipt["pdf_validation"]["pages"], "links": links,
         "broken_local_reader_links": len(missing), "broken_print_destinations": unresolved,
         "named_retired_operational_placements": retired, "consecutive_duplicate_views": repeated_pairs,
         "offline_only_print_strings": dead_reference, "raster_placements": placements,
-        "raster_repetitions": placements - len(images),
-        "raster_repetition_rate": round((placements - len(images)) / placements, 4),
+        "raster_repetitions": repeats,
+        "raster_repetition_rate": round(repeats / placements, 4),
+        "raster_repetition_below_ten_percent": repeats * 10 < placements,
+        "checkpoint_raster_repetition_rate": round(checkpoint_repeats / checkpoint_placements, 4),
         "substantive_changes": len(changed), "opening_actions_flagged_for_manual_review": comms_risk,
         "holds_preserved": True,
     }
@@ -149,6 +155,7 @@ def check(edition, base, before):
 
 def register_rows(receipts, baseline, cross_links, unillustrated):
     refs = read_json(DATA / "dispositions.json")
+    disposition = read_json(DATA / "closure-status.json")
     topics = {kind: set(receipt["folios"]) for kind, receipt in receipts.items()}
     union = set.union(*topics.values())
     old_topics = {kind: set(receipt["before_folios"]) for kind, receipt in receipts.items()}
@@ -187,12 +194,20 @@ def register_rows(receipts, baseline, cross_links, unillustrated):
         row["affected_topic_inventory"] = "; ".join(sorted(ids))
         row["implementation"] = refs[key][0]
         row["remaining_limitations"] = refs[key][1]
-        row["disposition"] = "OPEN — PARTIAL IMPLEMENTATION"
+        row["disposition"] = disposition.get(key, "PARTIAL")
+        row["closure_evidence"] = ""
+        if row["disposition"] == "CLOSED":
+            row["closure_evidence"] = refs[key][2]
         for kind, receipt in receipts.items():
             for field, target in [("before_folios", "before"), ("folios", "after")]:
                 values = receipt[field]
                 locations = (f"{topic}={values[topic]}" for topic in sorted(ids) if topic in values)
                 row[f"{kind}_{target}_folio_map"] = "; ".join(locations)
+            if "checkpoint_folios" in receipt:
+                values = receipt["checkpoint_folios"]
+                row[f"{kind}_checkpoint_folio_map"] = "; ".join(
+                    f"{topic}={values[topic]}" for topic in sorted(ids) if topic in values
+                )
     return register
 
 
@@ -216,12 +231,11 @@ def handle_compact(evidence, destination, receipts):
     out = evidence / "compact"
     out.mkdir()
     short = [
-        ("CR-001", "Z10-P42"), ("CR-002", "Z14-P46"), ("CR-003", "Z10-P17"),
-        ("CR-004", "boil"), ("CR-006", "Z04-P33"), ("CR-008", "water-barriers"),
-        ("CR-009", "sanitation"), ("CR-010", "first-actions"),
-        ("CR-013", "water-natural-filter"), ("CR-018", "shelter-debris-hut"),
-        ("CR-021", "Z09-P35"), ("CR-022", "bleeding"), ("CR-024", "food-primitive-preservation"),
-        ("CR-039", "snow-water"), ("CR-044", "contents"), ("CR-044", "exhaust")
+        ("CR-001", "Z12-P05"), ("CR-002", "Z14-P48"), ("CR-004", "Z04-P47"), ("CR-004", "Z12-P46"),
+        ("CR-008", "Z12-P18"), ("CR-009", "sanitation-cathole-check"), ("CR-013", "water-natural-filter"),
+        ("CR-013", "water-clarifier-flow"), ("CR-014", "water-primitive-vessels"), ("CR-015", "Z09-P12"),
+        ("CR-017", "friction-fire"), ("CR-020", "Z04-P38"), ("CR-021", "Z02-P47"),
+        ("CR-022", "Z10-P20"), ("CR-026", "Z10-P38"), ("CR-028", "Z11-P41")
     ]
     font = ImageFont.truetype("DejaVuSans.ttf", 22)
     small = ImageFont.truetype("DejaVuSans.ttf", 16)
@@ -235,7 +249,8 @@ def handle_compact(evidence, destination, receipts):
                 y = 65 + 807 * (offset // 2)
                 draw.text((x, y), f"{group} · {key}", fill="#192920", font=font)
                 for i, (phase, map_key) in enumerate([("before", "before_folios"), ("after", "folios")]):
-                    number = 1 if key == "contents" else receipt[map_key].get(key)
+                    numbers = receipt.get("checkpoint_folios", receipt[map_key]) if phase == "before" else receipt[map_key]
+                    number = 1 if key == "contents" else numbers.get(key)
                     file = evidence / "pages" / kind / phase / f"p{number or 0:04d}.png"
                     draw.text((x, y + 33 + i * 380),
                               f"{phase.title()} · p. {number}" if number else "Before · new topic",
@@ -247,7 +262,8 @@ def handle_compact(evidence, destination, receipts):
                     elif number:
                         draw.text((x, y + 68 + i * 380), "Page listed in the register", fill="#444", font=small)
             sheet.save(out / f"{kind}-{idx // 4 + 1}.jpg", quality=87)
-    for name in ("NEON_CORRECTION_REGISTER_CLOSURE.csv", "render-validation.json", "rendered-pages.csv"):
+    for name in ("NEON_CORRECTION_REGISTER_CLOSURE.csv", "render-validation.json", "rendered-pages.csv",
+                 "closure-counts.json", "preliminary-visual-checks.csv", "cross-reference-results.csv"):
         shutil.copyfile(evidence / name, out / name)
     (out / "START-HERE.txt").write_text(
         "Neon correction candidate - comparative visual evidence\n"
@@ -259,6 +275,59 @@ def handle_compact(evidence, destination, receipts):
     archive(destination, members(out))
 
 
+def collect_visual_findings(evidence, delivery, receipts):
+    """Index actually reviewed procedural artwork against the final rendered folios."""
+    source = DATA / "visual-findings.csv"
+    with source.open(newline="", encoding="utf-8") as stream:
+        assessments = list(csv.DictReader(stream))
+    seen = 0
+    with (evidence / "preliminary-visual-checks.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["edition", "topic", "folio", "check", "visible_action", "remaining_visual_limit", "assets"])
+        for kind, receipt in receipts.items():
+            articles = html_index(delivery / kind, (a["topic"] for a in assessments))
+            for row in assessments:
+                key = row["topic"]
+                if key not in articles:
+                    continue
+                assets = [Path(img["src"]).name for img in articles[key].select("img")]
+                if not assets and row["check"] != "BLOCKED":
+                    raise ValueError(f"Missing reviewed artwork: {kind}/{key}")
+                writer.writerow([kind, key, receipt["folios"][key], row["check"],
+                                 row["visible_action"], row["remaining_visual_limit"], "; ".join(assets)])
+                seen += 1
+    return seen
+
+
+def collect_cross_references(evidence, delivery, receipts):
+    reviews = read_json(DATA / "cross-reference-review.json")
+    targets = {target for review in reviews.values() for target, _, _ in review["checkpoint_target_review"]}
+    targets.update(review["supported_action"][0] for review in reviews.values() if review.get("supported_action"))
+    fields = ("edition", "topic", "source_folio", "checkpoint_destination", "checkpoint_action_review",
+              "current_destination", "destination_folio", "rendered_label", "destination_artwork")
+    with (evidence / "cross-reference-results.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(fields)
+        for kind, receipt in receipts.items():
+            articles = html_index(delivery / kind, targets | set(reviews))
+            for source, review in reviews.items():
+                article = articles.get(source)
+                for target, verdict, _ in review["checkpoint_target_review"]:
+                    writer.writerow([kind, source, receipt["folios"].get(source), target, verdict, "", "", "", ""])
+                if article is None:
+                    continue
+                for anchor in article.select(".related a[href]"):
+                    label = anchor.get_text(" ", strip=True)
+                    if not label.startswith(("Illustrated action", "Background")):
+                        continue
+                    key = Path(anchor["href"]).stem
+                    art = [Path(img["src"]).name for img in articles[key].select("img")] if key in articles else []
+                    if label.startswith("Illustrated action") and not art:
+                        raise ValueError(f"Illustrated action has no artwork: {kind}/{source} → {key}")
+                    writer.writerow([kind, source, receipt["folios"][source], "", "", key,
+                                     receipt["folios"].get(key), label, "; ".join(art)])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--three-season", type=Path, required=True)
@@ -268,12 +337,27 @@ def main():
     parser.add_argument("--cross-links", type=Path, required=True)
     parser.add_argument("--unillustrated", type=Path, required=True)
     parser.add_argument("--compact", type=Path)
+    parser.add_argument("--checkpoint", type=Path, help="Verified previous Neon edition folder containing both builds")
     args = parser.parse_args()
     args.evidence.mkdir(parents=True)
     baseline = {"three-season": args.three_season, "winter": args.winter}
     receipts, changes, quality = {}, {}, {}
-    for key, source in baseline.items():
-        receipts[key], changes[key], quality[key] = check(key, args.delivery / key, source)
+    comparison = {key: args.checkpoint / key if args.checkpoint else source for key, source in baseline.items()}
+    for key, source in comparison.items():
+        old = None
+        if args.checkpoint:
+            old = read_json(source / "NEON-RECEIPT.json")
+            expected = {
+                "three-season": ("f6c6abd01f2bb1affb49cebed02a9226850c2e0b", "e4265c8dff94572215ecbfe227aa5a2494c6bf0abf51d5a722d98705583df4b5"),
+                "winter": ("e61a34fcfc4e197652f5ecd6f9a781f44ac40451", "4fbf87e6214383bd25825b6dd4bc0c4393bed7c6372be8ebb7538a4acd358e46"),
+            }[key]
+            if (old["source_commit"], digest(source / file_name(key))) != expected:
+                raise ValueError(f"Unexpected continuation checkpoint for {key}")
+        receipts[key], changes[key], quality[key] = check(
+            key, args.delivery / key, source, old["folios"] if old else None
+        )
+        if old:
+            receipts[key]["checkpoint_folios"] = old["folios"]
     rows = register_rows(receipts, baseline, read_json(args.cross_links), read_json(args.unillustrated))
     path = args.evidence / "NEON_CORRECTION_REGISTER_CLOSURE.csv"
     with path.open("w", newline="", encoding="utf-8") as stream:
@@ -286,16 +370,25 @@ def main():
         writer.writerow(["edition", "version", "topic", "pdf_page", "relative_png"])
         for kind, changed in changes.items():
             receipt = receipts[kind]
+            previous_number = receipt.get("checkpoint_folios", receipt["before_folios"])
             selections = [
-                ("before", baseline[kind], set(changed) | set(receipt["dropped_views"]) | {"contents"},
-                 receipt["before_folios"] | {"contents": 1}),
+                ("before", comparison[kind],
+                 set(changed) | (set(previous_number) - set(receipt["folios"])) | {"contents"},
+                 previous_number | {"contents": 1}),
                 ("after", args.delivery / kind, set(changed) | {"contents"}, receipt["folios"] | {"contents": 1}),
             ]
             for mark, base, keys, folios in selections:
                 directory = args.evidence / "pages" / kind / mark
                 for key, number, name in render(directory, base / file_name(kind), sorted(keys), folios):
                     writer.writerow([kind, mark, key, number, f"pages/{kind}/{mark}/{name}"])
+    reviewed = collect_visual_findings(args.evidence, args.delivery, receipts)
+    collect_cross_references(args.evidence, args.delivery, receipts)
+    status_counts = Counter(row["disposition"] for row in rows)
+    if sum(status_counts.values()) != 45:
+        raise ValueError("Incomplete correction register")
+    (args.evidence / "closure-counts.json").write_text(json.dumps(status_counts, indent=2) + "\n")
     manifest(args.evidence)
+    print(f"{len(rows)} groups, {reviewed} edition-specific preliminary visual checks", flush=True)
     if args.compact:
         handle_compact(args.evidence, args.compact, receipts)
 

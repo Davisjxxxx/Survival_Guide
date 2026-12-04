@@ -57,3 +57,48 @@ Original pilot photographs and staged scenes retain the pilot asset inventory. D
 | neon-wood-wedge.jpg | Supported straight grain, unloaded hand seating, controlled tapping and split release on ground. |
 | neon-nosebleed.jpg | Simulation of forward positioning and pressure on the soft nostrils. |
 | neon-wetland-clothing.jpg | Dry raised position, exposed-skin barriers and a clothing check. |
+| neon-clear-exit.jpg | Clear gear out of the only opening, check full path width. |
+| neon-keep-water-liquid.jpg | Winter bottle insulation with covered cap and separate frozen hardware check. |
+| neon-valley-fog.jpg | Pooled valley fog, a dry higher bench, and terrain checks around the higher site. |
+| neon-lost-snow.jpg | Visual stop and group protection in snowfall with a contrasting marker. |
+| neon-loose-wood-tools.jpg | Blunt wood abrasion, light unloaded peg and utility toggle. |
+| neon-minor-wound.jpg | Staged clean-water rinse and cover on a simulated minor scrape. |
+| neon-ground-anchor.jpg | Loose stake and low existing rock, edge padding, and gentle utility tension check. |
+| neon-fire-plow.jpg | Base, dry shaft, groove action, persistent ember transfer. |
+| neon-mulch-section.jpg | Organic layer with a clear stem ring and soil cross-section. The 2–4 in. guideline is from UMN Extension. |
+| neon-reject-untested-canning.jpg | Three rejected proposals for shelf-stable canning. The live layout marks each with an X. |
+| neon-snow-roof.jpg | Loaded and sagging shelter, occupants leave without disturbing the roof from within. |
+| neon-cathole-side.jpg | Side and fill views of a clean practice hole; the depth reference is illustrative. |
+| neon-frost-row.jpg | Low hoops, light frost cover, secured edges, and opening after the weather changes. |
+| neon-seed-saving.jpg | Sound pods from known garden plants, dry shelling, culling, and storage. |
+| neon-shore-no-tool.jpg | No-tool group observes from stable land, turns away and settles in protected ground. |
+| neon-cord-motion.jpg | Close sequence of two staggered plies, pinch, twist and wrap. |
+| neon-cold-frame.jpg | Unheated box, temperature check and stable lid opening from outside. |
+| neon-shore-family.jpg | Adults keep children and pet close and take an inland route on firm ground. |
+| neon-daylight-pantry.jpg | Shut fridge, known safe supplies and daylight household fallback. |
+| neon-rain-salvage.jpg | Salvaged cover, pebble tie-out, drip slope and sag failure. |
+| neon-ice-outage.jpg | Avoid an ice-damaged wire, choose a clear land route and gather in dry refuge. |
+| neon-warm-room.jpg | Use an occupied room and dry layers, then check for moisture. |
+| neon-reflective-ground.jpg | First dry ground and body insulation, then loose reflective layer and a moisture check. |
+| neon-ely-north.jpg and neon-ely-scale.jpg | USGS Ely map ID 504440 (1965; 1986 margin), public-domain excerpts from the verified repository map. |
+| neon-north-relationship.svg | Existing foundation Z11-P14 geometry, with production identifier removed by the established plate cleanup. |
+| neon-snow-screen.jpg | Separate winter collection scene from bare land, with road/track contamination, known raw tray and clean reserve. |
+| neon-cook-limit.jpg | Raw bark collection, no raw bark on heat, equipped cookware and separate protected storage. |
+| neon-signal-ground.jpg | Natural materials for contrasting signals and keeping a group together across bare and snowy terrain. |
+| neon-root-trays.jpg | Sorting, separated storage trays, off-floor clearance and visual condition checks. Storage requirements remain crop-specific. |
+| neon-eye-drain.jpg | Staged eye rinse positioning with the affected eye lower. Gentle flow visibly crosses out from the bridge side without exposing the unaffected eye. Poison Control guidance, no injury images. |
+| neon-boil-time.svg | Supplemental clock and roller comparison based on the CDC emergency-water guidance. The stable vessel and rim/full-bubble photographs are on the accompanying boil pages. |
+| neon-put-out-fire.jpg | Generated instructional scene. Outdoor fire shutdown. Wet the entire ash bed, stir from the edge, wet again, and check for remaining warmth with a hand held above the ashes. Repeat until cold. |
+| neon-snow-fire-failure.jpg | Generated instructional scene. Fire sinks as snow melts around the base. Start only on a lawful stable surface. Leave the snow setup and use dry layers if a safe fire site is unavailable. |
+| neon-tornado-interior.jpg | Generated instructional scene. Move indoors and down to the lowest available safe interior room. Stay away from windows, get low and protect the head and neck. |
+| neon-fabric-failure.jpg | Generated instructional scene. Inspect fabric and edges before relying on the cover. Peeling backing, seepage and a sagging wet canopy are reasons to change sites or covers. |
+| neon-wood-decay.jpg | Generated instructional scene. Compare loose split pieces by hand, including dry solid grain, crumbly decay and a small piece that abrades without crumbling. Leave standing or loaded wood alone. |
+| neon-bear-space.jpg | Generated instructional scene. Stay together, increase distance from wildlife and move food and scented items into approved storage when available. Respect local site closures and storage rules. |
+| neon-body-heat-loss.jpg | Generated instructional scene. Put dry material underneath, block moving air, change wet layers when dry covering is ready, and protect warm dry insulation from the exposed surroundings. |
+| neon-reject-runoff.jpg | Generated instructional scene. Reject drains below crops, road runoff with an oil sheen and livestock access. Walk away and look for a less suspect source. A visual check cannot rule out chemicals. |
+| neon-patient-trend.jpg | Generated instructional scene. Staged observation before and after care. Keep the patient in sight, compare breathing and responsiveness, and pass changes to the next caregiver whether or not a written log exists. |
+| neon-wash-safe-vessel.jpg | Generated instructional scene. Reject prior chemical containers. Wash and rinse a known food-grade vessel before approved sanitation, then cap it. Use the directions for the sanitizer and its contact time. |
+| neon-gather-head-count.jpg | Generated instructional scene. Stop together, look for and count each person face to face, keep children beside an adult, and check everyone again before leaving. |
+| neon-unstable-ground.jpg | Generated instructional scene. Recognize a scoured bank, ground depression and split face from firm ground. Move inland to an established route before trying another crossing. |
+| neon-spring-pole-avoid.jpg | Generated instructional scene. Identify trapped, bowed or hanging wood from a distance. Back the group away and choose an established route around the hazard. |
+| neon-avoid-loose-slope.jpg | Generated instructional scene. Stop short of the loose slope, find the stable established alternative and keep clear of the debris runout. Turn back if a route is unsafe. |
