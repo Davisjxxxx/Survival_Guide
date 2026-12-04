@@ -338,7 +338,10 @@ def run(browser, edition, baseline, output, target_only):
         if digest(record / name) != digest(baseline / "records" / name):
             raise ValueError(f"Preserved record changed: {name}")
     shutil.copyfile(baseline / "NEON-RECEIPT.json", record / "VERIFIED-NEON-RECEIPT.json")
-    for name in ("NEON_CORRECTION_REGISTER_VERIFIED_20261204.csv", "RESIDUAL-REGISTER.csv", "image-origins.md"):
+    for name in (
+        "NEON_CORRECTION_REGISTER_VERIFIED_20261204.csv", "RESIDUAL-REGISTER.csv",
+        "image-origins.md", "generated-art.tsv", "plates.tsv",
+    ):
         shutil.copyfile(RESIDUAL / name, record / name)
     references = output / "references.html"
     reference_doc = parse(references.read_text())
