@@ -188,6 +188,11 @@
       "Choose breezy, dry, higher ground away from pools or stagnant marsh if it is safe. Reduce time in dense brush or high grass.",
       "Cover exposed skin with loose long sleeves and trousers if available. Close the gaps at cuffs and ankles. Check your skin and clothing regularly, and remove ticks using the applicable first aid directions.",
       "Use fine mesh and repellent as secondary barriers when available, according to directions. Avoid unverified mud or smoke methods, which can expose skin or lungs to other hazards."
+    ],
+    "Z09-P29": [
+      "Pick a small loose, straight-grained log already showing a slight end split. Support it on stable level ground so it cannot roll. Make a thick hardwood wedge by choosing a naturally tapered piece, smoothing the tip on rough stone and rejecting cracks, deep knots or a chipped driving face.",
+      "Seat the wedge lightly into the existing split by hand. Remove fingers and keep hands and feet clear of the line of the split and possible rebounds. Use a sound wooden mallet with light controlled blows.",
+      "Stop if the wedge mushrooms, flakes, bounces or crosses the grain. Do not increase force on a loaded tree or hung-up branch. Use ready loose kindling or a proper rated tool when the small wedge is insufficient."
     ]
   },
   "related": {
@@ -203,16 +208,19 @@
       "water-stone-boiling"
     ],
     "Z04-P05": [
-      "water-stone-boiling"
+      "boil",
+      "Z04-P47"
     ],
     "Z04-P33": [
-      "water-natural-filter"
+      "water-natural-filter",
+      "water-clarifier-flow"
     ],
     "Z04-P34": [
-      "water-natural-filter"
+      "water-natural-filter",
+      "water-clarifier-flow"
     ],
     "Z04-P42": [
-      "water-natural-filter"
+      "water-clarifier-flow"
     ],
     "Z08-P22": [
       "water-stone-boiling"
@@ -238,7 +246,7 @@
       "shelter-debris-hut"
     ],
     "Z02-P41": [
-      "shelter-natural-leanto"
+      "shelter-snow-trench"
     ],
     "Z02-P43": [
       "shelter-snow-trench",
@@ -299,13 +307,16 @@
       "Z10-P27"
     ],
     "Z13-P50": [
-      "Z10-P27"
+      "Z10-P27",
+      "Z04-P51"
     ],
     "Z15-P59": [
-      "Z10-P27"
+      "Z10-P27",
+      "Z04-P51"
     ],
     "Z14-P44": [
-      "Z10-P27"
+      "Z10-P27",
+      "Z04-P51"
     ],
     "Z04-P06": [
       "water-natural-filter"
@@ -314,13 +325,13 @@
       "water-natural-filter"
     ],
     "Z06-P02": [
-      "water-barriers"
+      "Z12-P18"
     ],
     "Z12-P18": [
       "water-barriers"
     ],
     "Z12-P19": [
-      "water-barriers"
+      "Z12-P18"
     ],
     "Z10-P42": [
       "cold-care"
@@ -335,7 +346,8 @@
       "boil"
     ],
     "Z12-P46": [
-      "boil"
+      "boil",
+      "Z04-P47"
     ],
     "Z08-P03": [
       "tools-stone-flake"
@@ -348,6 +360,57 @@
     ],
     "Z12-P04": [
       "Z02-P29"
+    ],
+    "Z08-P38": [
+      "fiber-ties"
+    ],
+    "Z08-P44": [
+      "fiber-ties"
+    ],
+    "Z08-P37": [
+      "fiber-ties"
+    ],
+    "Z09-P12": [
+      "fiber-ties"
+    ],
+    "Z04-P38": [
+      "boil"
+    ],
+    "Z02-P22": [
+      "Z02-P05"
+    ],
+    "Z12-P31": [
+      "Z02-P05"
+    ],
+    "Z12-P53": [
+      "Z02-P05"
+    ],
+    "Z12-P62": [
+      "Z06-P36"
+    ],
+    "Z03-P12": [
+      "friction-fire"
+    ],
+    "Z03-P27": [
+      "friction-fire"
+    ],
+    "Z03-P37": [
+      "friction-fire"
+    ],
+    "Z03-P17": [
+      "fire-hand-drill"
+    ],
+    "Z03-P26": [
+      "fire-hand-drill"
+    ],
+    "Z12-P14": [
+      "Z12-P18"
+    ],
+    "Z12-P15": [
+      "Z12-P18"
+    ],
+    "Z12-P16": [
+      "Z12-P18"
     ]
   },
   "copy": {
@@ -384,6 +447,12 @@
     },
     "Z10-P08": {
       ".lede": "Start compressions for an unresponsive adult who is not breathing normally. Use emergency communications and a defibrillator when available without waiting to start compressions."
+    },
+    "Z04-P38": {
+      ".lede": "This procedure needs a compatible manufactured cartridge, clean water, and its approved backflush fitting. Use an alternative source or stable outdoor boil when these are unavailable."
+    },
+    "Z02-P47": {
+      ".lede": "A smooth support can bridge a small split in an unloaded pole for a short trial. Keep an exit open. Change shelters if the repair slips or the weather can overload it."
     }
   },
   "inline_figures": {
@@ -430,6 +499,58 @@
     "Z02-P29": [
       "neon-layer-venting.jpg",
       "Vent outer layers while active, change a wet sock under shelter, and close the dry layers again before settling on insulated ground."
+    ],
+    "Z02-P05": [
+      "neon-flood-bench.jpg",
+      "Stop on firm high ground away from runoff debris, back out uphill along a known dry route, then gather on the broad dry bench well clear of the channel."
+    ],
+    "fiber-ties": [
+      "neon-bast-wrap.jpg",
+      "Tease long material from loosened fallen bast, moisten it lightly and separate it into two staggered bundles. Twist each ply and wrap those plies in the opposite direction. Overlap more fiber before a tapered end pulls loose."
+    ],
+    "Z04-P38": [
+      "neon-clean-port.jpg",
+      "Equipped filter example. Connect clean water to the clean outlet and reverse flow into a raw waste bowl. Inspect the removable seal and reject cracked or suspect freeze-damaged cartridges."
+    ],
+    "Z02-P47": [
+      "neon-pole-splint.jpg",
+      "Unloaded fabric pole, overlapping smooth support, two broad secure lashings, and a gentle test outside the shelter. Cover sharp ends, preserve a usable exit and reject a loose repair."
+    ],
+    "Z06-P36": [
+      "neon-cold-boat.jpg",
+      "A fastened fitted flotation vest and low boarding posture on calm sheltered water. Keep the boat entirely ashore when wind, waves or freezing conditions make the launch unsafe."
+    ],
+    "Z12-P05": [
+      "neon-early-cold.jpg",
+      "Alert companion shivers and fumbles with a wet closure. Stop and move a short safe distance out of wind. Replace moisture exposure with dry insulation and watch the person closely."
+    ],
+    "friction-fire": [
+      "neon-natural-bow-drill.jpg",
+      "Dry natural bow. Single turn of cord around the spindle. Socket, notch and bark catch. Bearing braced against the shin. Coal forms in the dust. Tip the glow into dry tinder."
+    ],
+    "Z04-P47": [
+      "neon-boil-support.jpg",
+      "Reject the damaged coating. Center a sound heat-safe pot on a stable steel support over an outdoor fire. Wait until bubbles surge across the surface."
+    ],
+    "Z04-P51": [
+      "neon-water-work-zones.jpg",
+      "Separate a raw-work rock from protected clean supplies. Keep the raw pot on the raw side, wash hands away from the stream, then close the clean pot without touching its interior."
+    ],
+    "Z12-P18": [
+      "neon-ice-shore-choice.jpg",
+      "Open current and tracks on snow warn of hidden weakness. The party turns along firm shore and regroups out of reach of the edge."
+    ],
+    "Z10-P18": [
+      "neon-nosebleed.jpg",
+      "Sit and lean forward. Pinch the soft nostrils below the hard bridge, breathe through the mouth and keep the pinch uninterrupted."
+    ],
+    "Z09-P29": [
+      "neon-wood-wedge.jpg",
+      "Compare straight grain and wedges. Secure the small loose log, seat the wedge at an existing split, withdraw the hand, tap gently and confirm the split follows the grain."
+    ],
+    "Z12-P52": [
+      "neon-wetland-clothing.jpg",
+      "Choose breezy dry ground away from stagnant water. Fasten cuffs, tuck trousers, and check clothing and skin."
     ]
   },
   "retire_per_asset": {
@@ -527,7 +648,24 @@
     "field-drip-irrigation.jpg": [],
     "guide-container-garden.jpg": [],
     "produce-wash.jpg": [],
-    "dvids-6402854.jpg": []
+    "dvids-6402854.jpg": [],
+    "action-high-water-mark.jpg": [],
+    "reverse-wrap.jpg": [
+      "fiber-ties-views"
+    ],
+    "overlap-fibers.jpg": [
+      "fiber-ties-views"
+    ],
+    "bow-drill-assembly.jpg": [],
+    "fire1.jpg": [
+      "Z03-P12"
+    ],
+    "fire4.jpg": [
+      "Z03-P12-views"
+    ],
+    "fire-plow.png": [
+      "fire-plow"
+    ]
   },
   "drop_related": {
     "Z04-P06": [
@@ -543,7 +681,7 @@
       "shelter"
     ],
     "Z02-P41": [
-      "shelter"
+      "shelter-natural-leanto"
     ],
     "Z02-P15": [
       "Z11-P41-views"
@@ -560,7 +698,14 @@
     "Z10-P40": "Watch breathing and position the person to ease it if safe. An open chest injury, coughing blood or uneven chest movement needs urgent evacuation. Leave an open chest wound exposed to air unless using a reviewed dressing protocol. Never seal it tightly with improvised airtight plastic. Have a companion arrange emergency help.",
     "Z10-P44": "Once safely ashore, check responsiveness and normal breathing. If absent or abnormal, start CPR. For drowning, include rescue breaths when trained and able. Persistent cough, breathing difficulty or altered alertness after submersion also require urgent assessment. Have a companion contact emergency services while care continues.",
     "Z10-P63": "Get away from the exposure if you can do so safely. Check breathing and alertness. Unresponsiveness, seizure, chest pain or difficulty breathing require urgent emergency rescue. If alert and without immediate life-threatening signs, contact U.S. Poison Control at 1-800-222-1222 when communications work.",
-    "Z12-P30": "Cool immediately when heat exposure causes confusion, slurred speech, stumbling, collapse or seizure. Move to nearby shade if safe, remove excess layers and begin rapid cooling. Have a companion seek emergency care while cooling continues."
+    "Z12-P30": "Cool immediately when heat exposure causes confusion, slurred speech, stumbling, collapse or seizure. Move to nearby shade if safe, remove excess layers and begin rapid cooling. Have a companion seek emergency care while cooling continues.",
+    "Z04-P30": "Collect from stable land. If your vessels and intake gear are frozen or cracked, choose a known-safe supply, or collect accessible raw water in a sound vessel before treatment. Do not step onto ice for access.",
+    "Z03-P01": "Start with dry insulation, wind protection and safe shelter. Make a fire only if you can contain it on a safe outdoor site, protect nearby people and fully extinguish it. Check local fire restrictions when applicable.",
+    "Z04-P02": "Collect clean-looking snow from stable ground well away from roads, tracks, runoff and waste. Reject dirty-looking or suspect layers. Keep raw snow and its tools apart from drinking water.",
+    "Z04-P38": "Use the cleanest known-safe supply first. A filter without a sound seal, verified integrity and the required treatment cannot serve as the only water plan.",
+    "Z02-P08": "Reduce exertion and move into deep natural shade on firm ground. Loosen or remove excess layers and watch for altered alertness. Use safe drinking water when alert and swallowing normally.",
+    "Z06-P36": "Keep the boat ashore if there is unsafe wind, waves, ice, or no properly fitted flotation. If going out is justified and equipped, fasten the vest before any boarding and keep your weight low.",
+    "Z12-P18": "Stay on land. Watch for open water near inlets, dark seams, snow-hidden channels or tracks that disappear toward open ice. No single cue or track proves safe ice."
   },
   "conditions": {
     "Z10-P17": {

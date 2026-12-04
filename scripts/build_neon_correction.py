@@ -301,11 +301,29 @@ def append_related(article, target, label):
 def select_views(kind, articles, other):
     if kind != "winter":
         return {}
-    return {key: copy(other[key]) for key in other
-            if key.endswith("-views") and key.removesuffix("-views") in articles
-            and (key.removesuffix("-views") in DIRECT_PARITY or key.startswith("Z05-"))
-            and any("-field-" in img["src"] or not key.startswith("Z05-")
-                    for img in other[key].select("img"))}
+    notes = read_json(DATA / "winter-views.json")
+    views = {}
+    for key, original in other.items():
+        parent = key.removesuffix("-views")
+        if not key.endswith("-views") or parent not in articles:
+            continue
+        images = original.select("img")
+        documentary = key.startswith("Z05-") and any(
+            "-field-" in img["src"] or "-live-" in img["src"] or "-inat" in img["src"] for img in images
+        )
+        if not images or not (parent in DIRECT_PARITY or parent in notes or documentary):
+            continue
+        view = copy(original)
+        note = notes.get(parent)
+        if documentary:
+            note = ("Use the season and visible characters recorded with each specimen. A growing-season "
+                    "image cannot establish the identity of a dormant plant or authorize eating it.")
+        if note:
+            paragraph = parse('<p class="winter-context"></p>').p
+            paragraph.string = note
+            view.footer.insert_before(paragraph)
+        views[key] = view
+    return views
 
 
 def indexed_section(title, keys, articles, *, use_id=None):
@@ -435,6 +453,16 @@ def run(browser, kind, baseline, other, output):
     other_articles = baseline_articles(other, read_json(other / "MASTER-RECEIPT.json")) if kind == "winter" else {}
     ported = select_views(kind, articles, other_articles)
     articles.update(ported)
+    winter_parent_figures = read_json(DATA / "winter-figures.json") if kind == "winter" else {}
+    for key, item in winter_parent_figures.items():
+        if key not in articles:
+            raise ValueError(f"Unallocated Winter topic {key}")
+        name = item[0]
+        origin = other / "reader/assets" / name
+        if name not in {path.name for path in (DATA / "assets").iterdir()} and origin.is_file():
+            target = assets / name
+            if not target.exists():
+                shutil.copyfile(origin, target)
     shutil.copytree(DATA / "assets", assets, dirs_exist_ok=True)
     for name in ("water-simmer.jpg", "water-stream.jpg", "winter-clear.jpg", "winter-blocked.jpg", "cold-warm.jpg"):
         shutil.copyfile(ROOT / "pilot/assets" / name, assets / name)
@@ -463,6 +491,11 @@ def run(browser, kind, baseline, other, output):
     dropped = set()
     for key, article in articles.items():
         update_article(key, article, edited, available)
+        if key in winter_parent_figures:
+            name, description = winter_parent_figures[key]
+            if name not in available:
+                raise ValueError(f"Missing Winter figure {name}")
+            attach_figure(article, (name, description))
     for key, article in articles.items():
         if not key.endswith("-views"):
             continue

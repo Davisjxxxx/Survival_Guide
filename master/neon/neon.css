@@ -63,3 +63,19 @@
 @media print {
   #exhaust .layout .panel:nth-of-type(-n+3) img { object-fit:cover; object-position:50% 52%; }
 }
+.winter-context { margin: .55rem 0; font-size: .95em; }
+@media print {
+  .winter-context { margin: .055in 0; font-size: 9.3pt; line-height: 1.24; }
+  .view-sheet:has(.winter-context) .specimens img { max-height: 3.25in; }
+  .view-sheet:has(.winter-context) .specimens.figures-1 img { max-height: 3.45in; }
+}
+@media print {
+  #Z04-P38 .neon-plate img, #Z02-P47 .neon-plate img, #Z06-P36 .neon-plate img, #Z12-P05 .neon-plate img { height:2.25in; }
+  #Z02-P05 .neon-plate img { height:2.5in; }
+  #fiber-ties .neon-plate img { height:2.65in; }
+}
+@media print {
+  #Z04-P47 .neon-plate img, #Z04-P51 .neon-plate img, #Z12-P18 .neon-plate img,
+  #Z10-P18 .neon-plate img, #Z09-P29 .neon-plate img, #Z12-P52 .neon-plate img { height:2.2in; }
+  #friction-fire .neon-plate img { height:2.85in; }
+}

@@ -38,3 +38,22 @@ Original pilot photographs and staged scenes retain the pilot asset inventory. D
 | usap-quinzhee.png | U.S. Antarctic Program Continental Field Manual, printed p. 89, lower Quinzhee Hut Setup diagram. Same source PDF as the trench inset. |
 | neon-debris-hut.jpg | Low ridge pole, short ribs, dry loose leaf insulation and an unobstructed entry. |
 | neon-layer-venting.jpg | Venting outer layers during activity, changing a damp sock under shelter, then closing layers before rest. |
+
+| Continuation file | Built-in ImageGen brief and inspection |
+| --- | --- |
+| neon-bark-vessel.jpg | Materials, hand folding, natural clips above the waterline, and a supported filled tray. Staged raw-water handling only. |
+| neon-clarifier-flow.jpg | Discard flush, tip flow, side leak, and media service away from the catch. Staged illustration, no filter or treatment trial. |
+| neon-flood-bench.jpg | Show early withdrawal from a runoff channel and regrouping on a high dry bench. |
+| neon-bast-wrap.jpg | Tease loose natural fibers, prepare two staggered bundles, reverse-wrap and splice. |
+| neon-hand-drill.jpg | Dry components, rough-stone abrasion, socket and catch setup, palm friction, coal and tinder transfer. |
+| neon-clean-port.jpg | Reverse flow using clean syringe on outlet, waste from dirty inlet, removed O-ring and cracked body. |
+| neon-cold-boat.jpg | Buckle fitted flotation, stay low in a beached canoe, and abandon launch in gusty conditions. |
+| neon-pole-splint.jpg | Support a split unloaded pole with a smooth overlap and two separated broad bindings. |
+| neon-early-cold.jpg | Alert early shivering, fumbling hands, wind shelter and dry covering. No symptom diagnosis from appearance alone. |
+| neon-natural-bow-drill.jpg | Loose set, one cord turn, catch and open notch, braced bearing, dust and tinder transfer. Field-made set illustration only. |
+| neon-water-work-zones.jpg | Raw-side surfacing, separate handwashing and covered clean-side handling. |
+| neon-boil-support.jpg | Equipped steel pot inspection, low stable metal grate, rim bubbles and full-surface rolling boil. |
+| neon-ice-shore-choice.jpg | Open current, misleading tracks and staying together on dry land. |
+| neon-wood-wedge.jpg | Supported straight grain, unloaded hand seating, controlled tapping and split release on ground. |
+| neon-nosebleed.jpg | Simulation of forward positioning and pressure on the soft nostrils. |
+| neon-wetland-clothing.jpg | Dry raised position, exposed-skin barriers and a clothing check. |
