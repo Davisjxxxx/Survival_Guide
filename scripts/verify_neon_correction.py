@@ -154,12 +154,14 @@ def register_rows(receipts, baseline, cross_links, unillustrated):
     old_topics = {kind: set(receipt["before_folios"]) for kind, receipt in receipts.items()}
     winter_only = old_topics["winter"] - old_topics["three-season"]
     winter_cards = html_index(baseline["winter"], winter_only)
+    non_zone_keys = {key for key in union if not key.startswith(("Z", "directory-"))}
     with (DATA / "NEON_CORRECTION_REGISTER.csv").open(newline="", encoding="utf-8") as stream:
         register = list(csv.DictReader(stream))
     for row in register:
         key = row["correction_id"]
         ids = set(CROSS_KEY.findall(row["stable_technique_id"]))
-        ids.update(re.findall(r"\b[a-z]+(?:-[a-z]+)+\b", row["stable_technique_id"]))
+        ids.update(k for k in non_zone_keys if re.search(
+            rf"(?<![\w-]){re.escape(k)}(?![\w-])", row["stable_technique_id"]))
         ids.update(EXTRA_SCOPE.get(key, []))
         if key == "CR-025":
             before = receipts["winter"]["before_folios"]
