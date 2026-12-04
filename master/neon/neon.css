@@ -204,3 +204,12 @@
   .sheet.sequence-folio .neon-plate img { height: 4.35in; max-width: 100%; object-fit: contain; }
   .sheet.sequence-folio .procedure { margin-top: .08in; }
 }
+
+.documentary-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:1rem; }
+@media print {
+  .documentary-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.1in; }
+  .documentary-gallery .neon-plate img { height:2.24in; }
+  .documentary-gallery:has(> :only-child) { grid-template-columns: 1fr; }
+  .documentary-gallery:has(> :only-child) img { height:4.2in; }
+  .documentary-gallery:has(> :nth-child(2):last-child) img { height:3.85in; }
+}

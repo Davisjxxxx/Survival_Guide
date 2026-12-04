@@ -144,3 +144,6 @@ The ground-marker illustrations show the medical-assistance X. The alternative V
 | fm-end-clove.jpg | U.S. Department of the Army. FM 3-05.70, May 2002, appendix G, [figure G-6](https://www.landsurvival.com/fm2176/g.htm#figg-6). U.S. federal manual drawing, reproduced unchanged. |
 | fm-bowline-stages.jpg | U.S. Department of the Army. FM 3-05.70, May 2002, appendix G, [figure G-12](https://www.landsurvival.com/fm2176/g.htm#figg-12). U.S. federal manual drawing, reproduced unchanged. |
 | fm-square-lash.jpg | U.S. Department of the Army. FM 3-05.70, May 2002, appendix G, [figure G-15](https://www.landsurvival.com/fm2176/g.htm#figg-15). U.S. federal manual drawing, reproduced unchanged. |
+| neon-post-immersion-shore-watch.jpg | Staged post-immersion care illustration. On firm dry shore, keep the person flat and supported. Add dry insulation and wind protection without sitting them up. Keep the face clear and watch breathing. |
+
+The four-stage taut-line hitch photograph is by David J. Fred. Reduced and recompressed from [the original](https://commons.wikimedia.org/wiki/File:TautlineHitch-ABOK-1800.jpg). The image is distributed under [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/).

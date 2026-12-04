@@ -122,6 +122,27 @@ def render_lesson(key, item):
     ).article
 
 
+def field_photo_page(key, title, photos, winter, label):
+    page = render_lesson(key, {
+        "title": title, "topic": "Documented field photographs", "steps": [],
+        "stop": ("Compare the dormant structures with the growing-season evidence. Snow, broken stems "
+                 "and missing leaves can hide essential characters. Leave uncertain plants in place."
+                 if winter else "Compare the whole plant, attachment, leaves and reproductive structures "
+                 "with a regional key. A matching feature or photograph cannot establish edibility."),
+    })
+    page["class"].append("documentary-folio")
+    gallery = parse('<div class="documentary-gallery"></div>').div
+    for record in photos:
+        rights = "CC0" if "/zero/" in record["license"] else "CC BY " + record["license"].rstrip("/").split("/")[-1]
+        season = record["date"][:10]
+        caption = (f'{record["taxon"]}. {record["caption"]} '
+                   f'{record["region"]}, {season}. {record["creator"]} ({rights}).')
+        gallery.append(parse(field_figure(record["asset"], caption)).figure)
+    page.header.insert_after(gallery)
+    page.footer.span.string = label
+    return page
+
+
 def remove_image(img):
     parent = img.parent
     figure = img.find_parent("figure")
@@ -479,6 +500,7 @@ def update_references(output, lessons, sources):
         dl.append(dd)
     add_fragment(section, '<ul><li><a href="records/neon-image-origins.md">Correction illustration origins</a></li>'
                  '<li><a href="records/procedure-plate-origins.json">Procedural illustration sources and visual limitations</a></li>'
+                 '<li><a href="records/documented-field-photos.json">Documentary photographs, observation records and licenses</a></li>'
                  '<li><a href="records/primitive-module-dispositions.csv">Primitive technique evidence and holds</a></li>'
                  '<li><a href="records/NEON_CORRECTION_REGISTER.csv">Neon correction register</a></li><li><a href="records/cross-reference-review.json">Illustrated reference review</a></li>'
                  '<li><a href="reference-library/manuals/USDA-Complete-Guide-to-Home-Canning-Guide-1.pdf">USDA guide 1 PDF</a></li>'
@@ -530,7 +552,7 @@ def run(browser, kind, baseline, other, output):
                 shutil.copyfile(shared / "reader/assets" / name, assets / name)
     shutil.copytree(shared / "reference-library/manuals", output / "reference-library/manuals", dirs_exist_ok=True)
     for name in ("NEON_CORRECTION_REGISTER.csv", "neon-image-origins.md", "cross-reference-review.json",
-                 "primitive-module-dispositions.csv", "procedure-plate-origins.json"):
+                 "primitive-module-dispositions.csv", "procedure-plate-origins.json", "documented-field-photos.json"):
         shutil.copyfile(DATA / name, record / name)
     # Keep documentary photo credits when bringing selected Three-Season plates into Winter.
     if kind == "winter":
@@ -572,6 +594,41 @@ def run(browser, kind, baseline, other, output):
     for key, row in lessons.items():
         articles[key] = render_lesson(key, row)
         relocate(order, [key], row["after"])
+    documentary = read_json(DATA / "documented-field-photos.json")
+    galleries = {}
+    winter_galleries = []
+    for parent, photos in documentary.items():
+        dormant = [item for item in photos if item.get("winter")]
+        if kind == "winter" and parent not in order and not dormant:
+            continue
+        key = parent + "-field"
+        origin = articles.get(parent) or other_articles.get(parent)
+        if origin is None:
+            raise ValueError(f"Missing botanical profile {parent}")
+        title = origin.h2.get_text(" ", strip=True)
+        selected = photos
+        if kind == "winter":
+            selected = dormant + [item for item in photos if not item.get("winter")][:2]
+        if any(item["asset"] not in available for item in selected):
+            raise ValueError(f"Missing documentary photograph for {parent}")
+        articles[key] = field_photo_page(key, title, selected, kind == "winter", label)
+        if parent in order:
+            after = parent + "-views" if parent + "-views" in order else parent
+            relocate(order, [key], after)
+            galleries[parent] = key
+        else:
+            relocate(order, [key], winter_galleries[-1] if winter_galleries else "Z05-P12")
+            winter_galleries.append(key)
+    if winter_galleries:
+        key = "winter-plant-photos"
+        index = render_lesson(key, {"title": "Dormant plants and growing-season comparisons",
+            "topic": "Winter field observations", "steps": [],
+            "stop": "Leave an uncertain plant in place. Bark, a pod or a persistent seed head alone cannot establish a safe food."})
+        for slug in winter_galleries:
+            append_related(index, slug, articles[slug].h2.get_text(" ", strip=True))
+        articles[key] = index
+        relocate(order, [key], "Z05-P12")
+        galleries["Z05-P12"] = key
     illustrated_steps = {}
     for parent, plate in read_json(DATA / "procedure-plates.json").items():
         if parent not in order:
@@ -605,6 +662,12 @@ def run(browser, kind, baseline, other, output):
     remainder = [key for key in order[directory:] if not key.startswith("directory-")]
     order = order[:directory] + remainder + [key for key in order[directory:] if key.startswith("directory-")]
     numbers = {key: idx for idx, key in enumerate(order, 2)}
+    for parent, key in galleries.items():
+        append_related(articles[parent], key, f'Documented field photographs · p. {numbers[key]}')
+    if winter_galleries:
+        for link in articles["winter-plant-photos"].select(".related a"):
+            target = link["href"].removesuffix(".html")
+            link.string = f'{link.get_text(" ", strip=True)} · p. {numbers[target]}'
     for parent, key in illustrated_steps.items():
         append_related(articles[parent], key, f'Illustrated steps · {articles[key].h2.get_text(" ", strip=True)} · p. {numbers[key]}')
         append_related(articles[key], parent, f'Procedure · p. {numbers[parent]}')
