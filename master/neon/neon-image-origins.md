@@ -149,3 +149,9 @@ The ground-marker illustrations show the medical-assistance X. The alternative V
 The four-stage taut-line hitch photograph is by David J. Fred. Reduced and recompressed from [the original](https://commons.wikimedia.org/wiki/File:TautlineHitch-ABOK-1800.jpg). The image is distributed under [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/).
 
 lake-ice-white-clear-core.jpg reproduces the photographic subpanel 1c from [Weyhenmeyer and colleagues](https://doi.org/10.1038/s41467-022-32633-1). Photographs by Margot Sepp and Oxana Erina. Cropped from the published figure and encoded as JPEG under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). SHA-256 cdbdc8da470b60c0662835f40ff5c67fae4004f672b2a057b43c3dc774c06316.
+
+* fws-moose-and-calf.jpg — USFWS, Moose and calf at Seedskadee National Wildlife Refuge. Tom Koerner / USFWS, Public Domain. https://www.fws.gov/media/moose-and-calf-seekskadee-national-wildlife-refuge
+
+* nrcan-thunder-bay-scale.jpg — Natural Resources Canada, CanTopo 052A06, edition 08. Cropped map and distance legend, unchanged relative scale. Contains information licensed under the Open Government Licence – Canada. https://open.canada.ca/en/open-government-licence-canada https://ftp.maps.canada.ca/pub/nrcan_rncan/raster/topographic/50k/052/a/06/052a06_0800_cantopo_pdf.zip
+
+* nws-vero-beach-rip.jpg — National Weather Service, Rip Current Photos, Florida following Hurricane Jeanne. Dennis Decker, Warning Coordination Meteorologist, NWS Melbourne, FL. https://www.weather.gov/images/safety/photo/hurrjeanne3.jpg https://www.weather.gov/safety/ripcurrent-photos
