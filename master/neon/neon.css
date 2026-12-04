@@ -1,0 +1,62 @@
+.neon-plate { margin: .8rem 0; }
+.neon-plate img { display: block; width: 100%; max-height: 32rem; object-fit: contain; background: white; }
+.neon-plate figcaption { font-size: .92rem; line-height: 1.3; }
+.neon-lesson .procedure { margin-top: 1rem; }
+.neon-lesson .procedure li { margin-bottom: .65rem; }
+.neon-panel-text { padding-top: .3rem; }
+@media print {
+  .neon-plate { margin: .08in 0; break-inside: avoid; }
+  .neon-plate img { height: 3.25in; }
+  .neon-plate figcaption { font-size: 8.7pt; line-height: 1.22; }
+  .neon-plate.compact-plate img { height: 1.42in; }
+  .neon-lesson:has(.compact-plate) .neon-plate:not(.compact-plate) img { height: 2.55in; }
+  .neon-illustrated:has(.layout) .neon-plate img { height: 2.5in; }
+  .neon-lesson .procedure { margin: .1in 0; font-size: 10.4pt; line-height: 1.26; }
+  .neon-lesson .procedure li { margin: .065in 0; }
+  .neon-lesson .advice { margin-top: .11in; font-size: 9.6pt; }
+  .neon-lesson h2 { font-size: 25pt; }
+  .neon-route { margin: .03in 0; }
+  .detail p.kicker { letter-spacing: .08em; }
+  .sheet .panel img, .field-sequence .panel img { background: white; }
+  .specimens { display:grid; gap:.12in; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .specimens.figures-1 { grid-template-columns:1fr; }
+  .specimens.figures-3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .specimens img { width:100%; height:3.2in; object-fit:contain; }
+  .specimens.figures-1 img { height:4.25in; }
+  .specimens figcaption { font-size:10pt; }
+}
+@media print {
+  .cover:has(#fall-supplement) .contents { font-size:10pt; line-height:1.19; }
+  .cover:has(#fall-supplement) .contents li { margin-bottom:.065in; }
+  .cover:has(#fall-supplement) .status, .cover:has(#fall-supplement) .scope { font-size:10pt; margin:.055in 0; }
+  .cover:has(#fall-supplement) h3 { margin:.09in 0 .025in; }
+  #shelter .layout .panel img { max-height:1.58in; }
+  #shelter .lead .panel:first-child img { max-height:1.95in; }
+  #Z10-P17 .neon-plate img { height:2.25in; }
+  #Z10-P17 .conditions { margin-block:.045in; }
+}
+@media print {
+  #Z14-P49 .figure-plate img { max-height:2.45in; }
+  #Z14-P49 .conditions { margin-block:.045in; }
+  #Z04-P33 .neon-plate img, #Z10-P27 .neon-plate img { height:2.25in; }
+  #heat-care .neon-plate img { height:2.7in; }
+  #bleeding .neon-plate img, #cold-care .neon-plate img { height:2.95in; }
+  #Z09-P35 .neon-plate img, #Z14-P12 .neon-plate img { height:2.7in; }
+}
+.canning-comparison { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.canning-comparison figure { position:relative; }
+.canning-comparison img { height:14rem; }
+.rejection-mark { position:absolute; inset:.02em 0 auto; text-align:center; color:#ae2118; font:bold 12rem/.95 Arial,sans-serif; text-shadow:0 0 2px #fff; pointer-events:none; }
+@media print {
+  #Z09-P35 .neon-plate img { height:2.15in; }
+  #Z14-P49 .figure-plate img { max-height:2.2in; }
+  .canning-comparison img { height:2.15in !important; }
+  .canning-comparison { gap:.12in; }
+  .rejection-mark { font-size:118pt; }
+  #Z13-P06 .neon-plate img, #Z10-P43 .neon-plate img, #water-barriers .neon-plate img { height:2.5in; }
+  #wood-working .neon-plate img { height:2.65in; }
+}
+@media print {
+  #Z02-P29 .neon-plate img { height:1.8in; }
+  #shelter-quinzhee .neon-plate img { height:2.7in; }
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="380" viewBox="0 0 990 380">
+  <title>Layered sediment clarifier and required downstream treatment</title>
+  <defs>
+    <pattern id="bark" width="11" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 1h4m1 4h6m-3 2h2" stroke="#353535" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="fine" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="4" r=".9"/><circle cx="4" cy="1" r=".8"/><circle cx="5" cy="6" r=".65"/>
+    </pattern>
+    <pattern id="coarse" width="14" height="13" patternUnits="userSpaceOnUse">
+      <path d="m1 3 3-2 2 4-4 1zM8 8l3-2 2 3-2 3-3-1z" fill="none" stroke="#222"/>
+    </pattern>
+    <pattern id="gravel" width="44" height="30" patternUnits="userSpaceOnUse">
+      <path d="M1 10l8-8 10 1 6 11-6 10-12 2zM28 5l8-4 7 8-4 8-10-2zM29 21l7-3 6 7-5 4-9-2z" fill="none" stroke="#111" stroke-width="1.4"/>
+      <path d="m7 18 10-4 3-7m11 2 7 3" fill="none" stroke="#555"/>
+    </pattern>
+    <marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3.5">
+      <path d="M0 0l7 3.5L0 7z"/>
+    </marker>
+  </defs>
+  <rect width="990" height="380" fill="white"/>
+  <g stroke="#111" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M172 79Q282 47 400 79L310 267q-2 13-16 13h-16q-13 0-16-13z" fill="url(#bark)"/>
+    <path d="M185 83Q280 61 386 83l-23 50H208z" fill="url(#gravel)"/>
+    <path d="M208 133h155l-26 55H234z" fill="url(#coarse)"/>
+    <path d="M234 188h103l-24 51h-54z" fill="url(#fine)"/>
+    <path d="M259 239h54l-14 29h-26z" fill="white"/>
+    <path d="M262 243q18 17 44 4m-40 3q20 17 37 3m-35 4q16-8 32 4m-32-14q16 13 31 17" fill="none"/>
+    <path d="M218 325q68-12 137 0l-14 29q-59 17-108 0z" fill="url(#bark)"/>
+    <ellipse cx="287" cy="325" rx="69" ry="10" fill="white"/>
+    <path d="M286 282q-12 18 0 19 11-1 0-19z" fill="white"/>
+    <path d="M286 303q-6 10 0 11 6-1 0-11z" fill="white"/>
+    <path d="M288 11v46M383 330h270" marker-end="url(#arrow)"/>
+    <path d="M365 108h85m-93 56h93m-115 49h115m-143 41h143" fill="none"/>
+    <path d="M676 247h158l-10 99q-68 17-138 0z" fill="white"/>
+    <ellipse cx="755" cy="247" rx="79" ry="11" fill="white"/>
+    <path d="M687 246q15-12 27 0 15-14 28 0 15-14 28 0 15-14 27 0 15-12 26 0m-97-25q-12-12 0-24t0-24m28 48q-12-12 0-24t0-24m27 48q-12-12 0-24t0-24" fill="none"/>
+    <path d="M852 92l88 88m0-88-88 88" stroke="#222" stroke-width="9"/>
+    <path d="M879 96v27l-17 31q-6 12 8 12h51q13 0 7-11l-17-32V96z" fill="none"/>
+  </g>
+  <g fill="#111" font-family="Arial,sans-serif" font-weight="bold" font-size="24">
+    <text x="143" y="29">RAW WATER</text>
+    <text x="459" y="115">Gravel</text><text x="459" y="171">Coarse sand</text>
+    <text x="459" y="220">Fine sand</text><text x="459" y="262">Fiber plug</text>
+    <text x="390" y="314">STILL RAW</text>
+    <text x="669" y="374">ROLLING BOIL</text>
+    <text x="719" y="55">REJECT CHEMICAL</text>
+    <text x="746" y="82">OR ALGAL SOURCES</text>
+  </g>
+</svg>
