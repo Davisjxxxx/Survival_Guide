@@ -81,7 +81,7 @@
 }
 .neon-caution-frames { display: grid; grid-template-columns: repeat(3,1fr); position:absolute; inset:0 0 auto; pointer-events:none; }
 .neon-caution-frames span { text-align:center; color:#9d2116; font:bold 7.5rem/.8 Arial,sans-serif; text-shadow:0 0 2px white; }
-.neon-plate:has(.neon-caution-frames) { position:relative; }
+.neon-plate:has(.neon-caution-frames), .figure-plate:has(.neon-caution-frames) { position:relative; }
 @media print {
   #Z04-P51 .neon-plate img { height:1.75in; }
   #Z12-P52 .neon-plate img, #Z08-P21 .neon-plate img, #Z15-P30 .neon-plate img { height:1.72in; }

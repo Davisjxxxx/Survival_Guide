@@ -196,8 +196,9 @@ def update_article(key, article, edited, available):
             if extra[0] not in available:
                 raise ValueError(f"Missing supporting illustration {extra[0]}")
             primary.insert_after(parse(field_figure(*extra, compact=True)).figure)
-        if count := edited.get("danger_frames", {}).get(key):
-            figure = article.select_one(".neon-plate")
+    if count := edited.get("danger_frames", {}).get(key):
+        figure = article.select_one(".neon-plate, .figure-plate")
+        if figure:
             symbols = '<span>×</span>' * count
             add_fragment(figure, f'<div class="neon-caution-frames" aria-hidden="true">{symbols}</div>')
     for target in edited.get("drop_related", {}).get(key, []):
