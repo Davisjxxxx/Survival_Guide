@@ -156,3 +156,37 @@
   #Z03-P13 .neon-plate img,
   #Z03-P40 .neon-plate img { height: 1.72in; }
 }
+
+@media print {
+  #Z10-P50 .neon-plate img,
+  #Z14-P12 .neon-plate img,
+  #Z04-P51 .neon-plate img { height: 1.72in; }
+}
+
+@media print {
+  #Z01-P11 .neon-plate img,
+  #Z02-P12 .neon-plate img,
+  #Z12-P01 .neon-plate img,
+  #Z12-P02 .neon-plate img,
+  #Z12-P03 .neon-plate img,
+  #Z12-P16 .neon-plate img,
+  #Z12-P48 .neon-plate img,
+  #Z12-P42 .neon-plate img,
+  #Z04-P28 .neon-plate img { height: 1.9in; }
+}
+
+#known-food .neon-caution-frames, #Z05-P12 .neon-caution-frames {
+  display: block;
+  inset: .12in .15in auto auto;
+}
+#known-food .neon-caution-frames span, #Z05-P12 .neon-caution-frames span {
+  font-size: 40pt;
+}
+
+@media print {
+  #Z04-P27 .neon-plate img,
+  #Z12-P25 .neon-plate img,
+  #Z12-P08 .neon-plate img,
+  #Z12-P15 .neon-plate img,
+  #Z12-P17 .neon-plate img { height: 1.9in; }
+}

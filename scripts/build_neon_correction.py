@@ -178,7 +178,7 @@ def update_article(key, article, edited, available):
             replace_image(img, rules[name])
         elif name in TARGETED_RETIRE.get(key, ()):
             remove_image(img)
-        elif name in RETIRED and not (key == "Z10-P50" and name == "cooling-training.jpg"):
+        elif name in RETIRED:
             if name == "cold-warm.jpg" and key == "fresh-air":
                 continue
             remove_image(img)
@@ -477,7 +477,10 @@ def update_references(output, lessons, sources):
         dl.append(dd)
     add_fragment(section, '<ul><li><a href="records/neon-image-origins.md">Correction illustration origins</a></li>'
                  '<li><a href="records/NEON_CORRECTION_REGISTER.csv">Neon correction register</a></li><li><a href="records/cross-reference-review.json">Illustrated reference review</a></li>'
-                 '<li><a href="reference-library/manuals/USDA-Complete-Guide-to-Home-Canning-Guide-1.pdf">USDA guide 1 PDF</a></li></ul>')
+                 '<li><a href="reference-library/manuals/USDA-Complete-Guide-to-Home-Canning-Guide-1.pdf">USDA guide 1 PDF</a></li>'
+                 '<li><a href="reader/assets/nws-windchill-chart.pdf">National Weather Service wind chill chart (offline PDF)</a></li>'
+                 '<li><a href="https://www.weather.gov/safety/winter-ground-blizzard">National Weather Service ground blizzard guidance</a></li>'
+                 '<li><a href="https://www.dnr.state.mn.us/safety/ice/ice-formations-conditions.html">Minnesota DNR ice formations and conditions</a></li></ul>')
     page.write_text(str(soup), encoding="utf-8")
 
 

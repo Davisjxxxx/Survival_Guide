@@ -437,10 +437,12 @@
     ],
     "Z04-P27": [
       "snow-water",
-      "boil"
+      "boil",
+      "water-stone-boiling"
     ],
     "Z04-P28": [
-      "snow-water"
+      "snow-water",
+      "water-stone-boiling"
     ],
     "Z04-P26": [
       "snow-water"
@@ -497,6 +499,13 @@
     ],
     "water-optional-media": [
       "water-clarifier-flow"
+    ],
+    "snow-water": [
+      "water-stone-boiling",
+      "boil"
+    ],
+    "Z02-P51": [
+      "exhaust"
     ]
   },
   "copy": {
@@ -552,6 +561,9 @@
     },
     "first-actions": {
       "ol.procedure > li:nth-child(3) > p": "Stay near a safe visible waiting spot. In clear ground, lay loose stones or branches in a contrasting V for help or X for medical help. Keep the shelter and marker in sight. Call out in bursts and pause to listen."
+    },
+    "snow-water": {
+      "p.lede": "Check for reachable unfrozen water first. Loose snow yields little liquid, and eating it can deepen cold stress. Melt it before use and finish treatment."
     }
   },
   "inline_figures": {
@@ -572,8 +584,8 @@
       "Clean and dry the tear. Press a compatible rounded patch across it. Trap a smooth pebble in sound fabric and tie around the fabric neck to replace a missing light-duty tie-out."
     ],
     "Z14-P12": [
-      "neon-mulch.jpg",
-      "Spread clean straw on warmed soil. Keep a ring of bare soil around the stem. The side view shows mulch catching soil splash."
+      "neon-mulch-depth-mark.jpg",
+      "On warm soil, spread loose untreated material about two to four inches deep. Use a depth mark above soil and keep a bare ring several inches wide around each stem. Rake back wet mats."
     ],
     "Z10-P27": [
       "neon-hand-hygiene.jpg",
@@ -858,6 +870,14 @@
     "Z03-P40": [
       "neon-cabin-no-burn.jpg",
       "Keep unvented cooking and heating appliances off and out of occupied spaces. Make a dry insulated rest area. Leave promptly for fresh air if exhaust or carbon monoxide is suspected."
+    ],
+    "Z10-P50": [
+      "neon-heat-non-electric.jpg",
+      "Start cooling in shade. Support the casualty, free skin of heavy clothing, pour cool water broadly on the skin and fan with available material. Keep the airway clear and give no drink if swallowing is impaired."
+    ],
+    "Z04-P51": [
+      "neon-field-gravity-hygiene.jpg",
+      "Separate clean water from the raw-water pots. Have one person pour and the other rub and rinse away from food and the water source. Close the clean container without touching its rim."
     ]
   },
   "retire_per_asset": {
@@ -1116,6 +1136,8 @@
     ]
   },
   "danger_frames": {
-    "Z14-P48": 3
+    "Z14-P48": 3,
+    "known-food": 1,
+    "Z05-P12": 1
   }
 }

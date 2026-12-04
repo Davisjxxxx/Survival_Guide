@@ -26,6 +26,7 @@ EXTRA_SCOPE = {
     "CR-035": ["utilities-without-power", "Z13-P06"],
     "CR-036": [f"Z05-P{number:02d}" for number in
                [18, 27, 31, 33, 36, 43, 45, 46, 52, 53, 58, 59, 63, 66, 73, 74, 75, 83, 88, 89, 123]],
+    "CR-039": ["Z04-P26", "water-stone-boiling"],
     "CR-043": ["canning-print-reference"] + [f"Z14-P{n:02d}" for n in (*range(45, 63), 70, 71, 72)],
     "CR-044": ["winter", "exhaust", "fresh-air"],
 }
@@ -89,7 +90,7 @@ def check(edition, base, before, previous_folios=None):
         for filename in filenames & RETIRED:
             if key == "Z14-P46" and filename == "pressure-cooker.jpg" and article.select_one(".rejected-canner .rejection-mark"):
                 continue
-            if (key, filename) not in {("fresh-air", "cold-warm.jpg"), ("Z10-P50", "cooling-training.jpg")}:
+            if (key, filename) != ("fresh-air", "cold-warm.jpg"):
                 retired.append([key, filename])
         scope = article.select_one("ol.procedure > li") or article.select_one("figcaption p")
         if scope and CALL_OR_RULE.search(scope.get_text(" ", strip=True)):
