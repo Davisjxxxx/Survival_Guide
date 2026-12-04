@@ -324,7 +324,10 @@ def verify_baseline(baseline, kind):
 
 
 def append_related(article, target, label):
-    if article.select_one(f'a[href="{target}.html"]'):
+    existing = article.select_one(f'a[href="{target}.html"]')
+    if existing:
+        if label.startswith(("Illustrated step · ", "Illustrated steps · ")):
+            existing.string = label
         return
     p = parse('<p class="related neon-route"></p>').p
     p.append(link_for(target, label))
@@ -343,6 +346,8 @@ def apply_cross_reference_review(article, review, available_articles, numbers):
         for link in list(paragraph.select("a[href]")):
             match = VIEW_LINK.match(link["href"])
             if not match:
+                continue
+            if link.get_text(" ", strip=True).startswith("Illustrated steps · "):
                 continue
             verdict = retained.get(match[1])
             if verdict in {"misleading or irrelevant", "superseded"}:
@@ -552,7 +557,8 @@ def run(browser, kind, baseline, other, output):
                 shutil.copyfile(shared / "reader/assets" / name, assets / name)
     shutil.copytree(shared / "reference-library/manuals", output / "reference-library/manuals", dirs_exist_ok=True)
     for name in ("NEON_CORRECTION_REGISTER.csv", "neon-image-origins.md", "cross-reference-review.json",
-                 "primitive-module-dispositions.csv", "procedure-plate-origins.json", "documented-field-photos.json"):
+                 "primitive-module-dispositions.csv", "procedure-plate-origins.json", "documented-field-photos.json",
+                 "shared-action-details.json"):
         shutil.copyfile(DATA / name, record / name)
     # Keep documentary photo credits when bringing selected Three-Season plates into Winter.
     if kind == "winter":
@@ -685,6 +691,7 @@ def run(browser, kind, baseline, other, output):
         tag["class"] = tag.get("class", []) + ["screen-only"]
     field.insert_after(nav_section)
     correct_links(cover, numbers, dropped, covers=True)
+    shared_actions = read_json(DATA / "shared-action-details.json")
     for key in order:
         article = articles[key]
         if not key.endswith("-views"):
@@ -707,6 +714,11 @@ def run(browser, kind, baseline, other, output):
         if key in lessons and lessons[key]["topic"].startswith("Natural water"):
             append_related(article, "boil", f'Follow with microbial treatment · p. {numbers["boil"]}')
         apply_cross_reference_review(article, reviewed_routes.get(key), articles, numbers)
+        route = shared_actions.get(key)
+        if route:
+            target = illustrated_steps.get(route["target"], route["target"])
+            if target in numbers and articles[target].select("img"):
+                append_related(article, target, f'Illustrated step · {route["action"]} · p. {numbers[target]}')
         correct_links(article, numbers, dropped)
         footer = article.footer
         page_span = footer.find_all("span", recursive=False)[-1]
