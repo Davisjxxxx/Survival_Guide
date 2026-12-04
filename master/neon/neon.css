@@ -60,3 +60,6 @@
   #Z02-P29 .neon-plate img { height:1.8in; }
   #shelter-quinzhee .neon-plate img { height:2.7in; }
 }
+@media print {
+  #exhaust .layout .panel:nth-of-type(-n+3) img { object-fit:cover; object-position:50% 52%; }
+}

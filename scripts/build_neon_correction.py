@@ -147,6 +147,10 @@ def replace_image(img, item):
         target = caption.figcaption.p or caption.figcaption
         target.clear()
         target.append(description)
+        medium = caption.select_one(".visual-medium")
+        if medium and filename in {"water-simmer.jpg", "water-stream.jpg", "winter-clear.jpg",
+                                   "winter-blocked.jpg", "cold-warm.jpg"}:
+            medium.string = "Staged instructional illustration"
         for link in list(caption.select("figcaption a.figure-credit")):
             if link["href"].startswith("assets/"):
                 link["href"] = "assets/" + filename
@@ -228,6 +232,14 @@ def update_article(key, article, edited, available):
         element = article.select_one(selector)
         if element:
             element.string = text
+    for element in article.select("p.conditions:has(> strong)"):
+        label = element.strong.get_text(" ", strip=True)
+        replacement = edited.get("conditions", {}).get(key, {}).get(label)
+        if replacement:
+            heading = element.strong.extract()
+            element.clear()
+            element.append(heading)
+            element.append(" · " + replacement)
     if key == "boil":
         for item in article.select(".advice p"):
             if "bare-hand substitute" in item.get_text():
