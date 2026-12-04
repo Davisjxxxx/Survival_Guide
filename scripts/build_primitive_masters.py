@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Compose the two offline field masters from the corrected pilot and verified seasonal libraries."""
 import argparse
+import base64
 from collections import Counter
 from hashlib import sha256
 from html import escape
@@ -325,7 +326,25 @@ def print_document(browser, html, path, titles, *, exact_bookmarks=False, instal
           return [[...document.querySelectorAll('.sheet')].map(sheet => sheet.innerText), document.images.length];
         }""")
         require(not failed, f"Failed print resources: {failed[:8]}")
-        page.pdf(path=path, print_background=True, prefer_css_page_size=True, tagged=True, outline=True)
+        # Read Chrome's tagged PDF in bounded chunks. A complete illustrated master
+        # can exceed the driver's single-message limit when encoded as base64.
+        session = page.context.new_cdp_session(page)
+        stream = session.send("Page.printToPDF", {
+            "printBackground": True, "preferCSSPageSize": True,
+            "generateTaggedPDF": True, "generateDocumentOutline": True,
+            "transferMode": "ReturnAsStream",
+        })["stream"]
+        try:
+            with path.open("wb") as destination:
+                while True:
+                    chunk = session.send("IO.read", {"handle": stream, "size": 1024 * 1024})
+                    payload = chunk["data"]
+                    destination.write(base64.b64decode(payload) if chunk.get("base64Encoded") else payload.encode())
+                    if chunk["eof"]:
+                        break
+        finally:
+            session.send("IO.close", {"handle": stream})
+            session.detach()
     finally:
         page.close()
     normalize = lambda value: re.sub(r"\s+", "", unicodedata.normalize("NFKC", value)).replace("’", "'")
