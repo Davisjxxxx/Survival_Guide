@@ -147,3 +147,5 @@ The ground-marker illustrations show the medical-assistance X. The alternative V
 | neon-post-immersion-shore-watch.jpg | Staged post-immersion care illustration. On firm dry shore, keep the person flat and supported. Add dry insulation and wind protection without sitting them up. Keep the face clear and watch breathing. |
 
 The four-stage taut-line hitch photograph is by David J. Fred. Reduced and recompressed from [the original](https://commons.wikimedia.org/wiki/File:TautlineHitch-ABOK-1800.jpg). The image is distributed under [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/).
+
+lake-ice-white-clear-core.jpg reproduces the photographic subpanel 1c from [Weyhenmeyer and colleagues](https://doi.org/10.1038/s41467-022-32633-1). Photographs by Margot Sepp and Oxana Erina. Cropped from the published figure and encoded as JPEG under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). SHA-256 cdbdc8da470b60c0662835f40ff5c67fae4004f672b2a057b43c3dc774c06316.
