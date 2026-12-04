@@ -72,7 +72,7 @@
 @media print {
   #Z04-P38 .neon-plate img, #Z02-P47 .neon-plate img, #Z06-P36 .neon-plate img, #Z12-P05 .neon-plate img { height:2.25in; }
   #Z02-P05 .neon-plate img { height:2.5in; }
-  #fiber-ties .neon-plate img { height:2.65in; }
+  #fiber-ties .neon-plate img { height:2.45in; }
 }
 @media print {
   #Z04-P47 .neon-plate img, #Z04-P51 .neon-plate img, #Z12-P18 .neon-plate img,
@@ -216,4 +216,12 @@
 @media print {
   .sequence-folio:has(.compact-plate) .neon-plate:not(.compact-plate) img { height: 2.8in; }
   .sequence-folio:has(.compact-plate) .neon-plate.compact-plate img { height: 2.1in; }
+}
+
+#sanitation-depth-gauge { position: relative; }
+@media print {
+  #sanitation-depth-gauge > .neon-plate { position:absolute; left:0; top:1.02in; width:1.38in; margin:0; }
+  #sanitation-depth-gauge > .neon-plate img { display:block; width:1.25in; height:8.333333in; max-height:none; max-width:none; object-fit:fill; }
+  #sanitation-depth-gauge > .neon-plate figcaption { display:none; }
+  #sanitation-depth-gauge > .procedure, #sanitation-depth-gauge > .advice { margin-left:1.65in; }
 }

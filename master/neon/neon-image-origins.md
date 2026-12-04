@@ -163,3 +163,13 @@ lake-ice-white-clear-core.jpg reproduces the photographic subpanel 1c from [Weyh
 * nps-moose-track-comparison.jpg — National Park Service, Guess the Animal Track. https://www.nps.gov/articles/000/animaltracks.htm
 
 * nps-gait-walk-gallop-bound.jpg — NPS, Track Makers, page 3. https://www.nps.gov/common/uploads/teachers/lessonplans/Track%20Makers%20Copy%20Page.pdf
+
+* usda-guide1-12-original.jpg — USDA Complete Guide to Home Canning, Agriculture Information Bulletin 539, Guide 1, PDF page 12, original figure. Full guide included in reference-library/manuals.
+
+* usda-guide1-10-original.jpg — USDA Complete Guide to Home Canning, Agriculture Information Bulletin 539, Guide 1, PDF page 10, original figure. Full guide included in reference-library/manuals.
+
+* niosh-respirator-fit-and-seal.jpg — CDC/NIOSH, DHHS Publication 2010-133. Original eight placement and seal-check photos from the US government poster, in original order. Complete publication included offline. https://www.cdc.gov/niosh/docs/2010-133/pdfs/2010-133.pdf
+
+### Outdoor chest compressions and AED pad placement
+
+Source: National Heart, Lung, and Blood Institute; National Institutes of Health; U.S. Department of Health and Human Services. Original JPEGs reproduced unchanged from https://www.nhlbi.nih.gov/health/cardiac-arrest and https://www.nhlbi.nih.gov/health/cardiac-arrest/treatment. Image files are https://www.nhlbi.nih.gov/sites/default/files/inline-images/cardiac_arrest.jpg and https://www.nhlbi.nih.gov/sites/default/files/inline-images/Picture1_0.jpg. NHLBI reuse terms https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo. Neither image on the source pages carries a third-party copyright notice. The outdoor demonstration depicts hand placement. The AED illustration shows the two pad positions. The pictures do not measure compression rate, depth or recoil.

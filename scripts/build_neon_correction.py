@@ -2,6 +2,7 @@
 
 import argparse
 from copy import copy
+import csv
 import json
 from pathlib import Path
 import re
@@ -503,7 +504,7 @@ def update_references(output, lessons, sources):
         if row.get("hold"):
             dd.append(f' · Specialist review remains open ({row["hold"]}).')
         dl.append(dd)
-    add_fragment(section, '<ul><li><a href="records/neon-image-origins.md">Correction illustration origins</a></li>'
+    add_fragment(section, '<ul><li><a href="records/neon-image-origins.md">Correction illustration origins</a></li><li><a href="records/NEON_CORRECTION_REGISTER_CLOSURE.csv">Current correction decisions and edition folios</a></li><li><a href="reference-library/manuals/NIOSH-2010-133-Respirator.pdf">NIOSH disposable respirator photo instructions</a></li>'
                  '<li><a href="records/procedure-plate-origins.json">Procedural illustration sources and visual limitations</a></li>'
                  '<li><a href="records/documented-field-photos.json">Documentary photographs, observation records and licenses</a></li>'
                  '<li><a href="records/primitive-module-dispositions.csv">Primitive technique evidence and holds</a></li>'
@@ -513,6 +514,27 @@ def update_references(output, lessons, sources):
                  '<li><a href="https://www.weather.gov/safety/winter-ground-blizzard">National Weather Service ground blizzard guidance</a></li>'
                  '<li><a href="https://www.dnr.state.mn.us/safety/ice/ice-formations-conditions.html">Minnesota DNR ice formations and conditions</a></li></ul>')
     page.write_text(str(soup), encoding="utf-8")
+
+
+def write_coverage_record(record, articles, order, folios):
+    """Keep depicted actions distinct from references and unverified competence."""
+    with (record / "technique-coverage.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["technique", "folio", "direct_art", "illustrated_actions_and_pages",
+                         "coverage_basis", "instructional_acceptance"])
+        for key in order:
+            article = articles[key]
+            images = [Path(im["src"]).name for im in article.select("img")]
+            actions = [link.get_text(" ", strip=True) for link in article.select(".related a[href]")
+                       if link.get_text(" ", strip=True).startswith("Illustrated")]
+            if images:
+                basis = "direct artwork"
+            elif actions:
+                basis = "only the named linked action is represented"
+            else:
+                basis = "no illustrated action credited"
+            writer.writerow([key, folios[key], " | ".join(images), " | ".join(actions),
+                             basis, "independent verification pending"])
 
 
 def run(browser, kind, baseline, other, output):
@@ -556,9 +578,10 @@ def run(browser, kind, baseline, other, output):
             if not (assets / name).exists():
                 shutil.copyfile(shared / "reader/assets" / name, assets / name)
     shutil.copytree(shared / "reference-library/manuals", output / "reference-library/manuals", dirs_exist_ok=True)
+    shutil.copytree(DATA / "reference-docs", output / "reference-library/manuals", dirs_exist_ok=True)
     for name in ("NEON_CORRECTION_REGISTER.csv", "neon-image-origins.md", "cross-reference-review.json",
                  "primitive-module-dispositions.csv", "procedure-plate-origins.json", "documented-field-photos.json",
-                 "shared-action-details.json"):
+                 "shared-action-details.json", "plate-visual-checks.csv", "NEON_CORRECTION_REGISTER_CLOSURE.csv"):
         shutil.copyfile(DATA / name, record / name)
     # Keep documentary photo credits when bringing selected Three-Season plates into Winter.
     if kind == "winter":
@@ -734,6 +757,7 @@ def run(browser, kind, baseline, other, output):
         (reader / f"{key}.html").unlink(missing_ok=True)
     shutil.copyfile(DATA / "neon.css", reader / "neon.css")
     write_reader(reader, cover, articles, order, label)
+    write_coverage_record(record, articles, order, numbers)
     visible_assets = {Path(img["src"]).name for article in articles.values()
                       for img in article.select("img") if article.get("id") not in dropped}
     for name in (RETIRED | set(edited["retire_per_asset"])) - visible_assets:

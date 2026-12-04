@@ -18,6 +18,7 @@ from package_corrected_three_season import archive, digest, manifest, members
 
 
 EXTRA_SCOPE = {
+    "CR-009": ["sanitation-depth-gauge"],
     "CR-013": ["water-source-options", "water-media-assembly", "water-optional-media",
                "water-clarifier-flow", "water-clean-zones", "Z04-P01", "Z04-P18", "Z04-P25", "Z04-P41"],
     "CR-014": ["water-primitive-vessels"],
@@ -212,9 +213,7 @@ def register_rows(receipts, baseline, cross_links, unillustrated):
         row["implementation"] = refs[key][0]
         row["remaining_limitations"] = refs[key][1]
         row["disposition"] = disposition.get(key, "PARTIAL")
-        row["closure_evidence"] = ""
-        if row["disposition"] == "CLOSED":
-            row["closure_evidence"] = refs[key][2]
+        row["closure_evidence"] = refs[key][2] if len(refs[key]) > 2 else refs[key][0]
         for kind, receipt in receipts.items():
             for field, target in [("before_folios", "before"), ("folios", "after")]:
                 values = receipt[field]
