@@ -1,0 +1,18 @@
+.land-use-note { font-size: .86rem; line-height: 1.2; margin: .3rem 0; }
+@media print {
+  .sheet .neon-plate.residual-plate img {
+    height: var(--residual-height, 2.4in);
+    object-fit: contain;
+  }
+  .land-use-note { font-size: 8pt; margin: .05in 0; }
+}
+@media print {
+  .text-card:has(.residual-plate) > header h2 { font-size: 24pt; }
+  .text-card:has(.residual-plate) .conditions,
+  .text-card:has(.residual-plate) .lede { font-size: 10.25pt; line-height: 1.27; }
+  .text-card:has(.residual-plate) .procedure { font-size: 10.9pt; line-height: 1.29; margin: .10in 0; }
+  .text-card:has(.residual-plate) .procedure li { margin: .075in 0; }
+}
+@media print {
+  #fiber-ties .neon-plate.residual-plate img { height: var(--residual-height); }
+}
