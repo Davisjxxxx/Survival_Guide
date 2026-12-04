@@ -23,6 +23,7 @@ EXTRA_SCOPE = {
     "CR-014": ["water-primitive-vessels"],
     "CR-018": ["shelter-quinzhee"],
     "CR-025": [],
+    "CR-027": ["handwash-outdoor", "water-clean-zones"],
     "CR-035": ["utilities-without-power", "Z13-P06"],
     "CR-036": [f"Z05-P{number:02d}" for number in
                [18, 27, 31, 33, 36, 43, 45, 46, 52, 53, 58, 59, 63, 66, 73, 74, 75, 83, 88, 89, 123]],
