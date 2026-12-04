@@ -109,13 +109,14 @@ def attach_figure(article, item):
 def render_lesson(key, item):
     from html import escape
     steps = "".join(f"<li>{escape(step)}</li>" for step in item["steps"])
+    procedure = f'<ol class="procedure">{steps}</ol>' if steps else ""
     figures = field_figure(*item["image"]) if "image" in item else ""
     if "detail" in item:
         figures += field_figure(*item["detail"], compact=True)
     return parse(
         f'<article id="{key}" class="sheet neon-lesson">'
         f'<header><p class="kicker">{escape(item["topic"])}</p><h2>{escape(item["title"])}</h2></header>'
-        f'{figures}<ol class="procedure">{steps}</ol>'
+        f'{figures}{procedure}'
         f'<aside class="advice danger"><h3>Stop or change course</h3><p>{escape(item["stop"])}</p></aside>'
         '<footer class="folio"><span></span><span></span></footer></article>'
     ).article
@@ -477,6 +478,8 @@ def update_references(output, lessons, sources):
             dd.append(f' · Specialist review remains open ({row["hold"]}).')
         dl.append(dd)
     add_fragment(section, '<ul><li><a href="records/neon-image-origins.md">Correction illustration origins</a></li>'
+                 '<li><a href="records/procedure-plate-origins.json">Procedural illustration sources and visual limitations</a></li>'
+                 '<li><a href="records/primitive-module-dispositions.csv">Primitive technique evidence and holds</a></li>'
                  '<li><a href="records/NEON_CORRECTION_REGISTER.csv">Neon correction register</a></li><li><a href="records/cross-reference-review.json">Illustrated reference review</a></li>'
                  '<li><a href="reference-library/manuals/USDA-Complete-Guide-to-Home-Canning-Guide-1.pdf">USDA guide 1 PDF</a></li>'
                  '<li><a href="reader/assets/nws-windchill-chart.pdf">National Weather Service wind chill chart (offline PDF)</a></li>'
@@ -526,7 +529,8 @@ def run(browser, kind, baseline, other, output):
             if not (assets / name).exists():
                 shutil.copyfile(shared / "reader/assets" / name, assets / name)
     shutil.copytree(shared / "reference-library/manuals", output / "reference-library/manuals", dirs_exist_ok=True)
-    for name in ("NEON_CORRECTION_REGISTER.csv", "neon-image-origins.md", "cross-reference-review.json"):
+    for name in ("NEON_CORRECTION_REGISTER.csv", "neon-image-origins.md", "cross-reference-review.json",
+                 "primitive-module-dispositions.csv", "procedure-plate-origins.json"):
         shutil.copyfile(DATA / name, record / name)
     # Keep documentary photo credits when bringing selected Three-Season plates into Winter.
     if kind == "winter":
@@ -568,6 +572,27 @@ def run(browser, kind, baseline, other, output):
     for key, row in lessons.items():
         articles[key] = render_lesson(key, row)
         relocate(order, [key], row["after"])
+    illustrated_steps = {}
+    for parent, plate in read_json(DATA / "procedure-plates.json").items():
+        if parent not in order:
+            continue
+        key = parent + ("-sequence" if parent + "-views" in order else "-views")
+        if key in order:
+            raise ValueError(f"Duplicate instructional folio {key}")
+        if plate["image"][0] not in available:
+            raise ValueError(f"Missing procedural plate for {parent}")
+        detail = render_lesson(key, plate)
+        detail["class"].append("sequence-folio")
+        detail.footer.find("span").string = label
+        winter_note = plate.get("winter")
+        if kind == "winter" and winter_note:
+            note = parse('<p class="winter-context"></p>').p
+            note.string = winter_note
+            detail.footer.insert_before(note)
+        articles[key] = detail
+        dropped.discard(key)
+        relocate(order, [key], parent)
+        illustrated_steps[parent] = key
     if kind == "three-season":
         order = [key for key in order if key not in VEHICLE]
         at = next((i for i, key in enumerate(order) if key.startswith("directory-")), len(order))
@@ -580,6 +605,9 @@ def run(browser, kind, baseline, other, output):
     remainder = [key for key in order[directory:] if not key.startswith("directory-")]
     order = order[:directory] + remainder + [key for key in order[directory:] if key.startswith("directory-")]
     numbers = {key: idx for idx, key in enumerate(order, 2)}
+    for parent, key in illustrated_steps.items():
+        append_related(articles[parent], key, f'Illustrated steps · {articles[key].h2.get_text(" ", strip=True)} · p. {numbers[key]}')
+        append_related(articles[key], parent, f'Procedure · p. {numbers[parent]}')
     cover = parse((baseline / "reader/index.html").read_text(encoding="utf-8")).article
     field = cover.select_one("ol.contents")
     for li in list(field.select("li")):

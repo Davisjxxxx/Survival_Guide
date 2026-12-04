@@ -199,3 +199,8 @@
   #Z02-P51 .neon-plate.compact-plate img { height: 1.36in; }
   #Z02-P51 .conditions { margin-block: .04in; }
 }
+
+@media print {
+  .sheet.sequence-folio .neon-plate img { height: 4.35in; max-width: 100%; object-fit: contain; }
+  .sheet.sequence-folio .procedure { margin-top: .08in; }
+}
