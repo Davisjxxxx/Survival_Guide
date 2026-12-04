@@ -18,7 +18,8 @@ from package_corrected_three_season import archive, digest, manifest, members
 
 
 EXTRA_SCOPE = {
-    "CR-013": ["water-source-options"],
+    "CR-013": ["water-source-options", "water-media-assembly", "water-optional-media",
+               "water-clarifier-flow", "water-clean-zones", "Z04-P01", "Z04-P18", "Z04-P25", "Z04-P41"],
     "CR-014": ["water-primitive-vessels"],
     "CR-018": ["shelter-quinzhee"],
     "CR-025": [],
