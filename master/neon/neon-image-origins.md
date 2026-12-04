@@ -119,3 +119,5 @@ Original pilot photographs and staged scenes retain the pilot asset inventory. D
 | neon-compare-utility-line.jpg | Generated field instruction. Compare the rough natural twist, a separate core under a sheath, a uniform braid, and twisted synthetic strands. Retire damaged line and use unknown line only for light utility work. |
 | neon-open-fire-air-gaps.jpg | Generated field instruction. Set up a small airy lay with a prepared water supply. Watch for thick fuel pressing down and smothering a small flame. Move one stick from the edge with a long tool to reopen a gap. |
 | neon-cabin-no-burn.jpg | Generated field instruction. Keep unvented cooking and heating appliances off and out of occupied spaces. Make a dry insulated rest area. Leave promptly for fresh air if exhaust or carbon monoxide is suspected. |
+
+The ground-marker illustrations show the medical-assistance X. The alternative V marks a general request for help. [FAA Aeronautical Information Manual, Ground-Air Visual Code for Use by Survivors](https://www.faa.gov/air_traffic/publications/aim_html/chap6_section_2.html).
