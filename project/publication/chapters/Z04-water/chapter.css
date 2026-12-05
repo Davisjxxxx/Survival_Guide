@@ -1,0 +1,84 @@
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; }
+:root {
+  color: #1e312d;
+  --accent: #215b4c;
+  --ink: #193a31;
+  --soft: #e8f0ea;
+  --line: #b4c7bb;
+  --warning: #793919;
+  --warning-bg: #f9eee3;
+  font: 11pt/1.32 Lato, sans-serif;
+}
+body { margin: 0; }
+.sheet {
+  width: 8.5in;
+  height: 11in;
+  padding: .38in .5in .32in;
+  display: flex;
+  flex-direction: column;
+  break-after: page;
+}
+.sheet:last-child { break-after: auto; }
+.running {
+  display: flex; justify-content: space-between;
+  color: var(--accent); font-size: 8.4pt; font-weight: 800;
+  text-transform: uppercase; letter-spacing: .09em;
+  padding-bottom: 7pt; border-bottom: 1.15pt solid var(--accent);
+}
+.foot { margin-top: auto; border-bottom: none; border-top: .7pt solid var(--line); padding: 6pt 0 0; color: #425d52; }
+h1, .display {
+  font: 700 32pt/1.11 "Noto Serif Display", Georgia, serif;
+  color: var(--ink); margin: 10pt 0 5pt; letter-spacing: -.02em;
+}
+p { margin: 0 0 7pt; }
+.lead { font-size: 12.1pt; max-width: 508pt; }
+.path {
+  display: grid; grid-template-columns: repeat(4,1fr); gap: 4pt;
+  list-style-position: inside; margin: 2pt 0 5pt; padding: 0;
+  font-weight: 800; color: var(--ink);
+}
+.path li { background: var(--soft); padding: 5pt 7pt; }
+.path li::marker { color: var(--accent); font-weight: 900; }
+section { margin: 12pt 0 0; }
+h2, .step { font-size: 19pt; font-weight: 900; margin: 0 0 7pt; line-height: 1.12; color: var(--ink); }
+.index { font-size: 10pt; margin-right: 5pt; vertical-align: .18em; color: var(--accent); font-weight: 900; letter-spacing: .1em; font-feature-settings: "tnum"; }
+.two-up { display: grid; grid-template-columns: 242pt minmax(0,1fr); gap: 13pt; align-items: start; }
+figure { margin: 0; }
+.photo { min-width: 0; }
+.photo img { display: block; width: 100%; height: 151pt; object-fit: cover; background: var(--soft); }
+figcaption { font-size: 9.2pt; line-height: 1.24; margin: 4pt 0 0; color: #35544a; }
+.cloth-photo img { height: 172pt; }
+.annotated { position: relative; }
+.cue { position: absolute; color: white; background: #193a31; font-size: 9pt; font-weight: 800; padding: 2pt 5pt; }
+.cue::after { content: ""; position: absolute; top: 50%; height: 1.3pt; background: white; box-shadow: 0 .6pt #193a31; }
+.stream { top: 47.4%; left: 3%; }
+.stream::after { left: 100%; width: 24pt; }
+.cloth { top: 59%; right: 5%; }
+.cloth::after { right: 100%; width: 64pt; }
+.action-copy p:last-child { margin-bottom: 0; }
+.alert { background: var(--soft); border-left: 3pt solid var(--accent); padding: 7pt 9pt; }
+.alert h3,.alert h4 { margin: 0 0 2pt; font-size: 10.5pt; line-height: 1.18; font-weight: 900; color: var(--ink); }
+.alert p { margin: 0; }
+.bad { background: var(--warning-bg); border-color: var(--warning); }
+.bad h3 { color: var(--warning); }
+.display { font-size: 28pt; margin-bottom: 1pt; }
+.display + section { margin-top: 10pt; }
+.treat-intro { margin-bottom: 8pt; }
+.boil-grid { display: grid; grid-template-columns: 1fr 1fr 147pt; gap: 7pt; align-items: stretch; }
+.boil-grid .photo img { height: 101pt; }
+.timer { background: var(--ink); color: white; padding: 7pt 9pt; }
+.timer h4 { margin: 0 0 4pt; font-size: 8.6pt; color: #d7e7df; text-transform: uppercase; letter-spacing: .06em; }
+.timer div + div { margin-top: 5pt; padding-top: 4pt; border-top: 1px solid #95b4a5; }
+.timer strong { display: block; font: 700 20pt/1 "Noto Serif Display", Georgia, serif; white-space: nowrap; }
+.timer span { font-size: 9.3pt; display: block; margin-top: 2pt; }
+.hold-time { margin: 8pt 0; }
+.backup { font-size: 10.6pt; }
+.storage { grid-template-columns: 239pt 1fr; }
+.storage-visuals { display: grid; grid-template-columns: 146pt 1fr; gap: 8pt; }
+.storage .photo img, .cap-diagram svg { height: 106pt; width: 100%; display: block; }
+.cap-diagram svg { background: var(--soft); border-radius: 3pt; }
+.credits { color: #3f574e; font-size: 8.1pt; line-height: 1.22; margin: 8pt 0 12pt; }
+.credits p { margin: 0 0 2pt; }
+a { color: #1f5648; text-decoration: underline; }
+@media print { body {-webkit-print-color-adjust: exact; print-color-adjust: exact;} }
