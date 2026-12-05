@@ -1,5 +1,5 @@
 {
-  "standards_version": "1.0.0",
+  "standards_version": "1.1.0",
   "chapter_gate": "owner_acceptance_pending",
   "criteria": {
     "C01": "All chapter-required learning actions, stop decisions and visible success cues are present and traceable.",
@@ -10,5 +10,12 @@
     "C06": "A separate reviewer inspects the rendered package and the response to any correction.",
     "C07": "Technical conclusions and unresolved specialist requirements bind to the exact candidate and its sources.",
     "C08": "Owner accepts the rendered version before it becomes an accepted publication baseline."
+  },
+  "hard_failures": {
+    "HF01": "Instructional pages contain visible or embedded citations, source attribution, credits, license text, or provenance and audit notes.",
+    "HF02": "Images or instructions present unauthorized branded or modern consumer convenience dependencies.",
+    "HF03": "Images include visually distracting or context-mismatched people, or full-person imagery without a documented need.",
+    "HF04": "An image is decorative, does not show its assigned cue, or repeats a visual without justified instructional purpose.",
+    "HF05": "Any image or implied workflow conflicts with survival-first, field-expedient, minimal-dependency doctrine."
   }
 }

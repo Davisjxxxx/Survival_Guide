@@ -1,9 +1,11 @@
-# Z04-water · Backcountry drinking water · provisional brief
+# Z04-water · Emergency drinking water
 
-Standards version 1.0.0. Preserve historical pilot and existing seasonal files. Review two-season relevance without changing the other chapters.
+Standards 1.1.0. This provisional candidate follows the owner's rejection of the recreation-framed v1. Preserve the earlier PDFs, reports and seasonal editions.
 
-Teach four actions in one compact flow. Choose or reject the source, clarify visible sediment if present, identify and time a rolling boil, then separate and protect the treated batch. Cover fallback and cross-contamination controls. Existing bounds include chemical and bloom rejection and the CDC altitude timing rule. Retain the rolling-boil photo if it serves as a visible cue.
+Teach reachable fresh-water collection and source rejection, optional cloth or settling for grit, continuous full rolling boil, and short-term cooling and prompt use from the covered boiling vessel. Teach known-safe resupply or safe rescue signaling when treatment is unavailable. Keep chemical, fuel and algal hazards outside the boil remedy. No alternative treatment-product assumptions, unsafe improvised heating containers, transport advice or long-term storage guidance.
 
-Source selection needs evidence of the decision rather than a scenic opening. Clarification and storage need real-world demonstration or a clearly marked, validated relationship diagram where a literal photo cannot communicate the rule. Favor documented images and a spare layout. Preserve distinction between sediment removal and microbial treatment. Never mistake storage or equipment appearances for protection against contamination. No image generation is authorized. Scope excludes dosing tables, novel gear or treatment methods, species identification and winter-specific water sourcing.
+**Core means.** Known-safe water if available, a stable point of collection, a clean cooking vessel suited to the heat source, safe outdoor heat, a clean fitted lid and optional clean cloth. No chapter-specific exception for branded, proprietary or consumer convenience equipment. Treat the absence of sufficient means as a stop decision.
 
-Historical references are indexed in the visual reference library. Owner visual acceptance, specialist requirements and physical validation stay open until separately satisfied.
+**Required visual cues.** Paint-like surface streaks as a reason to choose another source, a hand-level pour onto cloth over a receiving vessel, isolated bubbles versus a vigorous rolling surface, and a lid visibly seated on the same kind of basic cooking vessel used for heating. The photographs depict each visible cue only. Keep faces, retail props and irrelevant scene setting outside the cue. Keep credits and research in the editorial appendix or backend.
+
+Owner acceptance, qualified microbiology and toxicology, and physical print/field validation remain open.
