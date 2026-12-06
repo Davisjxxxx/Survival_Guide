@@ -1,0 +1,57 @@
+{
+  "gate_version": "2.0.0",
+  "candidate_id": "Z04-S02-cloth-straining-ca1-s4101-n4",
+  "candidate_sha256": "3904d9fa47d2b1b0fa2586ecdaf52efaa89d1ad239eb0ffea68fa4fd583f3c4b",
+  "reviewer_id": "neon-independent-visual-qa-v2",
+  "producer_id": "neon-corrective-action-producer",
+  "date": "2026-12-06",
+  "full_resolution_inspected": true,
+  "inspected_resolution": [
+    1536,
+    1024
+  ],
+  "specialist_verification_disclaimer": true,
+  "disclaimer_text": "Automated visual reasoning is an editorial screening discipline only; it does not constitute specialist verification or proof of physical feasibility.",
+  "owner_approval_status": "PENDING",
+  "unresolved_critical_defects": [
+    "Equipment construction failure: anomalous black plastic handle protrudes from the back/bottom of the stainless cup behind the wrist, plus an irregular black lug/tab on the right rim.",
+    "Cloth perimeter support failure: white cotton cloth is loosely draped with no visible perimeter fastening and is clipped/overlapped by the bare stainless pot rim at the front edge.",
+    "Distracting background bystander: an unnecessary second person sits directly behind in matching olive fatigues with a blurred third hand."
+  ],
+  "scored_criteria": {
+    "photographic_authenticity": {
+      "score": 4,
+      "evidence": "Natural overcast outdoor daylight, believable brushed stainless textures, realistic skin pores/wrinkles, and authentic forest-floor detail; slight synthetic artifacting at the anomalous cup handle junction."
+    },
+    "equipment_authenticity": {
+      "score": 2,
+      "evidence": "FAIL (min 5): The stainless pouring cup has an impossible black plastic pan/ladle handle jutting out of its rear/bottom edge behind the practitioner's knuckles and an unidentifiable black curved flange on its right rim."
+    },
+    "physical_feasibility": {
+      "score": 2,
+      "evidence": "FAIL (min 5): The white cloth is unsecured around the pot opening and the pot's front steel rim visibly cuts in front of/through the overhanging cloth fold; under real water load an unsecured cloth slips into the pot."
+    },
+    "procedural_accuracy": {
+      "score": 3,
+      "evidence": "FAIL (min 5): Although water pours downward onto cloth trapping organic flecks, omitting visible perimeter securing of the cloth teaches an unreliable setup."
+    },
+    "instructional_clarity": {
+      "score": 3,
+      "evidence": "FAIL (min 5): The malformed cup handle, unsecured cloth overlap, idle left hand, and second seated person distract from the core straining action."
+    },
+    "wilderness_practicality": {
+      "score": 3,
+      "evidence": "FAIL (min 4): Two figures wearing matching olive tactical/military-style jackets detract from ordinary, practical solo backcountry instruction."
+    },
+    "composition_and_legibility": {
+      "score": 3,
+      "evidence": "FAIL (min 4): Background bystander and blurred extra hand compete with the foreground pouring action."
+    },
+    "publication_readiness": {
+      "score": 2,
+      "evidence": "FAIL (min 4): Rejected due to critical equipment-geometry and cloth-support failures."
+    }
+  },
+  "overall": "FAIL",
+  "corrective_direction": "Eliminate background bystander, enforce conventional stainless cup geometry, and explicitly show a visible perimeter cord securing the cotton cloth around the pot rim."
+}

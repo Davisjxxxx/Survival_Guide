@@ -7,7 +7,8 @@ Earlier owner reviews of Z04 (the water pilot, v1 and v2) were recorded only as 
 | ID | Date | Directive | Status |
 | --- | --- | --- | --- |
 | OD-2026-12-05-A | 2026-12-05 | Architect mandate for the production-system correction (below) | In force |
-| OD-2026-12-05-B | 2026-12-05 | Publication Recovery — Visual Production Enforcement v1.2 (below) | In force · run scope stops at the visual production acceptance gate |
+| OD-2026-12-05-B | 2026-12-05 | Publication Recovery — Visual Production Enforcement v1.2 (below) | Superseded where modified by OD-2026-12-06-A |
+| OD-2026-12-06-A | 2026-12-06 | Survival Guide — Visual Production Corrective Action (below) | In force · `VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE` |
 
 ---
 
@@ -164,3 +165,155 @@ Earlier owner reviews of Z04 (the water pilot, v1 and v2) were recorded only as 
 > Maintain $0 additional expenditure.
 >
 > Stop at the visual production acceptance gate.
+
+
+---
+
+## OD-2026-12-06-A · Survival Guide — Visual Production Corrective Action
+
+> **Disposition: REJECTED — VISUAL ACCEPTANCE GATE FAILURE**
+>
+> The owner has rejected asset `Z04-S02-cloth-straining-b1.2.0-E-s2506-n4.png`.
+>
+> Do not rebuild the chapter. Do not initiate batch image generation. Do not merge the review branch.
+>
+> ## 1. Root cause analysis
+>
+> Review the rejected image, its generation prompt, the model configuration, the source references, and the QA findings.
+>
+> Determine why the existing visual acceptance gate approved an image containing questionable equipment construction, poor instructional clarity, contrived wilderness styling, and insufficient physical realism.
+>
+> Cryptographic integrity, resolution, file format, successful generation, and automated test completion do not establish visual or instructional quality.
+>
+> ## 2. Recover the original publication objective
+>
+> Review all four original survival guide references retained in the repository.
+>
+> Use their strongest visual characteristics to establish the required publication standard:
+>
+> - Authentic field photography.
+> - Practical demonstrations by real practitioners.
+> - Recognizable equipment and materials.
+> - Physically accurate construction and operation.
+> - Clear instructional sequencing.
+> - Professional editorial composition.
+> - Minimal visual distractions.
+> - Consistent presentation across chapters.
+>
+> The objective is to improve upon the reference guides, not replace their photographic quality with synthetic approximations.
+>
+> Do not reproduce protected layouts or imagery without appropriate permission.
+>
+> ## 3. Evaluate alternative production methods
+>
+> Before generating another image, evaluate:
+>
+> 1. Original photographic demonstrations.
+> 2. Public-domain and appropriately licensed field photographs.
+> 3. Reference-conditioned photographic generation using the existing local workstation.
+> 4. Controlled image-to-image generation.
+> 5. Technical illustrations only where they provide a specific instructional advantage.
+>
+> Do not assume AI generation is the optimal solution.
+>
+> Prefer authentic photography over generated photography when instructional quality, resolution, and usage rights permit.
+>
+> ## 4. Replacement image specification
+>
+> Asset: `Z04-S02-cloth-straining`
+>
+> Instructional objective: Demonstrate the removal of visible suspended debris from untreated wilderness water using clean cloth before subsequent water treatment.
+>
+> Photographic generation prompt:
+>
+> > Authentic wilderness field-documentation photograph demonstrating preliminary water straining. An experienced outdoor practitioner wearing ordinary functional outdoor clothing slowly pours slightly cloudy lake water from a conventional stainless steel camping cup through a clean, tightly woven cotton cloth secured around the opening of a clean stainless steel camping pot. The cloth is supported around its entire perimeter and forms a shallow depression. The incoming water stream follows gravity naturally. Small pieces of organic debris remain on the cloth. All equipment has physically accurate dimensions, construction, material properties and contact surfaces. Both containers, the cloth attachment and the pouring action are clearly visible. Natural outdoor daylight, neutral color balance, realistic textures, moderate depth of field, professional documentary photography, straightforward instructional composition. No unnecessary survival props. No dramatic staging. The photograph must communicate a practical technique that a reader can reproduce.
+>
+> Negative constraints, applied through supported model controls and visual rejection criteria:
+>
+> - Artificially constructed birchbark containers.
+> - Improvised objects unrelated to the instructional objective.
+> - Impossible equipment geometry.
+> - Unsupported or floating cloth.
+> - Water bypassing the cloth.
+> - Malformed hands or fingers.
+> - Unrealistic water streams.
+> - Excessive mud or debris.
+> - Corroded or contaminated receiving containers.
+> - Cinematic effects.
+> - Artificial HDR.
+> - Plastic-looking skin.
+> - CGI or illustration appearance.
+> - Excessive background blur.
+> - Decorative survival aesthetics.
+> - Embedded text.
+> - Watermarks.
+>
+> Required publication caption, placed outside the image:
+>
+> **Cloth straining removes visible debris. It does not make untreated water safe to drink. Treat the water before consumption.**
+>
+> Verify the procedure against authoritative water safety guidance, including:
+>
+> https://www.cdc.gov/water-emergency/about/
+>
+> ## 5. Replace the visual acceptance gate
+>
+> Evaluate each candidate independently against the following criteria, using a 0–5 scale:
+>
+> | Criterion | Minimum score |
+> |---|---:|
+> | Photographic authenticity | 4 |
+> | Equipment authenticity | 5 |
+> | Physical feasibility | 5 |
+> | Procedural accuracy | 5 |
+> | Instructional clarity | 5 |
+> | Wilderness practicality | 4 |
+> | Composition and legibility | 4 |
+> | Publication readiness | 4 |
+>
+> Acceptance requires:
+>
+> - Every minimum score satisfied.
+> - No unresolved critical technical or safety defects.
+> - Written evidence supporting every score.
+> - Visual inspection at full resolution.
+> - Independent review using the strongest available visual reasoning capability.
+> - Explicit owner approval.
+>
+> A high aggregate score cannot compensate for a failed mandatory criterion.
+>
+> Do not represent automated visual reasoning as specialist verification or proof of physical feasibility.
+>
+> ## 6. Limit resource consumption
+>
+> - Use the existing local workstation.
+> - Do not incur paid API or external service costs.
+> - First investigate suitable authentic photographic sources.
+> - Generate no more than three replacement candidates if generation is necessary.
+> - Stop generation if the same structural defect persists.
+> - Do not repeatedly modify stylistic adjectives without addressing the underlying failure.
+> - Do not process unrelated assets.
+> - Preserve the previous rejected asset for audit purposes.
+>
+> ## 7. Deliverables
+>
+> Return:
+>
+> 1. Root cause findings.
+> 2. Revised visual production standard.
+> 3. Comparison against the original reference guides.
+> 4. Photographic source and production-method assessment.
+> 5. Up to three replacement candidates, if required.
+> 6. Direct links to full-resolution images.
+> 7. Side-by-side comparison with the rejected image.
+> 8. Independent visual QA findings.
+> 9. Source provenance, usage rights, model configuration and costs.
+> 10. Recommended candidate with justification.
+>
+> Update the review branch and asset register without modifying the publication baseline.
+>
+> Stop at the owner acceptance gate.
+>
+> **Final disposition: `VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE`**
+>
+> Do not proceed to chapter reconstruction or batch production without explicit authorization.

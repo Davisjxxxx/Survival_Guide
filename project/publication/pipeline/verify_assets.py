@@ -21,11 +21,30 @@ sys.path.insert(0, str(PIPELINE))
 from controls import check_candidate, load_registry  # noqa: E402
 
 
+NON_PROMOTED_AUDIT_STATUSES = {
+    "OWNER_REJECTED",
+    "VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE",
+}
+
+
 def verify(manifest_path, registry):
     folder = manifest_path.parent
     manifest = json.loads(manifest_path.read_text())
     problems = [f"manifest missing {key}" for key in REQUIRED if key not in manifest]
     if problems:
+        return problems
+    if manifest.get("status") in NON_PROMOTED_AUDIT_STATUSES:
+        # Preserved rejected asset audit check: confirm the preserved rejected image IS blocked by the registry
+        # and is NOT promoted to chapter use.
+        if manifest.get("promoted") is True:
+            problems.append(f"non-promoted audit asset has promoted=true ({manifest['status']})")
+        rejected_file = folder / manifest["image"]
+        if not rejected_file.is_file():
+            problems.append(f"preserved rejected asset missing on disk: {manifest['image']}")
+        else:
+            screen = check_candidate(str(rejected_file), registry)
+            if screen["status"] != "FAIL":
+                problems.append("preserved rejected asset is not blocked by REJECTED_ASSETS.json")
         return problems
     gate = subprocess.run(
         [sys.executable, str(PIPELINE / "gate.py"),

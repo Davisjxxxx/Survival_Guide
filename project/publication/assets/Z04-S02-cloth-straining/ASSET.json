@@ -1,10 +1,13 @@
 {
   "scene_id": "Z04-S02-cloth-straining",
-  "status": "GATE_PASSED_PENDING_OWNER_ACCEPTANCE",
-  "standards_version": "1.2.0",
-  "authority": "OWNER_DIRECTIVES.md OD-2026-12-05-B section 7: one original cloth-straining demonstration as the visual production test",
+  "status": "VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE",
+  "promoted": false,
+  "standards_version": "2.0.0",
+  "authority": "OWNER_DIRECTIVES.md OD-2026-12-06-A (Visual Production Corrective Action)",
   "image": "Z04-S02-cloth-straining-b1.2.0-E-s2506-n4.png",
   "image_sha256": "9a32a9571992596aab62dc964ef4463dbcc7f310f5c80f99a3fb563093eb866b",
+  "rejected_asset_id": "RJ-Z04-012",
+  "preserved_for_audit": true,
   "medium": "original_generated_photorealistic",
   "provenance": "Z04-S02-cloth-straining-b1.2.0-E-s2506-n4.provenance.json",
   "workflow": "Z04-S02-cloth-straining-b1.2.0-E-s2506-n4.workflow.json",
@@ -16,23 +19,52 @@
   "scene_brief_sha256": "fa48f4c72ab9665bae5e7c28a72673fc2bf702d361225ed3e37a4e6cc20ff0ca",
   "gate": {
     "tool": "project/publication/pipeline/gate.py",
-    "result": "PASS",
-    "reasons": 0,
+    "gate_version": "2.0.0",
+    "result": "FAIL_OWNER_REJECTED",
+    "previous_gate_result": "PASS (v1.2.0 — failed visual acceptance gate audit)",
     "run_date_utc": "2026-12-06",
-    "reverified_by": "project/publication/pipeline/verify_assets.py (CI)"
+    "reverified_by": "project/publication/pipeline/verify_assets.py"
   },
-  "reproduction": {
-    "verified": true,
-    "method": "Re-rendered brief 1.2.0 variant E, seed 2506, on the registered backend: byte-identical file (same sha256)."
+  "corrective_action_20261206": {
+    "disposition": "VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE",
+    "report": "project/publication/qa/VISUAL_CORRECTIVE_ACTION_Z04-S02_20261206.md",
+    "comparison_plates": [
+      "corrective-action-20261206/comparison_rejected_vs_ca3.png",
+      "corrective-action-20261206/comparison_all_4_grid.png"
+    ],
+    "candidates": [
+      {
+        "candidate_id": "Z04-S02-cloth-straining-ca1-s4101-n4",
+        "image": "corrective-action-20261206/Z04-S02-cloth-straining-ca1-s4101-n4.png",
+        "sha256": "3904d9fa47d2b1b0a5e9162020f2454203092a35cf2733770db26982078079df",
+        "provenance": "corrective-action-20261206/Z04-S02-cloth-straining-ca1-s4101-n4.provenance.json",
+        "automated": "corrective-action-20261206/Z04-S02-cloth-straining-ca1-s4101-n4.automated.json",
+        "visual_qa_v2": "corrective-action-20261206/Z04-S02-cloth-straining-ca1-s4101-n4.visual_qa_v2.json",
+        "gate_v2_result": "FAIL"
+      },
+      {
+        "candidate_id": "Z04-S02-cloth-straining-ca2-s4202-n4",
+        "image": "corrective-action-20261206/Z04-S02-cloth-straining-ca2-s4202-n4.png",
+        "sha256": "0932a3ada5a7dc3120ff33fa5cf2aa8f210bc646bf8d40574f6bb576d1ddaa26",
+        "provenance": "corrective-action-20261206/Z04-S02-cloth-straining-ca2-s4202-n4.provenance.json",
+        "automated": "corrective-action-20261206/Z04-S02-cloth-straining-ca2-s4202-n4.automated.json",
+        "visual_qa_v2": "corrective-action-20261206/Z04-S02-cloth-straining-ca2-s4202-n4.visual_qa_v2.json",
+        "gate_v2_result": "FAIL"
+      },
+      {
+        "candidate_id": "Z04-S02-cloth-straining-ca3-s4303-n4",
+        "image": "corrective-action-20261206/Z04-S02-cloth-straining-ca3-s4303-n4.png",
+        "sha256": "37efa8bfc3197507752512257978f98c1e76340560662f4df568f09c3b8e8048",
+        "provenance": "corrective-action-20261206/Z04-S02-cloth-straining-ca3-s4303-n4.provenance.json",
+        "automated": "corrective-action-20261206/Z04-S02-cloth-straining-ca3-s4303-n4.automated.json",
+        "visual_qa_v2": "corrective-action-20261206/Z04-S02-cloth-straining-ca3-s4303-n4.visual_qa_v2.json",
+        "gate_v2_result": "FAIL (best synthetic candidate; fails 5/5 minimums on equipment, physics, procedure)"
+      }
+    ],
+    "recommended_resolution": "Method 1 original field photographic demonstration (preferred); CA-3 staged for transparent owner inspection only"
   },
-  "placement": {
-    "planned_width_in": 5.0,
-    "ppi_at_planned_width": 307,
-    "max_width_in": 5.12,
-    "note": "Do not crop or enlarge; use a metadata-stripped derivative in reader builds."
-  },
-  "owner_acceptance": "PENDING",
-  "chapter_use": "None. Enters a chapter only through an authorized chapter build.",
+  "owner_acceptance": "REJECTED_REMEDIATION_AWAITING_OWNER_ACCEPTANCE",
+  "chapter_use": "None. Do not rebuild chapter or initiate batch generation without explicit owner authorization.",
   "qualification_record": "project/publication/qa/VISUAL_PRODUCTION_QUALIFICATION_Z04-S02.md",
   "discards": "project/publication/qa/Z04-S02-discards.csv"
 }

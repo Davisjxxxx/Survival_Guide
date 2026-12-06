@@ -1,22 +1,48 @@
-# Visual standard 1.2.0
+# Visual standard 2.0.0
 
-Extends V01 for chapter composition. Governed by [OD-2026-12-05-B](OWNER_DIRECTIVES.md). Supersedes 1.1.0.
+Governed by [OD-2026-12-06-A](OWNER_DIRECTIVES.md) (Visual Production Corrective Action). Supersedes 1.2.0.
 
-1. **One instructional purpose per image.** Each image owns one observable action, condition, result or relationship, defined in a scene brief before generation. Show the relevant tool, material, contact, direction and state. Distinct procedural stages get distinct images.
-2. **Original photorealistic scenes by default.** Generate through the [asset pipeline](pipeline/README.md) with the [regional identity profile](pipeline/identity/upper-midwest-woodland.json). Compose each scene independently around its instructional purpose. Use existing photographs and technical references to understand the procedure, never as a template: no third-party image as generator input, no photographer or artist names in prompts, and no copied distinctive composition. Record the full provenance described in the pipeline. Retained third-party photographs are recorded exceptions with their original attribution and limits.
-3. **Accurate physical action.** Materials, contact, flow, scale and posture must be physically correct for the procedure and for the declared resources. Reject anatomical errors, fused or floating objects, impossible water behavior and painterly, CGI or studio looks.
-4. **Resource-consistent props.** Every visible object is declared in the scene brief with its [resource tier](RESOURCE_DOCTRINE.md). Core images show T1–T3 objects only. No brand, logo, retail packaging, camping-product design or modern convenience item.
-5. **Self-explanatory, unannotated scenes.** Do not put arrows, callout boxes, labels or text inside or over an image. The only exception is an essential technical detail that cannot otherwise be communicated; the scene brief records the detail and why composition cannot show it. Annotation never compensates for composition (PR03).
-6. **Regional identity and consistent quality.** Use Minnesota and Upper Midwest woodland settings where appropriate, as defined by the identity profile: regional flora, rock and water, natural daylight, documentary photographic quality and close-up framing on the action.
-7. **People.** Hands and forearms or point of view by default. A full person needs a recorded reason and a plausibility check for the setting and audience.
-8. **Rejected assets stay rejected.** A candidate derived from a rejected asset by crop, enlargement, recolor, mirroring, annotation or renaming fails (PR01, PR02, PR04). Screen every candidate against the [rejected-asset registry](rejected/REJECTED_ASSETS.json) and visually compare it with the [negative references](references/INDEX.md).
-9. **Diagrams and diagnostics.** Use a technical diagram for a hidden relationship, process gating or comparison a photograph cannot show. Diagnostic specimen imagery and clinical depictions keep their specialist holds; a generated image never stands in for an identified specimen or a clinical presentation.
-10. **Placement and inspection.** Keep critical imagery and actionable copy adjacent. Generate at a resolution that reaches 300 ppi at the planned placement. Inspect the image at its actual placement, in color and grayscale. Keep text and figure descriptions usable without color.
+## Publication visual objective (recovered from the four retained original survival guide references)
 
-## Rendered preflight · HF01–HF05 and PR01–PR06
+All four retained original Track B survival guide references (`reader/B007A.pdf`, `reader/B008-original.pdf`, `reader/B009-original.pdf`, `reader/B010.pdf`) establish the visual benchmark this publication must match and improve upon—never degrade into contrived synthetic approximations:
 
-- Inspect visible and embedded text on each reader page for references, institutional names, credits, URLs and rights statements. Inspect image pixels for lettering, signatures, logos and watermarks. Reader chapters contain no rights or source pages for original assets.
-- Compare every visible object with the scene brief's declared objects and tiers. An undeclared object, a T4 item in a core image, or a product swapped for another product without a resolved prerequisite fails.
-- Check each image against its acceptance cues without the caption. A reviewer who has not read the brief must be able to describe the intended action from the image alone.
-- Run `pipeline/screen.py` for registry matches, embedded text and resolution, then complete the visual QA record. `pipeline/gate.py` admits an asset only when both pass.
-- Verify that imagery and sequence model survival-first decisions and the safe stop or rescue route. Distinguish an observable end state from treatment, sanitation, timing or equipment performance outside the frame.
+1. **Authentic field photography first.** Prefer authentic field photography (original practitioner demonstrations or rights-cleared public-domain / appropriately licensed field photographs) over synthetic generation whenever instructional quality, resolution and usage rights permit. Do not assume AI generation is optimal.
+2. **Practical demonstrations by real practitioners.** Show realistic, reproducible physical actions performed by experienced outdoor practitioners wearing ordinary functional outdoor clothing, with clean hand/body anatomy and clear contact surfaces.
+3. **Recognizable equipment and materials.** Depict conventional, recognizable, physically sound equipment and natural materials appropriate to the procedure (e.g., clean stainless steel camping cup and pot, clean tightly woven cotton cloth secured around its entire perimeter). Reject artificially constructed birchbark props, corroded/galvanized-looking tin cans used as drinking/heating vessels, and contrived bushcraft styling.
+4. **Physically accurate construction and operation.** Every container, fastener, cloth attachment, liquid stream, gravity trajectory, and grip must be physically feasible and mechanically sound at 1:1 inspection. Unsupported or floating cloth, water bypassing the filter, impossible vessel geometry, and inconsistent fluid turbidity are automatic failures.
+5. **Clear instructional sequencing.** One observable action or decisive procedural stage per frame, readable without embedded arrows, labels, or text overlays. Required safety captions (such as CDC disinfection warnings) sit cleanly outside the image.
+6. **Professional editorial composition and minimal visual distractions.** Natural outdoor daylight, neutral color balance, realistic textures, moderate depth of field (no excessive synthetic bokeh, cinematic HDR, or dramatic staging), no unnecessary survival props, and no distracting bystanders.
+7. **Consistent presentation across chapters.** Maintain uniform documentary visual language, realistic scale, 300+ ppi print legibility (color and grayscale), and clean separation of reader content from provenance/evidence records.
+8. **Strict intellectual-property boundaries.** Study the reference guides for visual and editorial standards only; never reproduce protected layouts or copyrighted imagery without explicit permission.
+
+## Five-method production evaluation order
+
+Before generating any synthetic image, evaluate and document all five production methods in priority order:
+
+1. **Original photographic demonstrations** (real practitioner field photography — preferred gold standard for recurring physical procedures).
+2. **Public-domain and appropriately licensed field photographs** (verified high-resolution, rights-cleared, instructionally exact).
+3. **Reference-conditioned photographic generation on the existing local workstation** ($0 external API cost; Apache-2.0 / commercially usable local weights only).
+4. **Controlled image-to-image generation** (using only non-rejected, rights-clean owned inputs; never rejected assets or third-party copyrighted templates).
+5. **Technical illustrations** (only where diagrams provide a specific instructional advantage a photograph cannot, e.g., cross-sections, internal mechanisms, or process gating).
+
+## Visual acceptance gate 2.0.0 (non-compensatory 0–5 rubric)
+
+Every candidate is evaluated independently at full resolution on a 0–5 integer scale. A high aggregate score cannot compensate for a failed mandatory criterion:
+
+| Criterion | Minimum score |
+|---|---:|
+| Photographic authenticity | 4 |
+| Equipment authenticity | 5 |
+| Physical feasibility | 5 |
+| Procedural accuracy | 5 |
+| Instructional clarity | 5 |
+| Wilderness practicality | 4 |
+| Composition and legibility | 4 |
+| Publication readiness | 4 |
+
+Acceptance additionally requires: zero unresolved critical technical or safety defects; written evidence supporting every score; full-resolution visual inspection; independent review using the strongest available visual reasoning capability; and explicit owner approval. Never represent automated visual reasoning as specialist verification or proof of physical feasibility.
+
+## Rejected assets and resource controls
+
+- Rejected assets stay rejected across all crops, enlargements, recolors, mirrors, annotations, and renames (`rejected/REJECTED_ASSETS.json`). Preserve owner-rejected assets in the repository for audit purposes without promoting them.
+- Limit generation on the local workstation to at most 3 replacement candidates per corrective pass; stop immediately if the same structural defect persists instead of repeatedly tweaking stylistic adjectives. Maintain $0 paid API or external service costs.

@@ -35,6 +35,16 @@ MEDIA = ("original_generated_photorealistic", "original_photograph")
 QA_CRITERIA = ("Q1_distinct_from_rejected", "Q2_photographic_realism", "Q3_physical_accuracy",
                "Q4_instructional_clarity_without_annotation", "Q5_resource_doctrine", "Q6_regional_identity",
                "Q7_no_text_marks_or_annotation", "Q8_people_and_hands", "Q9_print_scale")
+V2_MIN_SCORES = {
+    "photographic_authenticity": 4,
+    "equipment_authenticity": 5,
+    "physical_feasibility": 5,
+    "procedural_accuracy": 5,
+    "instructional_clarity": 5,
+    "wilderness_practicality": 4,
+    "composition_and_legibility": 4,
+    "publication_readiness": 4,
+}
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 
 
@@ -208,6 +218,44 @@ def check_visual_qa(qa, sha, producer, reasons):
         reasons.append("visual_qa: reviewer_id equals the producer_id recorded in the QA record")
     if _has_text(recorded) and producer and not _same_id(recorded, producer):
         reasons.append("visual_qa: producer_id differs from the provenance producer_id")
+    use_v2 = str(qa.get("gate_version", "")).startswith("2.") or "scored_criteria" in qa
+    if use_v2:
+        raw = qa.get("scored_criteria")
+        raw = raw if isinstance(raw, dict) else {}
+        failed = []
+        for key, min_score in V2_MIN_SCORES.items():
+            item = raw.get(key)
+            if not isinstance(item, dict):
+                reasons.append(f"visual_qa: v2 criterion {key} missing")
+                failed.append(key)
+                continue
+            score = item.get("score")
+            if isinstance(score, bool) or not isinstance(score, int) or not (0 <= score <= 5):
+                reasons.append(f"visual_qa: v2 criterion {key} score {score!r} must be an integer 0..5")
+                failed.append(key)
+            elif score < min_score:
+                reasons.append(f"visual_qa: v2 criterion {key} score {score} is below mandatory minimum {min_score} (non-compensatory)")
+                failed.append(key)
+            if not _has_text(item.get("evidence")):
+                reasons.append(f"visual_qa: v2 criterion {key} has no written evidence")
+        defects = qa.get("unresolved_critical_defects")
+        if not isinstance(defects, list):
+            reasons.append("visual_qa: unresolved_critical_defects must be a list")
+        elif defects:
+            reasons.append(f"visual_qa: {len(defects)} unresolved critical technical or safety defect(s) present")
+        if qa.get("full_resolution_inspected") is not True:
+            reasons.append("visual_qa: full_resolution_inspected must be true")
+        if qa.get("specialist_verification_disclaimer") is not True:
+            reasons.append("visual_qa: specialist_verification_disclaimer must be true (automated visual reasoning is not specialist verification)")
+        owner_status = str(qa.get("owner_approval_status", "")).strip().upper()
+        if owner_status != "APPROVED":
+            reasons.append(f"visual_qa: owner_approval_status is {qa.get('owner_approval_status')!r}, not APPROVED")
+        overall = str(qa.get("overall", "")).strip().upper()
+        if overall != "PASS":
+            reasons.append(f"visual_qa: overall is {qa.get('overall')!r}, not PASS")
+        elif failed or (isinstance(defects, list) and defects):
+            reasons.append("visual_qa: overall PASS contradicts failed mandatory v2 criteria or unresolved critical defects")
+        return
     raw = qa.get("criteria")
     if isinstance(raw, list):
         raw = {str(i.get("id") or i.get("key") or i.get("criterion")): i for i in raw if isinstance(i, dict)}

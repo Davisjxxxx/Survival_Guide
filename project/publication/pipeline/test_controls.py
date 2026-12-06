@@ -1063,6 +1063,47 @@ class GateTests(WithTemp):
         self.assertIn("GATE FAIL", done.stdout)
         self.assertEqual(gate.run_gate(self.tmp / "nope.png", self.tmp / "a", self.tmp / "b", self.tmp / "c"), [f"image: {self.tmp / 'nope.png'} not found"])
 
+    def test_10l_v2_scored_noncompensatory_gate(self):
+        """v2.0 8-criterion 0-5 gate enforces every mandatory minimum without compensation, critical defects, 1:1 inspection, disclaimer and owner approval"""
+        prov, auto, _ = self.fixtures()
+        qa_v2 = {
+            "gate_version": "2.0.0",
+            "candidate_sha256": prov["sha256"],
+            "reviewer_id": "independent-qa-v2",
+            "producer_id": prov["producer_id"],
+            "full_resolution_inspected": True,
+            "specialist_verification_disclaimer": True,
+            "owner_approval_status": "APPROVED",
+            "unresolved_critical_defects": [],
+            "scored_criteria": {
+                k: {"score": 5, "evidence": f"Verified {k} at full resolution."}
+                for k in gate.V2_MIN_SCORES
+            },
+            "overall": "PASS",
+        }
+        self.assertEqual(self.run_gate(prov, auto, qa_v2, name="v2-pass"), [])
+
+        # High aggregate score (39/40) cannot compensate for equipment_authenticity=4 (<5)
+        bad_equip = copy.deepcopy(qa_v2)
+        bad_equip["scored_criteria"]["equipment_authenticity"]["score"] = 4
+        self.assert_blocked(self.run_gate(prov, auto, bad_equip, name="v2-equip4"),
+                            "equipment_authenticity score 4 is below mandatory minimum 5",
+                            "overall PASS contradicts failed mandatory v2 criteria")
+
+        # Pending owner approval blocks publication admission
+        pending = copy.deepcopy(qa_v2)
+        pending["owner_approval_status"] = "PENDING"
+        self.assert_blocked(self.run_gate(prov, auto, pending, name="v2-owner-pending"),
+                            "owner_approval_status is 'PENDING', not APPROVED")
+
+        # Unresolved critical defect or missing disclaimer blocks admission
+        defect = copy.deepcopy(qa_v2)
+        defect["unresolved_critical_defects"] = ["cloth unsecured around rim"]
+        defect["specialist_verification_disclaimer"] = False
+        self.assert_blocked(self.run_gate(prov, auto, defect, name="v2-defect"),
+                            "1 unresolved critical technical or safety defect",
+                            "specialist_verification_disclaimer must be true")
+
 
 # ---------------------------------------------------------------------------------------------
 # register_rejected.py

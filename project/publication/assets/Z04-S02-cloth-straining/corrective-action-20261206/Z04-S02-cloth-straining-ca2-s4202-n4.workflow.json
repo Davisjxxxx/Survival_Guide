@@ -1,0 +1,120 @@
+{
+ "1": {
+  "class_type": "UnetLoaderGGUF",
+  "inputs": {
+   "unet_name": "flux-2-klein-4b-Q5_K_M.gguf"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoaderGGUF",
+  "inputs": {
+   "clip_name": "Qwen3-4B-Q5_K_M.gguf",
+   "type": "flux2"
+  }
+ },
+ "3": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "flux2-vae.safetensors"
+  }
+ },
+ "4": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "Authentic wilderness field-documentation photograph demonstrating preliminary water straining. Close-up framing showing one experienced outdoor practitioner wearing a plain worn flannel work shirt kneeling on flat rocky ground beside a northern forest lake, alone with no other people. With the right hand gripping the simple stainless steel wire loop handle of a conventional cylindrical stainless steel camping cup, the practitioner slowly pours slightly cloudy lake water downward in a smooth natural gravity stream into the center of a clean, tightly woven off-white cotton cloth. The cotton cloth is stretched across the entire open mouth of a clean cylindrical stainless steel camping pot and visibly secured all the way around the upper rim by a taut plain dark cord tied tightly just below the rim, forming a shallow wet depression in the center of the cloth. The practitioner's left hand rests steadily on the lower side of the pot to keep it level on the flat stone. Small pieces of natural organic debris, tiny pine needles and fine silt remain trapped on the wet cotton cloth where the water stream lands. All equipment has physically accurate dimensions, clean stainless steel construction, material properties and contact surfaces. Both containers, the cord-secured cloth attachment around the entire rim, and the pouring action are clearly visible. Natural overcast outdoor daylight, neutral color balance, realistic textures, moderate depth of field showing the shoreline and pine trees naturally behind, professional documentary photography, straightforward instructional composition. No unnecessary props. No dramatic staging. The photograph must communicate a practical technique that a reader can reproduce.",
+   "clip": [
+    "2",
+    0
+   ]
+  }
+ },
+ "5": {
+  "class_type": "EmptyFlux2LatentImage",
+  "inputs": {
+   "width": 1536,
+   "height": 1024,
+   "batch_size": 1
+  }
+ },
+ "6": {
+  "class_type": "Flux2Scheduler",
+  "inputs": {
+   "steps": 4,
+   "width": 1536,
+   "height": 1024
+  }
+ },
+ "7": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "euler"
+  }
+ },
+ "8": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 4202
+  }
+ },
+ "9": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "conditioning": [
+    "4",
+    0
+   ]
+  }
+ },
+ "10": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "8",
+    0
+   ],
+   "guider": [
+    "9",
+    0
+   ],
+   "sampler": [
+    "7",
+    0
+   ],
+   "sigmas": [
+    "6",
+    0
+   ],
+   "latent_image": [
+    "5",
+    0
+   ]
+  }
+ },
+ "11": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "10",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ]
+  }
+ },
+ "12": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "11",
+    0
+   ],
+   "filename_prefix": "Z04-S02-cloth-straining-ca2-s4202-n4"
+  }
+ }
+}

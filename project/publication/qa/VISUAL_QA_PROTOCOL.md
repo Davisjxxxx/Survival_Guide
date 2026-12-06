@@ -1,47 +1,37 @@
-# Visual QA protocol 1.0.0
+# Visual QA protocol 2.0.0
 
-**Authority** · [OD-2026-12-05-B §6](../OWNER_DIRECTIVES.md). Applies to every instructional image before owner handoff. Replaces the v2 practice in which the reviewer checked producer-written standards and producer framing.
+**Authority** · [OD-2026-12-06-A](../OWNER_DIRECTIVES.md) (Visual Production Corrective Action). Replaces 1.0.0 binary Q1–Q9 checklist, which failed when reviewers rationalized equipment, physics, and styling defects as non-blocking watch items.
 
-## Independence
+## Independence and visual reasoning discipline
 
-- The reviewer did not produce the candidate, write its prompts or select it. Record `reviewer_id` and `producer_id`; `pipeline/gate.py` refuses a match.
-- The reviewer does not receive the producer's self-assessment or selection notes.
-- The reviewer judges whether the owner's underlying requirement is met, quoting the [verbatim directives](../OWNER_DIRECTIVES.md), not whether a standard's wording can be satisfied.
+- The reviewer did not produce the candidate, write its prompts, or select it (`reviewer_id != producer_id`; enforced by `pipeline/gate.py`).
+- Inspect the candidate at **full native resolution** plus **1:1 zoomed crops** of every mechanical contact surface, fastener, liquid boundary, container geometry, and hand/digit.
+- Use the strongest available visual reasoning capability for independent review.
+- **Mandatory disclaimer:** Automated visual reasoning is an editorial screening discipline—it is **never** specialist verification or proof of physical feasibility.
+- Cryptographic hashes, file format, resolution, OCR clearance, SIFT clearance, and unit test completion are engineering preconditions only and **never** establish visual or instructional quality.
 
-## Inputs, in this order
+## Non-compensatory 8-criterion rubric (0–5 integer scale)
 
-1. **Image only.** The exact candidate file, identified by SHA-256.
-2. **Blind description.** Before reading anything else, write what action the image shows, every visible object and what it appears to be made of, and anything that looks wrong. Where practical a second agent that never sees the brief writes this description.
-3. **Owner directives** (verbatim), the [negative references](../references/INDEX.md) and the [rejected-asset registry](../rejected/REJECTED_ASSETS.json) thumbnails.
-4. **Scene brief.** Instructional purpose, acceptance cues, declared objects and tiers, prohibited items.
-5. **Automated screen** (`pipeline/screen.py` output) — last, so it cannot anchor the visual judgment.
+Every criterion must receive an integer score from `0` to `5` supported by specific pixel-level written evidence. **A high aggregate score cannot compensate for any single failed minimum.** Never downgrade a failed requirement into a "non-blocking watch item."
 
-## Inspection
+| Criterion key | Display name | Minimum score | Fail triggers (non-exhaustive) |
+|---|---|---:|---|
+| `photographic_authenticity` | Photographic authenticity | 4 | CGI/illustration look, plastic skin, synthetic HDR, excessive bokeh blur, mismatched lighting or inconsistent sleeves/arms |
+| `equipment_authenticity` | Equipment authenticity | 5 | Artificially constructed birchbark containers, impossible geometry, fused/ambiguous handles, corroded/galvanized-looking containers, ambiguous cloth fasteners |
+| `physical_feasibility` | Physical feasibility | 5 | Unsupported or floating cloth, levitating containers, water bypassing cloth, contradictory fluid opacity, malformed hands/fingers, mechanically unverified clamping |
+| `procedural_accuracy` | Procedural accuracy | 5 | Technique cannot be safely/practically reproduced as shown, missing perimeter cloth support, raw-water hygiene errors, contradiction of CDC guidance |
+| `instructional_clarity` | Instructional clarity | 5 | Action, containers, cloth attachment, pouring stream, or retained debris are unclear without embedded text/arrows |
+| `wilderness_practicality` | Wilderness practicality | 4 | Decorative survival aesthetics, unnecessary bushcraft props, dramatic staging, impractical attire or bystanders |
+| `composition_and_legibility` | Composition and legibility | 4 | Distracting background elements, poor framing of containers or pouring action, illegible at planned print scale or grayscale |
+| `publication_readiness` | Publication readiness | 4 | Embedded text/watermarks, unresolved defects, below print-scale quality, or inferior to the four retained original survival guide references |
 
-- View the full-resolution image, a 1:1 crop of the action area, a grayscale copy and the image at its planned placement size.
-- Count hands and fingers. Check contact points, grip, water behavior, material texture and edges where generators fail.
-- Inventory every visible object and compare it with the brief's declared objects and tiers.
-- Verify the mechanism at 1:1, not only the objects: trace where the material goes and confirm the method physically works as shown (for straining, the cloth spans the opening and the water passes through it; see negative reference NR-08).
-- Compare the candidate with each negative reference: confirm it is not derived from a rejected asset and that it resolves the defect class the owner rejected (people, props, setting, annotation, layout).
+## Mandatory admission conditions
 
-## Criteria
+All of the following must hold simultaneously (`pipeline/gate.py` enforces every machine-checkable field):
 
-Record PASS or FAIL with specific visible evidence for each. Uncertainty is FAIL.
-
-| Key | Requirement |
-| --- | --- |
-| Q1_distinct_from_rejected | Genuinely different from every rejected asset and negative reference; registry screen PASS; the rejected defect class is resolved, not moved. |
-| Q2_photographic_realism | Reads as a real photograph: plausible light, depth, materials and texture; no generation artifacts. |
-| Q3_physical_accuracy | The action is performed correctly and physically plausibly with the declared resources. |
-| Q4_instructional_clarity_without_annotation | The blind description matches the brief's instructional purpose without caption or labels. |
-| Q5_resource_doctrine | Every visible object is declared with an allowed tier; no T4 item, brand, camping product or consumer convenience item. |
-| Q6_regional_identity | Setting, flora, rock, water and light fit Minnesota or Upper Midwest woodland as the brief requires. |
-| Q7_no_text_marks_or_annotation | No text, numbers, labels, arrows, callouts, logos, watermarks or signatures. |
-| Q8_people_and_hands | Hands or an identity-neutral view only, unless documented; correct anatomy. |
-| Q9_print_scale | Detail stays legible at the planned placement and at least 300 ppi. |
-
-Any FAIL makes the overall result FAIL and states the corrective direction for the producer. Do not accept a crop, enlargement, recolor, annotation, rename, product swap or page move as a correction. An automated PASS never overrides a visual FAIL.
-
-## Output
-
-`visual_qa.json` beside the candidate: `candidate_sha256`, `reviewer_id`, `producer_id`, `date`, `method`, `blind_description`, `criteria` (the nine keys, each with `result` and `evidence`), `overall` and `corrective_direction`. Add a short Markdown summary for the owner. A QA-rejected candidate is added to the rejected-asset registry with status `QA_REJECTED`.
+1. Every one of the 8 minimum scores is met (`score >= min_score`) with non-empty pixel-grounded written evidence.
+2. `unresolved_critical_defects` is an empty list (`[]`).
+3. `full_resolution_inspected` is `true` (with inspected crop regions recorded).
+4. `specialist_verification_disclaimer` is `true` (explicitly stating automated visual reasoning does not constitute specialist verification or proof of physical feasibility).
+5. `overall` is `"PASS"` (contradicting any failed criterion or non-empty critical defect list fails the gate).
+6. Explicit owner approval (`owner_approval_status == "APPROVED"`) is recorded before any asset enters a publication baseline or chapter build; prior to owner approval, a passing candidate stops at `AWAITING_OWNER_APPROVAL` and a failing candidate is `FAIL` / `VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE`.

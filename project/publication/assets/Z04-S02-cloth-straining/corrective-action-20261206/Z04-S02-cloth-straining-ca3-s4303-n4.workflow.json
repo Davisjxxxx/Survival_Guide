@@ -1,0 +1,120 @@
+{
+ "1": {
+  "class_type": "UnetLoaderGGUF",
+  "inputs": {
+   "unet_name": "flux-2-klein-4b-Q5_K_M.gguf"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoaderGGUF",
+  "inputs": {
+   "clip_name": "Qwen3-4B-Q5_K_M.gguf",
+   "type": "flux2"
+  }
+ },
+ "3": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "flux2-vae.safetensors"
+  }
+ },
+ "4": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "Authentic wilderness field-documentation photograph demonstrating preliminary water straining, tight waist-level documentary view showing only an experienced outdoor practitioner's two hands and forearms in plain olive-brown cotton work sleeves beside a northern lake shore. The practitioner's left hand firmly grips a conventional stainless steel camping cup and tilts it to slowly pour slightly cloudy lake water in a natural vertical gravity stream. The water pours into the center of a clean, tightly woven white cotton cloth stretched completely over the open top of a clean stainless steel camping pot sitting flat on a lakeside rock. A dark cord is tied tightly around the outside of the pot just below the rim, securing the cotton cloth smoothly around the pot's entire perimeter while the cloth forms a shallow wet sag in the center. The practitioner's right hand steadies the side of the pot below the cord. Small pieces of natural organic debris and fine sediment remain on the wet cotton cloth. All equipment has physically accurate stainless steel dimensions, construction, and contact surfaces. Both containers, the tied cloth attachment, and the pouring action are clearly visible. Natural overcast outdoor daylight, neutral color balance, realistic textures, moderate depth of field with lake water and forest shore behind, straightforward instructional documentary photography. No unnecessary props, no dramatic staging, no text or markings.",
+   "clip": [
+    "2",
+    0
+   ]
+  }
+ },
+ "5": {
+  "class_type": "EmptyFlux2LatentImage",
+  "inputs": {
+   "width": 1536,
+   "height": 1024,
+   "batch_size": 1
+  }
+ },
+ "6": {
+  "class_type": "Flux2Scheduler",
+  "inputs": {
+   "steps": 4,
+   "width": 1536,
+   "height": 1024
+  }
+ },
+ "7": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "euler"
+  }
+ },
+ "8": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 4303
+  }
+ },
+ "9": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "conditioning": [
+    "4",
+    0
+   ]
+  }
+ },
+ "10": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "8",
+    0
+   ],
+   "guider": [
+    "9",
+    0
+   ],
+   "sampler": [
+    "7",
+    0
+   ],
+   "sigmas": [
+    "6",
+    0
+   ],
+   "latent_image": [
+    "5",
+    0
+   ]
+  }
+ },
+ "11": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "10",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ]
+  }
+ },
+ "12": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "11",
+    0
+   ],
+   "filename_prefix": "Z04-S02-cloth-straining-ca3-s4303-n4"
+  }
+ }
+}

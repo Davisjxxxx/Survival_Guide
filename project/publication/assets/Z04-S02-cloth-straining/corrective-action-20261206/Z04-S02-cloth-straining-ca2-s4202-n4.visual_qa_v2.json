@@ -1,0 +1,57 @@
+{
+  "gate_version": "2.0.0",
+  "candidate_id": "Z04-S02-cloth-straining-ca2-s4202-n4",
+  "candidate_sha256": "0932a3ada5a7dc31da112bf5f62e28aa36c51af5a49aea061543ac2f96bd4149",
+  "reviewer_id": "neon-independent-visual-qa-v2",
+  "producer_id": "neon-corrective-action-producer",
+  "date": "2026-12-06",
+  "full_resolution_inspected": true,
+  "inspected_resolution": [
+    1536,
+    1024
+  ],
+  "specialist_verification_disclaimer": true,
+  "disclaimer_text": "Automated visual reasoning is an editorial screening discipline only; it does not constitute specialist verification or proof of physical feasibility.",
+  "owner_approval_status": "PENDING",
+  "unresolved_critical_defects": [
+    "Catastrophic physical impossibility: stainless pouring cylinder floats completely unheld in mid-air while pouring water.",
+    "Spatial attribute-binding collapse: dark strap and coat-hook wire bound to the floating cup instead of a perimeter cord securing the cloth to the pot.",
+    "Cloth perimeter support failure: white cloth looks like a rolled sock cuff on the pot rim with no securing cord or fastener."
+  ],
+  "scored_criteria": {
+    "photographic_authenticity": {
+      "score": 3,
+      "evidence": "FAIL (min 4): Despite natural lake lighting and flannel shirt texture, the floating steel canister immediately exposes synthetic generation."
+    },
+    "equipment_authenticity": {
+      "score": 1,
+      "evidence": "FAIL (min 5): Tall stainless canister has a black webbing strap and an inverted coat-hook wire attached to its top rather than a conventional camping cup handle."
+    },
+    "physical_feasibility": {
+      "score": 1,
+      "evidence": "FAIL (min 5): The pouring container levitates completely unsupported in mid-air while the practitioner's right hand hangs empty in front of his torso."
+    },
+    "procedural_accuracy": {
+      "score": 2,
+      "evidence": "FAIL (min 5): Unheld pouring vessel and unsecured rolled cloth edge cannot be reproduced."
+    },
+    "instructional_clarity": {
+      "score": 1,
+      "evidence": "FAIL (min 5): Levitating vessel breaks comprehension and credibility immediately."
+    },
+    "wilderness_practicality": {
+      "score": 2,
+      "evidence": "FAIL (min 4): Flannel workwear is practical, but the contrived hook-and-strap canister is not recognizable backcountry gear."
+    },
+    "composition_and_legibility": {
+      "score": 3,
+      "evidence": "FAIL (min 4): Awkward cropped torso with idle right hand wastes half the frame."
+    },
+    "publication_readiness": {
+      "score": 1,
+      "evidence": "FAIL (min 4): Unusable due to catastrophic gravity/physics failure."
+    }
+  },
+  "overall": "FAIL",
+  "corrective_direction": "Tighten framing to hands and containers only so both hands bind directly to their respective vessels, and remove competing handle/cord modifiers."
+}

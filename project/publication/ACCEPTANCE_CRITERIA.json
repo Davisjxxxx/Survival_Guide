@@ -1,43 +1,54 @@
 {
-  "standards_version": "1.2.0",
-  "authority": "OWNER_DIRECTIVES.md OD-2026-12-05-A and OD-2026-12-05-B",
+  "standards_version": "2.0.0",
+  "authority": "OWNER_DIRECTIVES.md OD-2026-12-06-A (superseding conflicting 1.2.0 provisions in OD-2026-12-05-A / OD-2026-12-05-B)",
   "chapter_gate": "owner_acceptance_pending",
-  "visual_production_gate": "Z04-S02 cloth-straining qualification; stop at owner visual production acceptance",
+  "visual_production_gate": "VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE",
   "criteria": {
     "C01": "All chapter-required learning actions, stop decisions and visible success cues are present and traceable.",
-    "C02": "Each instructional image maps to one scene brief and observable action, carries a complete provenance record (generator, model and licence, prompt, seed, workflow and file hashes) and passes the rejected-asset screen.",
-    "C03": "Original photorealistic imagery is the default. A retained third-party photograph is a recorded exception whose legally required attribution goes to the book-level credits, never to an added chapter page.",
+    "C02": "Each instructional image maps to one scene brief and observable action, carries a complete provenance record (source/rights or generator, model and licence, prompt, seed, workflow, cost and file hashes) and passes the rejected-asset screen.",
+    "C03": "Prefer authentic field photography (original practitioner demonstrations or rights-cleared public-domain/appropriately licensed field photographs) over generated imagery when instructional quality, resolution and usage rights permit. Do not assume AI generation is optimal.",
     "C04": "Page count, image scale and reading order serve the procedure. Review actual rendered color and grayscale at page size.",
-    "C05": "Executable controls check file identity, rejected-asset matches, embedded text, resolution, fonts or text layer, page bounds, required safety text and asset placement. Findings are engineering evidence.",
-    "C06": "A reviewer who did not produce the asset inspects the actual image under qa/VISUAL_QA_PROTOCOL.md against the verbatim owner directives, negative references and scene brief. A visual FAIL cannot be overridden by automated results.",
-    "C07": "Technical conclusions and unresolved specialist requirements bind to the exact candidate and its sources.",
-    "C08": "Owner accepts the rendered version before it becomes an accepted publication baseline.",
-    "C09": "Every procedure and depicted object follows RESOURCE_DOCTRINE.md: prerequisites, lowest supported tier, limits and alternatives are recorded; core imagery shows tiers T1 to T3 only."
+    "C05": "Executable controls check file identity, rejected-asset matches, embedded text, resolution, fonts or text layer, page bounds, required safety text and asset placement. Cryptographic integrity, resolution, file format, successful generation and automated test completion do not establish visual or instructional quality.",
+    "C06": "An independent reviewer who did not produce the asset inspects the actual full-resolution image under qa/VISUAL_QA_PROTOCOL.md v2.0.0 against the 8-criterion 0–5 non-compensatory visual acceptance rubric. A high aggregate score cannot compensate for a failed mandatory criterion. Automated visual reasoning is never represented as specialist verification or proof of physical feasibility.",
+    "C07": "Technical conclusions and unresolved specialist requirements bind to the exact candidate and its authoritative sources (including CDC emergency water guidance).",
+    "C08": "Explicit owner approval is required before any visual asset enters an accepted publication baseline or authorizes chapter reconstruction / batch production.",
+    "C09": "Depict recognizable, practical, physically accurate outdoor equipment and materials aligned with the procedure and original reference publication standard; avoid contrived bushcraft props or impossible equipment construction."
   },
   "hard_failures": {
     "HF01": "A reader page or figure contains visible or embedded citations, source attribution, credits, license text, provenance or audit notes, or the chapter adds a rights or source page.",
-    "HF02": "Images or instructions present unauthorized branded, camping-product or modern consumer convenience dependencies.",
-    "HF03": "Images include visually distracting or context-mismatched people, or full-person imagery without a documented need.",
-    "HF04": "An image is decorative, does not show its assigned cue, or repeats a visual without justified instructional purpose.",
-    "HF05": "Any image or implied workflow conflicts with the survival resource doctrine or the survival-first, minimal-dependency sequence."
+    "HF02": "An image contains impossible equipment geometry, questionable or unsafe equipment construction, unsupported/floating cloth, water bypassing the strainer, malformed hands/fingers, unrealistic fluid physics, or contrived decorative survival props.",
+    "HF03": "Images include visually distracting or context-mismatched people, inconsistent clothing/limbs, or unnecessary background distractions.",
+    "HF04": "An image is decorative, fails to communicate a reproducible practical technique, or repeats a visual without justified instructional purpose.",
+    "HF05": "An image omits or contradicts authoritative safety boundaries (e.g., implying cloth straining makes untreated water safe to drink without subsequent disinfection)."
   },
   "prohibited_resolutions": {
     "PR01": "Cropping an explicitly rejected photograph and presenting it as a replacement.",
     "PR02": "Enlarging an explicitly rejected photograph.",
     "PR03": "Adding annotations to compensate for poor visual composition.",
     "PR04": "Reintroducing rejected assets under different filenames.",
-    "PR05": "Substituting one modern consumer product for another without resolving the underlying equipment dependency.",
+    "PR05": "Rationalizing equipment, physics, or procedural defects as non-blocking watch items to force a gate PASS.",
     "PR06": "Moving unwanted publication material to additional reader-facing pages instead of resolving the underlying requirement."
   },
-  "visual_qa_criteria": {
-    "Q1_distinct_from_rejected": "Genuinely different from every rejected asset and negative reference; registry screen PASS.",
-    "Q2_photographic_realism": "Reads as a real photograph: plausible light, materials, depth and texture; no generation artifacts.",
-    "Q3_physical_accuracy": "The action is performed correctly and physically plausibly for the declared resources.",
-    "Q4_instructional_clarity_without_annotation": "A viewer can state the intended action from the image alone.",
-    "Q5_resource_doctrine": "Every visible object is declared in the scene brief with an allowed tier; no T4, brand or consumer convenience item.",
-    "Q6_regional_identity": "Setting, flora, rock, water and light are plausible for Minnesota or Upper Midwest woodland as the brief requires.",
-    "Q7_no_text_marks_or_annotation": "No text, numbers, labels, arrows, callouts, logos, watermarks or signatures.",
-    "Q8_people_and_hands": "Hands or identity-neutral view only unless documented; anatomy correct.",
-    "Q9_print_scale": "Detail remains legible at the planned placement and at least 300 ppi."
+  "visual_acceptance_gate_v2": {
+    "scale": "0-5 integer per criterion; non-compensatory (every minimum must be met)",
+    "minimum_scores": {
+      "photographic_authenticity": 4,
+      "equipment_authenticity": 5,
+      "physical_feasibility": 5,
+      "procedural_accuracy": 5,
+      "instructional_clarity": 5,
+      "wilderness_practicality": 4,
+      "composition_and_legibility": 4,
+      "publication_readiness": 4
+    },
+    "mandatory_conditions": [
+      "Every minimum score satisfied (no aggregate compensation).",
+      "Zero unresolved critical technical or safety defects.",
+      "Written evidence supporting every score.",
+      "Visual inspection at full resolution (including 1:1 action-area crops).",
+      "Independent review using the strongest available visual reasoning capability.",
+      "Explicit owner approval.",
+      "Automated visual reasoning is never represented as specialist verification or proof of physical feasibility."
+    ]
   }
 }

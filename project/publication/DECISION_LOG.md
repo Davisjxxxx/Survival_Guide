@@ -38,3 +38,16 @@ Authority: [OD-2026-12-05-A and OD-2026-12-05-B](OWNER_DIRECTIVES.md). Root caus
 | P20 | Correct the Z04-S02 brief to 1.2.0 instead of advancing a borderline candidate: a ribbed food can, translucent water, the bark's inner face, and faded blue shirt cotton (variant E) so the clothing source reads. | Sweep 1 produced no candidate meeting every cue; two blind viewers read the can as a pot. Brief 1.1.0 is kept in commit `a8a4e9c`. |
 | P21 | Select E-s2506 for the gate after 1:1 mechanism inspection; discard E-s2505 although it passed the producer screen. | E-s2505's cloth wrapped the rim and the water bypassed it (NR-08). Independent visual QA passed E-s2506 on Q1–Q9 and the gate exited 0. |
 | P22 | Make public-record privacy and the brief's print minimum executable controls. | The registry refuses absolute local paths, the screen records repo-relative paths, and the gate enforces `placement.min_pixels` (R22, tests 10l–10m). |
+
+
+## Visual Production Corrective Action · 2.0.0 (2026-12-06)
+
+Authority: [OD-2026-12-06-A](OWNER_DIRECTIVES.md). Full audit & findings: [VISUAL_CORRECTIVE_ACTION_Z04-S02_20261206.md](qa/VISUAL_CORRECTIVE_ACTION_Z04-S02_20261206.md).
+
+| ID | Decision | Evidence and effect |
+| --- | --- | --- |
+| P18 | Record owner rejection of `Z04-S02-cloth-straining-b1.2.0-E-s2506-n4.png`, preserve the file untouched for audit, register it as `RJ-Z04-012`, and demote `PR-01` to `NR-09`. | Prevents reuse across crops/renames while keeping complete forensic audit trail. |
+| P19 | Recover original publication visual standard from all four retained Track B survival guide references (`B007A`, `B008-original`, `B009-original`, `B010`) and replace contrived birchbark/tin-can styling with recognizable, physically accurate equipment. | `VISUAL_STANDARD.md` 2.0.0 prioritizes authentic field photography (Methods 1–2) over synthetic generation (Methods 3–4). |
+| P20 | Replace the binary Q1–Q9 gate with the 8-criterion 0–5 non-compensatory Visual Acceptance Gate v2.0.0 (`gate.py`, `ACCEPTANCE_CRITERIA.json`, `VISUAL_QA_PROTOCOL.md`). | Enforces mandatory 5/5 minimums on equipment authenticity, physical feasibility, procedural accuracy, and instructional clarity, plus owner approval and specialist-verification disclaimer. |
+| P21 | Document zero qualifying public-domain/CC cloth-straining photos after Wikimedia Commons bitmap & Openverse searches, then run a strictly bounded 3-candidate local evaluation (`ca1`, `ca2`, `ca3`) at $0 cost on `flux-2-klein-4b-Q5_K_M.gguf` (Apache-2.0). | All 3 generated candidates pass automated `screen.py` but FAIL revised Gate v2.0.0 at 1:1 inspection (`ca3` is best synthetic candidate, failing 5/5 minimums at 4/5 due to flush cord/cloth termination with no visible clamped cloth overhang and vague cup handle). |
+| P22 | Stop at `VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE` without modifying the publication baseline, rebuilding chapters, or merging the review branch. Recommend Method 1 real field photography as the gold-standard fix. | Honest capability boundary reported; owner holds sole acceptance and next-step authority. |
