@@ -19,3 +19,19 @@ Standards version 1.0.0. These decisions apply to provisional chapter Z04 and to
 | P08 | Reframe Z04 as Emergency drinking water. | Use basic available tools, remove the dispenser, bottle, cap diagram and filter-product assumption. Teach covered same-pot cooling for prompt use after boiling. Include a resupply or rescue decision when the reader cannot boil. |
 | P09 | Keep the main two pages free of editorial material. | Photo rights and evidence remain in a separately marked appendix and in the asset registry and technical record. Rendered pages receive independent hard-fail review before handoff. |
 | P10 | Reuse only genuine images showing the actual cue. | Reframe the surface streaks and hand-level cloth action. Keep the real boil pair. The new real covered-pot photograph shows a fitted lid without flames, branding or people. |
+
+## Visual Production Enforcement v1.2 · 1.2.0
+
+Authority: [OD-2026-12-05-A and OD-2026-12-05-B](OWNER_DIRECTIVES.md). Root causes: [audit](qa/ROOT_CAUSE_AUDIT_VPE12.md).
+
+| ID | Decision | Evidence and effect |
+| --- | --- | --- |
+| P11 | Record owner directives verbatim and treat D- and P- rows as interpretations. | D02 turned a cookware defect into a medium ban. The verbatim record governs every summary. |
+| P12 | Make original photorealistic imagery the default; withdraw C03, the photography default, the cookware pre-authorization and leader annotation. | Standards 1.2.0. Third-party photographs become recorded exceptions with their attribution retained. |
+| P13 | Generate on the workstation's registered local backend: ComfyUI with FLUX.2 [klein] 4B, Qwen3-4B encoder and FLUX.2 VAE, all Apache-2.0. Exclude the 9B model (non-commercial licence). | `pipeline/backend.json` records file hashes and licences. Local inference keeps cost at $0. |
+| P14 | Keep a rejected-asset registry with source identifiers, SHA-256, perceptual hashes and crop-robust features; register the Z04 pilot, v1 and v2 assets. | `rejected/REJECTED_ASSETS.json`. The test suite replays the v2 re-crop and fails it. |
+| P15 | Adopt the survival resource doctrine; the cloth-straining scene uses a bark pour vessel (CR-014), cotton cloth from clothing and a salvaged steel can as the heat-safe vessel. | Every depicted object carries a tier, prerequisite and limit in the scene brief. Boiling without a heat-safe container stays unavailable rather than improvised. |
+| P16 | Require independent, ordered visual QA and an executable gate; automated success never overrides a visual rejection. | `qa/VISUAL_QA_PROTOCOL.md`, `pipeline/gate.py`. |
+| P17 | Keep provenance and QA in repository records; reader chapters carry no rights pages for original assets. | Qualified assets wait in `assets/<scene-id>/` for owner acceptance. |
+| P18 | Limit this run to the visual production gate: no chapter rebuild and no further chapter imagery. | Z04 remains without an accepted baseline. |
+| P19 | Share the GPU through the gateway's ComfyUI admission check and release VRAM after each batch; never borrow another project's token. | `pipeline/backend.json` GPU etiquette. |

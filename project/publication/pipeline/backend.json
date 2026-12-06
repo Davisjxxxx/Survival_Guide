@@ -1,0 +1,48 @@
+{
+  "backend_version": "1.0.0",
+  "capability": "The workstation's local capability registry entry image_generation (backend comfyui_specialized). Path in backend.local.json (CAPABILITY_REGISTRY).",
+  "engine": "ComfyUI 0.46.0 with the ComfyUI-GGUF custom node",
+  "install": "$COMFYUI_HOME: the workstation's shared, protected ComfyUI install (path in the git-ignored backend.local.json). Never modify its models, nodes or settings.",
+  "endpoint": "http://127.0.0.1:8188",
+  "launch": "cd $COMFYUI_HOME && PYTHONDONTWRITEBYTECODE=1 $COMFYUI_PYTHON main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch --preview-method none --reserve-vram 1.0 --offline --output-directory <scratch>/output --temp-directory <scratch>/temp --input-directory <scratch>/input --user-directory <scratch>/user",
+  "gpu_coexistence": "RTX 4070 Laptop, 8 GiB, shared with the local LLM gateway. Do not render while another session benchmarks (process patterns in backend.local.json) or renders. The gateway falls back to CPU for its LLM while the ComfyUI queue is busy. Never use another project's token to force a GPU release. Release VRAM after each batch and stop the ComfyUI process you started.",
+  "cost": "Local inference only; no paid service.",
+  "production_model": {
+    "family": "FLUX.2 [klein] 4B (distilled, text-to-image)",
+    "diffusion_model": {
+      "file": "flux-2-klein-4b-Q5_K_M.gguf",
+      "sha256": "58c01c75fee2272eadb127f53e26dd05a5a8e7f812e37c36fa44603301f91e54",
+      "licence": "Apache-2.0"
+    },
+    "text_encoder": {
+      "file": "Qwen3-4B-Q5_K_M.gguf",
+      "sha256": "aca596860e8cb40af6539e3f2ea40df305f42515deac56d49c08d39a02e6533f",
+      "licence": "Apache-2.0"
+    },
+    "vae": {
+      "file": "flux2-vae.safetensors",
+      "sha256": "ca70d2202afe6415bdbcb8793ba8cd99fd159cfe6192381504d6c4d3036e0f04",
+      "licence": "Apache-2.0"
+    },
+    "sampler": "euler",
+    "guidance": "none (BasicGuider; distilled model, negative prompts have no effect)",
+    "steps": 4,
+    "width": 1536,
+    "height": 1024
+  },
+  "excluded_models": [
+    {
+      "file": "flux-2-klein-base-9b-Q4_K_M.gguf",
+      "reason": "FLUX Non-Commercial License. Not for publication assets."
+    },
+    {
+      "file": "Legacy Stable Diffusion 1.5 checkpoints on the workstation",
+      "reason": "Superseded legacy weights; below the realism required."
+    }
+  ],
+  "licence_sources": [
+    "https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence",
+    "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B",
+    "https://bfl.ai/blog/flux-2"
+  ]
+}

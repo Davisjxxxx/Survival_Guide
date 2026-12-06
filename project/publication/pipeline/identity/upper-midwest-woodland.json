@@ -1,0 +1,42 @@
+{
+  "identity_id": "upper-midwest-woodland",
+  "version": "1.0.0",
+  "authority": "OWNER_DIRECTIVES.md OD-2026-12-05-B section 3; VISUAL_STANDARD.md 1.2.0 item 6",
+  "region": "Minnesota and the Upper Midwest: Laurentian mixed forest, northern hardwoods and the southern boreal edge",
+  "photographic_standard": {
+    "look": "Documentary instructional photograph. Natural color, true-to-life exposure, no stylization or grading.",
+    "light": "Natural daylight. Overcast sky or open shade for even, soft-shadowed detail. No golden-hour drama, flash look or colored light.",
+    "camera": "Full-frame camera. 50 mm lens equivalent for close action, 35 mm for context. f/5.6 to f/8 with focus on the action; background softly out of focus but recognizable.",
+    "angle": "Close-up from slightly above the action, about 30 to 45 degrees, or first-person point of view.",
+    "motion": "Fast shutter: poured water reads as a crisp stream with visible droplets.",
+    "color": "Neutral white balance. Muted natural palette: forest greens, bark browns, birch white, granite grey, tea-brown water. No saturated synthetic colors.",
+    "output": "3:2 landscape, at least 1536 x 1024 pixels."
+  },
+  "environment_vocabulary": {
+    "trees": ["paper birch", "red pine", "eastern white pine", "balsam fir", "black spruce", "quaking aspen", "sugar maple", "northern white cedar"],
+    "ground": ["needle duff", "maple and aspen leaf litter", "bracken fern", "bunchberry", "wild sarsaparilla", "haircap and sphagnum moss", "reindeer lichen"],
+    "rock_and_shore": ["glacially rounded granite and basalt with crustose lichen", "cobble and gravel shoreline", "sand bars"],
+    "water": ["tannin-stained tea-colored lake or creek water", "silty light-brown runoff after rain"]
+  },
+  "seasons": {
+    "summer": "Full green canopy, ferns, soft overcast light.",
+    "autumn": "Yellow aspen and birch, red maple, fresh leaf litter.",
+    "winter": "Snow cover, frozen shoreline edges, blue-grey overcast light.",
+    "spring": "Bare hardwoods, snowmelt, high silty water, last snow in shade."
+  },
+  "people": "Hands and forearms only by default. Adult hands with natural skin texture and short clean nails; light field grime is acceptable. Sleeves of plain worn wool or cotton in muted charcoal, olive or brown. No jewelry, watches, tattoos, nail polish, gloves or technical fabric.",
+  "always_excluded": [
+    "text, letters, numbers or labels",
+    "arrows, callouts or overlays",
+    "logos, brand marks or retail packaging",
+    "watermarks or signatures",
+    "plastic bottles or containers",
+    "camping cookware, stoves, filters or survival-kit products",
+    "modern technical outdoor apparel",
+    "faces or full people unless the scene brief documents a need",
+    "tropical, desert or mountain-west vegetation",
+    "studio lighting, CGI, 3D render, painting or illustration looks"
+  ],
+  "prompt_suffix": "Documentary instructional photograph taken in a Minnesota north-woods setting. Natural overcast daylight, true-to-life color, full-frame camera with a 50 mm lens at f/8, sharp focus on the hands and the action, background softly out of focus. Realistic textures, no stylization, no text or markings anywhere in the image.",
+  "generator_notes": "The production model (FLUX.2 [klein] 4B distilled) runs without classifier-free guidance, so negative prompts have no effect. State every requirement positively in the scene prompt and rely on screening and visual QA for exclusions."
+}

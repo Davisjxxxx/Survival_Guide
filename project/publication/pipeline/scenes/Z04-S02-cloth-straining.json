@@ -1,0 +1,123 @@
+{
+  "scene_id": "Z04-S02-cloth-straining",
+  "brief_version": "1.1.0",
+  "chapter": "Z04-water",
+  "chapter_step": "02 Remove visible grit",
+  "standards_version": "1.2.0",
+  "identity_profile": "upper-midwest-woodland@1.0.0",
+  "season": "summer",
+  "authority": "OWNER_DIRECTIVES.md OD-2026-12-05-B section 7: one original cloth-straining demonstration as the visual production test",
+  "instructional_purpose": "Show how to remove visible grit from raw water: pour cloudy raw water slowly onto the center of a cloth secured over the mouth of the container that will later be heated, so the cloth catches the sediment.",
+  "observable_action": "A hand tips a folded birch-bark container and pours thin cloudy light-brown water in a steady stream onto doubled cotton cloth secured over the mouth of a plain label-free steel can. Brown silt collects on the cloth where the stream lands and the water drains through.",
+  "acceptance_cues": [
+    "The stream lands on the cloth inside the can mouth, not beside the can.",
+    "The cloth spans the can mouth with a shallow sag and is either held at the rim by one hand or tied just below the rim with a strip of the same cloth.",
+    "Silt or grit is visible on the cloth where the water lands.",
+    "The poured water is thin, watery and visibly cloudy light brown, not thick or opaque.",
+    "The pour vessel reads as folded birch bark, or as the declared T3 fallback.",
+    "The receiving vessel is a plain label-free metal can.",
+    "Only hands and forearms appear, with correct anatomy and a plausible grip.",
+    "The north-woods setting is legible but secondary to the action."
+  ],
+  "blind_description_target": "Someone is pouring dirty or cloudy water through a cloth into a can to strain out dirt or sediment.",
+  "depicted_objects": [
+    {
+      "object": "Raw surface water",
+      "tier": "T1",
+      "role": "Water being clarified",
+      "limits": "Raw until boiled. The source check for blooms, fuel and chemicals precedes this step."
+    },
+    {
+      "object": "Folded birch-bark container",
+      "tier": "T2",
+      "role": "Collects and pours raw cold water (preferred pour vessel)",
+      "support": "Neon primitive-module register CR-014, primitive raw-water vessel",
+      "limits": "Raw cold water only. Never the heating vessel. Leaks require another vessel."
+    },
+    {
+      "object": "Label-free metal food can (fallback pour vessel)",
+      "tier": "T3",
+      "role": "Alternative pour vessel if the bark container cannot be depicted accurately",
+      "limits": "Allowed only if the bark container fails QA; record the variant in provenance."
+    },
+    {
+      "object": "Doubled cotton cloth torn from a worn shirt (optionally tied with a strip of the same cloth)",
+      "tier": "T3",
+      "role": "Catches visible grit",
+      "support": "CDC emergency water treatment: filter cloudy water through a clean cloth or let it settle, then boil",
+      "limits": "Clarifies only; does not remove germs or chemicals. Keep the used cloth away from treated water. Without cloth, settle and pour off the clearer water (T1)."
+    },
+    {
+      "object": "Plain label-free steel food can, lid removed, no handle, lug or rivet",
+      "tier": "T3",
+      "role": "Receives the clarified water and becomes the boiling vessel",
+      "prerequisite_met": "Heat-safe metal container for the boil step",
+      "limits": "Must be all metal with no plastic parts. Coatings and residues belong to the boil step and its technical review. Without any heat-safe container, boiling is unavailable: use the chapter's known-safe supply or rescue decision."
+    },
+    {
+      "object": "Flat lichen-covered granite",
+      "tier": "T1",
+      "role": "Stable level base for the can",
+      "limits": "None for this step."
+    },
+    {
+      "object": "Adult hands and worn wool sleeves",
+      "tier": "person",
+      "role": "Perform the pour",
+      "limits": "Hands and forearms only; no jewelry, watch or logo."
+    }
+  ],
+  "method_prerequisites": [
+    "Cloudy raw water from a source that passed the visible source check",
+    "A clean cloth, or time to let grit settle",
+    "A container to pour from and the container that will be heated"
+  ],
+  "limitations": [
+    "Cloth straining clarifies only. The water remains raw and must be boiled before drinking.",
+    "A birch-bark vessel is for raw cold water only; it is not the heating vessel.",
+    "If no heat-safe container is available, this step cannot lead to boiling; use a known-safe supply or the rescue decision."
+  ],
+  "alternatives": [
+    "No cloth: let grit settle, then pour off the clearer water without stirring up the sediment.",
+    "No heat-safe container: known-safe supply or signal for rescue, per the chapter decision."
+  ],
+  "technical_sources": [
+    "CDC, Making water safe in an emergency: https://www.cdc.gov/water-emergency/about/index.html",
+    "CDC, Water treatment in the field: https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html",
+    "master/neon/primitive-module-dispositions.csv rows CR-013 and CR-014"
+  ],
+  "composition": {
+    "framing": "Close-up on the pour: bark container, stream, cloth and the top two thirds of the can fill most of the frame.",
+    "camera": "About 35 degrees above the action, 50 mm equivalent, f/8.",
+    "setting": "Flat lichen-covered granite at the edge of a tea-colored north-woods lake; paper birch trunks, balsam fir and bracken fern softly out of focus behind.",
+    "light": "Overcast summer daylight."
+  },
+  "prohibited": [
+    "Any text, letters, numbers, labels, arrows or overlays",
+    "Camp cookware, mugs, folding handles, glass jars, plastic containers or bottles",
+    "Commercial cheesecloth or kitchen towel look",
+    "Branding, logos or can labels",
+    "Faces or full people",
+    "Non-regional vegetation"
+  ],
+  "annotation_exception": null,
+  "placement": {
+    "width_in": 5.0,
+    "min_ppi": 300,
+    "min_pixels": [
+      1500,
+      1000
+    ]
+  },
+  "revision_note": "1.1.0 after smoke render s1001 (producer discard): extra hand, printed-looking bark, viscous water, riveted pot-like can, undeclared twine. Water, bark, can and hand roles stated explicitly; three controlled prompt variants.",
+  "prompts": {
+    "A": "Close-up photograph of a simple way to strain grit out of lake water. One adult hand tips a small folded birch-bark container and pours thin, cloudy, light-brown water in a steady narrow stream onto a pale cotton cloth stretched over the open top of a plain steel can. The other hand presses the edge of the cloth against the rim of the can to hold it in place. The container is a stiff folded box made from a single piece of real paper-birch bark: chalky white outer bark with dark horizontal lenticels and small papery curls, tan inner bark visible along the folded edges, two corners pinned with split twigs. The water is watery and slightly translucent like weak tea, not thick. The cloth is a doubled piece of faded cotton torn from an old shirt, with a sewn hem along one edge; it sags into the can as a shallow pocket, and fine brown silt and grit collect on the cloth where the stream lands while the water drains through. The can is a plain seamless steel food can with the label removed, a rolled rim, no handle, and a few small rust spots, standing on flat lichen-covered granite at the edge of a tea-colored north-woods lake. Paper birch trunks, balsam fir and bracken fern are softly out of focus behind. Exactly two hands are in the frame, with the worn cuffs of a charcoal wool shirt at the wrists.",
+    "B": "Close-up photograph of a simple way to strain grit out of lake water. One adult hand tips a small dented steel can with its label removed and pours thin, cloudy, light-brown water in a steady narrow stream onto a pale cotton cloth stretched over the open top of a larger plain steel can. The other hand presses the edge of the cloth against the rim of the larger can to hold it in place. The water is watery and slightly translucent like weak tea, not thick. The cloth is a doubled piece of faded cotton torn from an old shirt, with a sewn hem along one edge; it sags into the can as a shallow pocket, and fine brown silt and grit collect on the cloth where the stream lands while the water drains through. The can is a plain seamless steel food can with the label removed, a rolled rim, no handle, and a few small rust spots, standing on flat lichen-covered granite at the edge of a tea-colored north-woods lake. Paper birch trunks, balsam fir and bracken fern are softly out of focus behind. Exactly two hands are in the frame, with the worn cuffs of a charcoal wool shirt at the wrists.",
+    "C": "Close-up photograph of a simple way to strain grit out of lake water. Two adult hands hold a small folded birch-bark container from both sides and tip it, pouring thin, cloudy, light-brown water in a steady narrow stream onto a pale cotton cloth tied over the open top of a plain steel can with a torn strip of the same cloth just below the rim. The container is a stiff folded box made from a single piece of real paper-birch bark: chalky white outer bark with dark horizontal lenticels and small papery curls, tan inner bark visible along the folded edges, two corners pinned with split twigs. The water is watery and slightly translucent like weak tea, not thick. The cloth is a doubled piece of faded cotton torn from an old shirt, with a sewn hem along one edge; it sags into the can as a shallow pocket, and fine brown silt and grit collect on the cloth where the stream lands while the water drains through. The can is a plain seamless steel food can with the label removed, a rolled rim, no handle, and a few small rust spots, standing on flat lichen-covered granite at the edge of a tea-colored north-woods lake. Paper birch trunks, balsam fir and bracken fern are softly out of focus behind. Exactly two hands are in the frame, with the worn cuffs of a charcoal wool shirt at the wrists."
+  },
+  "prompt_variant_notes": {
+    "A": "Preferred: T2 bark pour vessel, second hand holds the cloth.",
+    "B": "T3 fallback pour vessel (declared alternative).",
+    "C": "T2 bark pour vessel held in both hands; cloth tied with a strip of itself."
+  }
+}

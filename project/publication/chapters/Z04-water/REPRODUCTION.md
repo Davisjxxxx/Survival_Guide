@@ -1,5 +1,7 @@
 # Z04 · Review package reproduction
 
+> **Historical.** This file reproduces the owner-rejected v2 candidate under standards 1.1.0. Run it from a checkout of `6cc3fa2`. Standards 1.2.0 intentionally fail v2: `verify.py` reads the live standards version.
+
 The HTML, stylesheet and five cropped photos are the source for standards 1.1.0. The released PDF is the exact reviewed artifact. A fresh Chrome export may have different metadata and a different byte digest.
 
 Use Google Chrome with local Lato and Noto Serif Display fonts. From the package or repository root, run:

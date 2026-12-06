@@ -1,14 +1,23 @@
-# Visual reference library · working index
+# Visual reference library · index 1.2.0
 
-Use observed examples for bounded editorial lessons. Only owner-approved references can be promoted to the approved library.
+Reusable positive and negative examples for producers and reviewers. Negative examples are machine-enforced through the [rejected-asset registry](../rejected/REJECTED_ASSETS.json); thumbnails live in `../rejected/thumbs/`. Page-level negatives live in [negative/](negative/). Only owner-accepted assets become approved positive references.
 
-| Status | Reference | Reusable lesson |
-| --- | --- | --- |
-| Candidate · retain the treatment cue | [Water pilot](https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Backcountry-Drinking-Water-Pilot.pdf), p. 3 | Actual rolling surface is visible. Timing uses separately printed guidance. |
-| Rejected by owner for scope | Prior pilot pp. 1, 2, 4 | Scenic opener, synthetic straining, and transfer workflow need revision. Preserve original files. |
-| Rejected prior layouts | [Seasonal visual comparisons](https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Seasonal-Visual-Acceptance-Comparisons.pdf), sheets 2, 4–6 | One tarp photo cannot teach three configurations. Large pre-boil imagery competes with the endpoint. Corrected p. 186 mismatches the cloth task. |
-| Positive reference with scope limit | Same packet, sheet 7 | A genuine procedural sequence can carry the key cue when frames are large enough. Product class and scope still need explicit context. |
-| Provisional positive example | Z04 R3, p. 2 | Equal photo scale distinguishes boil states. Genuine fill and labeled cap diagram cover distinct actions. |
-| Rejected during independent QA | Z04 R1 and R2 | Missing capped state and imprecise photo leaders. See the exact revision hashes and measured cues in the visual QA record. |
-| Rejected by owner · Z04 v1 | [Backcountry Drinking Water v1](https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Backcountry-Drinking-Water-Review-v1.pdf) | Main-page visible credits, modern dispenser and branded-source visual context, distracting subject framing and camping cues triggered stronger doctrine. Preserve as negative evidence. |
-| Provisional · Z04 v2 | Emergency drinking water, pp. 1–2 | Hand-level action and warning detail, same-pot covered state and a dedicated source/rights appendix outside the instructional spread. Owner review pending. |
+## Negative examples
+
+| ID | Example | What failed | Lesson for production and QA |
+| --- | --- | --- | --- |
+| NR-01 | Water pilot p. 2, generated straining image (registry RJ-Z04-009) | Stainless camp mug pouring into a cloth-covered camp pot; recorded only as the paraphrase "synthetic straining". | The medium was not the defect; purchased camping cookware was. Judge dependencies, not whether an image is generated. |
+| NR-02 | [Z04 v2 p. 1](negative/NR-02-v2-p1-annotated-recrop.jpg) (registry RJ-Z04-001, RJ-Z04-002) | The rejected CDC archival frame re-cropped, enlarged and labeled "Stream" and "Cloth"; orange plastic pitcher, bystander's leg and bracelet, tropical vegetation. | PR01–PR04. A rejected photograph stays rejected in every crop. Labels cannot rescue a frame that does not show the action. |
+| NR-03 | [Z04 v2 p. A1](negative/NR-03-v2-A1-rights-page.jpg) | Credits and sources moved to an added reader-facing appendix. | PR06 and HF01. Evidence stays in repository records; original assets need no rights page. |
+| NR-04 | Z04 v2 covered pot (registry RJ-Z04-006) | A legged camp Dutch oven replaced the dispenser. | PR05. Name the prerequisite (a heat-safe container) and show the lowest tier that meets it. |
+| NR-05 | Ten-page pilot `water-cloth.jpg` (registry RJ-Z04-011) | Screw-thread glass jar and stainless folding-handle camp pot. | Photorealism alone is insufficient; the resource doctrine applies to every object. |
+| NR-06 | [Producer discard s1001](negative/NR-04-generator-failure-modes-s1001.jpg), first local render of Z04-S02 | Three hands; bark rendered as printed fabric with a red mark; water thick like gravy; riveted pot-like can; undeclared twine. | Typical generator failures. Count hands, check material texture and water behavior, and inventory every object before QA. |
+| NR-07 | Seasonal comparisons, sheets 2 and 4–6 ([packet](https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Seasonal-Visual-Acceptance-Comparisons.pdf)) | One tarp photo for three configurations; oversized pre-boil image; corrected p. 186 mismatched the cloth task. | One validated view per named configuration or stage. |
+
+## Positive examples
+
+| ID | Example | Lesson | Status |
+| --- | --- | --- | --- |
+| PR-01 | Z04-S02 cloth-straining demonstration (`../assets/Z04-S02-cloth-straining/`) | See the [qualification record](../qa/VISUAL_PRODUCTION_QUALIFICATION_Z04-S02.md). | Pending visual production acceptance |
+| PR-02 | Seasonal comparisons, sheet 7 (same packet) | A procedural sequence can carry the key cue when frames are large enough. | Lesson only; asset not reusable |
+| PR-03 | Water pilot p. 3 rolling surface | A whole-surface rolling boil is a visible cue; timing comes from text. | Lesson only; asset registered as rejected with v1/v2 (RJ-Z04-008 scope) |
