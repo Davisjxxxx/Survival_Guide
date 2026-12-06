@@ -1,0 +1,29 @@
+name: Publication visual controls
+on:
+  push:
+    paths:
+      - "project/publication/**"
+      - ".github/workflows/publication-visual-controls.yml"
+  pull_request:
+    paths:
+      - "project/publication/**"
+permissions:
+  contents: read
+jobs:
+  visual-controls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install control dependencies
+        run: python -m pip install numpy==2.2.6 Pillow==11.2.1 opencv-python-headless==4.10.0.84 PyMuPDF==1.28.0
+      - name: Rejected-asset, text and gate negative controls
+        working-directory: project/publication/pipeline
+        run: python -m unittest test_controls -v
+      - name: Reader-page editorial controls
+        working-directory: project/publication
+        run: python test_editorial_controls.py
+      - name: Gate and re-screen every promoted asset
+        run: python project/publication/pipeline/verify_assets.py

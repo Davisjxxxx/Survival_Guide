@@ -21,6 +21,7 @@
 - View the full-resolution image, a 1:1 crop of the action area, a grayscale copy and the image at its planned placement size.
 - Count hands and fingers. Check contact points, grip, water behavior, material texture and edges where generators fail.
 - Inventory every visible object and compare it with the brief's declared objects and tiers.
+- Verify the mechanism at 1:1, not only the objects: trace where the material goes and confirm the method physically works as shown (for straining, the cloth spans the opening and the water passes through it; see negative reference NR-08).
 - Compare the candidate with each negative reference: confirm it is not derived from a rejected asset and that it resolves the defect class the owner rejected (people, props, setting, annotation, layout).
 
 ## Criteria

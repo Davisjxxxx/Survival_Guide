@@ -1,0 +1,500 @@
+{
+  "registry_version": "1.0.0",
+  "description": "Rejected visual assets recorded by source identifier, cryptographic hash and perceptual fingerprint. pipeline/screen.py and controls.check_candidate fail any candidate that matches a registered file by exact bytes, decoded pixels, source identifier, perceptual hash (including the mirrored image) or a SIFT crop/edit match, using only the stored hashes and fingerprints. thumbs/ holds 512 px negative references and fingerprints/ the SIFT features; because thumbs/ is redistributed, every file record carries its original credit (creator, licence, source_url); see README.md. Full-size third-party originals are not stored in the repository (see each file's custody).",
+  "entries": [
+    {
+      "asset_id": "RJ-Z04-001",
+      "status": "OWNER_REJECTED",
+      "rejection_scope": "explicit",
+      "chapter": "Z04-water",
+      "decision_ref": "Owner rejection of Z04 v1 (DECISION_LOG P07), 2026-12-05",
+      "rejected_on": "2026-12-05",
+      "reason": "Archival cloth-pour photo: distracting people, orange plastic pitcher, non-regional vegetation, soft focus. The owner rejected the Z04 v1 human framing and gear.",
+      "reason_basis": "visible_defect",
+      "source_identifiers": [
+        "https://wwwn.cdc.gov/phil/Details.aspx?pid=17431",
+        "CDC PHIL 17431"
+      ],
+      "files": [
+        {
+          "path": "project/publication/chapters/Z04-water/assets/cloth.jpg",
+          "custody": "repo",
+          "role": "derivative",
+          "credit": {
+            "creator": "CDC / Dr. Roger Broderson",
+            "licence": "Public domain (US Government)",
+            "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=17431"
+          },
+          "sha256": "8026db2f30ab4288b7847b677cab69706f1f397ba3ca710c07c13ba757c33022",
+          "pixel_sha256": "6741233bb263a245c45f1f405566b7a263a1955d5c438337c69c8641659df3c0",
+          "dhash": "b1bd76f4e586b682",
+          "phash": "1934b295753a8b4f",
+          "dhash_mirror": "724291d0589892be",
+          "phash_mirror": "b39e183ade9021e7",
+          "size": [1048, 745],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-001_cloth.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-001_cloth.jpg"
+        },
+        {
+          "path": "project/publication/chapters/Z04-water/assets/originals/cdc-17431.tif",
+          "custody": "local_untracked",
+          "role": "source",
+          "credit": {
+            "creator": "CDC / Dr. Roger Broderson",
+            "licence": "Public domain (US Government)",
+            "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=17431"
+          },
+          "sha256": "4464c9305d8c8abcc2ccb5c50cfe0d508e04c24bdd160efa4d265ee776c3b9af",
+          "pixel_sha256": "1829ab2997b39b2bb107b7a6273885ce4ab497841a60aae85f011dcd69842917",
+          "dhash": "360e1e373130b861",
+          "phash": "b8ebac399912e30e",
+          "dhash_mirror": "938f871373f3e279",
+          "phash_mirror": "52c1469333b94fb6",
+          "size": [3045, 2005],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-001_cdc-17431.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-001_cdc-17431.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "RJ-Z04-002",
+      "status": "OWNER_REJECTED",
+      "rejection_scope": "explicit",
+      "chapter": "Z04-water",
+      "decision_ref": "Owner VPE v1.2 rejection of Z04 v2, 2026-12-05",
+      "rejected_on": "2026-12-05",
+      "reason": "Re-crop, enlargement and annotation of an explicitly rejected photograph. Owner (verbatim): \"Cropping an explicitly rejected photograph and presenting it as a replacement\".",
+      "reason_basis": "owner_verbatim",
+      "source_identifiers": [
+        "https://wwwn.cdc.gov/phil/Details.aspx?pid=17431",
+        "CDC PHIL 17431"
+      ],
+      "files": [
+        {
+          "path": "project/publication/chapters/Z04-water/assets/cloth-hands.jpg",
+          "custody": "repo",
+          "role": "derivative",
+          "credit": {
+            "creator": "CDC / Dr. Roger Broderson",
+            "licence": "Public domain (US Government)",
+            "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=17431"
+          },
+          "sha256": "658bb615347f654a568dfd4e8f4f98f7dfc1812847350507c63966bae718687a",
+          "pixel_sha256": "919c95331dd86192e27ab7d4b824dbb8b6e0ecf9b933c0456bbe3682268128ad",
+          "dhash": "9d292c3cb8909cc8",
+          "phash": "2074e5a1776b0dad",
+          "dhash_mirror": "466bcb83e2e4c2ec",
+          "phash_mirror": "8ade4e0addc2a707",
+          "size": [620, 660],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-002_cloth-hands.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-002_cloth-hands.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "RJ-Z04-003",
+      "status": "OWNER_REJECTED",
+      "rejection_scope": "explicit",
+      "chapter": "Z04-water",
+      "decision_ref": "DECISION_LOG P07 (owner rejection of Z04 v1)",
+      "rejected_on": "2026-12-05",
+      "reason": "Branded modern object and lettering in frame.",
+      "reason_basis": "visible_defect",
+      "source_identifiers": [
+        "https://npgallery.nps.gov/AssetDetail/30064b5a-a102-406a-a51c-689ae715a82a"
+      ],
+      "files": [
+        {
+          "path": "project/publication/chapters/Z04-water/assets/bloom.jpg",
+          "custody": "repo",
+          "role": "derivative",
+          "credit": {
+            "creator": "National Park Service",
+            "licence": "Public domain (US Government)",
+            "source_url": "https://npgallery.nps.gov/AssetDetail/30064b5a-a102-406a-a51c-689ae715a82a"
+          },
+          "sha256": "9dafd0d99aca2c28ea7435410ea460794c0ec3a1519bbca28438ba3f8af8fdc6",
+          "pixel_sha256": "8203469f1c693e957d07a8867cefde29dee705c11a79a865ed68f85a122043c2",
+          "dhash": "fca1063dfaa99dbc",
+          "phash": "209f2b003f6fe85b",
+          "dhash_mirror": "c07a9f03a06a4642",
+          "phash_mirror": "8a358baa95c5e2f1",
+          "size": [800, 501],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-003_bloom.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-003_bloom.jpg"
+        },
+        {
+          "path": "project/publication/chapters/Z04-water/assets/originals/nps-bloom.jpg",
+          "custody": "local_untracked",
+          "role": "source",
+          "credit": {
+            "creator": "National Park Service",
+            "licence": "Public domain (US Government)",
+            "source_url": "https://npgallery.nps.gov/AssetDetail/30064b5a-a102-406a-a51c-689ae715a82a"
+          },
+          "sha256": "fdbcc836aa3c61371a3410aae09dc691611cfcadb2eecc6a86b3141279febd2c",
+          "pixel_sha256": "c8f1dd3134a817287f04f6edd403f942c132844985cc766ec930c045518c111a",
+          "dhash": "3fe0031ffb88999f",
+          "phash": "628e2f007f6fc893",
+          "dhash_mirror": "01f81f0720ce6606",
+          "phash_mirror": "ca248daad5c56a3b",
+          "size": [800, 600],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-003_nps-bloom.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-003_nps-bloom.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "RJ-Z04-004",
+      "status": "OWNER_REJECTED",
+      "rejection_scope": "explicit",
+      "chapter": "Z04-water",
+      "decision_ref": "Owner VPE v1.2 rejection of Z04 v2",
+      "rejected_on": "2026-12-05",
+      "reason": "Re-crop of a rejected photograph. Owner (verbatim): \"Cropping an explicitly rejected photograph and presenting it as a replacement\".",
+      "reason_basis": "owner_verbatim",
+      "source_identifiers": [
+        "https://npgallery.nps.gov/AssetDetail/30064b5a-a102-406a-a51c-689ae715a82a"
+      ],
+      "files": [
+        {
+          "path": "project/publication/chapters/Z04-water/assets/bloom-detail.jpg",
+          "custody": "repo",
+          "role": "derivative",
+          "credit": {
+            "creator": "National Park Service",
+            "licence": "Public domain (US Government)",
+            "source_url": "https://npgallery.nps.gov/AssetDetail/30064b5a-a102-406a-a51c-689ae715a82a"
+          },
+          "sha256": "0b704843484278607eb26d0f2a47d57ac43ffce81fc0632301bdb7b55b403698",
+          "pixel_sha256": "c6e60b4c6148e0cd2e5a32bd568239d1bf506cee0fb535d619ec750038ae2655",
+          "dhash": "f0231abc37383d3f",
+          "phash": "319e0f3901252f7f",
+          "dhash_mirror": "f03ba7c212e34303",
+          "phash_mirror": "9b24a5b3ab8a85d5",
+          "size": [730, 279],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-004_bloom-detail.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-004_bloom-detail.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "RJ-Z04-005",
+      "status": "OWNER_REJECTED",
+      "rejection_scope": "explicit",
+      "chapter": "Z04-water",
+      "decision_ref": "DECISION_LOG P07 (owner rejection of Z04 v1)",
+      "rejected_on": "2026-12-05",
+      "reason": "Modern dispenser in frame. Recorded as an agent paraphrase of the owner's Z04 v1 rejection (\"modern dispenser\").",
+      "reason_basis": "agent_paraphrase",
+      "source_identifiers": [
+        "https://www.dvidshub.net/image/8560199/clb-31-sets-up-combat-support-service-area"
+      ],
+      "files": [
+        {
+          "path": "project/publication/chapters/Z04-water/assets/transfer.jpg",
+          "custody": "repo",
+          "role": "derivative",
+          "credit": {
+            "creator": "Cpl. Christopher Lape / U.S. Marine Corps via DVIDS",
+            "licence": "Public domain (US Government); DVIDS attribution requested",
+            "source_url": "https://www.dvidshub.net/image/8560199/clb-31-sets-up-combat-support-service-area"
+          },
+          "sha256": "efc0798241313c4e908828abfb0e7e11a0b3354328aaa12faa9e0c856710e217",
+          "pixel_sha256": "bf663002ca5d4fd34ecaf69ca011c0266ccd65a23c89f8319568d2cc612997af",
+          "dhash": "8d8b8aae6078d8ca",
+          "phash": "a240c73cdd632f33",
+          "dhash_mirror": "4e2eae8af9e1e4ac",
+          "phash_mirror": "08ea6d9677c98599",
+          "size": [1400, 816],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-005_transfer.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-005_transfer.jpg"
+        },
+        {
+          "path": "project/publication/chapters/Z04-water/assets/originals/dvids-8560199-1600.jpg",
+          "custody": "local_untracked",
+          "role": "source",
+          "credit": {
+            "creator": "Cpl. Christopher Lape / U.S. Marine Corps via DVIDS",
+            "licence": "Public domain (US Government); DVIDS attribution requested",
+            "source_url": "https://www.dvidshub.net/image/8560199/clb-31-sets-up-combat-support-service-area"
+          },
+          "sha256": "6b7a042158cc33c5ed5b2230c6c56750609b066344bce9f537502ebf0e6b5b02",
+          "pixel_sha256": "57ebdb569e8e1ed2b32d1e6ba9570bf6122f53764ed11330656eadf61185a91a",
+          "dhash": "99898aae6878d848",
+          "phash": "a240c73e7de32e92",
+          "dhash_mirror": "666eae8ae9e1e4ed",
+          "phash_mirror": "08ea6d9df7499438",
+          "size": [1600, 1067],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-005_dvids-8560199-1600.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-005_dvids-8560199-1600.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "RJ-Z04-006",
+      "status": "OWNER_REJECTED",
+      "rejection_scope": "explicit",
+      "chapter": "Z04-water",
+      "decision_ref": "Owner VPE v1.2 rejection of Z04 v2",
+      "rejected_on": "2026-12-05",
+      "reason": "Legged camp Dutch oven substituted for the dispenser. Owner (verbatim): \"Substituting one modern consumer product for another without resolving the underlying equipment dependency\".",
+      "reason_basis": "owner_verbatim",
+      "source_identifiers": [
+        "https://commons.wikimedia.org/wiki/File:Dutch_Oven.jpg"
+      ],
+      "files": [
+        {
+          "path": "project/publication/chapters/Z04-water/assets/covered-pot.jpg",
+          "custody": "repo",
+          "role": "derivative",
+          "credit": {
+            "creator": "Redneck",
+            "licence": "CC BY-SA 3.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dutch_Oven.jpg"
+          },
+          "sha256": "e3fa0b31dac36788b04bcfbcb789c433ba35ac59a5122375d65ad5eb3f1e4dcc",
+          "pixel_sha256": "865cd49b77c9736ee4887c0c46acd3d8278c7327a3b8e8763c332f32f75483ca",
+          "dhash": "b2373726070e8f2a",
+          "phash": "787886c78b06db9a",
+          "dhash_mirror": "b213139b1f8f0eab",
+          "phash_mirror": "d2d22c6fa3ac7131",
+          "size": [527, 285],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-006_covered-pot.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-006_covered-pot.jpg"
+        },
+        {
+          "path": "project/publication/chapters/Z04-water/assets/originals/dutch-oven.jpg",
+          "custody": "local_untracked",
+          "role": "source",
+          "credit": {
+            "creator": "Redneck",
+            "licence": "CC BY-SA 3.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dutch_Oven.jpg"
+          },
+          "sha256": "37dfbb8419b0d27c4871c77243514db4b60e5e09230c3221562e064e42e65c9e",
+          "pixel_sha256": "dd453632b0564324a8c7add0e3334fa605d0bf3cda371b0879841b3d20433977",
+          "dhash": "f9e6b796078eb9d0",
+          "phash": "61999685e9b0e4f5",
+          "dhash_mirror": "60901296178e6274",
+          "phash_mirror": "cb3b3c2f431a0a4f",
+          "size": [614, 460],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-006_dutch-oven.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-006_dutch-oven.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "RJ-Z04-007",
+      "status": "OWNER_REJECTED",
+      "rejection_scope": "chapter_version",
+      "chapter": "Z04-water",
+      "decision_ref": "Owner VPE v1.2 rejection of Z04 v2 (v2 rejected as a whole)",
+      "rejected_on": "2026-12-05",
+      "reason": "Part of the rejected Z04 v1/v2 deliverables; stock photo of modern cookware.",
+      "reason_basis": "visible_defect",
+      "source_identifiers": [
+        "https://www.pexels.com/photo/cooking-pot-with-water-7251842/"
+      ],
+      "files": [
+        {
+          "path": "project/publication/chapters/Z04-water/assets/preboil.jpg",
+          "custody": "repo",
+          "role": "derivative",
+          "credit": {
+            "creator": "Anna Tarazevich",
+            "licence": "Pexels License",
+            "source_url": "https://www.pexels.com/photo/cooking-pot-with-water-7251842/"
+          },
+          "sha256": "7503702bdea2dcdc0a9d360dd1aadca34fdd43fe34d18a9f7435781c1e3afb62",
+          "pixel_sha256": "7214b839cb884d3101327e121688b6394f2c7311fd80387d9a51ab5535b4eeaa",
+          "dhash": "c68180000001080c",
+          "phash": "e4422b0f6f6f3c28",
+          "dhash_mirror": "9c7efeffff7fefcf",
+          "phash_mirror": "4eeaa5a5c5c59692",
+          "size": [1400, 747],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-007_preboil.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-007_preboil.jpg"
+        },
+        {
+          "path": "project/publication/chapters/Z04-water/assets/originals/pexels-7251842.jpg",
+          "custody": "local_untracked",
+          "role": "source",
+          "credit": {
+            "creator": "Anna Tarazevich",
+            "licence": "Pexels License",
+            "source_url": "https://www.pexels.com/photo/cooking-pot-with-water-7251842/"
+          },
+          "sha256": "0d8b7940fea68ceec65dbce70e91a0adf0c4fa8557cddf30b630f206e0a0914c",
+          "pixel_sha256": "0fd5376fadb95947539c690a1efde82f8ced526704459ad0728a195eff4a8372",
+          "dhash": "0c3c1c1c83001ce3",
+          "phash": "ee2f1695c22dd885",
+          "dhash_mirror": "cfc3c7c73effc720",
+          "phash_mirror": "4087bc3f688772ab",
+          "size": [2333, 3500],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-007_pexels-7251842.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-007_pexels-7251842.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "RJ-Z04-008",
+      "status": "OWNER_REJECTED",
+      "rejection_scope": "chapter_version",
+      "chapter": "Z04-water",
+      "decision_ref": "Owner VPE v1.2 rejection of Z04 v2",
+      "rejected_on": "2026-12-05",
+      "reason": "Part of the rejected Z04 v1/v2 deliverables (rejected at chapter-version level).",
+      "reason_basis": "agent_paraphrase",
+      "source_identifiers": [
+        "https://commons.wikimedia.org/wiki/File:Water_at_Boil.jpg"
+      ],
+      "files": [
+        {
+          "path": "project/publication/chapters/Z04-water/assets/rolling.jpg",
+          "custody": "repo",
+          "role": "derivative",
+          "credit": {
+            "creator": "Angelsharum",
+            "licence": "CC BY-SA 3.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Water_at_Boil.jpg"
+          },
+          "sha256": "385b4bd86d1aafdf4373643a10c2961d40355670b5b1630a68903289d0fdd2fd",
+          "pixel_sha256": "f08e90546ed599eb3d5cb134edf288a85622f150151717d910f95ac702a20de4",
+          "dhash": "f0f0f8d8d8d0d498",
+          "phash": "211cdbf2e6c1f164",
+          "dhash_mirror": "f0f0e0e0e4f4c4e6",
+          "phash_mirror": "8bb475504c6359de",
+          "size": [1400, 747],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-008_rolling.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-008_rolling.jpg"
+        },
+        {
+          "path": "project/publication/chapters/Z04-water/assets/originals/water-at-boil.jpg",
+          "custody": "local_untracked",
+          "role": "source",
+          "credit": {
+            "creator": "Angelsharum",
+            "licence": "CC BY-SA 3.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Water_at_Boil.jpg"
+          },
+          "sha256": "9dcc948409e326c40adfaa5b2299ed58df8f7182c4cbe62c991d9d88670ab292",
+          "pixel_sha256": "018a30437d8beca043f3f9bdd9ea3b7f71def332566575585a777f890912e99e",
+          "dhash": "f0f0f0d8d8d0d8f1",
+          "phash": "211edde274e155aa",
+          "dhash_mirror": "f0f0f0e0e4f4e470",
+          "phash_mirror": "8bb47748de03ff00",
+          "size": [2576, 1716],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-008_water-at-boil.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-008_water-at-boil.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "RJ-Z04-009",
+      "status": "OWNER_REJECTED",
+      "rejection_scope": "explicit",
+      "chapter": "Z04-water",
+      "decision_ref": "Owner rejection of the water pilot pp. 1, 2, 4 (project/publication/references/INDEX.md)",
+      "rejected_on": "2026-12-05",
+      "reason": "Generated straining image with camping cookware (stainless mug, camp pot). The recorded reason was only the agent paraphrase \"synthetic straining\".",
+      "reason_basis": "agent_paraphrase",
+      "source_identifiers": [
+        "https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Backcountry-Drinking-Water-Pilot.pdf",
+        "pilot p2",
+        "sha256:337b7aec845b34a13d81b7bada064eba4bcf87badb51b6c75ee4c6d9be8d0786"
+      ],
+      "files": [
+        {
+          "path": "https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Backcountry-Drinking-Water-Pilot.pdf#page=2",
+          "custody": "release_asset",
+          "role": "source",
+          "credit": {
+            "creator": "Project-generated (earlier production run; generator not recorded)",
+            "licence": "Project original",
+            "source_url": "https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Backcountry-Drinking-Water-Pilot.pdf#page=2"
+          },
+          "sha256": "22909734e19dde3d41f1e9ca3e0dd21457438302aa4bf7b4f2942ef3bfe85e0d",
+          "pixel_sha256": "de741bb44485294d154e0f8db52e580b8dcadac4b91e5ad62693fe43cc5988f8",
+          "dhash": "9d9c64f848da8f17",
+          "phash": "a121e196b4599fce",
+          "dhash_mirror": "46c6d9e0ec240e17",
+          "phash_mirror": "0b8b4b3c1ef33564",
+          "size": [1536, 1024],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-009_pilot-p2.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-009_pilot-p2.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "RJ-Z04-010",
+      "status": "OWNER_REJECTED",
+      "rejection_scope": "explicit",
+      "chapter": "Z04-water",
+      "decision_ref": "Owner rejection of the water pilot pp. 1, 2, 4 (project/publication/references/INDEX.md)",
+      "rejected_on": "2026-12-05",
+      "reason": "Scenic opener without an instructional action.",
+      "reason_basis": "agent_paraphrase",
+      "source_identifiers": [
+        "https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Backcountry-Drinking-Water-Pilot.pdf",
+        "pilot p1",
+        "sha256:337b7aec845b34a13d81b7bada064eba4bcf87badb51b6c75ee4c6d9be8d0786"
+      ],
+      "files": [
+        {
+          "path": "https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Backcountry-Drinking-Water-Pilot.pdf#page=1",
+          "custody": "release_asset",
+          "role": "source",
+          "credit": {
+            "creator": "Project-generated (earlier production run; generator not recorded)",
+            "licence": "Project original",
+            "source_url": "https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Backcountry-Drinking-Water-Pilot.pdf#page=1"
+          },
+          "sha256": "735936fc66a755f5e27263cb37121d18b93afeaf37a3cc0cf772b5a3b6f730f8",
+          "pixel_sha256": "b66f7b7c15201016f26a2483b4e9bd1d83b6722ca02e6f01d15b7a0fa01d0e70",
+          "dhash": "718123b3d9636b6f",
+          "phash": "14e34d2eb31958e7",
+          "dhash_mirror": "314e3b3264392909",
+          "phash_mirror": "be49e78419b1f04d",
+          "size": [3264, 2448],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-010_pilot-p1.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-010_pilot-p1.jpg"
+        }
+      ]
+    },
+    {
+      "asset_id": "RJ-Z04-011",
+      "status": "DOCTRINE_NONCOMPLIANT",
+      "rejection_scope": "doctrine",
+      "chapter": "Z04-water",
+      "decision_ref": "Visual Production Enforcement v1.2 resource doctrine",
+      "rejected_on": "2026-12-05",
+      "reason": "Screw-thread glass jar and stainless folding-handle camp pot assume purchased camping equipment.",
+      "reason_basis": "visible_defect",
+      "source_identifiers": [
+        "pilot/assets/water-cloth.jpg (10-page pilot)"
+      ],
+      "files": [
+        {
+          "path": "pilot/assets/water-cloth.jpg",
+          "custody": "repo",
+          "role": "source",
+          "credit": {
+            "creator": "Project-generated (built-in OpenAI ImageGen, per pilot/ASSET_INVENTORY.md)",
+            "licence": "Project original",
+            "source_url": "pilot/assets/water-cloth.jpg"
+          },
+          "sha256": "1e7c1020021ad2d5e90324950cc5cb2a634144444f0a02a25f46b7e4bad05337",
+          "pixel_sha256": "f18d5cceaec28338a1f3fc5e39ca1248ddf64320290698e33cbfe2a21ab8332a",
+          "dhash": "4c41eaf9c8c9cb9b",
+          "phash": "87fcfa862927b8c0",
+          "dhash_mirror": "8d7da8606c6c2c26",
+          "phash_mirror": "2d57512d938d526b",
+          "size": [615, 622],
+          "features": "project/publication/rejected/fingerprints/RJ-Z04-011_water-cloth.npz",
+          "thumb": "project/publication/rejected/thumbs/RJ-Z04-011_water-cloth.jpg"
+        }
+      ]
+    }
+  ]
+}

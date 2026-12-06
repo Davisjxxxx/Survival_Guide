@@ -13,11 +13,12 @@ Reusable positive and negative examples for producers and reviewers. Negative ex
 | NR-05 | Ten-page pilot `water-cloth.jpg` (registry RJ-Z04-011) | Screw-thread glass jar and stainless folding-handle camp pot. | Photorealism alone is insufficient; the resource doctrine applies to every object. |
 | NR-06 | [Producer discard s1001](negative/NR-04-generator-failure-modes-s1001.jpg), first local render of Z04-S02 | Three hands; bark rendered as printed fabric with a red mark; water thick like gravy; riveted pot-like can; undeclared twine. | Typical generator failures. Count hands, check material texture and water behavior, and inventory every object before QA. |
 | NR-07 | Seasonal comparisons, sheets 2 and 4–6 ([packet](https://github.com/Davisjxxxx/Survival_Guide/releases/download/three-season-neon-owner-review-20261205/Seasonal-Visual-Acceptance-Comparisons.pdf)) | One tarp photo for three configurations; oversized pre-boil image; corrected p. 186 mismatched the cloth task. | One validated view per named configuration or stage. |
+| NR-08 | [Producer pass, quality-authority fail: E-s2505](negative/NR-08-cloth-bypass-E-s2505.jpg) (`../qa/Z04-S02-discards.csv`) | Passed a 15-check producer screen, but at 1:1 the bare can rim shows inside the cloth: the cloth wraps the rim instead of spanning the mouth, so the water bypasses it. | Inspect the mechanism at 1:1, not only the object list. Emphasizing a part in the prompt (here the can rim) can make the generator expose it. |
 
 ## Positive examples
 
 | ID | Example | Lesson | Status |
 | --- | --- | --- | --- |
-| PR-01 | Z04-S02 cloth-straining demonstration (`../assets/Z04-S02-cloth-straining/`) | See the [qualification record](../qa/VISUAL_PRODUCTION_QUALIFICATION_Z04-S02.md). | Pending visual production acceptance |
+| PR-01 | Z04-S02 cloth-straining demonstration (`../assets/Z04-S02-cloth-straining/`) | Original photorealistic demonstration: T2 bark pour vessel, T3 shirt cotton and food can, cloth spanning the mouth. See the [qualification record](../qa/VISUAL_PRODUCTION_QUALIFICATION_Z04-S02.md). | Gate passed 2026-12-06; pending owner acceptance |
 | PR-02 | Seasonal comparisons, sheet 7 (same packet) | A procedural sequence can carry the key cue when frames are large enough. | Lesson only; asset not reusable |
 | PR-03 | Water pilot p. 3 rolling surface | A whole-surface rolling boil is a visible cue; timing comes from text. | Lesson only; asset registered as rejected with v1/v2 (RJ-Z04-008 scope) |

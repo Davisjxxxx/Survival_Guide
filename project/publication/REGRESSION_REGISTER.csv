@@ -19,3 +19,5 @@ R17,D15 PR06 HF01,"Reader chapters contain no rights, source or audit pages for 
 R18,D16 PR05 HF02 HF05,Declare every depicted object with a resource tier; core images show T1 to T3 only,Scene brief depicted_objects; visual QA Q5 object inventory,All procedures and images
 R19,D18,"Run visual QA independently in order: blind description, verbatim directives, negative references, brief, automated results last","gate.py refuses reviewer equal to producer, missing criteria or any visual FAIL",All reviews
 R20,D19,"Generate on the registered local backend with complete provenance: model, licence, hashes, prompt, seed and workflow",gate.py provenance completeness and hash checks,All generated imagery
+R21,NR-08,"Verify the mechanism at 1:1, not only the object list: the material must physically follow the method as shown",Visual QA protocol mechanism step; Q3 evidence must trace the action,All procedural images
+R22,Public repository,Committed records carry no absolute local paths or private names,controls.validate_registry refuses absolute paths; screen.py records repo-relative paths; test_controls PublicRecordPrivacy,"Registry, screen and QA records"

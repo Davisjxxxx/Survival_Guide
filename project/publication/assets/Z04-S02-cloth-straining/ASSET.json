@@ -1,0 +1,38 @@
+{
+  "scene_id": "Z04-S02-cloth-straining",
+  "status": "GATE_PASSED_PENDING_OWNER_ACCEPTANCE",
+  "standards_version": "1.2.0",
+  "authority": "OWNER_DIRECTIVES.md OD-2026-12-05-B section 7: one original cloth-straining demonstration as the visual production test",
+  "image": "Z04-S02-cloth-straining-b1.2.0-E-s2506-n4.png",
+  "image_sha256": "9a32a9571992596aab62dc964ef4463dbcc7f310f5c80f99a3fb563093eb866b",
+  "medium": "original_generated_photorealistic",
+  "provenance": "Z04-S02-cloth-straining-b1.2.0-E-s2506-n4.provenance.json",
+  "workflow": "Z04-S02-cloth-straining-b1.2.0-E-s2506-n4.workflow.json",
+  "automated": "automated.json",
+  "visual_qa": "visual_qa.json",
+  "blind_test": "blind_test.md",
+  "scene_brief": "project/publication/pipeline/scenes/Z04-S02-cloth-straining.json",
+  "scene_brief_version": "1.2.0",
+  "scene_brief_sha256": "fa48f4c72ab9665bae5e7c28a72673fc2bf702d361225ed3e37a4e6cc20ff0ca",
+  "gate": {
+    "tool": "project/publication/pipeline/gate.py",
+    "result": "PASS",
+    "reasons": 0,
+    "run_date_utc": "2026-12-06",
+    "reverified_by": "project/publication/pipeline/verify_assets.py (CI)"
+  },
+  "reproduction": {
+    "verified": true,
+    "method": "Re-rendered brief 1.2.0 variant E, seed 2506, on the registered backend: byte-identical file (same sha256)."
+  },
+  "placement": {
+    "planned_width_in": 5.0,
+    "ppi_at_planned_width": 307,
+    "max_width_in": 5.12,
+    "note": "Do not crop or enlarge; use a metadata-stripped derivative in reader builds."
+  },
+  "owner_acceptance": "PENDING",
+  "chapter_use": "None. Enters a chapter only through an authorized chapter build.",
+  "qualification_record": "project/publication/qa/VISUAL_PRODUCTION_QUALIFICATION_Z04-S02.md",
+  "discards": "project/publication/qa/Z04-S02-discards.csv"
+}

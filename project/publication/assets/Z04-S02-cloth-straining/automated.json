@@ -1,0 +1,130 @@
+{
+  "tool": "screen.py",
+  "candidate": "Z04-S02-cloth-straining-b1.2.0-E-s2506-n4.png",
+  "candidate_sha256": "9a32a9571992596aab62dc964ef4463dbcc7f310f5c80f99a3fb563093eb866b",
+  "screened_utc": "2026-12-06T01:50:11+00:00",
+  "checks": {
+    "registry": {
+      "status": "PASS",
+      "matches": [],
+      "closest": {
+        "perceptual": [
+          {
+            "asset_id": "RJ-Z04-003",
+            "file": "project/publication/chapters/Z04-water/assets/bloom.jpg",
+            "min_hamming": 20,
+            "hash_pair": "dhash~dhash_mirror",
+            "sift": {
+              "good": 13,
+              "inliers": 0,
+              "inlier_ratio": 0.0,
+              "mirrored": false
+            }
+          },
+          {
+            "asset_id": "RJ-Z04-001",
+            "file": "project/publication/chapters/Z04-water/assets/cloth.jpg",
+            "min_hamming": 22,
+            "hash_pair": "dhash_mirror~dhash",
+            "sift": {
+              "good": 15,
+              "inliers": 0,
+              "inlier_ratio": 0.0,
+              "mirrored": false
+            }
+          },
+          {
+            "asset_id": "RJ-Z04-008",
+            "file": "project/publication/chapters/Z04-water/assets/rolling.jpg",
+            "min_hamming": 22,
+            "hash_pair": "phash_mirror~phash",
+            "sift": {
+              "good": 4,
+              "inliers": 0,
+              "inlier_ratio": 0.0,
+              "mirrored": false
+            }
+          }
+        ],
+        "sift": [
+          {
+            "asset_id": "RJ-Z04-002",
+            "file": "project/publication/chapters/Z04-water/assets/cloth-hands.jpg",
+            "min_hamming": 27,
+            "hash_pair": "dhash_mirror~dhash",
+            "sift": {
+              "good": 9,
+              "inliers": 4,
+              "inlier_ratio": 0.4444,
+              "mirrored": true
+            }
+          },
+          {
+            "asset_id": "RJ-Z04-008",
+            "file": "project/publication/chapters/Z04-water/assets/originals/water-at-boil.jpg",
+            "min_hamming": 26,
+            "hash_pair": "phash~phash_mirror",
+            "sift": {
+              "good": 9,
+              "inliers": 4,
+              "inlier_ratio": 0.4444,
+              "mirrored": true
+            }
+          },
+          {
+            "asset_id": "RJ-Z04-001",
+            "file": "project/publication/chapters/Z04-water/assets/cloth.jpg",
+            "min_hamming": 22,
+            "hash_pair": "dhash_mirror~dhash",
+            "sift": {
+              "good": 15,
+              "inliers": 0,
+              "inlier_ratio": 0.0,
+              "mirrored": false
+            }
+          }
+        ]
+      },
+      "thresholds": {
+        "perceptual_max_hamming": 8,
+        "lowe_ratio": 0.75,
+        "sift_min_inliers": 12,
+        "sift_min_inlier_ratio": 0.3
+      },
+      "files_checked": 17,
+      "registry": {
+        "path": "project/publication/rejected/REJECTED_ASSETS.json",
+        "sha256": "72e40c47326b32dbf23eb0676cfd2d32b0f2042928c897f3649c1b0e5a0418a2",
+        "version": "1.0.0",
+        "entries": 11
+      }
+    },
+    "text": {
+      "status": "PASS",
+      "engine": "paddleocr 3.5.0 (cpu)",
+      "detections": [],
+      "rules": {
+        "fail_confidence": 0.8,
+        "fail_min_alnum_chars": 3
+      }
+    },
+    "resolution": {
+      "status": "PASS",
+      "size": [
+        1536,
+        1024
+      ],
+      "min_width": 1500,
+      "min_height": 1000,
+      "problems": []
+    },
+    "metadata": {
+      "status": "INFO",
+      "keys": [
+        "prompt"
+      ],
+      "note": "embedded metadata presence is informational"
+    }
+  },
+  "overall": "PASS"
+}
