@@ -1,6 +1,6 @@
 {
   "scene_id": "Z04-S02-cloth-straining",
-  "status": "VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE",
+  "status": "OWNER_REJECTED",
   "promoted": false,
   "standards_version": "2.0.0",
   "authority": "OWNER_DIRECTIVES.md OD-2026-12-06-A (Visual Production Corrective Action)",
@@ -21,12 +21,12 @@
     "tool": "project/publication/pipeline/gate.py",
     "gate_version": "2.0.0",
     "result": "FAIL_OWNER_REJECTED",
-    "previous_gate_result": "PASS (v1.2.0 — failed visual acceptance gate audit)",
+    "previous_gate_result": "PASS (v1.2.0 \u2014 failed visual acceptance gate audit)",
     "run_date_utc": "2026-12-06",
     "reverified_by": "project/publication/pipeline/verify_assets.py"
   },
   "corrective_action_20261206": {
-    "disposition": "VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE",
+    "disposition": "OWNER_REJECTED_CA1_CA2_CA3",
     "report": "project/publication/qa/VISUAL_CORRECTIVE_ACTION_Z04-S02_20261206.md",
     "comparison_plates": [
       "corrective-action-20261206/comparison_rejected_vs_ca3.png",
@@ -36,34 +36,40 @@
       {
         "candidate_id": "Z04-S02-cloth-straining-ca1-s4101-n4",
         "image": "corrective-action-20261206/Z04-S02-cloth-straining-ca1-s4101-n4.png",
-        "sha256": "3904d9fa47d2b1b0a5e9162020f2454203092a35cf2733770db26982078079df",
+        "sha256": "3904d9fa47d2b1b0fa2586ecdaf52efaa89d1ad239eb0ffea68fa4fd583f3c4b",
         "provenance": "corrective-action-20261206/Z04-S02-cloth-straining-ca1-s4101-n4.provenance.json",
         "automated": "corrective-action-20261206/Z04-S02-cloth-straining-ca1-s4101-n4.automated.json",
         "visual_qa_v2": "corrective-action-20261206/Z04-S02-cloth-straining-ca1-s4101-n4.visual_qa_v2.json",
-        "gate_v2_result": "FAIL"
+        "gate_v2_result": "FAIL",
+        "rejected_asset_id": "RJ-Z04-013",
+        "owner_disposition": "OWNER_REJECTED"
       },
       {
         "candidate_id": "Z04-S02-cloth-straining-ca2-s4202-n4",
         "image": "corrective-action-20261206/Z04-S02-cloth-straining-ca2-s4202-n4.png",
-        "sha256": "0932a3ada5a7dc3120ff33fa5cf2aa8f210bc646bf8d40574f6bb576d1ddaa26",
+        "sha256": "0932a3ada5a7dc31da112bf5f62e28aa36c51af5a49aea061543ac2f96bd4149",
         "provenance": "corrective-action-20261206/Z04-S02-cloth-straining-ca2-s4202-n4.provenance.json",
         "automated": "corrective-action-20261206/Z04-S02-cloth-straining-ca2-s4202-n4.automated.json",
         "visual_qa_v2": "corrective-action-20261206/Z04-S02-cloth-straining-ca2-s4202-n4.visual_qa_v2.json",
-        "gate_v2_result": "FAIL"
+        "gate_v2_result": "FAIL",
+        "rejected_asset_id": "RJ-Z04-014",
+        "owner_disposition": "OWNER_REJECTED"
       },
       {
         "candidate_id": "Z04-S02-cloth-straining-ca3-s4303-n4",
         "image": "corrective-action-20261206/Z04-S02-cloth-straining-ca3-s4303-n4.png",
-        "sha256": "37efa8bfc3197507752512257978f98c1e76340560662f4df568f09c3b8e8048",
+        "sha256": "37efa8bfc31975071c5496263497508b376e73a09418716c4427f1bad260ddfa",
         "provenance": "corrective-action-20261206/Z04-S02-cloth-straining-ca3-s4303-n4.provenance.json",
         "automated": "corrective-action-20261206/Z04-S02-cloth-straining-ca3-s4303-n4.automated.json",
         "visual_qa_v2": "corrective-action-20261206/Z04-S02-cloth-straining-ca3-s4303-n4.visual_qa_v2.json",
-        "gate_v2_result": "FAIL (best synthetic candidate; fails 5/5 minimums on equipment, physics, procedure)"
+        "gate_v2_result": "FAIL (best synthetic candidate; fails 5/5 minimums on equipment, physics, procedure)",
+        "rejected_asset_id": "RJ-Z04-015",
+        "owner_disposition": "OWNER_REJECTED"
       }
     ],
     "recommended_resolution": "Method 1 original field photographic demonstration (preferred); CA-3 staged for transparent owner inspection only"
   },
-  "owner_acceptance": "REJECTED_REMEDIATION_AWAITING_OWNER_ACCEPTANCE",
+  "owner_acceptance": "OWNER_REJECTED_CA1_CA2_CA3_STOPPED_PENDING_ARCHITECTURE",
   "chapter_use": "None. Do not rebuild chapter or initiate batch generation without explicit owner authorization.",
   "qualification_record": "project/publication/qa/VISUAL_PRODUCTION_QUALIFICATION_Z04-S02.md",
   "discards": "project/publication/qa/Z04-S02-discards.csv"

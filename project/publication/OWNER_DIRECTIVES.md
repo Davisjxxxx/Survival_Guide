@@ -8,7 +8,8 @@ Earlier owner reviews of Z04 (the water pilot, v1 and v2) were recorded only as 
 | --- | --- | --- | --- |
 | OD-2026-12-05-A | 2026-12-05 | Architect mandate for the production-system correction (below) | In force |
 | OD-2026-12-05-B | 2026-12-05 | Publication Recovery — Visual Production Enforcement v1.2 (below) | Superseded where modified by OD-2026-12-06-A |
-| OD-2026-12-06-A | 2026-12-06 | Survival Guide — Visual Production Corrective Action (below) | In force · `VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE` |
+| OD-2026-12-06-A | 2026-12-06 | Survival Guide — Visual Production Corrective Action (below) | Provisionally accepted; CA-1..3 rejected under OD-2026-12-06-B |
+| OD-2026-12-06-B | 2026-12-06 | Survival Guide — Visual Production Architecture Recovery (below) | In force · `VISUAL_PRODUCTION_ARCHITECTURE_AWAITING_OWNER_REVIEW` |
 
 ---
 
@@ -317,3 +318,24 @@ Earlier owner reviews of Z04 (the water pilot, v1 and v2) were recorded only as 
 > **Final disposition: `VISUAL_CORRECTIVE_ACTION_AWAITING_OWNER_ACCEPTANCE`**
 >
 > Do not proceed to chapter reconstruction or batch production without explicit authorization.
+
+
+---
+
+## OD-2026-12-06-B · Survival Guide — Visual Production Architecture Recovery
+
+> ## Owner disposition
+>
+> Accept the corrective action and revised QA controls provisionally.
+>
+> Reject CA-1, CA-2 and CA-3 for publication.
+>
+> Do not generate another cloth-straining image using the existing generation method.
+>
+> Do not initiate chapter reconstruction, batch generation or branch merges.
+>
+> The three consecutive synthetic failures establish that the current configuration has not demonstrated sufficient reliability for this particular instructional asset.
+>
+> The objective is a complete, professional, visually rich survival guide. It is not the indefinite refinement of a single asset.
+>
+> *(Phases 1–7 executed in full; deliverables published under `project/publication/architecture/` on review branch `review/visual-production-v1.2-20261205`. Stop at `VISUAL_PRODUCTION_ARCHITECTURE_AWAITING_OWNER_REVIEW`.)*
