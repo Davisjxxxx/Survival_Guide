@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Covered same-pot cooling, raw-treated separation, and stop-or-rescue decision path</title>
+  <desc id="d2">Two-part diagram showing clean covered cooling of boiled water separated from raw tools on the left, and a three-step stop or rescue decision flow when a heat-safe vessel or safe source is unavailable on the right.</desc>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4433"/>
+    </marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b261d"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="350" rx="8" fill="#fbfaf6" stroke="#d5d1c6" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="34" rx="8" fill="#183a2b"/>
+  <rect x="0" y="18" width="960" height="16" fill="#183a2b"/>
+  <text x="20" y="22" font-family="Lato, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" letter-spacing="0.4">POST-BOIL CLEAN-SIDE PROTECTION &amp; NO-VESSEL STOP / RESCUE DECISION</text>
+
+  <!-- LEFT: COVERED COOLING & SEPARATION -->
+  <rect x="18" y="48" width="448" height="284" rx="6" fill="#ffffff" stroke="#d8d4c8" stroke-width="1.2"/>
+  <text x="32" y="70" font-family="Lato, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#183a2b">KEEP TREATED SIDE SEPARATE FROM RAW TOOLS</text>
+
+  <!-- Clean Zone box -->
+  <rect x="30" y="84" width="240" height="190" rx="6" fill="#eef6f2" stroke="#2c6f52" stroke-width="1.5"/>
+  <text x="150" y="103" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#1b4d37">TREATED ZONE (COOL COVERED)</text>
+  <!-- Covered metal pot -->
+  <rect x="84" y="148" width="132" height="84" rx="8" fill="#c9d2d6" stroke="#36424a" stroke-width="2.5"/>
+  <!-- Fitted metal lid -->
+  <path d="M 78 148 Q 150 132 222 148 Z" fill="#a8b4ba" stroke="#36424a" stroke-width="2.5"/>
+  <rect x="139" y="128" width="22" height="9" rx="3" fill="none" stroke="#36424a" stroke-width="2.5"/>
+  <!-- Cooling arrows -->
+  <path d="M 118 124 Q 114 114 120 108 M 182 124 Q 186 114 180 108" fill="none" stroke="#5d7985" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="150" y="196" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#1f2c33">SAME BOIL POT</text>
+  <text x="150" y="211" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10" fill="#3a4a52">Fitted lid seated flat</text>
+  <text x="150" y="252" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10.5" fill="#1b4d37">Cool naturally off fire.</text>
+  <text x="150" y="266" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10.5" fill="#1b4d37">Drink promptly; keep hands out.</text>
+
+  <!-- Barrier line -->
+  <line x1="286" y1="84" x2="286" y2="274" stroke="#8b261d" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <!-- Raw Zone box -->
+  <rect x="300" y="84" width="152" height="190" rx="6" fill="#fcf1ef" stroke="#8b261d" stroke-width="1.5"/>
+  <text x="376" y="103" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#8b261d">RAW ZONE (KEEP AWAY)</text>
+  <!-- Raw scoop & used cloth icons -->
+  <rect x="336" y="124" width="80" height="44" rx="4" fill="#ffffff" stroke="#b98a82" stroke-width="1.2"/>
+  <text x="376" y="143" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#7a261d">Raw Scoop /</text>
+  <text x="376" y="157" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10.5" fill="#7a261d">Bark Carrier</text>
+
+  <rect x="336" y="180" width="80" height="44" rx="4" fill="#ffffff" stroke="#b98a82" stroke-width="1.2"/>
+  <text x="376" y="199" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#7a261d">Used Straining</text>
+  <text x="376" y="213" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10.5" fill="#7a261d">Cloth</text>
+
+  <text x="376" y="248" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10" font-weight="700" fill="#8b261d">Never dip raw cup</text>
+  <text x="376" y="262" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10" fill="#8b261d">into boiled water.</text>
+
+  <text x="32" y="302" font-family="Lato, DejaVu Sans, sans-serif" font-size="10.5" fill="#3a4540">Re-contamination after boiling is a leading field failure. Leave</text>
+  <text x="32" y="317" font-family="Lato, DejaVu Sans, sans-serif" font-size="10.5" fill="#3a4540">cooled water in its covered boil pot unless a sanitized vessel exists.</text>
+
+  <!-- RIGHT: STOP / RESCUE DECISION TREE -->
+  <rect x="482" y="48" width="460" height="284" rx="6" fill="#ffffff" stroke="#d8d4c8" stroke-width="1.2"/>
+  <text x="498" y="70" font-family="Lato, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#183a2b">STOP CONDITIONS WHEN MEANS ARE UNAVAILABLE</text>
+
+  <!-- Node 1 -->
+  <rect x="498" y="84" width="210" height="58" rx="5" fill="#f3f6f4" stroke="#2a5743" stroke-width="1.5"/>
+  <text x="603" y="106" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#183a2b">1. Suspect bloom, fuel,</text>
+  <text x="603" y="122" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#183a2b">or chemical runoff?</text>
+  <line x1="708" y1="113" x2="736" y2="113" stroke="#8b261d" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="742" y="84" width="184" height="58" rx="5" fill="#8b261d"/>
+  <text x="834" y="106" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#ffffff">STOP · REJECT SOURCE</text>
+  <text x="834" y="123" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10" fill="#fce4e1">Boiling will not remove toxins</text>
+
+  <line x1="603" y1="142" x2="603" y2="162" stroke="#1d4433" stroke-width="2" marker-end="url(#ag)"/>
+
+  <!-- Node 2 -->
+  <rect x="498" y="166" width="210" height="62" rx="5" fill="#f3f6f4" stroke="#2a5743" stroke-width="1.5"/>
+  <text x="603" y="188" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#183a2b">2. Intact heat-safe metal</text>
+  <text x="603" y="204" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#183a2b">vessel &amp; safe fire?</text>
+  <line x1="708" y1="197" x2="736" y2="197" stroke="#8b261d" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="742" y="166" width="184" height="62" rx="5" fill="#a8431a"/>
+  <text x="834" y="185" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">NO · SHIFT TO RESCUE</text>
+  <text x="834" y="201" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="9.5" fill="#fff0e8">Use known-safe supply or signal.</text>
+  <text x="834" y="215" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="9.5" fill="#fff0e8">Do not trust unverified stone-boil.</text>
+
+  <line x1="603" y1="228" x2="603" y2="248" stroke="#1d4433" stroke-width="2" marker-end="url(#ag)"/>
+
+  <!-- Node 3 -->
+  <rect x="498" y="252" width="428" height="62" rx="5" fill="#1e513b"/>
+  <text x="712" y="274" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">YES · CLARIFY IF CLOUDY → ROLLING BOIL 1 MIN (3 MIN &gt;6,500 FT)</text>
+  <text x="712" y="294" text-anchor="middle" font-family="Lato, DejaVu Sans, sans-serif" font-size="10.5" fill="#d9efe4">Cool covered in same pot · Keep raw utensils separated · Conserve energy &amp; shelter</text>
+</svg>
