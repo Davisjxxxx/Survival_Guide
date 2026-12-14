@@ -145,13 +145,14 @@ function runSelfTests(doc,reg,atlas){
  return cases;
 }
 const fs=require("node:fs"),path=require("node:path");
+const {validateVisualPlan,rejectDraftMedia,visualGuardTests}=require("./visual_guard.cjs");
 const args=process.argv.slice(2);
 if(args.some(a=>!["--check","--test"].includes(a))){console.error("Unsupported option. This builder does not publish clinical releases.");process.exit(2);}
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,p),"utf8"));
 try{
-  const d=read("candidate_cards.json"),r=read("condition_pathway_register.json"),a=read("resource_atlas.json");
-  const tests=runSelfTests(d,r,a),files=generate(d,r,a),out=path.join(__dirname,"review");
-  if(args.includes("--test")){console.log(JSON.stringify({passed:tests.length,tests,stats:validate(d,r,a)},null,2));}
+  const d=read("candidate_cards.json"),r=read("condition_pathway_register.json"),a=read("resource_atlas.json"),v=read("life_safety_visual_plan.json");
+  const visual=validateVisualPlan(d,a,v);const files=generate(d,r,a);rejectDraftMedia(files);const tests=[...runSelfTests(d,r,a),...visualGuardTests(d,a,v,files)],out=path.join(__dirname,"review");
+  if(args.includes("--test")){console.log(JSON.stringify({passed:tests.length,tests,stats:validate(d,r,a),visual},null,2));}
   else if(args.includes("--check")){for(const [name,content] of Object.entries(files))if(fs.readFileSync(path.join(out,name),"utf8")!==content)throw Error("Generated output differs: "+name);console.log("PASS: "+tests.length+" self-tests and all "+Object.keys(files).length+" generated outputs match.");}
-  else{fs.mkdirSync(out,{recursive:true});for(const [name,content] of Object.entries(files))fs.writeFileSync(path.join(out,name),content,"utf8");console.log(JSON.stringify({passed:tests.length,stats:validate(d,r,a),output:out},null,2));}
+  else{fs.mkdirSync(out,{recursive:true});for(const [name,content] of Object.entries(files))fs.writeFileSync(path.join(out,name),content,"utf8");console.log(JSON.stringify({passed:tests.length,stats:validate(d,r,a),visual,output:out},null,2));}
 }catch(error){console.error(String(error));process.exit(1);}
