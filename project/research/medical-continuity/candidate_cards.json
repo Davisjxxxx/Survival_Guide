@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "status": "DRAFT_UNAPPROVED",
+  "notes": "Source excerpts checked in this session; each card requires independent clinician review. No clinical approval or visual validation. Cards are short candidate manuscript units, not finished pages. D93 is added for CO. All other IDs refer to the existing register.",
+  "sources": {
+    "FDA": {
+      "title": "FDA — Emergency insulin storage and switching",
+      "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency"
+    },
+    "DKA": {
+      "title": "CDC — Diabetic ketoacidosis",
+      "url": "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html"
+    },
+    "HIST": {
+      "title": "NIDDK — Discovery and development of insulin",
+      "url": "https://www.niddk.nih.gov/news/archive/2021/celebrating-discovery-development-insulin"
+    },
+    "LOW": {
+      "title": "CDC — Treatment of low blood sugar",
+      "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+    },
+    "WHO": {
+      "title": "WHO — Diarrhoeal disease",
+      "url": "https://www.who.int/en/news-room/fact-sheets/detail/diarrhoeal-disease"
+    },
+    "ORS": {
+      "title": "ACEP — Emergency medicine education: oral rehydration solution",
+      "url": "https://www.acep.org/gem/newsroom/2020-june/2019-iem-education-session-hacks-oral-rehydration-solution"
+    },
+    "DEHY": {
+      "title": "AAP — Signs of dehydration in infants and children",
+      "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Dehydration.aspx"
+    },
+    "COLD": {
+      "title": "AAP — Coughs and colds: medicines or home remedies",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc"
+    },
+    "FEVER": {
+      "title": "AAP — Fever and your baby",
+      "url": "https://www.healthychildren.org/english/health-issues/conditions/fever/pages/fever-and-your-baby.aspx?form=HealthyChildren"
+    },
+    "FEVER2": {
+      "title": "AAP — Taking a child's temperature",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/How-to-Take-a-Childs-Temperature.aspx"
+    },
+    "FEED": {
+      "title": "CDC — Infant feeding in emergencies",
+      "url": "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs.html"
+    },
+    "FORM": {
+      "title": "CDC — Powdered formula in emergencies",
+      "url": "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html"
+    },
+    "AHA": {
+      "title": "AHA and American Red Cross — 2024 first aid guidelines",
+      "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+    },
+    "TICK": {
+      "title": "CDC — After a tick bite",
+      "url": "https://www.cdc.gov/ticks/after-a-tick-bite/"
+    },
+    "LYME": {
+      "title": "CDC — Lyme disease treatment",
+      "url": "https://www.cdc.gov/lyme/treatment/index.html"
+    },
+    "OAT": {
+      "title": "AAD — Poison ivy, oak and sumac rash",
+      "url": "https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/treat-rash"
+    },
+    "EAR": {
+      "title": "AAP — Ear infections",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/Pages/Ear-Infection-Information.aspx"
+    },
+    "DIAPER": {
+      "title": "AAP — Diaper rash symptom checker",
+      "url": "https://www.healthychildren.org/English/tips-tools/Symptom-Checker/IFrame/Pages/symptomviewer.aspx?symptom=Diaper+Rash"
+    },
+    "TEETH": {
+      "title": "AAP — Nonmedication teething relief",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/How-to-Help-Teething-Symptoms-without-Medications.aspx"
+    },
+    "TEETH2": {
+      "title": "AAP — Teething symptom checker",
+      "url": "https://www.healthychildren.org/English/tips-tools/symptom-checker/IFrame/Pages/symptomviewer.aspx?symptom=Teething"
+    },
+    "LICE": {
+      "title": "NHS — Head lice and nits (wet combing)",
+      "url": "https://www.nhs.uk/conditions/head-lice-and-nits/?nobeta=true"
+    },
+    "LICECDC": {
+      "title": "CDC — Clinical care of head lice",
+      "url": "https://www.cdc.gov/lice/hcp/clinical-care/"
+    },
+    "LICE2": {
+      "title": "CDC — Head lice treatment",
+      "url": "https://www.cdc.gov/lice/treatment/"
+    },
+    "POISON": {
+      "title": "Poison Control — First aid for poisoning",
+      "url": "https://www.poison.org/first-aid-for-poisonings"
+    },
+    "OILS": {
+      "title": "Poison Control — Essential oil toxicity",
+      "url": "https://www.poison.org/articles/essential-oils"
+    },
+    "VC": {
+      "title": "NIH ODS — Vitamin C",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+    },
+    "MINT": {
+      "title": "NCCIH — Peppermint oil",
+      "url": "https://www.nccih.nih.gov/health/peppermint-oil"
+    },
+    "CO": {
+      "title": "CDC — Carbon monoxide poisoning prevention",
+      "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/prevent-carbon-monoxide-poisoning.html"
+    },
+    "CO2": {
+      "title": "CDC — Carbon monoxide poisoning basics",
+      "url": "https://www.cdc.gov/carbon-monoxide/about/index.html?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fco%2Femergencies-generators.htm"
+    },
+    "WATER": {
+      "title": "CDC — Make water safe in an emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fhealthywater%2Femergency%2Fmaking-water-safe.html"
+    }
+  },
+  "cards": [
+    {
+      "id": "MC01",
+      "conditions": [
+        "D01",
+        "D02"
+      ],
+      "title": "Diarrhea and vomiting",
+      "recognition": "Loose stools; vomiting; thirst; reduced urine",
+      "role": "treat dehydration; prevent infection",
+      "resources": "Portable ORS sachets, safe water, clean measuring container and cup; stored sugar and table salt for last-resort solution.",
+      "actions": "Use packaged ORS mixed exactly as labeled; offer frequent small sips if alert and swallowing normally. Continue breastfeeding and appropriate food. If sachets cannot be obtained, a documented emergency sugar–salt mixture is 1 litre of safe water, 6 level measuring teaspoons of sugar and 1/2 level measuring teaspoon of table salt. This is a temporary substitute, not identical to complete ORS. Do not guess amounts or use heaped spoons. Prevent new infection with safe water and hand hygiene.",
+      "pediatric": "Infants and children can deteriorate quickly; monitor feeding, tears and wet diapers. Obtain pediatric advice for amount and frequency. Do not replace infant feeds with water or herbal tea.",
+      "escalate": "Blood in stool, inability to drink, repeated vomiting, severe dehydration, shock or worsening illness: urgent care. If drowsy or unable to swallow safely, do not give oral fluid.",
+      "limits": "No unmeasured salt, seawater, ash or herbal antimicrobial cure; severe dehydration may need IV fluids. No zinc/mineral dosing from raw materials.",
+      "sources": [
+        "WHO",
+        "ORS",
+        "DEHY"
+      ],
+      "pathways": [
+        "chemical_mineral",
+        "nutrition",
+        "environment",
+        "conventional",
+        "physical"
+      ],
+      "visualBrief": "Photograph exact 1 L volume and level calibrated spoons; separate salt and sugar labels; clinician validates all measures and adult/child feeding depiction."
+    },
+    {
+      "id": "MC02",
+      "conditions": [
+        "D02",
+        "D53"
+      ],
+      "title": "Recognize dehydration",
+      "recognition": "Fewer wet diapers or urination; dry mouth; reduced tears; sunken eyes; abnormal sleepiness",
+      "role": "recognition; escalation",
+      "resources": "Caregiver observation, written intake/urine log, appropriate oral rehydration and clean feeding supplies.",
+      "actions": "Compare urine output and alertness with normal behavior. If awake and swallowing, give appropriate oral rehydration; seek assessment when signs appear. Severe dehydration requires urgent professional treatment.",
+      "pediatric": "Pay particular attention to young infants, children with poor feeding or diarrhea, and children who cannot communicate thirst.",
+      "escalate": "Marked lethargy, cool or discolored extremities, very little urine, inability to drink or unconsciousness: emergency.",
+      "limits": "Do not wait for every sign; don't force oral fluid into an altered or unconscious child.",
+      "sources": [
+        "DEHY",
+        "WHO"
+      ],
+      "pathways": [
+        "physical",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Clinician-approved caregiver observation sequence: diaper count, cup, intake log; do not use generated images to diagnose dehydration."
+    },
+    {
+      "id": "MC03",
+      "conditions": [
+        "D11",
+        "D12"
+      ],
+      "title": "Cold symptoms and cough",
+      "recognition": "Runny nose; cough; sore throat",
+      "role": "symptom relief",
+      "resources": "Safe liquids, honey from verified food supply, commercial saline, clean bulb suction device.",
+      "actions": "Rest, maintain fluids, and use gentle nasal saline/suction as appropriate. Honey can reduce troublesome cough in children at least one year old and in older people.",
+      "pediatric": "No honey before 12 months. Avoid adult cold remedies or concentrated essential oils; follow age-specific product guidance. Do not use scalding steam.",
+      "escalate": "Labored breathing, blue/gray lips, poor feeding, severe illness or worsening symptoms: prompt care or emergency response according to severity.",
+      "limits": "Honey does not cure a viral or bacterial infection. No wild plant or essential oil substitute for oxygen or prescribed medication.",
+      "sources": [
+        "COLD",
+        "OILS"
+      ],
+      "pathways": [
+        "animal",
+        "nutrition",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photograph honey jar and spoon next to explicit 12-month minimum label; separate infant saline/suction training plate, reviewed for positioning."
+    },
+    {
+      "id": "MC04",
+      "conditions": [
+        "D17"
+      ],
+      "title": "Nasal congestion",
+      "recognition": "Blocked or runny nose; difficulty feeding due to nasal congestion",
+      "role": "symptom relief",
+      "resources": "Commercial saline drops or properly prepared safe nasal solution; clean bulb syringe.",
+      "actions": "Use appropriately prepared nasal saline; gentle suction for infants can help remove mucus before feeds. For nasal rinses, use sterile, distilled or previously boiled and cooled water; not untreated lake water.",
+      "pediatric": "Infant drops and gentle suction are different from adult irrigation; do not force liquid or insert equipment deeply.",
+      "escalate": "Respiratory distress, poor feeding or dehydration requires prompt medical assessment.",
+      "limits": "No direct application of peppermint oil or other concentrated oils to infants' faces.",
+      "sources": [
+        "COLD",
+        "MINT"
+      ],
+      "pathways": [
+        "chemical_mineral",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Show commercial saline and clean bulb; capture adult hand and equipment close-up; validate suction sequence with pediatric reviewer."
+    },
+    {
+      "id": "MC05",
+      "conditions": [
+        "D34",
+        "D55"
+      ],
+      "title": "Fever in babies and children",
+      "recognition": "Elevated temperature; illness; poor feeding",
+      "role": "recognition; escalation",
+      "resources": "Working thermometer, age record, safe fluids and access to medical care.",
+      "actions": "Check temperature with a suitable thermometer; note the child's age and behavior. A baby 3 months old or younger with a rectal temperature of 100.4 F (38 C) or above requires immediate medical contact and evaluation. Monitor feeding and alertness.",
+      "pediatric": "Do not attribute fever to teething. Do not administer unreviewed fever preparations or use willow or wintergreen as a child fever remedy.",
+      "escalate": "Young infant fever, difficult breathing, marked drowsiness, stiff neck, severe headache, repeated vomiting, seizure or appearing very ill: urgent or emergency evaluation.",
+      "limits": "A lower measured temperature does not rule out serious illness; no improvised antipyretic doses.",
+      "sources": [
+        "FEVER",
+        "FEVER2",
+        "TEETH2",
+        "OILS"
+      ],
+      "pathways": [
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photograph digital thermometer display at 38 C/100.4 F as an equipment example; age threshold text must be readable without color."
+    },
+    {
+      "id": "MC06",
+      "conditions": [
+        "D28"
+      ],
+      "title": "Low blood glucose",
+      "recognition": "Sweating; shaking; confusion; measured low glucose; known diabetes",
+      "role": "correct low glucose; emergency response",
+      "resources": "Glucose tablets or rapidly absorbed sugar, meter/strips, prescribed glucagon, written individual plan.",
+      "actions": "If alert and swallowing safely, use a rapid carbohydrate according to the person's plan. Recheck as directed. If severely impaired, use prescribed glucagon as trained and seek emergency care.",
+      "pediatric": "Young children may need less carbohydrate than the standard adult amount. Obtain a specific pediatric plan; never give honey to an infant or hard candy to a child at choking risk.",
+      "escalate": "Unconsciousness, seizure, inability to swallow or failure to recover: emergency; no food or drink by mouth.",
+      "limits": "Do not give insulin to treat low glucose. Do not confuse this emergency with DKA; blood glucose testing and the individual's plan matter.",
+      "sources": [
+        "LOW",
+        "COLD"
+      ],
+      "pathways": [
+        "nutrition",
+        "animal",
+        "conventional"
+      ],
+      "visualBrief": "Separate glucose meter and rapid sugar supplies from insulin equipment; use a high/low glucose distinction graphic checked by diabetes specialist."
+    },
+    {
+      "id": "MC07",
+      "conditions": [
+        "D29"
+      ],
+      "title": "Type 1 diabetes: insulin unavailable",
+      "recognition": "Known insulin dependence; insulin supply interruption; thirst, vomiting or deep rapid breathing",
+      "role": "essential treatment continuity; emergency",
+      "resources": "Prescribed insulin, product labeling, temperature protection, monitoring and resupply plan.",
+      "actions": "Seek urgent medical help and resupply as soon as insulin access is threatened. Follow the individual's prescribed backup and sick-day plan; do not stop basal insulin simply because the person cannot eat. Monitor glucose and ketones according to that plan. Protect insulin from freezing and heat; follow product-specific storage limits.",
+      "pediatric": "A child's insulin regimen and carbohydrate/ketone plan must be individualized; caregivers need written instructions and compatible backup delivery supplies.",
+      "escalate": "High ketones, fruity breath, persistent vomiting or breathing difficulty: emergency DKA care. Water cannot reverse insulin deficiency.",
+      "limits": "Historically effective animal-pancreas-derived pharmaceutical insulin required purification and controlled manufacture. Cattle/pig feedstock is infrastructure research, not a raw organ treatment or home injection. No validated plant substitute.",
+      "sources": [
+        "FDA",
+        "DKA",
+        "HIST"
+      ],
+      "pathways": [
+        "animal",
+        "historical",
+        "conventional",
+        "physical"
+      ],
+      "visualBrief": "Real insulin labels, temperature logger and insulated storage; keep historical livestock/bioprocess illustration on a separate specialist research plate."
+    },
+    {
+      "id": "MC08",
+      "conditions": [
+        "D20"
+      ],
+      "title": "Scurvy: vitamin C deficiency",
+      "recognition": "Restricted diet over time; bleeding gums; easy bruising; poor wound healing",
+      "role": "prevent and correct deficiency",
+      "resources": "Verified vitamin C-containing foods, suitable storage and clinical replacement when needed.",
+      "actions": "Maintain a varied diet with known edible vitamin C sources. Examples to verify in the regional food chapter include strawberries, cabbage and potatoes. Seek assessment and adequate vitamin C replacement for suspected deficiency; symptoms may have other causes.",
+      "pediatric": "Children can have bone involvement and feeding/growth problems. Use age-safe textures and clinician-directed replacement in established disease.",
+      "escalate": "Severe bleeding, weakness or significant pain requires prompt evaluation.",
+      "limits": "Do not use unidentified needles, berries or raw wild material as medicine; avoid unsupported nutrient-content assumptions and megadosing.",
+      "sources": [
+        "VC"
+      ],
+      "pathways": [
+        "botanical",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Photograph verified food items and winter-storage variants; species identification and measured nutrient data required for any wild plant plate."
+    },
+    {
+      "id": "MC09",
+      "conditions": [
+        "D07"
+      ],
+      "title": "Irritable bowel syndrome: peppermint evidence",
+      "recognition": "Recurrent abdominal discomfort with bowel changes after diagnosis",
+      "role": "limited symptom relief; research boundary",
+      "resources": "Defined, enteric-coated commercial peppermint oil preparations for clinician-reviewed adult use.",
+      "actions": "Human evidence supports possible short-term IBS symptom improvement with specific capsules. Do not equate wild mint leaves or homemade oil with the studied intervention. Reflux can worsen.",
+      "pediatric": "Do not extrapolate adult doses or efficacy to children; avoid menthol near infant/small-child faces.",
+      "escalate": "Severe, new or localized pain, blood, persistent vomiting, fever or growth concerns require assessment rather than assumed IBS.",
+      "limits": "Wild mint tea is not an established IBS treatment; no concentrated essential-oil recipe.",
+      "sources": [
+        "MINT",
+        "OILS"
+      ],
+      "pathways": [
+        "botanical",
+        "conventional"
+      ],
+      "visualBrief": "Photograph labeled standardized preparation separately from identified local Mentha specimen; do not visually imply equivalence."
+    },
+    {
+      "id": "MC10",
+      "conditions": [
+        "D36"
+      ],
+      "title": "Minor cuts and abrasions",
+      "recognition": "Small superficial injury; bleeding controlled",
+      "role": "cleaning; infection prevention",
+      "resources": "Potable water, clean dressing, hand hygiene supplies.",
+      "actions": "Control bleeding with direct pressure. Rinse a superficial wound using clean water and cover with a clean dressing. Monitor for infection.",
+      "pediatric": "Children need caregiver help and assessment of tetanus protection. Do not leave small dressing pieces accessible to infants.",
+      "escalate": "Uncontrolled bleeding, deep puncture/bite, loss of function, spreading redness, fever or severe pain require urgent care.",
+      "limits": "No soil, leaves, unsterile poultices or raw animal products on open wounds.",
+      "sources": [
+        "AHA",
+        "WATER"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photograph clean hands, water irrigation and dressing with an intact skin training model, not staged clinical evidence."
+    },
+    {
+      "id": "MC11",
+      "conditions": [
+        "D38"
+      ],
+      "title": "Minor thermal burns",
+      "recognition": "Painful skin injury from heat",
+      "role": "first aid cooling; protection",
+      "resources": "Clean cool running water, clean nonadherent covering.",
+      "actions": "Remove the heat source safely. Cool promptly with clean cool running water. After cooling, cover loosely with a suitable clean dressing. Remove constricting jewelry if not stuck. Prevent whole-body chilling.",
+      "pediatric": "Children cool rapidly; monitor warmth while cooling only the injured area.",
+      "escalate": "Deep burns, blistering burns larger than the person's palm, burns involving face/hands/feet/genitals, smoke inhalation or breathing difficulty require professional/emergency care.",
+      "limits": "No grease, raw honey, improvised poultices or direct ice. Do not remove adhered clothing.",
+      "sources": [
+        "AHA"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photograph localized cooling on training model and loose cover; separate high-risk burn-site illustrations; no simulated diagnostic burn photos."
+    },
+    {
+      "id": "MC12",
+      "conditions": [
+        "D39"
+      ],
+      "title": "Poison ivy and related contact rash",
+      "recognition": "Known plant contact; limited itchy rash",
+      "role": "remove irritant; relieve symptoms",
+      "resources": "Soap, water, gloves, clean cloth, prepared colloidal oatmeal if available.",
+      "actions": "Wash affected skin promptly; clean exposed clothes and tools while protecting hands. Use a cool damp compress for mild itch. Colloidal oatmeal is an optional prepared soothing product.",
+      "pediatric": "Prevent scratching and re-exposure. Confirm age suitability of any product; avoid botanical oils or unreviewed plant poultices.",
+      "escalate": "Breathing/swallowing problems, facial/eye/genital involvement, extensive rash, fever or infection: immediate assessment.",
+      "limits": "Jewelweed remains investigational; do not burn poison ivy or apply unidentified plants.",
+      "sources": [
+        "OAT"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "botanical",
+        "conventional"
+      ],
+      "visualBrief": "Use authentic local poison ivy photos plus safe washing, gloves and compress steps; botanist checks identity and lookalikes."
+    },
+    {
+      "id": "MC13",
+      "conditions": [
+        "D40",
+        "D43",
+        "D44",
+        "D45"
+      ],
+      "title": "Attached tick and tickborne illness",
+      "recognition": "Tick attached to skin; later fever or rash",
+      "role": "exposure control; prevention",
+      "resources": "Fine-tipped tweezers, soap and water, date/location log.",
+      "actions": "Remove promptly by gripping near the skin and pulling steadily upward. Clean skin and hands. Note exposure and monitor for illness. Seek advice about whether prevention/treatment is indicated.",
+      "pediatric": "An adult checks scalp, ears and hidden skin areas; age-specific prevention and medicines require review.",
+      "escalate": "Fever, rash or worsening illness after exposure: prompt assessment. Early appropriate antibiotics treat most Lyme disease; other tickborne illnesses need distinct care.",
+      "limits": "Do not use heat, petroleum jelly or chemical irritants to detach a tick; no established wild substitute for indicated antibiotics.",
+      "sources": [
+        "TICK",
+        "LYME",
+        "AHA"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Macro photograph of tick model with correct tweezer grip; verify anatomical accuracy, avoid fabricated rash diagnosis plates."
+    },
+    {
+      "id": "MC14",
+      "conditions": [
+        "D49"
+      ],
+      "title": "Heat illness",
+      "recognition": "Heat exposure; weakness; abnormal behavior or confusion",
+      "role": "active cooling; emergency recognition",
+      "resources": "Shade, cool water, wet cloth and airflow, emergency communication.",
+      "actions": "Move out of heat, reduce excess clothing and begin cooling. Offer cool liquids only if alert and swallowing normally. Altered mental status in heat suggests heatstroke: activate emergency response and cool immediately.",
+      "pediatric": "Children are vulnerable and require supervision during cooling; do not leave an impaired child alone in water.",
+      "escalate": "Confusion, collapse, seizure or inability to drink: emergency.",
+      "limits": "Do not treat heatstroke with herbs or fever medicines or delay cooling for transport.",
+      "sources": [
+        "AHA"
+      ],
+      "pathways": [
+        "physical",
+        "environment"
+      ],
+      "visualBrief": "Photograph safe shaded cooling with wet cloth and airflow; specialist reviews child cooling methods and emergency labels."
+    },
+    {
+      "id": "MC15",
+      "conditions": [
+        "D53"
+      ],
+      "title": "Infant feeding during supply interruption",
+      "recognition": "Unavailable formula or power; feeding supply concern",
+      "role": "prevent malnutrition and infection",
+      "resources": "Breastfeeding support, appropriate ready-to-feed formula, clean feeding equipment, safe water and written feeding plan.",
+      "actions": "Support breastfeeding when applicable. For formula-fed infants, use suitable ready-to-feed formula when available during emergencies. If powdered formula is the only option, follow CDC and product instructions using safe water and clean equipment. Prepare fresh feeds if reliable refrigeration is absent.",
+      "pediatric": "Babies under 2 months, premature infants and immunocompromised infants are particularly vulnerable to contamination. Seek infant-feeding support early when supplies are running low.",
+      "escalate": "Poor feeding, fewer wet diapers, lethargy, fever in a young infant or inability to obtain safe feeds: urgent care.",
+      "limits": "No dilution, homemade formula, raw animal milk, plant milks or herbal teas in place of appropriate infant feeds.",
+      "sources": [
+        "FEED",
+        "FORM",
+        "DEHY"
+      ],
+      "pathways": [
+        "nutrition",
+        "animal",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photograph intact ready-to-feed container, clean equipment and measured product labels; avoid invented formula recipes."
+    },
+    {
+      "id": "MC16",
+      "conditions": [
+        "D56"
+      ],
+      "title": "Ear pain and suspected middle-ear infection",
+      "recognition": "Ear pain, possible fever or irritability",
+      "role": "comfort; diagnostic and antibiotic continuity",
+      "resources": "Thermometer, caregiver observation and access to examination.",
+      "actions": "Support comfort and hydration; arrange clinical examination. Some diagnosed cases improve without antibiotics and a clinician may advise observation; that decision depends on age, severity and follow-up.",
+      "pediatric": "Infants and young children require a lower threshold for assessment. Do not diagnose from tugging at the ear alone.",
+      "escalate": "Severe pain, very ill appearance, stiff neck, swelling behind the ear or worsening symptoms require urgent evaluation.",
+      "limits": "No garlic oil, unknown herbal drops or objects in the ear, particularly if perforation is possible.",
+      "sources": [
+        "EAR"
+      ],
+      "pathways": [
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photograph external ear and otoscope equipment only; no fake otoscopy image or home diagnostic claim."
+    },
+    {
+      "id": "MC17",
+      "conditions": [
+        "D65"
+      ],
+      "title": "Irritant diaper rash",
+      "recognition": "Red irritated diaper-area skin",
+      "role": "remove moisture/irritant; protect skin",
+      "resources": "Clean water, clean diapers/cloth, air drying and verified barrier product.",
+      "actions": "Change soiled diapers promptly. Gently clean with water, allow drying and use a suitable barrier preparation where indicated. Seek review if persistent or suspected infection.",
+      "pediatric": "Use infant-safe skin products; protect against cold exposure during air drying. Wash reusable cloths thoroughly using safe water.",
+      "escalate": "Sores, spreading rash, signs of infection, fever, significant pain or failure to improve need care.",
+      "limits": "Do not put raw plant mash, essential oils, ash or contaminated powders on damaged skin.",
+      "sources": [
+        "DIAPER",
+        "OILS"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photograph supplies, clean dry cloth and product label; use doll/model rather than intimate images of children."
+    },
+    {
+      "id": "MC18",
+      "conditions": [
+        "D68"
+      ],
+      "title": "Head lice without medication",
+      "recognition": "Confirmed live lice; scalp itching",
+      "role": "mechanical treatment; prevent reinfestation",
+      "resources": "Clean water, ordinary shampoo, conditioner and fine-toothed lice comb.",
+      "actions": "NHS wet-combing method: wash hair, add conditioner and comb from roots through ends across the entire scalp. Repeat the complete pass. Repeat treatment on days 1, 5, 9 and 13; check again on day 17. Check close contacts and treat confirmed infestations together. Access approved treatment if persistent.",
+      "pediatric": "Use age-appropriate products; keep solutions from eyes and mouth. Approved pyrethrin combinations and spinosad have distinct minimum ages and labels.",
+      "escalate": "Persistent live lice, skin infection or uncertainty about treatment: seek professional advice.",
+      "limits": "Do not use agricultural insecticides, kerosene, soil bacteria, garden chrysanthemums or unverified smothering remedies. Purified pyrethrins and spinosad are licensed formulation examples, not raw substitutes.",
+      "sources": [
+        "LICE",
+        "LICECDC",
+        "LICE2"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "botanical",
+        "fungal_microbial",
+        "conventional",
+        "historical"
+      ],
+      "visualBrief": "Real photo sequence on wig/model: roots-to-ends combing, wipe comb, calendar days 1/5/9/13/17; verify technique."
+    },
+    {
+      "id": "MC19",
+      "conditions": [
+        "D72"
+      ],
+      "title": "Teething discomfort",
+      "recognition": "Drooling; rubbing gums; sore gums",
+      "role": "comfort",
+      "resources": "Clean finger, clean chilled washcloth or age-appropriate teether.",
+      "actions": "Offer a refrigerator-cooled washcloth or safe teething item, or gently massage gums with clean fingers. Clean items after use and supervise.",
+      "pediatric": "Avoid rock-hard frozen items, teething necklaces and choking-size pieces. Do not use unreviewed oral numbing or herbal products.",
+      "escalate": "Fever, prolonged crying, poor feeding or illness requires assessment of other causes.",
+      "limits": "Teething is not an explanation for fever or serious illness.",
+      "sources": [
+        "TEETH",
+        "TEETH2"
+      ],
+      "pathways": [
+        "physical",
+        "environment"
+      ],
+      "visualBrief": "Photograph adult hand holding clean chilled cloth and safe teether; no unsafe items or staged infant treatment."
+    },
+    {
+      "id": "MC20",
+      "conditions": [
+        "D73"
+      ],
+      "title": "Seizure first aid",
+      "recognition": "Convulsions or impaired responsiveness",
+      "role": "protect from injury; emergency escalation",
+      "resources": "Safe space, timekeeping, individualized rescue plan.",
+      "actions": "Protect the person from nearby hazards; time the event, do not restrain, and do not put anything in the mouth. After the seizure, assess breathing and follow established first aid and the individual's rescue plan.",
+      "pediatric": "A first seizure, a seizure in a very young infant or prolonged seizure requires emergency evaluation; do not use unprescribed sedatives.",
+      "escalate": "Call emergency services for first seizure, seizure reaching 5 minutes, repeated seizures without recovery, breathing problems, injury or seizure in water.",
+      "limits": "Do not give oral liquids, herbs or food while consciousness/swallowing is impaired.",
+      "sources": [
+        "AHA"
+      ],
+      "pathways": [
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Training model sequence: clear hazards, timing, side positioning when appropriate; pediatric first-aid reviewer must approve exact positions."
+    },
+    {
+      "id": "MC21",
+      "conditions": [
+        "D92"
+      ],
+      "title": "Suspected poisoning",
+      "recognition": "Possible plant, mushroom, chemical or medication exposure",
+      "role": "stop exposure; emergency consultation",
+      "resources": "Safe scene, product container or safe photograph, contact and evacuation plan.",
+      "actions": "Move away from the exposure only if safe. Call Poison Help in the US at 1-800-222-1222 when available and follow substance-specific instructions. Call 911 for collapse, seizure, breathing difficulty or inability to awaken.",
+      "pediatric": "Keep medicines, essential oils, wild plant material and chemicals out of children's reach. Children may be more susceptible to concentrated oils.",
+      "escalate": "Severe symptoms or dangerous unknown ingestion: immediate emergency response; do not wait for symptoms to worsen.",
+      "limits": "Do not induce vomiting or give improvised antidotes, oils or charcoal. Do not handle unknown materials unsafely.",
+      "sources": [
+        "POISON",
+        "OILS"
+      ],
+      "pathways": [
+        "environment",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photograph labeled locked storage, emergency contact card and safe exposure record; no edible/toxic mushroom substitution images."
+    },
+    {
+      "id": "MC22",
+      "conditions": [
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "title": "Safe water for disease prevention",
+      "recognition": "Untreated water; disrupted public water supply",
+      "role": "prevent waterborne infection",
+      "resources": "Safe stored water, clean container, fuel, heat-safe vessel and tight cover.",
+      "actions": "Use a safe source. For germ-contaminated water without suspected chemicals, clarify cloudy water through clean cloth or settling, then bring clear water to a vigorous boil for one minute (three minutes above 6,500 feet). Cool and store covered in a clean container.",
+      "pediatric": "Prioritize safe water for feeding and hygiene; use ready-to-feed formula where suitable if safe water is unavailable.",
+      "escalate": "Suspected fuel, chemical or radioactive contamination: choose a different safe source. Serious diarrheal illness needs separate care.",
+      "limits": "Cloth clarification is not disinfection; boiling does not remove toxic chemical contamination. Cross-link existing water filtration and primitive vessel chapters rather than replacing them.",
+      "sources": [
+        "WATER",
+        "WHO",
+        "FEED"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "chemical_mineral"
+      ],
+      "visualBrief": "Reuse accepted water plates after checking coverage; require photograph of rolling boil and closed storage, not just a glass jar; no unsafe container heating."
+    },
+    {
+      "id": "MC23",
+      "conditions": [
+        "D93"
+      ],
+      "title": "Carbon monoxide during power loss",
+      "recognition": "Combustion near shelter; headache, dizziness, nausea, confusion",
+      "role": "prevention; emergency removal",
+      "resources": "Battery-backed CO detector, safe outdoor generator placement and ventilation plan.",
+      "actions": "Never run generators, charcoal grills or portable camp stoves inside occupied shelters or garages. Locate a generator outdoors at least 20 feet from openings, with exhaust away from the structure. If CO exposure is suspected, get into fresh air without entering a dangerous space and seek emergency care.",
+      "pediatric": "Children and infants may not describe symptoms; use a working detector and evacuation plan rather than relying on smell or symptoms.",
+      "escalate": "Suspected poisoning, collapse, breathing difficulty or confusion: emergency; trained responders/oxygen may be required.",
+      "limits": "CO is odorless; open windows do not make an indoor generator safe. No herb or home antidote.",
+      "sources": [
+        "CO",
+        "CO2",
+        "POISON"
+      ],
+      "pathways": [
+        "environment",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Real outdoor placement photo with measured distance, doors/windows/vents and detector; cross-link shelter/heat chapter."
+    }
+  ]
+}
