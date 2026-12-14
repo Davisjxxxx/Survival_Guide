@@ -46,3 +46,8 @@ Acceptance additionally requires: zero unresolved critical technical or safety d
 
 - Rejected assets stay rejected across all crops, enlargements, recolors, mirrors, annotations, and renames (`rejected/REJECTED_ASSETS.json`). Preserve owner-rejected assets in the repository for audit purposes without promoting them.
 - Limit generation on the local workstation to at most 3 replacement candidates per corrective pass; stop immediately if the same structural defect persists instead of repeatedly tweaking stylistic adjectives. Maintain $0 paid API or external service costs.
+
+
+## Life-safety accuracy supplement (2026-12-13)
+
+Apply [Life-safety visual accuracy standard 1.0.0](LIFE_SAFETY_VISUAL_STANDARD.md) before choosing a production medium for new/revised instructional scenes. No default mock/placeholder imagery. Clinical presentation and specimen identification require authentic verified references; critical medical technique requires real, qualified training photography; measured quantities and labels require genuine verified equipment. Local generated photorealistic imagery is limited to the eligible contextual lane, with the stricter rule controlling. Missing scene-level evidence blocks production and release. Existing visual gate, five-method order and owner authorization remain in force.
