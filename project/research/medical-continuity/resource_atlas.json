@@ -1,0 +1,902 @@
+{
+  "status": "DRAFT_RESEARCH_ONLY",
+  "date": "2026-12-13",
+  "region": "Minnesota, Wisconsin and comparable Upper Midwest environments; availability not generalized to all sites",
+  "notes": "Records are resource-to-card evidence screens, not separate verified treatments. Wild resources are not approved for harvesting or dosing. No qualified clinical or botanical review. No claim of independent completion of the 1,080 condition-pathway slots.",
+  "sources": {
+    "WATER": {
+      "title": "CDC — Make water safe in an emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fhealthywater%2Femergency%2Fmaking-water-safe.html"
+    },
+    "WHO": {
+      "title": "WHO — Diarrhoeal disease",
+      "url": "https://www.who.int/en/news-room/fact-sheets/detail/diarrhoeal-disease"
+    },
+    "DEHY": {
+      "title": "AAP — Signs of dehydration in infants and children",
+      "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Dehydration.aspx"
+    },
+    "ORS": {
+      "title": "ACEP — Emergency medicine education: oral rehydration solution",
+      "url": "https://www.acep.org/gem/newsroom/2020-june/2019-iem-education-session-hacks-oral-rehydration-solution"
+    },
+    "LOW": {
+      "title": "CDC — Treatment of low blood sugar",
+      "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+    },
+    "COLD": {
+      "title": "AAP — Coughs and colds: medicines or home remedies",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc"
+    },
+    "BOTPRE": {
+      "title": "CDC — Botulism prevention",
+      "url": "https://www.cdc.gov/botulism/prevention/index.html"
+    },
+    "OAT": {
+      "title": "AAD — Poison ivy, oak and sumac rash",
+      "url": "https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/treat-rash"
+    },
+    "VAR": {
+      "title": "CDC — Chickenpox treatment",
+      "url": "https://www.cdc.gov/chickenpox/treatment/index.html"
+    },
+    "FIBER": {
+      "title": "NIDDK — Eating, diet and nutrition for childhood constipation",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation-children/eating-diet-nutrition?dkrd=hispt0171"
+    },
+    "MINT": {
+      "title": "NCCIH — Peppermint oil",
+      "url": "https://www.nccih.nih.gov/health/peppermint-oil"
+    },
+    "OILS": {
+      "title": "Poison Control — Essential oil toxicity",
+      "url": "https://www.poison.org/articles/essential-oils"
+    },
+    "GINGER": {
+      "title": "NCCIH — Ginger",
+      "url": "https://www.nccih.nih.gov/health/ginger"
+    },
+    "MOTION": {
+      "title": "CDC Yellow Book — Motion sickness",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html"
+    },
+    "REG_CRAN": {
+      "title": "US Forest Service — Vaccinium oxycoccos ecology",
+      "url": "https://research.fs.usda.gov/feis/species-reviews/vacoxy"
+    },
+    "REG_UTI": {
+      "title": "NCCIH — Cranberry",
+      "url": "https://www.nccih.nih.gov/health/cranberry"
+    },
+    "REG_BERRY": {
+      "title": "Minnesota DNR — North Shore wildflowers and berry ripening",
+      "url": "https://www.dnr.state.mn.us/state-parks/northshore-wildflowers.html"
+    },
+    "VC": {
+      "title": "NIH ODS — Vitamin C",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+    },
+    "REG_GROW": {
+      "title": "University of Minnesota Extension — Vegetable growing and cold hardiness",
+      "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/climate-resilience-resources-for-vegetable-growers-in-minnesota"
+    },
+    "REG_STORE": {
+      "title": "University of Minnesota Extension — Harvesting and storing vegetables",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/harvesting-and-storing-home-garden-vegetables"
+    },
+    "REG_CAL": {
+      "title": "University of Minnesota Extension — Upper Midwest garden calendar",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/upper-midwest-home-garden-care-calendar"
+    },
+    "B1": {
+      "title": "NIH ODS — Thiamin",
+      "url": "https://ods.od.nih.gov/factsheets/thiamin-Consumer/"
+    },
+    "B3": {
+      "title": "NIH ODS — Niacin",
+      "url": "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+    },
+    "FOLATE": {
+      "title": "NIH ODS — Folate",
+      "url": "https://ods.od.nih.gov/factsheets/Folate-Consumer/"
+    },
+    "IRON": {
+      "title": "NIH ODS — Iron",
+      "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+    },
+    "REG_BEAN": {
+      "title": "University of Minnesota Extension — Growing beans",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans"
+    },
+    "VA": {
+      "title": "NIH ODS — Vitamin A and carotenoids",
+      "url": "https://ods.od.nih.gov/factsheets/vitamina-HealthProfessional/"
+    },
+    "DASH": {
+      "title": "NHLBI — DASH eating plan",
+      "url": "https://www.nhlbi.nih.gov/health/dash-eating-plan"
+    },
+    "B12": {
+      "title": "NIH ODS — Vitamin B12",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/?redirect=false"
+    },
+    "VD": {
+      "title": "NIH ODS — Vitamin D",
+      "url": "https://ods.od.nih.gov/factsheets/vitaminD-healthProfessional/"
+    },
+    "IODINE": {
+      "title": "NIH ODS — Iodine",
+      "url": "https://ods.od.nih.gov/factsheets/Iodine-Consumer/"
+    },
+    "FEED": {
+      "title": "CDC — Infant feeding in emergencies",
+      "url": "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs.html"
+    },
+    "FORM": {
+      "title": "CDC — Powdered formula in emergencies",
+      "url": "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html"
+    },
+    "NEWB": {
+      "title": "WHO — Essential newborn care",
+      "url": "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/essential-newborn-care"
+    },
+    "AHA24": {
+      "title": "AHA/Red Cross — 2024 First Aid Guidelines",
+      "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/"
+    },
+    "PRESS": {
+      "title": "MedlinePlus — Preventing pressure ulcers",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000147.htm"
+    },
+    "BACK": {
+      "title": "NHS — Back pain",
+      "url": "https://www.nhs.uk/conditions/back-pain/"
+    },
+    "PERIOD": {
+      "title": "NHS — Period pain",
+      "url": "https://www.nhs.uk/symptoms/period-pain/"
+    },
+    "SPRAIN": {
+      "title": "NHS — Sprains and strains",
+      "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+    },
+    "GOUT": {
+      "title": "NHS — Gout",
+      "url": "https://www.nhs.uk/conditions/gout/"
+    },
+    "LICE": {
+      "title": "NHS — Head lice and nits (wet combing)",
+      "url": "https://www.nhs.uk/conditions/head-lice-and-nits/?nobeta=true"
+    },
+    "LICECDC": {
+      "title": "CDC — Clinical care of head lice",
+      "url": "https://www.cdc.gov/lice/hcp/clinical-care/"
+    },
+    "TICK": {
+      "title": "CDC — After a tick bite",
+      "url": "https://www.cdc.gov/ticks/after-a-tick-bite/"
+    },
+    "LYME": {
+      "title": "CDC — Lyme disease treatment",
+      "url": "https://www.cdc.gov/lyme/treatment/index.html"
+    },
+    "REG_WILLOW": {
+      "title": "European Medicines Agency — Willow bark medicinal preparations",
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+    },
+    "REG_ELDER": {
+      "title": "NCCIH — Elderberry",
+      "url": "https://www.nccih.nih.gov/health/elderberry"
+    },
+    "REG_CAP": {
+      "title": "MedlinePlus — Topical capsaicin medication",
+      "url": "https://medlineplus.gov/druginfo/meds/a620055.html"
+    },
+    "HIST": {
+      "title": "NIDDK — Discovery and development of insulin",
+      "url": "https://www.niddk.nih.gov/news/archive/2021/celebrating-discovery-development-insulin"
+    },
+    "FDA": {
+      "title": "FDA — Emergency insulin storage and switching",
+      "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency"
+    },
+    "DKA": {
+      "title": "CDC — Diabetic ketoacidosis",
+      "url": "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html"
+    },
+    "THYR": {
+      "title": "American Thyroid Association — Thyroid hormone treatment",
+      "url": "https://www.thyroid.org/thyroid-hormone-treatment/"
+    },
+    "THYRH": {
+      "title": "American Thyroid Association — Desiccated thyroid extract statement",
+      "url": "https://www.thyroid.org/ata-statement-desiccated-thyroid-extract/"
+    },
+    "REG_PEN": {
+      "title": "Ligon — Penicillin: its discovery and early development (2004)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15175995/"
+    },
+    "STREP": {
+      "title": "CDC — Group A streptococcal pharyngitis clinical guidance",
+      "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+    },
+    "SEPSIS": {
+      "title": "CDC — About sepsis",
+      "url": "https://www.cdc.gov/sepsis/about/"
+    },
+    "MISSED": {
+      "title": "NHS Specialist Pharmacy Service — Missed or delayed doses",
+      "url": "https://sps.nhs.uk/articles/advising-on-missed-or-delayed-doses-of-medicines/"
+    },
+    "DISKIT": {
+      "title": "CDC — Disability-inclusive emergency kit",
+      "url": "https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/build-a-kit.html"
+    },
+    "DISPLAN": {
+      "title": "CDC — Individual emergency plan",
+      "url": "https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/make-a-plan.html"
+    },
+    "CO": {
+      "title": "CDC — Carbon monoxide poisoning prevention",
+      "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/prevent-carbon-monoxide-poisoning.html"
+    },
+    "CO2": {
+      "title": "CDC — Carbon monoxide poisoning basics",
+      "url": "https://www.cdc.gov/carbon-monoxide/about/index.html?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fco%2Femergencies-generators.htm"
+    },
+    "SMOKE": {
+      "title": "CDC — Wildfire smoke and children",
+      "url": "https://www.cdc.gov/wildfires/risk-factors/wildfire-smoke-and-children.html"
+    },
+    "FIRE": {
+      "title": "CDC — Safety after a wildfire",
+      "url": "https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-after-a-wildfire.html"
+    },
+    "PIN": {
+      "title": "CDC — Preventing pinworm infection",
+      "url": "https://www.cdc.gov/pinworm/prevention/index.html"
+    },
+    "SCAB": {
+      "title": "CDC — Treatment of scabies",
+      "url": "https://www.cdc.gov/scabies/treatment/"
+    },
+    "HFMD": {
+      "title": "CDC — Hand, foot and mouth disease",
+      "url": "https://www.cdc.gov/hand-foot-mouth/about/"
+    },
+    "TUL": {
+      "title": "CDC — Preventing tularemia",
+      "url": "https://www.cdc.gov/tularemia/prevention/index.html"
+    },
+    "LEPTO": {
+      "title": "CDC — Preventing leptospirosis after flooding",
+      "url": "https://www.cdc.gov/leptospirosis/prevention/index.html"
+    },
+    "IMP": {
+      "title": "CDC — Impetigo clinical guidance",
+      "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html"
+    }
+  },
+  "resources": [
+    {
+      "id": "R01",
+      "resource": "Safe drinking water",
+      "pathways": "physical; environmental",
+      "availability": "FIELD_OR_STORED",
+      "cardIds": [
+        "MC01",
+        "MC02",
+        "MC10",
+        "MC22",
+        "MC35",
+        "MC89"
+      ],
+      "evidenceBoundary": "Hydration, hygiene and prevention of waterborne disease. Water alone does not replace appropriate electrolytes or cure infection.",
+      "regionalPracticality": "Lakes, streams and snow are not presumed potable; use the water chapter's validated collection and treatment sequence. Winter source access and fuel are constraints.",
+      "safetyAndExclusions": "No untreated water in wounds, nasal irrigation or infant formula. Boiling does not remove many chemical contaminants.",
+      "sourceIds": [
+        "WATER",
+        "WHO",
+        "DEHY"
+      ],
+      "visualRequirements": "Clean collection, treatment, cooling and covered storage, with non-glass container options."
+    },
+    {
+      "id": "R02",
+      "resource": "Food-grade salt and sugar",
+      "pathways": "chemical/mineral; nutrition",
+      "availability": "STORED_OR_TRADE",
+      "cardIds": [
+        "MC01",
+        "MC02",
+        "MC06"
+      ],
+      "evidenceBoundary": "Precise emergency rehydration ingredients; sugar can provide rapidly absorbed carbohydrate in eligible people with low glucose.",
+      "regionalPracticality": "Stored supplies, measured quantities and safe water are required. No unverified local mineral salt source or equivalent wild sweetener established.",
+      "safetyAndExclusions": "Use the medically reviewed ORS card and person-specific hypoglycemia plan. Never use concentrated or guessed mixtures or give oral intake to someone unable to swallow safely.",
+      "sourceIds": [
+        "WHO",
+        "ORS",
+        "LOW"
+      ],
+      "visualRequirements": "Actual measuring spoons, known 1 L volume, ingredient labels; separate hypoglycemia kit."
+    },
+    {
+      "id": "R03",
+      "resource": "Food honey",
+      "pathways": "animal-derived",
+      "availability": "HOMESTEAD_OR_STORED",
+      "cardIds": [
+        "MC03",
+        "MC19",
+        "MC67"
+      ],
+      "evidenceBoundary": "Possible cough symptom relief in children at least 12 months old; not antimicrobial treatment.",
+      "regionalPracticality": "Managed bee colonies and stored honey are more dependable than finding wild hives. Production varies with flowering and weather.",
+      "safetyAndExclusions": "Never feed honey to infants under 1 year; no raw honey dressing or replacement for regulated medical-grade honey.",
+      "sourceIds": [
+        "COLD",
+        "BOTPRE"
+      ],
+      "visualRequirements": "Sealed food honey and prominent age warning; no hazardous wild hive harvesting."
+    },
+    {
+      "id": "R04",
+      "resource": "Oats and formulated colloidal oatmeal",
+      "pathways": "botanical; nutrition",
+      "availability": "CULTIVATED_OR_STORED",
+      "cardIds": [
+        "MC12",
+        "MC35",
+        "MC53"
+      ],
+      "evidenceBoundary": "Oats as a food/fiber source; oatmeal bath as itch relief for some skin irritation.",
+      "regionalPracticality": "Stored dry oats from established food supply. Separate whole oats from purpose-made topical formulations.",
+      "safetyAndExclusions": "No promise that a kitchen preparation is equivalent to a standardized skin product. Avoid allergens, burns and contaminated baths.",
+      "sourceIds": [
+        "OAT",
+        "VAR",
+        "FIBER"
+      ],
+      "visualRequirements": "Oat food, labeled colloidal product and clean bath, explicitly distinguish formulations."
+    },
+    {
+      "id": "R05",
+      "resource": "Common cultivated peppermint (Mentha × piperita)",
+      "pathways": "botanical",
+      "availability": "CULTIVATED_OR_TRADE",
+      "cardIds": [
+        "MC09"
+      ],
+      "evidenceBoundary": "Some evidence for defined oral peppermint-oil formulations in IBS; not a generic mint remedy.",
+      "regionalPracticality": "Cultivated herb and standardized commercial preparations differ. No regional wild mint identification or potency verification completed.",
+      "safetyAndExclusions": "No essential-oil ingestion recipe; reflux and allergy risks; avoid application near young children's faces and adult-dose extrapolation.",
+      "sourceIds": [
+        "MINT",
+        "OILS"
+      ],
+      "visualRequirements": "Verified plant specimen and labeled enteric-coated product; visually separate food herb and medicine."
+    },
+    {
+      "id": "R06",
+      "resource": "Culinary ginger (Zingiber officinale)",
+      "pathways": "botanical",
+      "availability": "CULTIVATED_OR_TRADE",
+      "cardIds": [
+        "MC68",
+        "MC69",
+        "MC78",
+        "MC79"
+      ],
+      "evidenceBoundary": "Limited human evidence for some nausea and menstrual pain indications; less convincing motion sickness data.",
+      "regionalPracticality": "Treat as cultivated/traded crop; not dependable outdoor Upper Midwest winter resource. Do not substitute plants commonly called wild ginger.",
+      "safetyAndExclusions": "Asarum is not Zingiber. No dose, extract, oil or pregnancy treatment recommendation without formulation-specific review.",
+      "sourceIds": [
+        "GINGER",
+        "MOTION"
+      ],
+      "visualRequirements": "Labeled grocery rhizome and botanical identity panel; wild lookalike review before any field photo."
+    },
+    {
+      "id": "R07",
+      "resource": "Cranberry products and wild cranberry candidates",
+      "pathways": "botanical",
+      "availability": "SEASONAL_WILD_OR_CULTIVATED_OR_TRADE",
+      "cardIds": [
+        "MC34"
+      ],
+      "evidenceBoundary": "Possible prevention of recurrent symptomatic UTIs in some groups; does not treat existing infection.",
+      "regionalPracticality": "Small cranberry (Vaccinium oxycoccos) occurs in wet peatland habitats; habitat evidence is not safe-access evidence. Wild fruit chemistry is not equivalent to tested products.",
+      "safetyAndExclusions": "No wild harvesting directions until species, hazards, permits and identification are reviewed. Highbush cranberry is not equivalent to Vaccinium. Fever, flank pain or illness needs medical care.",
+      "sourceIds": [
+        "REG_CRAN",
+        "REG_UTI",
+        "REG_BERRY"
+      ],
+      "visualRequirements": "Voucher-confirmed leaf, fruit, flower and habitat photographs; tested commercial product separately."
+    },
+    {
+      "id": "R08",
+      "resource": "Verified cultivated vitamin-C crops",
+      "pathways": "botanical; nutrition",
+      "availability": "GARDEN_OR_STORED",
+      "cardIds": [
+        "MC08",
+        "MC33",
+        "MC74"
+      ],
+      "evidenceBoundary": "Vitamin C intake and deficiency prevention; improved absorption of dietary nonheme iron.",
+      "regionalPracticality": "Peppers, broccoli, cabbage, strawberries and potatoes are practical dietary candidates. Warm-season crops need frost planning; storage and cooking can reduce vitamin C.",
+      "safetyAndExclusions": "Food values are not therapeutic dose guarantees. Suspected symptomatic scurvy needs evaluation; no infant feeding substitution.",
+      "sourceIds": [
+        "VC",
+        "REG_GROW",
+        "REG_STORE",
+        "REG_CAL"
+      ],
+      "visualRequirements": "Real crop photos and harvest/storage calendar; nutrition reviewer verifies composition claims."
+    },
+    {
+      "id": "R09",
+      "resource": "Regional wild berry and rose-hip candidates",
+      "pathways": "botanical; nutrition",
+      "availability": "SEASONAL_WILD_RESEARCH_ONLY",
+      "cardIds": [
+        "MC08"
+      ],
+      "evidenceBoundary": "Potential supplemental food diversity; not established medicinal or scurvy-treatment dose.",
+      "regionalPracticality": "MN DNR North Shore list places several berry crops in summer and rose hips in late summer/early fall. This is a regional example, not a whole Midwest harvest calendar.",
+      "safetyAndExclusions": "Many poisonous berries occur in the same color and season. No identification by color, no eating unknown fruit, no rose-hip or berry preparation approved.",
+      "sourceIds": [
+        "REG_BERRY",
+        "VC"
+      ],
+      "visualRequirements": "Species-level vouchers and true lookalike photos across life stages; toxic species paired; permission/harvest restrictions required."
+    },
+    {
+      "id": "R10",
+      "resource": "Dry beans, peas, lentils and whole grains",
+      "pathways": "botanical; nutrition",
+      "availability": "GARDEN_OR_STORED",
+      "cardIds": [
+        "MC33",
+        "MC35",
+        "MC71",
+        "MC72",
+        "MC73",
+        "MC74",
+        "MC76",
+        "MC94"
+      ],
+      "evidenceBoundary": "Protein, fiber and micronutrient supply; supports adequate dietary intake and bowel habits.",
+      "regionalPracticality": "Stored dry staples can bridge seasons. Beans are frost-sensitive; local cultivation planning and dry storage needed.",
+      "safetyAndExclusions": "Use safe food preparation and age-safe textures. Some beans are unsafe undercooked. Severe deficiency and malnutrition require clinical assessment; no infant-formula substitution.",
+      "sourceIds": [
+        "B1",
+        "B3",
+        "FOLATE",
+        "FIBER",
+        "IRON",
+        "REG_BEAN",
+        "REG_GROW"
+      ],
+      "visualRequirements": "Dry and fully cooked food photographs, safe storage; separate infant textures."
+    },
+    {
+      "id": "R11",
+      "resource": "Leafy vegetables and carotenoid-rich crops",
+      "pathways": "botanical; nutrition",
+      "availability": "GARDEN_OR_STORED",
+      "cardIds": [
+        "MC40",
+        "MC42",
+        "MC73",
+        "MC76"
+      ],
+      "evidenceBoundary": "Dietary folate and provitamin A carotenoids; part of varied diet.",
+      "regionalPracticality": "Cultivated greens and carrots can extend seasonal supply. Root storage may extend access; greens have short storage life unless safely preserved.",
+      "safetyAndExclusions": "No assumption that unidentified wild greens are edible. Vitamin A excess from supplements/animal liver and pregnancy risks need review.",
+      "sourceIds": [
+        "FOLATE",
+        "VA",
+        "DASH",
+        "REG_GROW",
+        "REG_STORE"
+      ],
+      "visualRequirements": "Verified vegetable crops, root storage and explicit unknown-wild-plant exclusion."
+    },
+    {
+      "id": "R12",
+      "resource": "Properly cooked meat, poultry and fish",
+      "pathways": "animal; nutrition",
+      "availability": "HOMESTEAD_OR_LEGAL_HARVEST_OR_TRADE",
+      "cardIds": [
+        "MC33",
+        "MC39",
+        "MC40",
+        "MC71",
+        "MC72",
+        "MC74"
+      ],
+      "evidenceBoundary": "Reliable food pathways for protein, B12, iron and selected other nutrients; some fish provide vitamin D.",
+      "regionalPracticality": "Stored food and legal, sustainable harvest or livestock production; season, species, cold chain, contaminants and supply vary.",
+      "safetyAndExclusions": "No raw meat, organ medicinal dosing or assumption all species have identical nutrient composition. Use food-safety review and regional fish/wild-game advisories.",
+      "sourceIds": [
+        "B12",
+        "VD",
+        "IRON",
+        "B1",
+        "B3",
+        "VA"
+      ],
+      "visualRequirements": "Real cooked food photographs; species/advisory check, field-dressing cross-reference only."
+    },
+    {
+      "id": "R13",
+      "resource": "Eggs and pasteurized dairy",
+      "pathways": "animal; nutrition",
+      "availability": "HOMESTEAD_OR_STORED_OR_TRADE",
+      "cardIds": [
+        "MC39",
+        "MC41",
+        "MC74"
+      ],
+      "evidenceBoundary": "Nutrient and protein supply, including B12 and variable iodine.",
+      "regionalPracticality": "Farm production depends on feed, water, season and safe handling; not reliably available in wilderness.",
+      "safetyAndExclusions": "No raw milk as a medical treatment or substitute for infant formula. Consider allergy, refrigeration and individual nutrition plans.",
+      "sourceIds": [
+        "B12",
+        "IODINE",
+        "FEED",
+        "FORM"
+      ],
+      "visualRequirements": "Eggs and pasteurized dairy label; separate infant-feeding restrictions."
+    },
+    {
+      "id": "R14",
+      "resource": "Iodized salt and fortified food",
+      "pathways": "chemical/mineral; nutrition",
+      "availability": "STORED_OR_TRADE",
+      "cardIds": [
+        "MC39",
+        "MC40",
+        "MC41",
+        "MC73"
+      ],
+      "evidenceBoundary": "Known-source micronutrient prevention when appropriately included in diet.",
+      "regionalPracticality": "Requires labeled manufactured supply, safe dry storage and inventory rotation. Ordinary rock salt is not equivalent.",
+      "safetyAndExclusions": "No antiseptic iodine ingestion, unknown mineral supplement, or replacement of thyroid hormone. Fortified foods vary by product.",
+      "sourceIds": [
+        "IODINE",
+        "VD",
+        "B12",
+        "FOLATE"
+      ],
+      "visualRequirements": "Compare actual ingredient and fortification labels; never depict nonfood iodine as consumable."
+    },
+    {
+      "id": "R15",
+      "resource": "Breastfeeding and appropriate infant formula",
+      "pathways": "human; nutrition",
+      "availability": "CAREGIVER_OR_STORED_OR_TRADE",
+      "cardIds": [
+        "MC15",
+        "MC36",
+        "MC50",
+        "MC74",
+        "MC101"
+      ],
+      "evidenceBoundary": "Essential infant feeding continuity; safe feeding and hydration depend on age and circumstances.",
+      "regionalPracticality": "Prioritize breastfeeding support where applicable, appropriate stored formula, safe preparation and clean feeding supplies. Ready-to-feed formula reduces dependence on mixing water.",
+      "safetyAndExclusions": "No diluted formula, homemade formula, herbal tea, raw animal milk or honey as infant substitute. Monitor feeding and wet diapers.",
+      "sourceIds": [
+        "FEED",
+        "FORM",
+        "NEWB"
+      ],
+      "visualRequirements": "Breastfeeding support and commercial feeding supplies with age-specific review; privacy-safe training images."
+    },
+    {
+      "id": "R16",
+      "resource": "Clean fabric, padding and bandaging materials",
+      "pathways": "physical",
+      "availability": "FIELD_OR_STORED",
+      "cardIds": [
+        "MC10",
+        "MC11",
+        "MC47",
+        "MC61",
+        "MC85",
+        "MC98"
+      ],
+      "evidenceBoundary": "Mechanical protection, pressure, insulation and support depending on injury.",
+      "regionalPracticality": "Clean dry stored materials preferred. Field fabrics are not automatically clean or sterile; wet/cold conditions degrade usefulness.",
+      "safetyAndExclusions": "No dirty wound packing, tight improvised binding, or home surgery. Severe bleeding and injuries require trained action and evacuation.",
+      "sourceIds": [
+        "AHA24",
+        "PRESS"
+      ],
+      "visualRequirements": "Real pressure and support training models; demonstrate clean versus contaminated materials."
+    },
+    {
+      "id": "R17",
+      "resource": "Thermal environment: shade, insulation, wrapped heat/cold",
+      "pathways": "physical; environmental",
+      "availability": "FIELD_OR_HOMESTEAD",
+      "cardIds": [
+        "MC14",
+        "MC47",
+        "MC77",
+        "MC79",
+        "MC86",
+        "MC93"
+      ],
+      "evidenceBoundary": "Support temperature management and symptom comfort; intervention depends on condition.",
+      "regionalPracticality": "Shelter, dry layers, ground isolation and safe cooling are possible without manufactured medicine. Weather and fuel constrain use.",
+      "safetyAndExclusions": "No direct ice or heat on insensate skin, unattended infant warming, or delayed evacuation for severe heat/cold illness.",
+      "sourceIds": [
+        "AHA24",
+        "BACK",
+        "PERIOD",
+        "SPRAIN",
+        "GOUT"
+      ],
+      "visualRequirements": "Separate hot/cold emergency panels and wrapped comfort pack; qualified visual review."
+    },
+    {
+      "id": "R18",
+      "resource": "Fine-toothed lice comb",
+      "pathways": "physical",
+      "availability": "STORED_OR_TRADE",
+      "cardIds": [
+        "MC18"
+      ],
+      "evidenceBoundary": "Repeated wet combing is a non-drug head-lice treatment option.",
+      "regionalPracticality": "Comb, safe water, suitable ordinary conditioner, time and repeat checks are required. Handmade substitutes are not validated.",
+      "safetyAndExclusions": "Avoid kerosene, solvents, pesticides not labeled for use on people, or excessive chemical applications.",
+      "sourceIds": [
+        "LICE",
+        "LICECDC"
+      ],
+      "visualRequirements": "Real close-up combing sequence using training hair and schedule; no exposed child identity."
+    },
+    {
+      "id": "R19",
+      "resource": "Fine-tipped tweezers",
+      "pathways": "physical",
+      "availability": "STORED_OR_TRADE",
+      "cardIds": [
+        "MC13"
+      ],
+      "evidenceBoundary": "Prompt mechanical removal of attached ticks.",
+      "regionalPracticality": "Store with first-aid kit; clean equipment and post-removal observation are needed.",
+      "safetyAndExclusions": "Do not burn, coat or crush a tick on the skin. Removal is not proof no infection occurred; review symptoms and exposure.",
+      "sourceIds": [
+        "TICK",
+        "LYME"
+      ],
+      "visualRequirements": "Real macro photo series on model or authorized clinical image; distinguish tick from wound."
+    },
+    {
+      "id": "R20",
+      "resource": "Willow bark (Salix spp.)",
+      "pathways": "botanical",
+      "availability": "WILD_CANDIDATE_QUARANTINED",
+      "cardIds": [
+        "MC05",
+        "MC77",
+        "MC78",
+        "MC89"
+      ],
+      "evidenceBoundary": "Regulated adult medicinal preparations have limited indication-specific use; not equivalent to aspirin or wild bark.",
+      "regionalPracticality": "No verified local species, harvest, salicylate content or standardized preparation established for this guide.",
+      "safetyAndExclusions": "Exclude from pediatric field remedies. Salicylate sensitivity, bleeding disorders, renal/hepatic disease and pregnancy restrictions; no bark dose or extraction recipe.",
+      "sourceIds": [
+        "REG_WILLOW"
+      ],
+      "visualRequirements": "Botanical identification research only; prohibited-treatment boundary visible."
+    },
+    {
+      "id": "R21",
+      "resource": "Elderberry (Sambucus spp.)",
+      "pathways": "botanical",
+      "availability": "WILD_CANDIDATE_QUARANTINED",
+      "cardIds": [
+        "MC03",
+        "MC37"
+      ],
+      "evidenceBoundary": "Limited evidence for some respiratory symptom preparations; no reliable cure or antiviral replacement.",
+      "regionalPracticality": "Minnesota regional berry list includes poisonous red-berried elder. Do not generalize across species or plant parts.",
+      "safetyAndExclusions": "Raw/unripe berries and stems/leaves can contain cyanide-producing compounds. No home medicinal syrup, preparation or pediatric dose validated.",
+      "sourceIds": [
+        "REG_ELDER",
+        "REG_BERRY"
+      ],
+      "visualRequirements": "Species-level expert photos and hazard plate; no edible identification claim until reviewed."
+    },
+    {
+      "id": "R22",
+      "resource": "Chili pepper / regulated topical capsaicin",
+      "pathways": "botanical",
+      "availability": "GARDEN_LEAD_AND_REGULATED_PRODUCT",
+      "cardIds": [
+        "MC77",
+        "MC78",
+        "MC86"
+      ],
+      "evidenceBoundary": "Labeled capsaicin products can relieve some muscle/joint pain; food chili does not establish a topical medicine.",
+      "regionalPracticality": "Peppers are frost-sensitive cultivated crops; regulated product needs known formulation and supply.",
+      "safetyAndExclusions": "No homemade pepper paste, application to damaged skin or eyes, or pediatric extrapolation. Avoid using pain relief to hide serious injury.",
+      "sourceIds": [
+        "REG_CAP",
+        "REG_GROW"
+      ],
+      "visualRequirements": "Labeled medication and cultivated pepper as separate photos; avoid application demonstration until reviewed."
+    },
+    {
+      "id": "R23",
+      "resource": "Bovine and porcine insulin source tissues",
+      "pathways": "animal; historical",
+      "availability": "PHARMACEUTICAL_ONLY",
+      "cardIds": [
+        "MC07"
+      ],
+      "evidenceBoundary": "Historical animal-derived insulin proves a regulated biological origin, not field efficacy of organs.",
+      "regionalPracticality": "Livestock may exist at homestead tier; therapeutic production requires separate controlled infrastructure, quality and clinical monitoring.",
+      "safetyAndExclusions": "Raw pancreas, crude extracts and homemade injection are unsafe, unpredictable and not validated substitutes. No extraction/sterile-manufacture procedure.",
+      "sourceIds": [
+        "HIST",
+        "FDA",
+        "DKA"
+      ],
+      "visualRequirements": "Historical regulated insulin packaging and non-operational quality-gate diagram; no processing steps."
+    },
+    {
+      "id": "R24",
+      "resource": "Desiccated animal thyroid / regulated thyroid hormone",
+      "pathways": "animal; historical",
+      "availability": "PHARMACEUTICAL_ONLY",
+      "cardIds": [
+        "MC88"
+      ],
+      "evidenceBoundary": "Historical animal-derived pharmaceutical hormone replacement, with specific modern formulation and monitoring issues.",
+      "regionalPracticality": "Animal access does not establish therapeutic potency or medicine availability; regulated supply and laboratory monitoring required.",
+      "safetyAndExclusions": "No raw thyroid consumption, homemade extract or pregnancy/infant dose substitution.",
+      "sourceIds": [
+        "THYR",
+        "THYRH"
+      ],
+      "visualRequirements": "Historical label or controlled medicine image and clinical monitoring diagram."
+    },
+    {
+      "id": "R25",
+      "resource": "Penicillium mold and regulated penicillin",
+      "pathways": "fungal; historical",
+      "availability": "PHARMACEUTICAL_ONLY",
+      "cardIds": [
+        "MC38",
+        "MC43",
+        "MC83"
+      ],
+      "evidenceBoundary": "Historical antimicrobial discovery; modern treatment requires diagnosis, defined drug and susceptibility considerations.",
+      "regionalPracticality": "Mold presence on food is not a verified production organism. Controlled development and pharmaceutical quality are essential.",
+      "safetyAndExclusions": "No bread-mold dressing, home antibiotic culture or crude extract. Do not substitute for indicated treatment or claim activity against all pathogens.",
+      "sourceIds": [
+        "REG_PEN",
+        "STREP",
+        "SEPSIS"
+      ],
+      "visualRequirements": "Historical laboratory photo with provenance; no procedural culture or extraction diagram."
+    },
+    {
+      "id": "R26",
+      "resource": "Chrysanthemum-derived pyrethrins",
+      "pathways": "botanical; pharmaceutical",
+      "availability": "REGULATED_PRODUCT_ONLY",
+      "cardIds": [
+        "MC18"
+      ],
+      "evidenceBoundary": "Naturally derived active ingredient in labeled lice medicines; formulation determines safety and use.",
+      "regionalPracticality": "Cultivation does not confer approved medicinal product. Preserve stock of appropriate labeled products.",
+      "safetyAndExclusions": "No flower-based pesticide mixture. CDC lists approved pyrethrin products for age 2 years and older; check current label, ragweed/chrysanthemum allergy and resistance.",
+      "sourceIds": [
+        "LICECDC"
+      ],
+      "visualRequirements": "Labeled medicine and verified flower image separated; pediatric indication printed only after review."
+    },
+    {
+      "id": "R27",
+      "resource": "Soil-bacterial spinosad",
+      "pathways": "microbial; pharmaceutical",
+      "availability": "REGULATED_PRODUCT_ONLY",
+      "cardIds": [
+        "MC18"
+      ],
+      "evidenceBoundary": "Microbial-origin ingredient in a regulated lice-treatment formulation.",
+      "regionalPracticality": "Soil availability does not mean organism identity, purity or usable concentration. Controlled medicine supply required.",
+      "safetyAndExclusions": "No soil application or home bacterial culture. CDC lists specific topical suspension for age 6 months and older; label governs.",
+      "sourceIds": [
+        "LICECDC"
+      ],
+      "visualRequirements": "Regulated product image, generic non-operational pharmaceutical origin diagram."
+    },
+    {
+      "id": "R28",
+      "resource": "Pre-existing medications and condition-specific records",
+      "pathways": "conventional",
+      "availability": "STORED_OR_CLINIC",
+      "cardIds": [
+        "MC07",
+        "MC59",
+        "MC64",
+        "MC81",
+        "MC82",
+        "MC83",
+        "MC88",
+        "MC103",
+        "MC108",
+        "MC109"
+      ],
+      "evidenceBoundary": "Essential treatment continuity for diseases without a proven low-resource substitute.",
+      "regionalPracticality": "Inventory exact formulations, expiration, temperature limits, monitoring, equipment, backup care contacts and lawful resupply. Match to household medical needs.",
+      "safetyAndExclusions": "Never apply a universal switching, rationing, missed-dose or substitute protocol. Escalate critical supply interruption early.",
+      "sourceIds": [
+        "FDA",
+        "MISSED",
+        "DISKIT",
+        "DISPLAN"
+      ],
+      "visualRequirements": "Privacy-safe example medication register and labeled containers; cold-chain illustration reviewed."
+    },
+    {
+      "id": "R29",
+      "resource": "Cleaner-air shelter and smoke avoidance",
+      "pathways": "environmental; physical",
+      "availability": "FIELD_OR_HOMESTEAD",
+      "cardIds": [
+        "MC23",
+        "MC48",
+        "MC70",
+        "MC92"
+      ],
+      "evidenceBoundary": "Reduce exposure to smoke and combustion products; prevent avoidable respiratory deterioration.",
+      "regionalPracticality": "Ventilation and filtration must fit the hazard. Wildfire smoke isolation differs from carbon monoxide emergency evacuation.",
+      "safetyAndExclusions": "No indoor fuel-burning improvisation or improvised oxygen generator. Severe respiratory symptoms need medical response.",
+      "sourceIds": [
+        "CO",
+        "CO2",
+        "SMOKE",
+        "FIRE"
+      ],
+      "visualRequirements": "Real shelter layout and CO warning; distinguish smoke avoidance from CO evacuation."
+    },
+    {
+      "id": "R30",
+      "resource": "Soap, safe water and sanitation barriers",
+      "pathways": "environmental",
+      "availability": "FIELD_OR_STORED",
+      "cardIds": [
+        "MC22",
+        "MC24",
+        "MC25",
+        "MC27",
+        "MC37",
+        "MC45",
+        "MC54"
+      ],
+      "evidenceBoundary": "Reduce transmission and prevent new infections; useful independently of medicines.",
+      "regionalPracticality": "Stored soap, safe water, separated contaminated materials and workable waste plan. Severe scarcity requires prioritized hygiene.",
+      "safetyAndExclusions": "Hygiene does not replace indicated antimicrobials or scabies treatment; do not apply harsh disinfectants to body tissues.",
+      "sourceIds": [
+        "WATER",
+        "PIN",
+        "SCAB",
+        "HFMD",
+        "TUL",
+        "LEPTO",
+        "IMP"
+      ],
+      "visualRequirements": "Handwashing and separated linen/food areas; cross-reference full sanitation chapter."
+    }
+  ]
+}
