@@ -275,6 +275,34 @@
     "IMP": {
       "title": "CDC — Impetigo clinical guidance",
       "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html"
+    },
+    "SCABCL": {
+      "title": "CDC — Clinical care of scabies",
+      "url": "https://www.cdc.gov/scabies/hcp/clinical-care/"
+    },
+    "COHONEY": {
+      "title": "Cochrane — Honey as topical treatment for acute and chronic wounds",
+      "url": "https://www.cochrane.org/evidence/CD005083_honey-topical-treatment-acute-and-chronic-wounds"
+    },
+    "COBURN": {
+      "title": "Cochrane — Antiseptics for burns",
+      "url": "https://www.cochrane.org/evidence/CD011821_antiseptics-burns"
+    },
+    "WHO_CHILD": {
+      "title": "WHO — 2024 guideline for pneumonia and diarrhoea in children up to age 10",
+      "url": "https://www.who.int/publications/i/item/9789240103412"
+    },
+    "NCCOLD": {
+      "title": "NCCIH — Colds, flu and complementary approaches",
+      "url": "https://www.nccih.nih.gov/health/colds-flu-and-complementary-health-approaches"
+    },
+    "NCTEA": {
+      "title": "NCCIH — Tea tree oil",
+      "url": "https://www.nccih.nih.gov/health/tea-tree-oil"
+    },
+    "RING": {
+      "title": "CDC — Ringworm treatment",
+      "url": "https://www.cdc.gov/ringworm/treatment/index.html"
     }
   },
   "resources": [
@@ -328,7 +356,6 @@
       "availability": "HOMESTEAD_OR_STORED",
       "cardIds": [
         "MC03",
-        "MC19",
         "MC67"
       ],
       "evidenceBoundary": "Possible cough symptom relief in children at least 12 months old; not antimicrobial treatment.",
@@ -488,7 +515,6 @@
       "pathways": "botanical; nutrition",
       "availability": "GARDEN_OR_STORED",
       "cardIds": [
-        "MC40",
         "MC42",
         "MC73",
         "MC76"
@@ -775,8 +801,7 @@
       "availability": "PHARMACEUTICAL_ONLY",
       "cardIds": [
         "MC38",
-        "MC43",
-        "MC83"
+        "MC43"
       ],
       "evidenceBoundary": "Historical antimicrobial discovery; modern treatment requires diagnosis, defined drug and susceptibility considerations.",
       "regionalPracticality": "Mold presence on food is not a verified production organism. Controlled development and pharmaceutical quality are essential.",
@@ -897,6 +922,75 @@
         "IMP"
       ],
       "visualRequirements": "Handwashing and separated linen/food areas; cross-reference full sanitation chapter."
+    },
+    {
+      "id": "R31",
+      "resource": "Pharmacy-compounded sulfur ointment",
+      "pathways": "chemical/mineral; conventional; historical",
+      "availability": "PHARMACEUTICAL_ONLY",
+      "cardIds": [
+        "MC25"
+      ],
+      "evidenceBoundary": "CDC identifies a formulated sulfur ointment as an alternative scabies treatment. It can be considered for very young infants under clinician direction; this is not an endorsement of crude sulfur.",
+      "regionalPracticality": "Elemental sulfur or mineral availability is not evidence of skin-safe formulation, purity or treatment efficacy. Compounding requires pharmaceutical supplies and expertise.",
+      "safetyAndExclusions": "No home sulfur mixing or application of mineral powders. Pediatric diagnosis and formulation-specific direction required.",
+      "sourceIds": [
+        "SCABCL"
+      ],
+      "visualRequirements": "Show verified packaged or pharmacy-compounded product with provenance; no compounding procedure."
+    },
+    {
+      "id": "R32",
+      "resource": "Medical-grade honey dressings",
+      "pathways": "animal-derived; conventional",
+      "availability": "PHARMACEUTICAL_ONLY",
+      "cardIds": [
+        "MC11"
+      ],
+      "evidenceBoundary": "Evidence for some formulated honey dressings in selected burns or wounds does not establish universal benefit. Review quality and wound type before treatment decisions.",
+      "regionalPracticality": "Regulated sterile or medical-grade dressing availability is distinct from stored food honey.",
+      "safetyAndExclusions": "Do not apply raw food honey or improvised honey dressings to burns. Never delay cooling, evaluation or referral for a significant burn.",
+      "sourceIds": [
+        "COHONEY",
+        "COBURN",
+        "AHA24"
+      ],
+      "visualRequirements": "Show a verified dressing in its packaging only; no implied pediatric wound treatment."
+    },
+    {
+      "id": "R33",
+      "resource": "Formulated oral zinc products",
+      "pathways": "chemical/mineral; nutrition; conventional",
+      "availability": "FORMULATED_PRODUCT_ONLY",
+      "cardIds": [
+        "MC01",
+        "MC03"
+      ],
+      "evidenceBoundary": "WHO pediatric diarrhea guidance considers formulated zinc in specified settings. Research on oral zinc for common cold is separate and formulation-dependent.",
+      "regionalPracticality": "A mineral source, food zinc or unlabelled supplement is not equivalent to a clinically studied product.",
+      "safetyAndExclusions": "No dosing from metal or mineral sources. No intranasal zinc. Children require age-specific professional assessment; lozenges pose choking risk to young children.",
+      "sourceIds": [
+        "WHO_CHILD",
+        "NCCOLD"
+      ],
+      "visualRequirements": "Verified labels of distinct product formulations; no interchangeable-product or dosing illustration."
+    },
+    {
+      "id": "R34",
+      "resource": "Tea tree oil research lead",
+      "pathways": "botanical; conventional",
+      "availability": "IMPORTED_FORMULATION_RESEARCH",
+      "cardIds": [
+        "MC44"
+      ],
+      "evidenceBoundary": "Limited evidence for specific topical tea tree preparations for athlete's foot; not an established substitute for indicated antifungal treatment or treatment of scalp infection.",
+      "regionalPracticality": "Tea tree oil is not an Upper Midwest wild-resource assumption. Local trees with similar names are not equivalent.",
+      "safetyAndExclusions": "Do not swallow, use undiluted oil, or assume pediatric safety. No substitute for evaluation of scalp infection or spreading rash.",
+      "sourceIds": [
+        "NCTEA",
+        "RING"
+      ],
+      "visualRequirements": "Verified product and species reference; no harvesting or homemade concentration instructions."
     }
   ]
 }
