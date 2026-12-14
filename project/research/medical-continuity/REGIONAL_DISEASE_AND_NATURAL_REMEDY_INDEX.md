@@ -124,3 +124,7 @@ Sources checked for the specific claims referenced above on 2026-12-13; unrefere
 17. American Academy of Dermatology, [Poison ivy, oak, sumac rash treatment](https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/treat-rash).
 18. CDC, [Lyme disease treatment](https://www.cdc.gov/lyme/treatment/index.html).
 19. Minnesota Department of Health, [Tickborne diseases and conditions](https://www.health.state.mn.us/diseases/tickborne/diseases.html).
+
+
+## Mandatory expanded medical review (2026-12-13)
+Apply [All-age medical pathway review and pediatric survival medicine](ALL_AGE_MEDICAL_PATHWAY_REVIEW.md) to all existing and future condition cards. It supplements this document with a 52-entry crosswalk, 40 additional condition groups, a nine-pathway evidence requirement, historical/non-botanical source screening, age-specific pediatric restrictions and mandatory clinical review. Where this document is narrower, the expanded review requirements govern; preserve all existing research and do not treat the crosswalk as approved clinical guidance.
