@@ -1,0 +1,168 @@
+{
+  "status": "AI_SOURCE_SCREEN_ONLY_NOT_QUALIFIED_APPROVAL",
+  "date": "2026-12-13",
+  "method": "Targeted source excerpt checks against specific high-consequence draft statements. No independent clinical reviewer or final claim disposition.",
+  "changes": [
+    {
+      "cardId": "MC01",
+      "field": "actions",
+      "prior": "Use packaged ORS mixed exactly as labeled; offer frequent small sips if alert and swallowing normally. Continue breastfeeding and appropriate food. If sachets cannot be obtained, a documented emergency sugar–salt mixture is 1 litre of safe water, 6 level measuring teaspoons of sugar and 1/2 level measuring teaspoon of table salt. This is a temporary substitute, not identical to complete ORS. Do not guess amounts or use heaped spoons. Prevent new infection with safe water and hand hygiene.",
+      "revision": "Prefer commercial ORS prepared exactly according to its label. If alert and able to swallow, give frequent small sips; continue age-appropriate feeding, including breastfeeding. A temporary fallback when packets are unavailable is 1 L of safe drinking water, 6 level 5 mL measuring teaspoons of ordinary sugar and 1/2 level 5 mL measuring teaspoon of table salt. Mix in a clean vessel until dissolved. Accurate measurement is essential; do not guess container capacity or use heaped spoons. This sugar–salt fluid lacks some constituents of complete ORS. Arrange appropriate care.",
+      "reason": "Confirm WHO and emergency medicine source agreement, distinguish temporary fallback from complete ORS, specify calibrated measures.",
+      "sourceIds": [
+        "WHO_ORS",
+        "ORS"
+      ]
+    },
+    {
+      "cardId": "MC01",
+      "field": "limits",
+      "prior": "No unmeasured salt, seawater, ash or herbal antimicrobial cure; severe dehydration may need IV fluids. No zinc/mineral dosing from raw materials.",
+      "revision": "Do not use unmeasured salt, seawater, ash, herbal antimicrobials or unverified potassium additives. Severe dehydration may require IV treatment. Children with severe malnutrition need specialized fluid guidance. WHO pediatric diarrhea guidance was updated in December 2024, including zinc recommendations; any supplement dose requires separate clinical review.",
+      "reason": "Prevent obsolete zinc dosing and generic ORS treatment of severe malnutrition.",
+      "sourceIds": [
+        "WHO_CHILD",
+        "SAM"
+      ]
+    },
+    {
+      "cardId": "MC04",
+      "field": "actions",
+      "prior": "Use appropriately prepared nasal saline; gentle suction for infants can help remove mucus before feeds. For nasal rinses, use sterile, distilled or previously boiled and cooled water; not untreated lake water.",
+      "revision": "Use appropriate nasal saline. Gentle infant suction may help before feeds. For nasal irrigation, use commercially distilled or sterile water, or suitable tap water previously brought to a rolling boil for 1 minute (3 minutes above 6,500 ft) and cooled. Follow device instructions for preparation and cleaning. Do not assume ordinary drinking-water filtration produces safe nasal-rinse water.",
+      "reason": "Add CDC specific nasal-rinsing source; potable-water and nasal-rinse criteria are not identical.",
+      "sourceIds": [
+        "SINUS"
+      ]
+    },
+    {
+      "cardId": "MC06",
+      "field": "actions",
+      "prior": "If alert and swallowing safely, use a rapid carbohydrate according to the person's plan. Recheck as directed. If severely impaired, use prescribed glucagon as trained and seek emergency care.",
+      "revision": "For measured low blood glucose in an alert person who can swallow safely, follow the personal plan. The common adult approach is 15 g of fast-acting carbohydrate, glucose recheck after 15 minutes, and repetition if still below the treatment threshold; after recovery follow the plan for a snack or meal. Use age-appropriate fast carbohydrate such as glucose products, measured ordinary sugar or juice. Severe impairment requires emergency care and prescribed glucagon as trained, if available.",
+      "reason": "Provide documented adult action while retaining explicit individualized pediatric amounts and aspiration guard.",
+      "sourceIds": [
+        "LOW"
+      ]
+    },
+    {
+      "cardId": "MC11",
+      "field": "actions",
+      "prior": "Remove the heat source safely. Cool promptly with clean cool running water. After cooling, cover loosely with a suitable clean dressing. Remove constricting jewelry if not stuck. Prevent whole-body chilling.",
+      "revision": "Safely stop heat exposure. Immediately cool the injured area with clean, cool running water where possible; the 2024 AHA/Red Cross guideline considers 5–20 minutes reasonable. Protect the rest of the body from chilling, especially in children. Remove nearby constricting jewelry if not stuck, then cover loosely with a suitable clean dressing. Do not delay urgent care for serious burns.",
+      "reason": "Add guideline-supported cooling duration and pediatric hypothermia protection.",
+      "sourceIds": [
+        "AHA24"
+      ]
+    },
+    {
+      "cardId": "MC14",
+      "field": "actions",
+      "prior": "Move out of heat, reduce excess clothing and begin cooling. Offer cool liquids only if alert and swallowing normally. Altered mental status in heat suggests heatstroke: activate emergency response and cool immediately.",
+      "revision": "Move the person out of heat, remove excess clothing and begin active cooling. If alert and able to swallow, offer cool liquids. Suspected heatstroke with altered mental status requires emergency activation and immediate active cooling. Cool-water immersion is a guideline-supported option only if the airway can be continuously protected with adequate help; otherwise wet the skin, fan and use available cold towels or packs. Do not stop to seek an herbal remedy.",
+      "reason": "Make active cooling actionable without encouraging unsupervised immersion.",
+      "sourceIds": [
+        "AHA24"
+      ]
+    },
+    {
+      "cardId": "MC20",
+      "field": "actions",
+      "prior": "Protect the person from nearby hazards; time the event, do not restrain, and do not put anything in the mouth. After the seizure, assess breathing and follow established first aid and the individual's rescue plan.",
+      "revision": "Help the person safely to the ground, clear nearby hazards and time the event. Stay with the person and place them on their side when safe. Do not restrain or put anything in their mouth. When movements stop, check breathing and follow established first aid and the individual's prescribed rescue plan. Start CPR if not breathing normally, as trained.",
+      "reason": "Restore recovery positioning, observation and breathing transition from first-aid guideline.",
+      "sourceIds": [
+        "AHA24"
+      ]
+    },
+    {
+      "cardId": "MC20",
+      "field": "escalate",
+      "prior": "Call emergency services for first seizure, seizure reaching 5 minutes, repeated seizures without recovery, breathing problems, injury or seizure in water.",
+      "revision": "Emergency services: first seizure; seizure reaching 5 minutes; another seizure before recovery; seizure in an infant under 6 months or a pregnant person; seizure in water, associated injury, breathing problems, choking, or failure to return to normal alertness after the event.",
+      "reason": "More explicit age, pregnancy and repeat-event triggers.",
+      "sourceIds": [
+        "AHA24"
+      ]
+    },
+    {
+      "cardId": "MC25",
+      "field": "actions",
+      "prior": "Arrange treatment using an appropriate prescribed scabicide. Avoid close skin contact until treatment is completed; notify close contacts. Hot laundering and drying can help remove mites from bedding and clothes; items that cannot be washed can be sealed for at least 72 hours to one week.",
+      "revision": "Arrange a clinician-selected scabicide and coordinate close-contact management. A guideline-recognized option is pharmacy-compounded sulfur ointment, including for some very young infants under pediatric direction; this is a specific controlled preparation, not raw sulfur. Avoid close skin contact until appropriate treatment is finished. Hot laundering and drying can help decontaminate clothing and bedding; seal unwashable items for at least 72 hours to one week.",
+      "reason": "Identify a mineral-derived treatment pathway that the prior card omitted, without inventing a household compounding protocol.",
+      "sourceIds": [
+        "SCABCL"
+      ]
+    },
+    {
+      "cardId": "MC25",
+      "field": "limits",
+      "prior": "Laundry alone does not cure a person. No pesticide spray, veterinary treatment, or untested homemade mite preparation.",
+      "revision": "Hygiene and laundry reduce spread but do not reliably cure infestation. Do not use raw sulfur, garden/livestock products, homemade insecticides or veterinary medicines. A qualified pharmacist and clinician must verify any compounded product and age-specific application.",
+      "reason": "Prevent treating elemental sulfur availability as pharmaceutical availability.",
+      "sourceIds": [
+        "SCABCL"
+      ]
+    },
+    {
+      "cardId": "MC97",
+      "field": "actions",
+      "prior": "Reduce known trigger exposure. Use appropriately prepared saline or established allergy medicines if suitable. Water for nasal rinsing must be safe for that purpose; do not use untreated surface water.",
+      "revision": "Reduce known trigger exposure. Use appropriate prepared nasal saline or suitable established allergy treatment. For nasal rinsing, use commercially distilled/sterile water or tap water boiled and cooled as specified in MC04. Follow device cleaning instructions.",
+      "reason": "Replace vague safe-water language with nasal-specific standard.",
+      "sourceIds": [
+        "SINUS"
+      ]
+    },
+    {
+      "cardId": "MC104",
+      "field": "actions",
+      "prior": "Avoid becoming a second victim. Use safe reaching or throwing rescue when possible and activate emergency assistance. After safe removal, follow trained drowning CPR guidance including rescue breaths when able; if unable to provide breaths, provide chest compressions and follow dispatcher instructions.",
+      "revision": "Do not become a second casualty. Reach or throw flotation from safety if feasible; activate emergency assistance. Once the person is safely out of the water, assess responsiveness and breathing. If unresponsive and not breathing normally, begin CPR; trained responders should include rescue breaths for drowning. The Red Cross drowning sequence begins with rescue breaths before compression-ventilation cycles. If unable to provide breaths, start compressions. Use an AED when available and follow dispatcher instructions.",
+      "reason": "State when to initiate CPR and emphasize drowning-specific ventilation without conflating newborn care.",
+      "sourceIds": [
+        "DROWN"
+      ]
+    }
+  ],
+  "sourceRecords": {
+    "WHO_ORS": {
+      "title": "WHO — Cholera outbreaks, emergency sugar-salt mixture",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/cholera-outbreaks"
+    },
+    "ORS": {
+      "title": "ACEP — Emergency medicine education: oral rehydration solution",
+      "url": "https://www.acep.org/gem/newsroom/2020-june/2019-iem-education-session-hacks-oral-rehydration-solution"
+    },
+    "WHO_CHILD": {
+      "title": "WHO — 2024 guideline for pneumonia and diarrhoea in children up to age 10",
+      "url": "https://www.who.int/publications/i/item/9789240103412"
+    },
+    "SAM": {
+      "title": "WHO — Diarrhoea in children with severe acute malnutrition",
+      "url": "https://www.who.int/tools/elena/interventions/diarrhoea-sam"
+    },
+    "SINUS": {
+      "title": "CDC — How to safely rinse sinuses",
+      "url": "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html"
+    },
+    "LOW": {
+      "title": "CDC — Treatment of low blood sugar",
+      "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+    },
+    "AHA24": {
+      "title": "AHA/Red Cross — 2024 First Aid Guidelines",
+      "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/"
+    },
+    "SCABCL": {
+      "title": "CDC — Clinical care of scabies",
+      "url": "https://www.cdc.gov/scabies/hcp/clinical-care/"
+    },
+    "DROWN": {
+      "title": "American Red Cross — Drowning process resuscitation",
+      "url": "https://guidelines.redcross.org/guidelines-database/drowning-process-resuscitation/"
+    }
+  },
+  "remaining": "Every revised claim requires qualified review, including numerical measurements, pediatric applicability and illustrations. The source screen is not field validation."
+}
