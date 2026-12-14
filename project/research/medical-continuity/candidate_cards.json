@@ -535,6 +535,62 @@
     "ULCER": {
       "title": "NHS — Mouth ulcers",
       "url": "https://www.nhs.uk/conditions/mouth-ulcers/"
+    },
+    "WHO_ORS": {
+      "title": "WHO — Cholera outbreaks, emergency sugar-salt mixture",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/cholera-outbreaks"
+    },
+    "WHO_CHILD": {
+      "title": "WHO — 2024 guideline for pneumonia and diarrhoea in children up to age 10",
+      "url": "https://www.who.int/publications/i/item/9789240103412"
+    },
+    "SINUS": {
+      "title": "CDC — How to safely rinse sinuses",
+      "url": "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html"
+    },
+    "SCABCL": {
+      "title": "CDC — Clinical care of scabies",
+      "url": "https://www.cdc.gov/scabies/hcp/clinical-care/"
+    },
+    "NCCOLD": {
+      "title": "NCCIH — Colds, flu and complementary approaches",
+      "url": "https://www.nccih.nih.gov/health/colds-flu-and-complementary-health-approaches"
+    },
+    "NCDM": {
+      "title": "NCCIH — Diabetes and dietary supplements",
+      "url": "https://www.nccih.nih.gov/health/diabetes-and-dietary-supplements-what-you-need-to-know"
+    },
+    "NCTEA": {
+      "title": "NCCIH — Tea tree oil",
+      "url": "https://www.nccih.nih.gov/health/tea-tree-oil"
+    },
+    "COHONEY": {
+      "title": "Cochrane — Honey as topical treatment for acute and chronic wounds",
+      "url": "https://www.cochrane.org/evidence/CD005083_honey-topical-treatment-acute-and-chronic-wounds"
+    },
+    "COBURN": {
+      "title": "Cochrane — Antiseptics for burns",
+      "url": "https://www.cochrane.org/evidence/CD011821_antiseptics-burns"
+    },
+    "EMA_WIL": {
+      "title": "EMA — Salicis cortex safety and use",
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+    },
+    "NCCELD": {
+      "title": "NCCIH — Elderberry",
+      "url": "https://www.nccih.nih.gov/health/elderberry"
+    },
+    "NCCCRAN": {
+      "title": "NCCIH — Cranberry",
+      "url": "https://www.nccih.nih.gov/health/cranberry"
+    },
+    "CAPSAICIN": {
+      "title": "MedlinePlus — Capsaicin topical",
+      "url": "https://medlineplus.gov/druginfo/meds/a620055.html"
+    },
+    "PENHIST": {
+      "title": "Ligon — Penicillin: its discovery and early development (2004)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15175995/"
     }
   },
   "cards": [
@@ -548,14 +604,17 @@
       "recognition": "Loose stools; vomiting; thirst; reduced urine",
       "role": "treat dehydration; prevent infection",
       "resources": "Portable ORS sachets, safe water, clean measuring container and cup; stored sugar and table salt for last-resort solution.",
-      "actions": "Use packaged ORS mixed exactly as labeled; offer frequent small sips if alert and swallowing normally. Continue breastfeeding and appropriate food. If sachets cannot be obtained, a documented emergency sugar–salt mixture is 1 litre of safe water, 6 level measuring teaspoons of sugar and 1/2 level measuring teaspoon of table salt. This is a temporary substitute, not identical to complete ORS. Do not guess amounts or use heaped spoons. Prevent new infection with safe water and hand hygiene.",
+      "actions": "Prefer commercial ORS prepared exactly according to its label. If alert and able to swallow, give frequent small sips; continue age-appropriate feeding, including breastfeeding. A temporary fallback when packets are unavailable is 1 L of safe drinking water, 6 level 5 mL measuring teaspoons of ordinary sugar and 1/2 level 5 mL measuring teaspoon of table salt. Mix in a clean vessel until dissolved. Accurate measurement is essential; do not guess container capacity or use heaped spoons. This sugar–salt fluid lacks some constituents of complete ORS. Arrange appropriate care.",
       "pediatric": "Infants and children can deteriorate quickly; monitor feeding, tears and wet diapers. Obtain pediatric advice for amount and frequency. Do not replace infant feeds with water or herbal tea.",
       "escalate": "Blood in stool, inability to drink, repeated vomiting, severe dehydration, shock or worsening illness: urgent care. If drowsy or unable to swallow safely, do not give oral fluid.",
-      "limits": "No unmeasured salt, seawater, ash or herbal antimicrobial cure; severe dehydration may need IV fluids. No zinc/mineral dosing from raw materials.",
+      "limits": "Do not use unmeasured salt, seawater, ash, herbal antimicrobials or unverified potassium additives. Severe dehydration may require IV treatment. Children with severe malnutrition need specialized fluid guidance. WHO pediatric diarrhea guidance was updated in December 2024, including zinc recommendations; any supplement dose requires separate clinical review.",
       "sources": [
         "WHO",
         "ORS",
-        "DEHY"
+        "DEHY",
+        "WHO_ORS",
+        "WHO_CHILD",
+        "SAM"
       ],
       "pathways": [
         "chemical_mineral",
@@ -607,7 +666,8 @@
       "limits": "Honey does not cure a viral or bacterial infection. No wild plant or essential oil substitute for oxygen or prescribed medication.",
       "sources": [
         "COLD",
-        "OILS"
+        "OILS",
+        "NCCOLD"
       ],
       "pathways": [
         "animal",
@@ -626,13 +686,14 @@
       "recognition": "Blocked or runny nose; difficulty feeding due to nasal congestion",
       "role": "symptom relief",
       "resources": "Commercial saline drops or properly prepared safe nasal solution; clean bulb syringe.",
-      "actions": "Use appropriately prepared nasal saline; gentle suction for infants can help remove mucus before feeds. For nasal rinses, use sterile, distilled or previously boiled and cooled water; not untreated lake water.",
+      "actions": "Use appropriate nasal saline. Gentle infant suction may help before feeds. For nasal irrigation, use commercially distilled or sterile water, or suitable tap water previously brought to a rolling boil for 1 minute (3 minutes above 6,500 ft) and cooled. Follow device instructions for preparation and cleaning. Do not assume ordinary drinking-water filtration produces safe nasal-rinse water.",
       "pediatric": "Infant drops and gentle suction are different from adult irrigation; do not force liquid or insert equipment deeply.",
       "escalate": "Respiratory distress, poor feeding or dehydration requires prompt medical assessment.",
       "limits": "No direct application of peppermint oil or other concentrated oils to infants' faces.",
       "sources": [
         "COLD",
-        "MINT"
+        "MINT",
+        "SINUS"
       ],
       "pathways": [
         "chemical_mineral",
@@ -676,7 +737,7 @@
       "recognition": "Sweating; shaking; confusion; measured low glucose; known diabetes",
       "role": "correct low glucose; emergency response",
       "resources": "Glucose tablets or rapidly absorbed sugar, meter/strips, prescribed glucagon, written individual plan.",
-      "actions": "If alert and swallowing safely, use a rapid carbohydrate according to the person's plan. Recheck as directed. If severely impaired, use prescribed glucagon as trained and seek emergency care.",
+      "actions": "For measured low blood glucose in an alert person who can swallow safely, follow the personal plan. The common adult approach is 15 g of fast-acting carbohydrate, glucose recheck after 15 minutes, and repetition if still below the treatment threshold; after recovery follow the plan for a snack or meal. Use age-appropriate fast carbohydrate such as glucose products, measured ordinary sugar or juice. Severe impairment requires emergency care and prescribed glucagon as trained, if available.",
       "pediatric": "Young children may need less carbohydrate than the standard adult amount. Obtain a specific pediatric plan; never give honey to an infant or hard candy to a child at choking risk.",
       "escalate": "Unconsciousness, seizure, inability to swallow or failure to recover: emergency; no food or drink by mouth.",
       "limits": "Do not give insulin to treat low glucose. Do not confuse this emergency with DKA; blood glucose testing and the individual's plan matter.",
@@ -707,7 +768,8 @@
       "sources": [
         "FDA",
         "DKA",
-        "HIST"
+        "HIST",
+        "NCDM"
       ],
       "pathways": [
         "animal",
@@ -796,12 +858,15 @@
       "recognition": "Painful skin injury from heat",
       "role": "first aid cooling; protection",
       "resources": "Clean cool running water, clean nonadherent covering.",
-      "actions": "Remove the heat source safely. Cool promptly with clean cool running water. After cooling, cover loosely with a suitable clean dressing. Remove constricting jewelry if not stuck. Prevent whole-body chilling.",
+      "actions": "Safely stop heat exposure. Immediately cool the injured area with clean, cool running water where possible; the 2024 AHA/Red Cross guideline considers 5–20 minutes reasonable. Protect the rest of the body from chilling, especially in children. Remove nearby constricting jewelry if not stuck, then cover loosely with a suitable clean dressing. Do not delay urgent care for serious burns.",
       "pediatric": "Children cool rapidly; monitor warmth while cooling only the injured area.",
       "escalate": "Deep burns, blistering burns larger than the person's palm, burns involving face/hands/feet/genitals, smoke inhalation or breathing difficulty require professional/emergency care.",
       "limits": "No grease, raw honey, improvised poultices or direct ice. Do not remove adhered clothing.",
       "sources": [
-        "AHA"
+        "AHA",
+        "AHA24",
+        "COHONEY",
+        "COBURN"
       ],
       "pathways": [
         "physical",
@@ -871,12 +936,13 @@
       "recognition": "Heat exposure; weakness; abnormal behavior or confusion",
       "role": "active cooling; emergency recognition",
       "resources": "Shade, cool water, wet cloth and airflow, emergency communication.",
-      "actions": "Move out of heat, reduce excess clothing and begin cooling. Offer cool liquids only if alert and swallowing normally. Altered mental status in heat suggests heatstroke: activate emergency response and cool immediately.",
+      "actions": "Move the person out of heat, remove excess clothing and begin active cooling. If alert and able to swallow, offer cool liquids. Suspected heatstroke with altered mental status requires emergency activation and immediate active cooling. Cool-water immersion is a guideline-supported option only if the airway can be continuously protected with adequate help; otherwise wet the skin, fan and use available cold towels or packs. Do not stop to seek an herbal remedy.",
       "pediatric": "Children are vulnerable and require supervision during cooling; do not leave an impaired child alone in water.",
       "escalate": "Confusion, collapse, seizure or inability to drink: emergency.",
       "limits": "Do not treat heatstroke with herbs or fever medicines or delay cooling for transport.",
       "sources": [
-        "AHA"
+        "AHA",
+        "AHA24"
       ],
       "pathways": [
         "physical",
@@ -1016,12 +1082,13 @@
       "recognition": "Convulsions or impaired responsiveness",
       "role": "protect from injury; emergency escalation",
       "resources": "Safe space, timekeeping, individualized rescue plan.",
-      "actions": "Protect the person from nearby hazards; time the event, do not restrain, and do not put anything in the mouth. After the seizure, assess breathing and follow established first aid and the individual's rescue plan.",
+      "actions": "Help the person safely to the ground, clear nearby hazards and time the event. Stay with the person and place them on their side when safe. Do not restrain or put anything in their mouth. When movements stop, check breathing and follow established first aid and the individual's prescribed rescue plan. Start CPR if not breathing normally, as trained.",
       "pediatric": "A first seizure, a seizure in a very young infant or prolonged seizure requires emergency evaluation; do not use unprescribed sedatives.",
-      "escalate": "Call emergency services for first seizure, seizure reaching 5 minutes, repeated seizures without recovery, breathing problems, injury or seizure in water.",
+      "escalate": "Emergency services: first seizure; seizure reaching 5 minutes; another seizure before recovery; seizure in an infant under 6 months or a pregnant person; seizure in water, associated injury, breathing problems, choking, or failure to return to normal alertness after the event.",
       "limits": "Do not give oral liquids, herbs or food while consciousness/swallowing is impaired.",
       "sources": [
-        "AHA"
+        "AHA",
+        "AHA24"
       ],
       "pathways": [
         "physical",
@@ -1138,17 +1205,20 @@
       "recognition": "Intense itching or new skin rash after close contact",
       "role": "prevent transmission; definitive medicine access",
       "resources": "Clean clothing and bedding, sealable bags for unwashable items, medical assessment.",
-      "actions": "Arrange treatment using an appropriate prescribed scabicide. Avoid close skin contact until treatment is completed; notify close contacts. Hot laundering and drying can help remove mites from bedding and clothes; items that cannot be washed can be sealed for at least 72 hours to one week.",
+      "actions": "Arrange a clinician-selected scabicide and coordinate close-contact management. A guideline-recognized option is pharmacy-compounded sulfur ointment, including for some very young infants under pediatric direction; this is a specific controlled preparation, not raw sulfur. Avoid close skin contact until appropriate treatment is finished. Hot laundering and drying can help decontaminate clothing and bedding; seal unwashable items for at least 72 hours to one week.",
       "pediatric": "Infants and children have different affected areas and medicine restrictions; obtain pediatric treatment instructions.",
       "escalate": "Skin sores, suspected bacterial infection, widespread crusting or worsening symptoms need prompt care.",
-      "limits": "Laundry alone does not cure a person. No pesticide spray, veterinary treatment, or untested homemade mite preparation.",
+      "limits": "Hygiene and laundry reduce spread but do not reliably cure infestation. Do not use raw sulfur, garden/livestock products, homemade insecticides or veterinary medicines. A qualified pharmacist and clinician must verify any compounded product and age-specific application.",
       "sources": [
-        "SCAB"
+        "SCAB",
+        "SCABCL"
       ],
       "pathways": [
         "environment",
         "physical",
-        "conventional"
+        "conventional",
+        "chemical_mineral",
+        "historical"
       ],
       "visualBrief": "Photograph labeled laundry separation and sealed bag with date label; no generated diagnostic rash photo."
     },
@@ -1360,7 +1430,8 @@
       "escalate": "Fever with urinary symptoms, back/flank pain, vomiting, pregnancy or illness in a young child: urgent assessment.",
       "limits": "True cranberry species and product formulation matter. Do not infer a dose, prevention benefit or acute treatment from appearance of a wild plant.",
       "sources": [
-        "CRAN"
+        "CRAN",
+        "NCCCRAN"
       ],
       "pathways": [
         "botanical",
@@ -1438,7 +1509,9 @@
       "sources": [
         "FLU",
         "COVID",
-        "COLD"
+        "COLD",
+        "NCCOLD",
+        "NCCELD"
       ],
       "pathways": [
         "environment",
@@ -1463,7 +1536,8 @@
       "limits": "Honey or soothing drinks may comfort but do not eliminate strep. Penicillin's microbial origin is a pharmaceutical research lead, not a home mold remedy.",
       "sources": [
         "STREP",
-        "COLD"
+        "COLD",
+        "PENHIST"
       ],
       "pathways": [
         "nutrition",
@@ -1612,7 +1686,8 @@
       "escalate": "Extensive disease, scalp involvement, worsening infection or immune compromise: clinical care.",
       "limits": "Do not apply steroid creams to undiagnosed suspected ringworm or use essential oils or raw mold as substitutes. Griseofulvin drug-origin research requires separate source verification.",
       "sources": [
-        "RING"
+        "RING",
+        "NCTEA"
       ],
       "pathways": [
         "environment",
@@ -2351,7 +2426,8 @@
         "T2",
         "DMCARE",
         "LOW",
-        "DKA"
+        "DKA",
+        "NCDM"
       ],
       "pathways": [
         "nutrition",
@@ -2398,7 +2474,9 @@
       "escalate": "New weakness, saddle numbness, bladder/bowel dysfunction, fever or major trauma: urgent care.",
       "limits": "No untrained spinal manipulation or wild salicylate dosing. Do not use heat on numb skin.",
       "sources": [
-        "BACK"
+        "BACK",
+        "EMA_WIL",
+        "CAPSAICIN"
       ],
       "pathways": [
         "physical",
@@ -2422,7 +2500,8 @@
       "limits": "Ginger supplements have limited-quality evidence and do not reverse joint damage. No unreviewed herbal dose or veterinary medicine.",
       "sources": [
         "OA",
-        "GINGER"
+        "GINGER",
+        "CAPSAICIN"
       ],
       "pathways": [
         "physical",
@@ -2859,13 +2938,14 @@
       "recognition": "Sneezing, itching and watery nose linked to allergens",
       "role": "Reduce exposure and relieve symptoms",
       "resources": "Cleaner air, clean clothes and approved nasal saline when appropriate.",
-      "actions": "Reduce known trigger exposure. Use appropriately prepared saline or established allergy medicines if suitable. Water for nasal rinsing must be safe for that purpose; do not use untreated surface water.",
+      "actions": "Reduce known trigger exposure. Use appropriate prepared nasal saline or suitable established allergy treatment. For nasal rinsing, use commercially distilled/sterile water or tap water boiled and cooled as specified in MC04. Follow device cleaning instructions.",
       "pediatric": "Use age-appropriate products and technique. Avoid strong scents, concentrated oils and adult-dose extrapolation.",
       "escalate": "Wheeze, breathing difficulty, throat swelling or collapse suggests a different emergency and requires urgent care.",
       "limits": "No honey or wild pollen exposure as a dependable allergy treatment. Do not substitute rhinitis care for anaphylaxis treatment.",
       "sources": [
         "RHINIT",
-        "COLD"
+        "COLD",
+        "SINUS"
       ],
       "pathways": [
         "environment",
@@ -3021,7 +3101,7 @@
       "recognition": "Person struggling in water or unresponsive after submersion",
       "role": "Safe rescue, immediate resuscitation and medical transfer",
       "resources": "Reach/throw rescue equipment, flotation, emergency communication, CPR training and AED if available.",
-      "actions": "Avoid becoming a second victim. Use safe reaching or throwing rescue when possible and activate emergency assistance. After safe removal, follow trained drowning CPR guidance including rescue breaths when able; if unable to provide breaths, provide chest compressions and follow dispatcher instructions.",
+      "actions": "Do not become a second casualty. Reach or throw flotation from safety if feasible; activate emergency assistance. Once the person is safely out of the water, assess responsiveness and breathing. If unresponsive and not breathing normally, begin CPR; trained responders should include rescue breaths for drowning. The Red Cross drowning sequence begins with rescue breaths before compression-ventilation cycles. If unable to provide breaths, start compressions. Use an AED when available and follow dispatcher instructions.",
       "pediatric": "Prevention requires close supervision and suitable flotation. Child and infant resuscitation techniques differ; practice on training manikins.",
       "escalate": "Submersion with breathing difficulty or unresponsiveness: immediate emergency response.",
       "limits": "Do not enter hazardous water without suitable training, delay CPR to drain water or rely on flotation toys as supervision.",
