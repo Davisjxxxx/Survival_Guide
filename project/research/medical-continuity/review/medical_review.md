@@ -4,42 +4,44 @@
 
 ## Topic index
 
-- MC01 — [Diarrhea and vomiting](#mc01-diarrhea-and-vomiting)
-- MC02 — [Recognize dehydration](#mc02-recognize-dehydration)
-- MC03 — [Cold symptoms and cough](#mc03-cold-symptoms-and-cough)
-- MC04 — [Nasal congestion](#mc04-nasal-congestion)
-- MC05 — [Fever in babies and children](#mc05-fever-in-babies-and-children)
-- MC06 — [Low blood glucose](#mc06-low-blood-glucose)
-- MC07 — [Type 1 diabetes: insulin unavailable](#mc07-type-1-diabetes-insulin-unavailable)
-- MC08 — [Scurvy: vitamin C deficiency](#mc08-scurvy-vitamin-c-deficiency)
-- MC09 — [Irritable bowel syndrome: peppermint evidence](#mc09-irritable-bowel-syndrome-peppermint-evidence)
-- MC10 — [Minor cuts and abrasions](#mc10-minor-cuts-and-abrasions)
-- MC11 — [Minor thermal burns](#mc11-minor-thermal-burns)
-- MC12 — [Poison ivy and related contact rash](#mc12-poison-ivy-and-related-contact-rash)
-- MC13 — [Attached tick and tickborne illness](#mc13-attached-tick-and-tickborne-illness)
-- MC14 — [Heat illness](#mc14-heat-illness)
-- MC15 — [Infant feeding during supply interruption](#mc15-infant-feeding-during-supply-interruption)
-- MC16 — [Ear pain and suspected middle-ear infection](#mc16-ear-pain-and-suspected-middle-ear-infection)
-- MC17 — [Irritant diaper rash](#mc17-irritant-diaper-rash)
-- MC18 — [Head lice without medication](#mc18-head-lice-without-medication)
-- MC19 — [Teething discomfort](#mc19-teething-discomfort)
-- MC20 — [Seizure first aid](#mc20-seizure-first-aid)
-- MC21 — [Suspected poisoning](#mc21-suspected-poisoning)
-- MC22 — [Safe water for disease prevention](#mc22-safe-water-for-disease-prevention)
-- MC23 — [Carbon monoxide during power loss](#mc23-carbon-monoxide-during-power-loss)
-- MC24 — [Pinworm infection](#mc24-pinworm-infection)
-- MC25 — [Suspected scabies](#mc25-suspected-scabies)
-- MC26 — [Red or irritated eye (pink eye)](#mc26-red-or-irritated-eye-pink-eye)
-- MC27 — [Hand, foot and mouth disease](#mc27-hand-foot-and-mouth-disease)
-- MC28 — [Childhood eczema](#mc28-childhood-eczema)
-- MC29 — [RSV and bronchiolitis warning signs](#mc29-rsv-and-bronchiolitis-warning-signs)
-- MC30 — [Croup warning signs](#mc30-croup-warning-signs)
-- MC31 — [Possible rabies exposure or animal bite](#mc31-possible-rabies-exposure-or-animal-bite)
-- MC32 — [Suspected measles](#mc32-suspected-measles)
-- MC33 — [Iron deficiency prevention and support](#mc33-iron-deficiency-prevention-and-support)
-- MC34 — [Cranberry: prevention versus active UTI](#mc34-cranberry-prevention-versus-active-uti)
+- MC01 — [Diarrhea and vomiting](#mc01)
+- MC02 — [Recognize dehydration](#mc02)
+- MC03 — [Cold symptoms and cough](#mc03)
+- MC04 — [Nasal congestion](#mc04)
+- MC05 — [Fever in babies and children](#mc05)
+- MC06 — [Low blood glucose](#mc06)
+- MC07 — [Type 1 diabetes: insulin unavailable](#mc07)
+- MC08 — [Scurvy: vitamin C deficiency](#mc08)
+- MC09 — [Irritable bowel syndrome: peppermint evidence](#mc09)
+- MC10 — [Minor cuts and abrasions](#mc10)
+- MC11 — [Minor thermal burns](#mc11)
+- MC12 — [Poison ivy and related contact rash](#mc12)
+- MC13 — [Attached tick and tickborne illness](#mc13)
+- MC14 — [Heat illness](#mc14)
+- MC15 — [Infant feeding during supply interruption](#mc15)
+- MC16 — [Ear pain and suspected middle-ear infection](#mc16)
+- MC17 — [Irritant diaper rash](#mc17)
+- MC18 — [Head lice without medication](#mc18)
+- MC19 — [Teething discomfort](#mc19)
+- MC20 — [Seizure first aid](#mc20)
+- MC21 — [Suspected poisoning](#mc21)
+- MC22 — [Safe water for disease prevention](#mc22)
+- MC23 — [Carbon monoxide during power loss](#mc23)
+- MC24 — [Pinworm infection](#mc24)
+- MC25 — [Suspected scabies](#mc25)
+- MC26 — [Red or irritated eye (pink eye)](#mc26)
+- MC27 — [Hand, foot and mouth disease](#mc27)
+- MC28 — [Childhood eczema](#mc28)
+- MC29 — [RSV and bronchiolitis warning signs](#mc29)
+- MC30 — [Croup warning signs](#mc30)
+- MC31 — [Possible rabies exposure or animal bite](#mc31)
+- MC32 — [Suspected measles](#mc32)
+- MC33 — [Iron deficiency prevention and support](#mc33)
+- MC34 — [Cranberry: prevention versus active UTI](#mc34)
 
-## MC01 — Diarrhea and vomiting
+## MC01
+
+**Diarrhea and vomiting**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D01, D02
 
@@ -61,7 +63,9 @@ Evidence: [WHO](https://www.who.int/en/news-room/fact-sheets/detail/diarrhoeal-d
 
 ---
 
-## MC02 — Recognize dehydration
+## MC02
+
+**Recognize dehydration**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D02, D53
 
@@ -83,7 +87,9 @@ Evidence: [DEHY](https://www.healthychildren.org/English/health-issues/injuries-
 
 ---
 
-## MC03 — Cold symptoms and cough
+## MC03
+
+**Cold symptoms and cough**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D11, D12
 
@@ -105,7 +111,9 @@ Evidence: [COLD](https://www.healthychildren.org/English/health-issues/condition
 
 ---
 
-## MC04 — Nasal congestion
+## MC04
+
+**Nasal congestion**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D17
 
@@ -127,7 +135,9 @@ Evidence: [COLD](https://www.healthychildren.org/English/health-issues/condition
 
 ---
 
-## MC05 — Fever in babies and children
+## MC05
+
+**Fever in babies and children**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D34, D55
 
@@ -149,7 +159,9 @@ Evidence: [FEVER](https://www.healthychildren.org/english/health-issues/conditio
 
 ---
 
-## MC06 — Low blood glucose
+## MC06
+
+**Low blood glucose**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D28
 
@@ -171,7 +183,9 @@ Evidence: [LOW](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar
 
 ---
 
-## MC07 — Type 1 diabetes: insulin unavailable
+## MC07
+
+**Type 1 diabetes: insulin unavailable**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D29
 
@@ -193,7 +207,9 @@ Evidence: [FDA](https://www.fda.gov/drugs/emergency-preparedness-drugs/informati
 
 ---
 
-## MC08 — Scurvy: vitamin C deficiency
+## MC08
+
+**Scurvy: vitamin C deficiency**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D20
 
@@ -215,7 +231,9 @@ Evidence: [VC](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). 
 
 ---
 
-## MC09 — Irritable bowel syndrome: peppermint evidence
+## MC09
+
+**Irritable bowel syndrome: peppermint evidence**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D07
 
@@ -237,7 +255,9 @@ Evidence: [MINT](https://www.nccih.nih.gov/health/peppermint-oil), [OILS](https:
 
 ---
 
-## MC10 — Minor cuts and abrasions
+## MC10
+
+**Minor cuts and abrasions**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D36
 
@@ -259,7 +279,9 @@ Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-gu
 
 ---
 
-## MC11 — Minor thermal burns
+## MC11
+
+**Minor thermal burns**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D38
 
@@ -281,7 +303,9 @@ Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-gu
 
 ---
 
-## MC12 — Poison ivy and related contact rash
+## MC12
+
+**Poison ivy and related contact rash**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D39
 
@@ -303,7 +327,9 @@ Evidence: [OAT](https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/t
 
 ---
 
-## MC13 — Attached tick and tickborne illness
+## MC13
+
+**Attached tick and tickborne illness**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D40, D43, D44, D45
 
@@ -325,7 +351,9 @@ Evidence: [TICK](https://www.cdc.gov/ticks/after-a-tick-bite/), [LYME](https://w
 
 ---
 
-## MC14 — Heat illness
+## MC14
+
+**Heat illness**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D49
 
@@ -347,7 +375,9 @@ Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-gu
 
 ---
 
-## MC15 — Infant feeding during supply interruption
+## MC15
+
+**Infant feeding during supply interruption**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D53
 
@@ -369,7 +399,9 @@ Evidence: [FEED](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs
 
 ---
 
-## MC16 — Ear pain and suspected middle-ear infection
+## MC16
+
+**Ear pain and suspected middle-ear infection**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D56
 
@@ -391,7 +423,9 @@ Evidence: [EAR](https://www.healthychildren.org/English/health-issues/conditions
 
 ---
 
-## MC17 — Irritant diaper rash
+## MC17
+
+**Irritant diaper rash**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D65
 
@@ -413,7 +447,9 @@ Evidence: [DIAPER](https://www.healthychildren.org/English/tips-tools/Symptom-Ch
 
 ---
 
-## MC18 — Head lice without medication
+## MC18
+
+**Head lice without medication**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D68
 
@@ -435,7 +471,9 @@ Evidence: [LICE](https://www.nhs.uk/conditions/head-lice-and-nits/?nobeta=true),
 
 ---
 
-## MC19 — Teething discomfort
+## MC19
+
+**Teething discomfort**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D72
 
@@ -457,7 +495,9 @@ Evidence: [TEETH](https://www.healthychildren.org/English/ages-stages/baby/teeth
 
 ---
 
-## MC20 — Seizure first aid
+## MC20
+
+**Seizure first aid**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D73
 
@@ -479,7 +519,9 @@ Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-gu
 
 ---
 
-## MC21 — Suspected poisoning
+## MC21
+
+**Suspected poisoning**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D92
 
@@ -501,7 +543,9 @@ Evidence: [POISON](https://www.poison.org/first-aid-for-poisonings), [OILS](http
 
 ---
 
-## MC22 — Safe water for disease prevention
+## MC22
+
+**Safe water for disease prevention**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D03, D04, D05
 
@@ -523,7 +567,9 @@ Evidence: [WATER](https://www.cdc.gov/water-emergency/about/?CDC_AAref_Val=https
 
 ---
 
-## MC23 — Carbon monoxide during power loss
+## MC23
+
+**Carbon monoxide during power loss**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D93
 
@@ -545,7 +591,9 @@ Evidence: [CO](https://www.cdc.gov/natural-disasters/psa-toolkit/prevent-carbon-
 
 ---
 
-## MC24 — Pinworm infection
+## MC24
+
+**Pinworm infection**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D70
 
@@ -567,7 +615,9 @@ Evidence: [PIN](https://www.cdc.gov/pinworm/prevention/index.html), [PIN2](https
 
 ---
 
-## MC25 — Suspected scabies
+## MC25
+
+**Suspected scabies**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D69
 
@@ -589,7 +639,9 @@ Evidence: [SCAB](https://www.cdc.gov/scabies/treatment/). Visual and qualified c
 
 ---
 
-## MC26 — Red or irritated eye (pink eye)
+## MC26
+
+**Red or irritated eye (pink eye)**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D64
 
@@ -611,7 +663,9 @@ Evidence: [PINK](https://www.cdc.gov/conjunctivitis/treatment/), [PINK2](https:/
 
 ---
 
-## MC27 — Hand, foot and mouth disease
+## MC27
+
+**Hand, foot and mouth disease**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D63
 
@@ -633,7 +687,9 @@ Evidence: [HFMD](https://www.cdc.gov/hand-foot-mouth/about/), [DEHY](https://www
 
 ---
 
-## MC28 — Childhood eczema
+## MC28
+
+**Childhood eczema**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D66
 
@@ -655,7 +711,9 @@ Evidence: [ECZ](https://www.healthychildren.org/English/health-issues/conditions
 
 ---
 
-## MC29 — RSV and bronchiolitis warning signs
+## MC29
+
+**RSV and bronchiolitis warning signs**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D59
 
@@ -677,7 +735,9 @@ Evidence: [RSV](https://www.cdc.gov/rsv/symptoms/index.html), [COLD](https://www
 
 ---
 
-## MC30 — Croup warning signs
+## MC30
+
+**Croup warning signs**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D58
 
@@ -699,7 +759,9 @@ Evidence: [CROUP](https://www.healthychildren.org/English/health-issues/conditio
 
 ---
 
-## MC31 — Possible rabies exposure or animal bite
+## MC31
+
+**Possible rabies exposure or animal bite**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D47, D110
 
@@ -721,7 +783,9 @@ Evidence: [RAB](https://www.cdc.gov/rabies/when-to-seek-care/), [RAB2](https://w
 
 ---
 
-## MC32 — Suspected measles
+## MC32
+
+**Suspected measles**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D61
 
@@ -743,7 +807,9 @@ Evidence: [MEAS](https://www.cdc.gov/measles/if-sick-exposed/). Visual and quali
 
 ---
 
-## MC33 — Iron deficiency prevention and support
+## MC33
+
+**Iron deficiency prevention and support**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D21
 
@@ -765,7 +831,9 @@ Evidence: [IRON](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/), [V
 
 ---
 
-## MC34 — Cranberry: prevention versus active UTI
+## MC34
+
+**Cranberry: prevention versus active UTI**
 
 **REVIEW DRAFT — NOT FIELD APPROVED** | Conditions: D18, D19
 
