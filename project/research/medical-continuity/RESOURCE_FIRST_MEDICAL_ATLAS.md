@@ -31,7 +31,7 @@ Regional scope: Minnesota, Wisconsin and comparable Upper Midwest environments; 
 ## R03 — Food honey
 
 **Availability:** HOMESTEAD_OR_STORED  
-**Linked cards:** [MC03](review/medical_review.md#mc03), [MC19](review/medical_review.md#mc19), [MC67](review/medical_review.md#mc67)  
+**Linked cards:** [MC03](review/medical_review.md#mc03), [MC67](review/medical_review.md#mc67)  
 **Pathways:** animal-derived
 
 - Evidence boundary: Possible cough symptom relief in children at least 12 months old; not antimicrobial treatment.
@@ -127,7 +127,7 @@ Regional scope: Minnesota, Wisconsin and comparable Upper Midwest environments; 
 ## R11 — Leafy vegetables and carotenoid-rich crops
 
 **Availability:** GARDEN_OR_STORED  
-**Linked cards:** [MC40](review/medical_review.md#mc40), [MC42](review/medical_review.md#mc42), [MC73](review/medical_review.md#mc73), [MC76](review/medical_review.md#mc76)  
+**Linked cards:** [MC42](review/medical_review.md#mc42), [MC73](review/medical_review.md#mc73), [MC76](review/medical_review.md#mc76)  
 **Pathways:** botanical; nutrition
 
 - Evidence boundary: Dietary folate and provitamin A carotenoids; part of varied diet.
@@ -295,7 +295,7 @@ Regional scope: Minnesota, Wisconsin and comparable Upper Midwest environments; 
 ## R25 — Penicillium mold and regulated penicillin
 
 **Availability:** PHARMACEUTICAL_ONLY  
-**Linked cards:** [MC38](review/medical_review.md#mc38), [MC43](review/medical_review.md#mc43), [MC83](review/medical_review.md#mc83)  
+**Linked cards:** [MC38](review/medical_review.md#mc38), [MC43](review/medical_review.md#mc43)  
 **Pathways:** fungal; historical
 
 - Evidence boundary: Historical antimicrobial discovery; modern treatment requires diagnosis, defined drug and susceptibility considerations.
@@ -363,6 +363,54 @@ Regional scope: Minnesota, Wisconsin and comparable Upper Midwest environments; 
 - Safety and exclusions: Hygiene does not replace indicated antimicrobials or scabies treatment; do not apply harsh disinfectants to body tissues.
 - Visual requirement: Handwashing and separated linen/food areas; cross-reference full sanitation chapter.
 - Sources: [WATER](https://www.cdc.gov/water-emergency/about/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fhealthywater%2Femergency%2Fmaking-water-safe.html), [PIN](https://www.cdc.gov/pinworm/prevention/index.html), [SCAB](https://www.cdc.gov/scabies/treatment/), [HFMD](https://www.cdc.gov/hand-foot-mouth/about/), [TUL](https://www.cdc.gov/tularemia/prevention/index.html), [LEPTO](https://www.cdc.gov/leptospirosis/prevention/index.html), [IMP](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html)
+
+## R31 — Pharmacy-compounded sulfur ointment
+
+**Availability:** PHARMACEUTICAL_ONLY  
+**Linked cards:** [MC25](review/medical_review.md#mc25)  
+**Pathways:** chemical/mineral; conventional; historical
+
+- Evidence boundary: CDC identifies a formulated sulfur ointment as an alternative scabies treatment. It can be considered for very young infants under clinician direction; this is not an endorsement of crude sulfur.
+- Regional practicality: Elemental sulfur or mineral availability is not evidence of skin-safe formulation, purity or treatment efficacy. Compounding requires pharmaceutical supplies and expertise.
+- Safety and exclusions: No home sulfur mixing or application of mineral powders. Pediatric diagnosis and formulation-specific direction required.
+- Visual requirement: Show verified packaged or pharmacy-compounded product with provenance; no compounding procedure.
+- Sources: [SCABCL](https://www.cdc.gov/scabies/hcp/clinical-care/)
+
+## R32 — Medical-grade honey dressings
+
+**Availability:** PHARMACEUTICAL_ONLY  
+**Linked cards:** [MC11](review/medical_review.md#mc11)  
+**Pathways:** animal-derived; conventional
+
+- Evidence boundary: Evidence for some formulated honey dressings in selected burns or wounds does not establish universal benefit. Review quality and wound type before treatment decisions.
+- Regional practicality: Regulated sterile or medical-grade dressing availability is distinct from stored food honey.
+- Safety and exclusions: Do not apply raw food honey or improvised honey dressings to burns. Never delay cooling, evaluation or referral for a significant burn.
+- Visual requirement: Show a verified dressing in its packaging only; no implied pediatric wound treatment.
+- Sources: [COHONEY](https://www.cochrane.org/evidence/CD005083_honey-topical-treatment-acute-and-chronic-wounds), [COBURN](https://www.cochrane.org/evidence/CD011821_antiseptics-burns), [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/)
+
+## R33 — Formulated oral zinc products
+
+**Availability:** FORMULATED_PRODUCT_ONLY  
+**Linked cards:** [MC01](review/medical_review.md#mc01), [MC03](review/medical_review.md#mc03)  
+**Pathways:** chemical/mineral; nutrition; conventional
+
+- Evidence boundary: WHO pediatric diarrhea guidance considers formulated zinc in specified settings. Research on oral zinc for common cold is separate and formulation-dependent.
+- Regional practicality: A mineral source, food zinc or unlabelled supplement is not equivalent to a clinically studied product.
+- Safety and exclusions: No dosing from metal or mineral sources. No intranasal zinc. Children require age-specific professional assessment; lozenges pose choking risk to young children.
+- Visual requirement: Verified labels of distinct product formulations; no interchangeable-product or dosing illustration.
+- Sources: [WHO_CHILD](https://www.who.int/publications/i/item/9789240103412), [NCCOLD](https://www.nccih.nih.gov/health/colds-flu-and-complementary-health-approaches)
+
+## R34 — Tea tree oil research lead
+
+**Availability:** IMPORTED_FORMULATION_RESEARCH  
+**Linked cards:** [MC44](review/medical_review.md#mc44)  
+**Pathways:** botanical; conventional
+
+- Evidence boundary: Limited evidence for specific topical tea tree preparations for athlete's foot; not an established substitute for indicated antifungal treatment or treatment of scalp infection.
+- Regional practicality: Tea tree oil is not an Upper Midwest wild-resource assumption. Local trees with similar names are not equivalent.
+- Safety and exclusions: Do not swallow, use undiluted oil, or assume pediatric safety. No substitute for evaluation of scalp infection or spreading rash.
+- Visual requirement: Verified product and species reference; no harvesting or homemade concentration instructions.
+- Sources: [NCTEA](https://www.nccih.nih.gov/health/tea-tree-oil), [RING](https://www.cdc.gov/ringworm/treatment/index.html)
 
 ## Review gates
 
