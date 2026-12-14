@@ -727,20 +727,32 @@
       "originalLimit": "Not native; pregnancy review, persistent vomiting/dehydration needs care; never substitute native wild ginger",
       "preliminaryScreen": "Pregnancy nutrition, hydration, reviewed ginger evidence and conventional therapy",
       "pediatricGate": "Maternal care; no wild ginger or unreviewed pregnancy remedy",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC68"
+      ],
       "pathwaySlots": {
         "botanical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC68"
+          ],
+          "sourceIds": [
+            "GINGER",
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC68"
+          ],
+          "sourceIds": [
+            "GINGER",
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -766,9 +778,14 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC68"
+          ],
+          "sourceIds": [
+            "GINGER",
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -780,9 +797,14 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC68"
+          ],
+          "sourceIds": [
+            "GINGER",
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -803,13 +825,20 @@
       "originalLimit": "Do not represent ginger as proven for this indication",
       "preliminaryScreen": "Position, ventilation, movement breaks; ginger as unresolved lead",
       "pediatricGate": "Child age/medication review; no concentrated oils",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC69"
+      ],
       "pathwaySlots": {
         "botanical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC69"
+          ],
+          "sourceIds": [
+            "MOTION",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -842,23 +871,38 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC69"
+          ],
+          "sourceIds": [
+            "MOTION",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC69"
+          ],
+          "sourceIds": [
+            "MOTION",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC69"
+          ],
+          "sourceIds": [
+            "MOTION",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -1480,8 +1524,10 @@
       "originalLimit": "No safe wild antibiotic/oxygen replacement; shortness of breath or confusion urgent",
       "preliminaryScreen": "Warmth, hydration if safe, oxygen and antibiotic continuity; historical pharmaceutical research",
       "pediatricGate": "Labored breathing/blue lips emergency; no improvised oxygen generation for treatment",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC70"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -1491,9 +1537,14 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC70"
+          ],
+          "sourceIds": [
+            "PNEU",
+            "RESP"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -1526,16 +1577,26 @@
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC70"
+          ],
+          "sourceIds": [
+            "PNEU",
+            "RESP"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC70"
+          ],
+          "sourceIds": [
+            "PNEU",
+            "RESP"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2393,27 +2454,58 @@
       "originalLimit": "Wernicke encephalopathy, pellagra, severe deficiency and pregnancy need specific protocols; three separate final cards",
       "preliminaryScreen": "Diverse foods, fortified/stored supplies and deficiency-specific replacement",
       "pediatricGate": "Split thiamin, niacin, folate into separate reviewed cards",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC71",
+        "MC72",
+        "MC73"
+      ],
       "pathwaySlots": {
         "botanical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC71",
+            "MC72",
+            "MC73"
+          ],
+          "sourceIds": [
+            "B1",
+            "SAM",
+            "B3",
+            "FOLATE",
+            "B12"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC71",
+            "MC72",
+            "MC73"
+          ],
+          "sourceIds": [
+            "B1",
+            "SAM",
+            "B3",
+            "FOLATE",
+            "B12"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "animal": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC71",
+            "MC72"
+          ],
+          "sourceIds": [
+            "B1",
+            "SAM",
+            "B3"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2446,9 +2538,19 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC71",
+            "MC72",
+            "MC73"
+          ],
+          "sourceIds": [
+            "B1",
+            "SAM",
+            "B3",
+            "FOLATE",
+            "B12"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2469,27 +2571,47 @@
       "originalLimit": "Severe malnutrition risks refeeding syndrome; clinical review required",
       "preliminaryScreen": "Adequate calories/protein, agriculture/livestock, safe food preservation and clinical nutrition",
       "pediatricGate": "Growth assessment, malnutrition and refeeding risks",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC74"
+      ],
       "pathwaySlots": {
         "botanical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC74"
+          ],
+          "sourceIds": [
+            "SAM",
+            "FEED",
+            "FORM"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC74"
+          ],
+          "sourceIds": [
+            "SAM",
+            "FEED",
+            "FORM"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "animal": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC74"
+          ],
+          "sourceIds": [
+            "SAM",
+            "FEED",
+            "FORM"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2522,9 +2644,15 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC74"
+          ],
+          "sourceIds": [
+            "SAM",
+            "FEED",
+            "FORM"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2740,8 +2868,10 @@
       "originalLimit": "Not interchangeable with type 1; avoid supplement-driven hypoglycemia or delayed care",
       "preliminaryScreen": "Nutrition, activity, glucose monitoring, essential medicine continuity",
       "pediatricGate": "Distinguish from type 1; pediatric diabetes specialist pathway",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC75"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -2751,9 +2881,16 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC75"
+          ],
+          "sourceIds": [
+            "T2",
+            "DMCARE",
+            "LOW",
+            "DKA"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2779,9 +2916,16 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC75"
+          ],
+          "sourceIds": [
+            "T2",
+            "DMCARE",
+            "LOW",
+            "DKA"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2793,9 +2937,16 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC75"
+          ],
+          "sourceIds": [
+            "T2",
+            "DMCARE",
+            "LOW",
+            "DKA"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2816,8 +2967,10 @@
       "originalLimit": "No acute hypertensive crisis treatment from plants; no replacement for prescribed drugs",
       "preliminaryScreen": "Diet and activity, prescribed medicines, historical drug-origin screen",
       "pediatricGate": "No self-diagnosis from adult thresholds; no toxic botanical cardiac drugs",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC76"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -2827,9 +2980,14 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC76"
+          ],
+          "sourceIds": [
+            "DASH",
+            "AHA24"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2855,9 +3013,14 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC76"
+          ],
+          "sourceIds": [
+            "DASH",
+            "AHA24"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2869,9 +3032,14 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC76"
+          ],
+          "sourceIds": [
+            "DASH",
+            "AHA24"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2892,8 +3060,10 @@
       "originalLimit": "Aspirin allergy, bleeding/ulcer, kidney disease, pregnancy and child safety; no recipe/dose until qualified review",
       "preliminaryScreen": "Physical support, gentle movement and heat/cold as appropriate; standardized willow preparations research",
       "pediatricGate": "Salicylate exclusion in children; evaluate trauma/fever",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC77"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -2931,23 +3101,35 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC77"
+          ],
+          "sourceIds": [
+            "BACK"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC77"
+          ],
+          "sourceIds": [
+            "BACK"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC77"
+          ],
+          "sourceIds": [
+            "BACK"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -2968,13 +3150,20 @@
       "originalLimit": "Does not cure joint disease; acute swollen/hot joint requires assessment",
       "preliminaryScreen": "Physical therapy, activity, joint protection, symptom medicine review",
       "pediatricGate": "Juvenile inflammatory disease differs; hot swollen joint urgent",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC78"
+      ],
       "pathwaySlots": {
         "botanical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC78"
+          ],
+          "sourceIds": [
+            "OA",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -3007,9 +3196,14 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC78"
+          ],
+          "sourceIds": [
+            "OA",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -3021,9 +3215,14 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC78"
+          ],
+          "sourceIds": [
+            "OA",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -3136,13 +3335,20 @@
       "originalLimit": "Heavy bleeding, pregnancy-related pain or new severe pain need evaluation",
       "preliminaryScreen": "Safe warmth, rest and age-appropriate pain care; ginger formulation research",
       "pediatricGate": "Adolescent privacy, pregnancy possibility, severe/new pain evaluation",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC79"
+      ],
       "pathwaySlots": {
         "botanical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC79"
+          ],
+          "sourceIds": [
+            "PERIOD",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -3175,23 +3381,38 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC79"
+          ],
+          "sourceIds": [
+            "PERIOD",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC79"
+          ],
+          "sourceIds": [
+            "PERIOD",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC79"
+          ],
+          "sourceIds": [
+            "PERIOD",
+            "GINGER"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -3778,8 +3999,10 @@
       "originalLimit": "No plant cures abscess; facial swelling or trouble swallowing/breathing urgent",
       "preliminaryScreen": "Hygiene, symptom support, definitive dental access and infection management",
       "pediatricGate": "No clove-oil dosing, improvised extraction or benzocaine for teething",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC80"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -3789,9 +4012,13 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC80"
+          ],
+          "sourceIds": [
+            "DABS"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -3817,9 +4044,13 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC80"
+          ],
+          "sourceIds": [
+            "DABS"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -3831,9 +4062,13 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC80"
+          ],
+          "sourceIds": [
+            "DABS"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -4698,8 +4933,12 @@
       "originalLimit": "Separate disease cards; no proven wild cure; do not replace diagnosis or definitive care",
       "preliminaryScreen": "Nutrition, infection prevention, clinical treatment; historical microbial drugs for TB",
       "pediatricGate": "Split cancer, HIV and TB; no natural cure; child-specific care, infection control",
-      "priority": "UNTRIAGED",
-      "cardIds": [],
+      "priority": "P1_CANDIDATE",
+      "cardIds": [
+        "MC81",
+        "MC82",
+        "MC83"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -4709,9 +4948,13 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC81"
+          ],
+          "sourceIds": [
+            "NCIEM"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -4744,23 +4987,45 @@
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC81",
+            "MC82",
+            "MC83"
+          ],
+          "sourceIds": [
+            "NCIEM",
+            "HIV",
+            "MISSED",
+            "TB"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC81",
+            "MC82",
+            "MC83"
+          ],
+          "sourceIds": [
+            "NCIEM",
+            "HIV",
+            "MISSED",
+            "TB"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "historical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC83"
+          ],
+          "sourceIds": [
+            "TB"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         }
@@ -6406,7 +6671,9 @@
       "priority": "P2",
       "preliminaryScreen": "Feeding hygiene and appropriate antifungal treatment; no scraping or raw honey",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC84"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -6430,9 +6697,13 @@
           "disposition": "OPEN"
         },
         "fungal_microbial": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC84"
+          ],
+          "sourceIds": [
+            "CAND"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -6451,16 +6722,24 @@
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC84"
+          ],
+          "sourceIds": [
+            "CAND"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC84"
+          ],
+          "sourceIds": [
+            "CAND"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -6901,7 +7180,10 @@
       "priority": "P1",
       "preliminaryScreen": "Safe support/immobilization, wound protection, evacuation; no untrained reduction",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC85",
+        "MC86"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -6939,23 +7221,37 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC85",
+            "MC86"
+          ],
+          "sourceIds": [
+            "AHA24",
+            "SPRAIN"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC86"
+          ],
+          "sourceIds": [
+            "SPRAIN"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC85"
+          ],
+          "sourceIds": [
+            "AHA24"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7059,7 +7355,9 @@
       "priority": "P2",
       "preliminaryScreen": "Clinician-directed hydration/pain management and access to care; fever/obstruction urgent; no assumed dissolving herb",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC87"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7069,9 +7367,13 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC87"
+          ],
+          "sourceIds": [
+            "STONE"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7111,9 +7413,13 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC87"
+          ],
+          "sourceIds": [
+            "STONE"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7132,7 +7438,9 @@
       "priority": "P1",
       "preliminaryScreen": "Medication reserve, historical standardized animal thyroid preparations, laboratory monitoring; no raw thyroid dosing [P18]",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC88"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7149,9 +7457,14 @@
           "disposition": "OPEN"
         },
         "animal": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC88"
+          ],
+          "sourceIds": [
+            "THYR",
+            "THYRH"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7184,16 +7497,26 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC88"
+          ],
+          "sourceIds": [
+            "THYR",
+            "THYRH"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "historical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC88"
+          ],
+          "sourceIds": [
+            "THYR",
+            "THYRH"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         }
@@ -7288,7 +7611,9 @@
       "priority": "P2",
       "preliminaryScreen": "Rest, hydration, trigger management and age-specific evidence review; no unverified concentrated botanical dosing",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC89"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7298,9 +7623,13 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC89"
+          ],
+          "sourceIds": [
+            "MIG"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7326,23 +7655,35 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC89"
+          ],
+          "sourceIds": [
+            "MIG"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC89"
+          ],
+          "sourceIds": [
+            "MIG"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC89"
+          ],
+          "sourceIds": [
+            "MIG"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7361,7 +7702,9 @@
       "priority": "P2",
       "preliminaryScreen": "Safe routines, caregiver support, quiet sleep environment and reviewed mental-health support; no improvised sedatives",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC90"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7399,23 +7742,35 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC90"
+          ],
+          "sourceIds": [
+            "COPE"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC90"
+          ],
+          "sourceIds": [
+            "COPE"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC90"
+          ],
+          "sourceIds": [
+            "COPE"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7434,7 +7789,9 @@
       "priority": "P1",
       "preliminaryScreen": "Supervision, support, crisis plan and medication continuity; immediate danger requires urgent intervention",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC91"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7479,16 +7836,26 @@
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC91"
+          ],
+          "sourceIds": [
+            "CRISIS",
+            "COPE"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC91"
+          ],
+          "sourceIds": [
+            "CRISIS",
+            "COPE"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7590,7 +7957,9 @@
       "priority": "P1",
       "preliminaryScreen": "Smoke avoidance, prescribed inhaler and oxygen continuity, infection prevention; no wild substitute for rescue care",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC92"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7628,23 +7997,41 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC92"
+          ],
+          "sourceIds": [
+            "SMOKE",
+            "FIRE",
+            "RESP"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC92"
+          ],
+          "sourceIds": [
+            "SMOKE",
+            "FIRE",
+            "RESP"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC92"
+          ],
+          "sourceIds": [
+            "SMOKE",
+            "FIRE",
+            "RESP"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7663,7 +8050,9 @@
       "priority": "P2",
       "preliminaryScreen": "Cause-specific diet and hydration review; historical pharmaceutical lead screening; no raw colchicum",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC93"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7673,9 +8062,13 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC93"
+          ],
+          "sourceIds": [
+            "GOUT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7701,9 +8094,13 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC93"
+          ],
+          "sourceIds": [
+            "GOUT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7715,9 +8112,13 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC93"
+          ],
+          "sourceIds": [
+            "GOUT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7736,7 +8137,9 @@
       "priority": "P2",
       "preliminaryScreen": "Food fiber, fluid and gentle hygiene; bleeding diagnosis first; no irritant poultices",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC94"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7746,9 +8149,14 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC94"
+          ],
+          "sourceIds": [
+            "HEM",
+            "HEMT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7774,9 +8182,14 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC94"
+          ],
+          "sourceIds": [
+            "HEM",
+            "HEMT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7788,9 +8201,14 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC94"
+          ],
+          "sourceIds": [
+            "HEM",
+            "HEMT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7809,7 +8227,9 @@
       "priority": "P2",
       "preliminaryScreen": "Prompt assessment for pain/fever/jaundice; no oil flushes or herb dissolution claims",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC95"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7819,9 +8239,13 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC95"
+          ],
+          "sourceIds": [
+            "GALL"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7861,9 +8285,13 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC95"
+          ],
+          "sourceIds": [
+            "GALL"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7882,7 +8310,9 @@
       "priority": "P2",
       "preliminaryScreen": "Safe brushing, appropriate fluoride supply, nutrition and dental continuity; no caustic remedies",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC96"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7892,9 +8322,14 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC96"
+          ],
+          "sourceIds": [
+            "DECAY",
+            "ORALC"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7927,16 +8362,26 @@
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC96"
+          ],
+          "sourceIds": [
+            "DECAY",
+            "ORALC"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC96"
+          ],
+          "sourceIds": [
+            "DECAY",
+            "ORALC"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -7955,7 +8400,9 @@
       "priority": "P2",
       "preliminaryScreen": "Exposure reduction, safe saline and reviewed medicines; distinguish from anaphylaxis",
       "pediatricGate": "Apply mandatory age-specific review; see ALL_AGE_MEDICAL_PATHWAY_REVIEW.md",
-      "cardIds": [],
+      "cardIds": [
+        "MC97"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -7993,23 +8440,38 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC97"
+          ],
+          "sourceIds": [
+            "RHINIT",
+            "COLD"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC97"
+          ],
+          "sourceIds": [
+            "RHINIT",
+            "COLD"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC97"
+          ],
+          "sourceIds": [
+            "RHINIT",
+            "COLD"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -8389,7 +8851,9 @@
       "priority": "P1",
       "preliminaryScreen": "Move from exposure safely, emergency assessment and clean-air shelter; oxygen dependency.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC92"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -8427,23 +8891,41 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC92"
+          ],
+          "sourceIds": [
+            "SMOKE",
+            "FIRE",
+            "RESP"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC92"
+          ],
+          "sourceIds": [
+            "SMOKE",
+            "FIRE",
+            "RESP"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC92"
+          ],
+          "sourceIds": [
+            "SMOKE",
+            "FIRE",
+            "RESP"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -8552,7 +9034,9 @@
       "priority": "P2",
       "preliminaryScreen": "Position changes, skin protection, clean bedding, nutrition and equipment; avoid unreviewed wound products.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC98"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -8562,9 +9046,13 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC98"
+          ],
+          "sourceIds": [
+            "PRESS"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -8590,23 +9078,35 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC98"
+          ],
+          "sourceIds": [
+            "PRESS"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC98"
+          ],
+          "sourceIds": [
+            "PRESS"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC98"
+          ],
+          "sourceIds": [
+            "PRESS"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -8625,7 +9125,9 @@
       "priority": "P1",
       "preliminaryScreen": "Recognition and urgent assessment; no improvised catheter or diuretic remedies.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC99"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -8677,9 +9179,13 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC99"
+          ],
+          "sourceIds": [
+            "RET"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -8785,7 +9291,9 @@
       "priority": "P1",
       "preliminaryScreen": "Obstetric continuity; rapid recognition and qualified care; no unvalidated uterotonic herbs.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC100"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -8823,23 +9331,35 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC100"
+          ],
+          "sourceIds": [
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC100"
+          ],
+          "sourceIds": [
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC100"
+          ],
+          "sourceIds": [
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -8858,7 +9378,9 @@
       "priority": "P1",
       "preliminaryScreen": "Skilled attendant, transport, warmth, clean supplies and approved neonatal guidance; specialist-only intervention.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC101"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -8868,9 +9390,14 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC101"
+          ],
+          "sourceIds": [
+            "NEWB",
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -8896,23 +9423,38 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC101"
+          ],
+          "sourceIds": [
+            "NEWB",
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC101"
+          ],
+          "sourceIds": [
+            "NEWB",
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC101"
+          ],
+          "sourceIds": [
+            "NEWB",
+            "MAT"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -8931,7 +9473,9 @@
       "priority": "P1",
       "preliminaryScreen": "Prevention, recognition, safe resuscitation and medical assessment; no forced fluids or botanical diuretics.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC102"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -8941,9 +9485,14 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC102"
+          ],
+          "sourceIds": [
+            "AKI",
+            "DEHY"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -8983,9 +9532,14 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC102"
+          ],
+          "sourceIds": [
+            "AKI",
+            "DEHY"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -9191,7 +9745,9 @@
       "priority": "P1",
       "preliminaryScreen": "Identify dependence, preserve prescribed treatment, urgent assessment; especially sedative/alcohol withdrawal; no home sedative substitution.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC103"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -9243,9 +9799,14 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC103"
+          ],
+          "sourceIds": [
+            "BENZO",
+            "ALCW"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -9264,7 +9825,9 @@
       "priority": "P1",
       "preliminaryScreen": "Safe rescue, age-specific CPR and emergency evaluation; reconcile existing water rescue chapter.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC104"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -9302,23 +9865,38 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC104"
+          ],
+          "sourceIds": [
+            "DROWN",
+            "WATSAFE"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC104"
+          ],
+          "sourceIds": [
+            "DROWN",
+            "WATSAFE"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC104"
+          ],
+          "sourceIds": [
+            "DROWN",
+            "WATSAFE"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -9337,7 +9915,9 @@
       "priority": "P1",
       "preliminaryScreen": "Scene isolation, emergency assessment and first aid; reconcile accepted exposure and electrical safety chapters.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC105"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -9375,23 +9955,41 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC105"
+          ],
+          "sourceIds": [
+            "ELEC",
+            "LIGHT",
+            "AHA24"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC105"
+          ],
+          "sourceIds": [
+            "ELEC",
+            "LIGHT",
+            "AHA24"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC105"
+          ],
+          "sourceIds": [
+            "ELEC",
+            "LIGHT",
+            "AHA24"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -9948,7 +10546,9 @@
       "priority": "P2",
       "preliminaryScreen": "Age-specific growth and nutritional evaluation; split distinct conditions; avoid restrictive dieting in children without guidance.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC106"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -9958,9 +10558,15 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC106"
+          ],
+          "sourceIds": [
+            "GROW",
+            "SAM",
+            "FEED"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -9986,9 +10592,15 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC106"
+          ],
+          "sourceIds": [
+            "GROW",
+            "SAM",
+            "FEED"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -10000,9 +10612,15 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC106"
+          ],
+          "sourceIds": [
+            "GROW",
+            "SAM",
+            "FEED"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -10021,7 +10639,9 @@
       "priority": "P2",
       "preliminaryScreen": "Communication and accessibility, device batteries, eyeglasses, eye/ear injury review; no curative plant claims.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC107"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -10059,23 +10679,38 @@
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC107"
+          ],
+          "sourceIds": [
+            "DISKIT",
+            "DISPLAN"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC107"
+          ],
+          "sourceIds": [
+            "DISKIT",
+            "DISPLAN"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC107"
+          ],
+          "sourceIds": [
+            "DISKIT",
+            "DISPLAN"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -10094,7 +10729,9 @@
       "priority": "P1",
       "preliminaryScreen": "Individualized prescription continuity and bleeding/thrombotic warning signs; no botanical anticoagulant equivalence.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC108"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -10146,9 +10783,14 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC108"
+          ],
+          "sourceIds": [
+            "ANTICO",
+            "MISSED"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -10167,7 +10809,9 @@
       "priority": "P1",
       "preliminaryScreen": "Prescribed medication continuity, infection control, clinical resupply; no substitute.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC109"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -10212,23 +10856,38 @@
           "disposition": "OPEN"
         },
         "environment": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC109"
+          ],
+          "sourceIds": [
+            "TRANS",
+            "MISSED"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC109"
+          ],
+          "sourceIds": [
+            "TRANS",
+            "MISSED"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "historical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC109"
+          ],
+          "sourceIds": [
+            "TRANS",
+            "MISSED"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         }
@@ -10240,7 +10899,9 @@
       "priority": "P2",
       "preliminaryScreen": "Hydration, oral hygiene, evaluate infection/persistent symptoms; avoid caustic or concentrated oils.",
       "pediatricGate": "Age-specific review required; additional gap candidate, not validated protocol.",
-      "cardIds": [],
+      "cardIds": [
+        "MC110"
+      ],
       "pathwaySlots": {
         "botanical": {
           "status": "UNSEARCHED",
@@ -10250,9 +10911,14 @@
           "disposition": "OPEN"
         },
         "nutrition": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC110"
+          ],
+          "sourceIds": [
+            "ULCER",
+            "TEETH"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -10271,16 +10937,26 @@
           "disposition": "OPEN"
         },
         "chemical_mineral": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC110"
+          ],
+          "sourceIds": [
+            "ULCER",
+            "TEETH"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
         "physical": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC110"
+          ],
+          "sourceIds": [
+            "ULCER",
+            "TEETH"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
@@ -10292,9 +10968,14 @@
           "disposition": "OPEN"
         },
         "conventional": {
-          "status": "UNSEARCHED",
-          "cardIds": [],
-          "sourceIds": [],
+          "status": "DRAFT_CARD_LINKED",
+          "cardIds": [
+            "MC110"
+          ],
+          "sourceIds": [
+            "ULCER",
+            "TEETH"
+          ],
           "reviewer": null,
           "disposition": "OPEN"
         },
