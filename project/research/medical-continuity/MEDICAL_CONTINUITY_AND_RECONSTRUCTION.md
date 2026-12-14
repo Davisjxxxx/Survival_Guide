@@ -86,3 +86,7 @@ Use original, verified real-world photographic references or clearly labeled pho
 | S8 | CDC, [Personal Needs](https://www.cdc.gov/prepare-your-health/take-action/personal-needs.html) and [Building an Emergency Kit](https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/build-a-kit.html) | Medical supplies, special diets, device power and access |
 
 Source links checked during initial draft. Specific specialist requirements, continuity pathways for other conditions, regional facility/resource mapping, and visuals remain open. Draft is not a clinical treatment protocol.
+
+
+## Mandatory expanded medical review (2026-12-13)
+Apply [All-age medical pathway review and pediatric survival medicine](ALL_AGE_MEDICAL_PATHWAY_REVIEW.md) to all existing and future condition cards. It supplements this document with a 52-entry crosswalk, 40 additional condition groups, a nine-pathway evidence requirement, historical/non-botanical source screening, age-specific pediatric restrictions and mandatory clinical review. Where this document is narrower, the expanded review requirements govern; preserve all existing research and do not treat the crosswalk as approved clinical guidance.
