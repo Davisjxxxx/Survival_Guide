@@ -1,33 +1,53 @@
-# Medical continuity workstream: CLI handoff
+# Medical continuity workstream: deferred workstation tasks and continuation checkpoint
+
 Date: 2026-12-13
-Status: DRAFT — NOT APPROVED FOR FIELD USE. No clinical, botanical or visual release approvals.
+Status: DRAFT — NOT APPROVED FOR FIELD USE.
 PR: https://github.com/Davisjxxxx/Survival_Guide/pull/14
-Branch: review/medical-continuity-20261213
-Parent review branch: review/visual-production-v1.2-20261205
-Verified pre-handoff generated-output checkpoint: 466daa31c25d93c554f7fb96558d31222d50ed70
+Branch: `review/medical-continuity-20261213`
+Verified generated-output checkpoint: `52e484f81abf10894e80280ffbee3e72e47caf4e`
 
-## 1. Deliverables and verified counts
-- 120 condition groups: 92 previously registered, 28 added as gap candidates (D93–D120). Some groups need splitting or deduplication; not a complete disease census.
-- 34 authored, source-linked candidate medical cards covering 43 condition groups.
-- 44 source records used in the candidate cards. Source excerpts were consulted; this is not claim-by-claim clinician signoff or an archived offline source library.
-- 1,080 research slots (120 groups × 9 pathways). 135 are linked to candidate-card evidence; 945 remain unsearched in this ledger. All dispositions remain OPEN.
-- 34 photographic/training-illustration briefs; zero assets accepted, zero clinical approvals.
-- Dependency-free offline HTML reader, Markdown manuscript, visual register CSV, pathway queue CSV, validation report JSON.
-- 15 structural/self-tests passed when the authored pure JavaScript builder functions were executed against repository data. All five generated outputs were read back and matched deterministic regeneration. The Node command wrapper and browser/print rendering have not been executed on the workstation.
-- No changes to accepted reader pages, main, parent review branch or existing publication assets. Do not merge the draft PR until the relevant gates pass.
+**Owner instruction: continue remotely until CLI is genuinely required. This document is a deferred local-stage reference, not a request to transfer outstanding evidence research to the owner.** It supersedes the earlier 34-card handoff. Publication and clinical approval remain blocked.
 
-## 2. Artifact map
-- [Candidate cards](candidate_cards.json) — canonical text, role, practical resources, action, pediatric limitations, escalation, exclusions, source IDs and visual brief per card.
-- [Condition and pathway register](condition_pathway_register.json) — stable IDs, previous screening and explicit research status.
-- [All-age clinical standards](ALL_AGE_MEDICAL_PATHWAY_REVIEW.md) — mandatory all-pathway and pediatric requirements.
-- [Original regional index](REGIONAL_DISEASE_AND_NATURAL_REMEDY_INDEX.md) — preserved prior work.
-- [Essential treatment continuity](MEDICAL_CONTINUITY_AND_RECONSTRUCTION.md) — insulin and other manufactured treatment dependencies; historical infrastructure.
-- [Builder](build_review.cjs) — draft-only, fail-closed structural checks.
-- [Offline HTML](review/medical_review.html) / [Markdown reader](review/medical_review.md) — generated, not field-approved.
-- [Visual register](review/visual_production_register.csv) / [Pathway queue](review/pathway_review_queue.csv) / [Validation report](review/validation_report.json).
+## Completed remote work
 
-## 3. Recover and verify the exact remote branch
-From the existing Survival_Guide checkout. Preserve unrelated local changes. Inspect status, origin, current branch, and the actual remote head before changing anything.
+- All 120 condition groups have initial coverage through 110 draft cards. Condition groups may encompass several diagnoses; the inventory is not exhaustive.
+- 147 card source records; 34 resource atlas entries linked to 68 distinct cards with 75 atlas source records (overlap with card sources; do not add counts as unique references).
+- 378 of 1,080 condition-pathway slots are linked to preliminary card evidence. 702 remain UNSEARCHED, and all 1,080 remain OPEN. Card linkage is not an independent pathway search, claim-by-claim verification, or qualified approval.
+- Every card records the lowest supported useful-action tier, boundary of care, missing-supply plan and review priority. T1: 64; T2: 3; T3: 26; T4: 17. Recognition, prevention or referral alone may be the useful action. Tier does not establish a cure, complete treatment or availability in the field.
+- Review priorities: 55 critical, 51 high, 4 standard. Priority is editorial safety-review order, not a patient triage score.
+- 12 targeted claim revisions across nine cards recorded in [priority claim revision log](priority_claim_revision_log.json).
+- 110 photographic/illustration briefs; zero accepted assets or qualified approvals.
+- All 24 structural tests passed in the pure JavaScript builder. All five generated outputs were regenerated and matched their committed contents exactly. Tests cover all 120 condition IDs, resource screens, atlas references, HTML links, draft gate, and deterministic output. The full Node CLI, browser interaction, integrated print layout, and visual asset QA have not been executed on a checkout.
+- The medical review branch is isolated from the existing reader and publication baseline.
+
+## Artifact map
+
+- [Candidate cards](candidate_cards.json)
+- [Condition and pathway register](condition_pathway_register.json)
+- [Resource-first atlas JSON](resource_atlas.json) / [Markdown atlas](RESOURCE_FIRST_MEDICAL_ATLAS.md)
+- [All-age pathway requirements](ALL_AGE_MEDICAL_PATHWAY_REVIEW.md)
+- [Regional disease inventory](REGIONAL_DISEASE_AND_NATURAL_REMEDY_INDEX.md)
+- [Essential treatment continuity](MEDICAL_CONTINUITY_AND_RECONSTRUCTION.md)
+- [Builder](build_review.cjs)
+- [Offline HTML reader](review/medical_review.html) / [Markdown manuscript](review/medical_review.md)
+- [Visual register](review/visual_production_register.csv) / [Pathway queue](review/pathway_review_queue.csv) / [Validation report](review/validation_report.json)
+
+## Remaining remote research (no owner CLI requirement)
+
+1. Continue the independent nine-pathway searches, recording both positive and negative findings, exact indications, preparations, relevant human evidence, regional availability and exclusions. Do not close a slot simply because its card exists.
+2. Prioritize the 55 critical cards and child/infant safety, especially emergency recognition, dehydration, respiratory distress, fever in young infants, poisoning, diabetes and infant feeding. Verify quantitative claims and preparation-specific limits against authoritative sources. Preserve actual local species restrictions, seasonality, lookalikes, contamination and sustainability. No wild resource is an approved harvesting or dosing instruction.
+3. Preserve separate distinctions between symptom relief, disease treatment, nutrition, prevention, stabilization and historical pharmaceutical reconstruction. Never imply a raw biological source can replace a regulated product. Require qualified review and avoid unsafe improvised manufacturing or medicinal dosing.
+4. Maintain the canonical JSON, synchronized pathway links and atlas. Run the draft tests, regenerate, commit and read back all artifacts at each checkpoint. Do not fabricate completed reviews or move unresolved evidence to the owner.
+
+## Actual local-workstation dependency
+
+Remote GitHub connector edits and read-back succeed. An attempt to use Git from the isolated execution environment failed because it could not resolve github.com. Thus the exact remote checkout, full Node command wrapper, actual browser and integrated print rendering, local publication QA and the registered ComfyUI/backend image pipeline have not been verified here. These are specific workstation-dependent tasks; the remaining research does not require that workstation.
+
+The parent publication branch's owner directives and visual standard remain authoritative: authentic photographic evidence is preferred, actual clinical and botanical identification images require verified provenance, and the registered local pipeline governs any permitted original photorealistic production. OD-2026-12-06-B prohibits chapter reconstruction, batch image production and merging before the owner gate. Do not bypass that gate. No medical image generation, chapter integration or publication is authorized by this draft alone. Qualified clinical, pharmacy, pediatric, nutrition and botanical review as applicable is a separate human requirement, not a CLI capability.
+
+## Deferred local-stage verification commands
+
+Use these only when the local verification stage is reached. Preserve unrelated work. Inspect the branch and worktree; do not reset, discard changes or merge. If the proposed worktree path exists, use an unused path.
 
 ```sh
 git status --short
@@ -40,24 +60,4 @@ node project/research/medical-continuity/build_review.cjs --test
 node project/research/medical-continuity/build_review.cjs --check
 ```
 
-Node.js 18+ is required for the builder; no npm dependencies. If the proposed worktree path exists, use an unused path. If the branch moved after this handoff, compare the verified checkpoint to the new head and inspect the diff; do not reset or discard work. Before modifying the worktree, create a new continuation branch. Open project/research/medical-continuity/review/medical_review.html locally. Verify desktop, mobile, keyboard access, offline navigation, anchor links, print layout, and visible draft warnings. These checks are outstanding.
-
-## 4. Next execution sequence (owner priority: families and children)
-1. Inventory the currently active manuscript, chapter allocator, approved medical/first aid/water/foraging content, and image production rules. Reconcile existing chapter IDs and accepted plates; preserve them. Do not replace or duplicate accepted content. The medical workstream is staged separately from the wider visual remediation.
-2. Verify the first 34 cards claim by claim, including all quantities, temperatures, first-aid actions, age restrictions, emergency escalation, medicines and excluded alternatives. Record authoritative sources, dates, exact indication and formulation, relevant study population, limitations and reviewer disposition. Archive permissible evidence metadata; retain licensing. Give priority to infant feeding, diarrhea/dehydration, respiratory distress, fever in young infants, poisoning, hypoglycemia and insulin supply interruption. Review ORS measurements and low-resource containers explicitly. Do not treat these drafts as approved instructions.
-3. Extend every condition using the nine-pathway matrix. Search for plausible plants, food, animals, fungi/microbes, minerals, physical care, environmental control, medicine continuity and historical reconstruction; do not narrowly assume a botanical answer. Record negative findings rather than inventing cures. Maintain stable IDs, split grouped diagnoses and add symptom-first entries as evidence warrants. Treat UNSEARCHED as work pending, not no evidence; DRAFT_CARD_LINKED is not independently evidence-verified.
-4. Perform a clinical and botanical red-team pass. Include newborns, infants, toddlers, school-age children and adolescents, pregnancy, lactation, older adults and relevant chronic conditions. Require intervention-specific safety, dosing or preparation validity where established, and no extrapolation from adult herbal evidence. Put life-threatening emergencies before symptom remedies. Require qualified medical/pharmacy, pediatric, nutrition and botanical specialists as appropriate. Do not publish dangerous historical recipes, crude extracts, or uncontrolled sterile manufacture. Animal-derived insulin belongs in specialist infrastructure research, not a home-treatment procedure.
-5. Produce real-world photographic sequences and verified field-identification references using the existing visual production standard. Never generate plant-identification imagery as sole evidence, fake clinical photos or generic cartoons. For plants, verify actual Midwest species, habitat, phenology, collection/processing, winter access, safe parts, lookalikes, contaminants and conservation/legal constraints. Document source licenses, photographic provenance, hashes, accessibility captions and independent QA. Review each card's visual brief, adapting to primitive tools and no manufactured containers where relevant; do not imply a substitute for a missing essential item. Use trained models or explicitly labeled reviewed illustrations where actual clinical photography is unavailable or inappropriate.
-6. Develop 20–40-page review batches of clinically and visually validated content, with no arbitrary total page cap. Integrate symptom-first, diagnosis-first and available-resource indexes; add emergency recognition panels and limited-literacy visual sequences. Verify offline reader links, print proof, accessibility, preserved accepted pages, test results and source ledgers.
-7. Commit at each completed checkpoint. Maintain a persistent progress log, file list, test commands/results, source/claim status, blockers and next exact step. Update PR #14 or a linked continuation PR. Do not automatically release, merge or mark reviewed on the strength of an AI-only review. No paid services without explicit approval.
-
-## 5. Builder contract and limits
-Edit canonical JSON, not generated outputs. Preserve source IDs and condition/card mapping. For the current draft schema, re-synchronize pathway slots whenever card links change. The current builder intentionally rejects any claim of approval and has no release option; any future approval workflow needs explicit qualified reviewer evidence and separately reviewed schema changes. Rebuild with:
-```sh
-node project/research/medical-continuity/build_review.cjs
-node project/research/medical-continuity/build_review.cjs --check
-```
-A PASS establishes structural consistency only. It does not establish efficacy, safety, species-level field identification, clinical equivalence, or publication readiness.
-
-## 6. Current disposition
-Handoff ready for local integration and further research, not a finished medical encyclopedia. 77 of 120 groups have no authored candidate card yet; 945 pathway slots lack a recorded independent search; all 34 candidate cards require clinical review; no imagery generated or accepted; current full guide integration and local rendering pending. The 120 groups and 34 cards are counts, not proof of 120 treatments or 34 finished pages. Reassess completeness against evidence and field needs rather than a fixed page target.
+Node 18+; no npm dependencies. Verify the live reader's filtering, navigation, keyboard use, offline behavior, mobile and desktop layout, and print proof. A structural pass does not establish medical safety. Visual generation and chapter reconstruction remain gated; no paid service or acceptance claim. Reassess completeness against evidence and field needs, not an arbitrary page count.
