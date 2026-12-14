@@ -42,3 +42,8 @@ The orchestrator controls sequence, review boundaries, gates and cost. The asset
 ## Reconciliation with retained controls
 
 The [historical review status](../REVIEW_STATUS.md), [V01 visual standard](../../foundations/visual/V01_VISUAL_QUALITY_STANDARD.md), [legacy illustration backlog](../../foundations/visual/ILLUSTRATION_REPLACEMENT_BACKLOG.csv), [Neon diagnostics](../../master/neon/plate-visual-checks.csv) and specialist packets remain source records. For publication chapters, V01 dispositions 4 and 5 are read through this standard: an original photorealistic scene is the default; documentary photography is optional where it is available and compliant. Earlier rules requiring genuine photography, forbidding new generated imagery without authorization, or requiring leader annotations on photographs are withdrawn. Diagnostic specimen imagery and clinical depictions keep their specialist holds: no generated image may stand in for an identified specimen or a clinical presentation. The Gate A governance and research ledgers continue to define formal authority and independently qualified review.
+
+
+## Binding life-safety visual supplement (2026-12-13)
+
+The [Life-safety visual accuracy standard 1.0.0](LIFE_SAFETY_VISUAL_STANDARD.md) is mandatory for every new or revised instructional page. It adds non-compensatory requirements for accuracy, documentary origin, pediatric technique, true specimen identity, measurements, resources, human qualification and absence of mock/fallback art. A missing or invalid visual blocks its required instructional page and release. The stricter applicable requirement governs. This supplement does not change historical approvals or authorize production/merging.

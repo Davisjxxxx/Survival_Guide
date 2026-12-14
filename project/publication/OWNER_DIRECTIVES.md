@@ -339,3 +339,12 @@ Earlier owner reviews of Z04 (the water pilot, v1 and v2) were recorded only as 
 > The objective is a complete, professional, visually rich survival guide. It is not the indefinite refinement of a single asset.
 >
 > *(Phases 1–7 executed in full; deliverables published under `project/publication/architecture/` on review branch `review/visual-production-v1.2-20261205`. Stop at `VISUAL_PRODUCTION_ARCHITECTURE_AWAITING_OWNER_REVIEW`.)*
+
+
+---
+
+## OD-2026-12-13-MED-VIS · Life-safety imagery accuracy
+
+> Proceed and ensure rules are written to ensure imagery is accurate when created and never deviates to default mock imagery.  This must be in ghr guide to sage lives and must be accurate
+
+Implementation: [Life-safety visual accuracy standard 1.0.0](LIFE_SAFETY_VISUAL_STANDARD.md). The directive applies to every new/revised instructional visual, with additional medical, pediatric and specimen-specific requirements. It does not waive earlier visual acceptance, specialist review, publication or local-only production gates.

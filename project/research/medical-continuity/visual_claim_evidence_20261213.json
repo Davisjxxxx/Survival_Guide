@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-13",
+  "status": "DRAFT_ONLY",
+  "method": "Targeted review of currently retrieved official HTML source excerpts on 2026-12-13. Paraphrased claims only; not an exhaustive claim audit. No evidence of actual image accuracy, human clinical approval, or independent review of all condition pathways.",
+  "checks": [
+    {
+      "id": "LV-C01",
+      "cardId": "MC01",
+      "sourceId": "WHO_ORS",
+      "section": "WHO cholera outbreaks Q&A — treatment and making ORS",
+      "sourceUrl": "https://www.who.int/news-room/questions-and-answers/item/cholera-outbreaks",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Emergency sugar/salt/water fallback proportions are supported. Calibrated measurements, separate packaged ORS and urgent escalation remain essential.",
+      "visualAcceptance": "Verify actual vessel capacity and level measure; do not generate numbers or assume household spoons are standardized.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C02",
+      "cardId": "MC04",
+      "sourceId": "SINUS",
+      "section": "CDC How to Safely Rinse Sinuses, Nov 16 2026 — use distilled, sterile, or boiled water",
+      "sourceUrl": "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html",
+      "accessed": "2026-12-13",
+      "screenedFinding": "CDC supports sterile/distilled or appropriately boiled/cooled tap water for nasal irrigation; ordinary drinking-water claims do not suffice.",
+      "visualAcceptance": "Real verified water label and preparation; distinguish infant drops/suction from adult rinsing.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C03",
+      "cardId": "MC05",
+      "sourceId": "FEVER",
+      "section": "AAP Fever and Your Baby — Fever in newborns",
+      "sourceUrl": "https://www.healthychildren.org/english/health-issues/conditions/fever/pages/fever-and-your-baby.aspx?form=HealthyChildren",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Age three months or younger and rectal temperature at least 38 C warrants immediate medical contact even without other symptoms.",
+      "visualAcceptance": "Verified thermometer with accurate unit; threshold typeset outside image; no synthetic fever or sick-infant depiction.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C04",
+      "cardId": "MC07",
+      "sourceId": "FDA",
+      "section": "FDA emergency insulin guidance — storage and effectiveness, special storage/pumps",
+      "sourceUrl": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Follow exact product instructions and protect from freezing and heat. FDA lists special product and pump limits; no universal storage time applies to every formulation.",
+      "visualAcceptance": "Actual compatible label and device, pharmacist approval, no invented concentration or arbitrary dose.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C05",
+      "cardId": "MC07",
+      "sourceId": "DKA",
+      "section": "CDC DKA — testing and treatment",
+      "sourceUrl": "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Elevated ketones and serious DKA signs warrant immediate emergency treatment; insulin is required to reverse the condition.",
+      "visualAcceptance": "No visual suggestion that hydration, wild plant or raw pancreas is sufficient. Monitoring and emergency cue remain distinct.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C06",
+      "cardId": "MC11",
+      "sourceId": "AHA24",
+      "section": "2024 AHA/Red Cross first aid guidelines — First Aid Cooling of Thermal Burns",
+      "sourceUrl": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Immediate cooling with clean running water is supported; guideline allows 5–20 minutes and calls for monitoring preadolescent children for hypothermia.",
+      "visualAcceptance": "Real localized cooling on training model; keep rest of body warm. No generic entire-body cold bath for minor burns.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C07",
+      "cardId": "MC14",
+      "sourceId": "AHA24",
+      "section": "2024 AHA/Red Cross first aid guidelines — exertional hyperthermia and heatstroke",
+      "sourceUrl": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Heat-related altered mental status requires emergency activation and immediate active cooling; active alternative methods are supported where immersion unavailable.",
+      "visualAcceptance": "No unattended immersion; actual cooling technique and airway supervision; differentiate heatstroke from fever.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C08",
+      "cardId": "MC15",
+      "sourceId": "FEED",
+      "section": "CDC Questions About Infant Feeding in Emergencies, Aug 12 2026 — powdered formula",
+      "sourceUrl": "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs.html",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Ready-to-feed formula is preferred during emergency formula feeding; safe water and cleaning are prerequisites when powder is unavoidable.",
+      "visualAcceptance": "Actual ready-to-feed package distinct from powder; no adding water to ready-to-feed.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C09",
+      "cardId": "MC15",
+      "sourceId": "FORM",
+      "section": "CDC Prepare and Store Powdered Infant Formula in an Emergency — Remember",
+      "sourceUrl": "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Exact product-directed proportions and clean food-grade container required; homemade formula is not recommended.",
+      "visualAcceptance": "Actual product instructions and real scoop/measure; no universal scoop rule, unsafe water or invented formula.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C10",
+      "cardId": "MC18",
+      "sourceId": "LICE",
+      "section": "NHS Head lice and nits — wet combing",
+      "sourceUrl": "https://www.nhs.uk/conditions/head-lice-and-nits/?nobeta=true",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Wet combing includes shampoo, conditioner, complete roots-to-ends pass, second pass, repeated scheduled days and follow-up check.",
+      "visualAcceptance": "Real fine comb on training hair; schedule verified separately. No fake lice photo or insecticidal home mixture.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C11",
+      "cardId": "MC25",
+      "sourceId": "SCABCL",
+      "section": "CDC Clinical Care of Scabies — alternative medications",
+      "sourceUrl": "https://www.cdc.gov/scabies/hcp/clinical-care/",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Compounded sulfur in an appropriate ointment base is a recognized alternative, including for certain young infants under medical direction.",
+      "visualAcceptance": "Actual compounded product, no raw mineral or household formulation. Dermatology/pharmacy review required.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C12",
+      "cardId": "MC55",
+      "sourceId": "AHA_PBLS2025",
+      "section": "2025 AHA/AAP pediatric basic life support — top messages and 6.3",
+      "sourceUrl": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Updated responsive obstruction techniques differ by infant/older child; infant chest thrust uses heel of one hand. New infant CPR recommendations remove the older two-finger method.",
+      "visualAcceptance": "Separate real training manikin sequences for responsive and unresponsive cases; never reuse outdated photographic instruction.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C13",
+      "cardId": "MC13",
+      "sourceId": "TICK2026",
+      "section": "CDC What to Do After a Tick Bite, June 9 2026 — How to remove a tick",
+      "sourceUrl": "https://www.cdc.gov/ticks/after-a-tick-bite/",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Prompt removal with fine-tipped tweezers preferred; ordinary tweezers or fingers permitted if unavailable, with near-skin grip and steady pull.",
+      "visualAcceptance": "Real near-skin contact, no squeezing of abdomen; authentic species reference only.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C14",
+      "cardId": "MC12",
+      "sourceId": "OAT",
+      "section": "AAD Poison ivy, oak, sumac — treat the rash",
+      "sourceUrl": "https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/treat-rash",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Cool compresses and colloidal oatmeal can relieve itch; washing contaminated objects with protected hands reduces exposure.",
+      "visualAcceptance": "Actual washing/clean cloth and prepared colloidal product; not a claim that wild plant poultices cure the rash.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C15",
+      "cardId": "MC22",
+      "sourceId": "WATER",
+      "section": "CDC How to Make Water Safe in an Emergency, Sept 19 2024 — Boil and chemical contamination",
+      "sourceUrl": "https://www.cdc.gov/water-emergency/about/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fhealthywater%2Femergency%2Fmaking-water-safe.html",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Cloudy water clarification precedes boiling; rolling boil timing and clean covered storage supported. Chemical/fuel/radioactive contamination cannot be treated by ordinary boiling or disinfection.",
+      "visualAcceptance": "Real distinct clarification and boiling stages, reliable heat-safe vessel; never present clear water as proof of potability.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    },
+    {
+      "id": "LV-C16",
+      "cardId": "MC67",
+      "sourceId": "BOTPRE",
+      "section": "CDC Botulism Prevention, Feb 26 2026 — Foodborne botulism",
+      "sourceUrl": "https://www.cdc.gov/botulism/prevention/index.html",
+      "accessed": "2026-12-13",
+      "screenedFinding": "Low-acid food canning requires validated pressure canning; toxin cannot be detected by sight, odor or taste.",
+      "visualAcceptance": "Actual correct pressure canner; do not substitute boiling-water pot or ordinary jar image as proof of safety.",
+      "status": "SOURCE_SCREENED_NOT_QUALIFIED_APPROVED",
+      "reviewer": null
+    }
+  ],
+  "changes": [
+    {
+      "id": "MC55",
+      "field": "actions",
+      "before": "If coughing effectively, encourage coughing and monitor. For severe obstruction, activate emergency response and use age-specific first aid: up to five back blows alternating with five chest thrusts for infants, or five abdominal thrusts for older children, following trained technique. If unresponsive, start CPR as trained and follow emergency dispatcher directions.",
+      "after": "If the infant or child can cough effectively, allow coughing and observe for severe obstruction. For severe obstruction, activate emergency response. Follow the 2025 AHA/AAP age-specific technique: repeated cycles of five back blows and five chest thrusts for a responsive infant, or five back blows and five abdominal thrusts for a responsive older child, until the object clears or the person becomes unresponsive. The infant chest thrust uses the heel of one hand under current guidance; no abdominal thrusts in infants. If unresponsive, start CPR beginning with compressions as trained; remove only a visible object when opening the airway. Follow dispatcher instructions.",
+      "reason": "Bind to current 2025 age-specific AHA/AAP first-aid guidance rather than a generic technique description.",
+      "sourceIds": [
+        "AHA_PBLS2025"
+      ]
+    },
+    {
+      "id": "MC55",
+      "field": "visualBrief",
+      "before": "Dedicated infant and child training manikin photo sequences; independent certified first-aid review of hand placement before release.",
+      "after": "Actual instructor-approved photo sequence on separate infant and older-child manikins. 2025 AHA/AAP: distinguish effective coughing from severe obstruction, back blows then heel-of-one-hand chest thrusts for a responsive infant, and back blows then abdominal thrusts for an older child. Separate unresponsive CPR training; infant CPR uses the one-hand or two-thumb encircling technique, not the obsolete two-finger compression method. A qualified instructor verifies every contact point, body orientation and sequence against the current guideline before publication.",
+      "reason": "Prevent legacy two-finger imagery and conflation of responsive chest thrusts with CPR.",
+      "sourceIds": [
+        "AHA_PBLS2025"
+      ]
+    },
+    {
+      "id": "MC13",
+      "field": "resources",
+      "before": "Fine-tipped tweezers, soap and water, date/location log.",
+      "after": "Clean fine-tipped tweezers preferred; regular tweezers or fingers may be used if fine-tipped tweezers are unavailable, per CDC. Safe water, soap and exposure log.",
+      "reason": "CDC explicitly supports a no-specialized-tool alternative.",
+      "sourceIds": [
+        "TICK2026"
+      ]
+    },
+    {
+      "id": "MC13",
+      "field": "actions",
+      "before": "Remove promptly by gripping near the skin and pulling steadily upward. Clean skin and hands. Note exposure and monitor for illness. Seek advice about whether prevention/treatment is indicated.",
+      "after": "Remove an attached tick promptly. Grip it as near the skin as possible using clean fine-tipped tweezers; if unavailable, CDC permits regular tweezers or fingers, gripping close to skin without squeezing the tick's body. Pull steadily away from the skin, without twisting or jerking. Clean the bite area and hands. Note exposure and monitor for illness; ask about indicated prevention or treatment.",
+      "reason": "Improve wilderness utility and preserve safe removal mechanism.",
+      "sourceIds": [
+        "TICK2026"
+      ]
+    },
+    {
+      "id": "MC13",
+      "field": "visualBrief",
+      "before": "Macro photograph of tick model with correct tweezer grip; verify anatomical accuracy, avoid fabricated rash diagnosis plates.",
+      "after": "Verified specimen photograph plus real training sequence: close-to-skin grip and steady removal using clean fine-tipped tweezers; separate regular-tweezers/finger alternative as CDC permits when preferred tool is unavailable. Do not show pressure on the tick abdomen, burning, smothering, twisting or invented tick anatomy. A qualified reviewer verifies all contact points.",
+      "reason": "Show the real supported lower-resource alternative rather than requiring carried gear.",
+      "sourceIds": [
+        "TICK2026"
+      ]
+    },
+    {
+      "id": "MC13",
+      "field": "resourceScreen",
+      "before": {
+        "tier": "T3",
+        "careBoundary": "MECHANICAL_ACTION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Suitable fine-tipped tweezers or other verified removal instrument; otherwise obtain help promptly, never use heat or chemicals.",
+        "reviewPriority": "HIGH"
+      },
+      "after": {
+        "tier": "T1",
+        "careBoundary": "MECHANICAL_ACTION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Remove promptly with clean fine-tipped tweezers if present; CDC permits regular tweezers or fingers if unavailable. Grip close to skin and avoid squeezing body. No heat, chemicals or invented device. Obtain care for concerning symptoms.",
+        "reviewPriority": "HIGH"
+      },
+      "reason": "Reflect documented no-specialized-tool option.",
+      "sourceIds": [
+        "TICK2026"
+      ]
+    }
+  ]
+}
