@@ -123,6 +123,62 @@
     "WATER": {
       "title": "CDC — Make water safe in an emergency",
       "url": "https://www.cdc.gov/water-emergency/about/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fhealthywater%2Femergency%2Fmaking-water-safe.html"
+    },
+    "PIN": {
+      "title": "CDC — Preventing pinworm infection",
+      "url": "https://www.cdc.gov/pinworm/prevention/index.html"
+    },
+    "PIN2": {
+      "title": "CDC — Clinical overview of pinworm infection",
+      "url": "https://www.cdc.gov/pinworm/hcp/clinical-overview/index.html"
+    },
+    "SCAB": {
+      "title": "CDC — Treatment of scabies",
+      "url": "https://www.cdc.gov/scabies/treatment/"
+    },
+    "PINK": {
+      "title": "CDC — How to treat pink eye",
+      "url": "https://www.cdc.gov/conjunctivitis/treatment/"
+    },
+    "PINK2": {
+      "title": "CDC — Preventing pink eye",
+      "url": "https://www.cdc.gov/conjunctivitis/prevention/index.html"
+    },
+    "HFMD": {
+      "title": "CDC — Hand, foot and mouth disease",
+      "url": "https://www.cdc.gov/hand-foot-mouth/about/"
+    },
+    "ECZ": {
+      "title": "AAP — Eczema control in children",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/skin/Pages/How-to-Treat-and-Control-Eczema-Rashes-in-Children.aspx"
+    },
+    "RSV": {
+      "title": "CDC — RSV symptoms and care",
+      "url": "https://www.cdc.gov/rsv/symptoms/index.html"
+    },
+    "CROUP": {
+      "title": "AAP — Severe croup and hospital care",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Severe-Cases-of-Croup.aspx"
+    },
+    "RAB": {
+      "title": "CDC — Rabies prevention and when to seek care",
+      "url": "https://www.cdc.gov/rabies/when-to-seek-care/"
+    },
+    "RAB2": {
+      "title": "CDC — Rabies post-exposure prophylaxis guidance",
+      "url": "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html"
+    },
+    "MEAS": {
+      "title": "CDC — What to do if measles sick or exposed",
+      "url": "https://www.cdc.gov/measles/if-sick-exposed/"
+    },
+    "IRON": {
+      "title": "NIH ODS — Iron",
+      "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+    },
+    "CRAN": {
+      "title": "NCCIH — Botanicals and evidence, cranberry",
+      "url": "https://www.nccih.nih.gov/health/providers/digest/Spotlight-on-Herbs-and-Other-Botanicals-science"
     }
   },
   "cards": [
@@ -692,6 +748,270 @@
         "conventional"
       ],
       "visualBrief": "Real outdoor placement photo with measured distance, doors/windows/vents and detector; cross-link shelter/heat chapter."
+    },
+    {
+      "id": "MC24",
+      "conditions": [
+        "D70"
+      ],
+      "title": "Pinworm infection",
+      "recognition": "Anal itching, often at night; suspected household infection",
+      "role": "prevent spread and reinfection; treatment continuity",
+      "resources": "Safe water, soap, clean underwear and bedding; validated medicines.",
+      "actions": "Wash hands after toilet use and diaper changes and before food. Keep nails short, avoid scratching and nail-biting, bathe in the morning, change clothing and launder without shaking contaminated items. Arrange confirmation and appropriate treatment for affected household members and caregivers together.",
+      "pediatric": "Childcare spread is common. Young children and pregnancy require specific medication advice; keep all medicines locked away.",
+      "escalate": "Persistent symptoms, severe abdominal symptoms or uncertainty require assessment.",
+      "limits": "Hygiene reduces spread but is not an established substitute for anthelmintic treatment. Do not use concentrated wormwood, black walnut or raw animal medicines.",
+      "sources": [
+        "PIN",
+        "PIN2"
+      ],
+      "pathways": [
+        "environment",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Real handwashing and clean-linen photos; separate clinical diagnostic information from reader instructions."
+    },
+    {
+      "id": "MC25",
+      "conditions": [
+        "D69"
+      ],
+      "title": "Suspected scabies",
+      "recognition": "Intense itching or new skin rash after close contact",
+      "role": "prevent transmission; definitive medicine access",
+      "resources": "Clean clothing and bedding, sealable bags for unwashable items, medical assessment.",
+      "actions": "Arrange treatment using an appropriate prescribed scabicide. Avoid close skin contact until treatment is completed; notify close contacts. Hot laundering and drying can help remove mites from bedding and clothes; items that cannot be washed can be sealed for at least 72 hours to one week.",
+      "pediatric": "Infants and children have different affected areas and medicine restrictions; obtain pediatric treatment instructions.",
+      "escalate": "Skin sores, suspected bacterial infection, widespread crusting or worsening symptoms need prompt care.",
+      "limits": "Laundry alone does not cure a person. No pesticide spray, veterinary treatment, or untested homemade mite preparation.",
+      "sources": [
+        "SCAB"
+      ],
+      "pathways": [
+        "environment",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photograph labeled laundry separation and sealed bag with date label; no generated diagnostic rash photo."
+    },
+    {
+      "id": "MC26",
+      "conditions": [
+        "D64"
+      ],
+      "title": "Red or irritated eye (pink eye)",
+      "recognition": "Eye redness, discharge or irritation",
+      "role": "symptom relief and infection prevention",
+      "resources": "Clean cloths, safe water, soap; appropriate eye care.",
+      "actions": "Wash hands and gently wipe discharge from around the eye using a clean wet cloth. Do not share towels or eye products. A cool clean compress may relieve discomfort; stop contact lens use during illness. Arrange examination when cause or severity is uncertain.",
+      "pediatric": "Newborns with pink eye need immediate medical assessment. Keep small children from rubbing eyes and sharing cloths.",
+      "escalate": "Eye pain, light sensitivity, reduced vision, intense redness or worsening illness: prompt care.",
+      "limits": "No herbal eye drops, breast milk, raw honey or contaminated water in the eye. Some cases need specific antimicrobial treatment.",
+      "sources": [
+        "PINK",
+        "PINK2"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photograph clean external wiping and separate cloths; clinician checks no direct improvised instillation into eye."
+    },
+    {
+      "id": "MC27",
+      "conditions": [
+        "D63"
+      ],
+      "title": "Hand, foot and mouth disease",
+      "recognition": "Fever, painful mouth sores and hand/foot rash",
+      "role": "support hydration; reduce spread",
+      "resources": "Safe liquids, suitable food, handwashing and cleaning supplies.",
+      "actions": "Most cases resolve with supportive care. Help the child drink regularly; use safe age-appropriate food and avoid anything that worsens mouth pain. Wash hands and clean frequently touched items.",
+      "pediatric": "Painful swallowing can reduce drinking; monitor wet diapers/urine and behavior. Never give aspirin to children.",
+      "escalate": "Poor drinking, dehydration, severe illness or worsening symptoms need medical assessment.",
+      "limits": "No herbal antiviral cure; no caustic or concentrated numbing mouth remedies.",
+      "sources": [
+        "HFMD",
+        "DEHY"
+      ],
+      "pathways": [
+        "nutrition",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photograph safe drinks and handwashing; use reviewed clinical reference photography only for rash recognition."
+    },
+    {
+      "id": "MC28",
+      "conditions": [
+        "D66"
+      ],
+      "title": "Childhood eczema",
+      "recognition": "Dry, itchy, irritated recurring skin",
+      "role": "skin barrier support; symptom control",
+      "resources": "Lukewarm safe water, fragrance-free suitable cleanser, verified thick moisturizer, soft clothing.",
+      "actions": "Use gentle short bathing with lukewarm water, pat dry and apply suitable moisturizer while skin is damp. Reduce irritating detergents, fragrances and smoke. Continue prescribed skin treatment as directed.",
+      "pediatric": "Choose infant/child-safe products; avoid concentrated oils and rough scrubbing. Skin infection needs assessment.",
+      "escalate": "Rapidly worsening rash, painful skin, fever, weeping or suspected infection: prompt evaluation.",
+      "limits": "No unvalidated homemade plant oils or poultices; eczema has no established universal wild cure.",
+      "sources": [
+        "ECZ",
+        "OILS"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photograph fragrance-free supplies and soft fabric; use a training model for application steps."
+    },
+    {
+      "id": "MC29",
+      "conditions": [
+        "D59"
+      ],
+      "title": "RSV and bronchiolitis warning signs",
+      "recognition": "Cough, congestion, breathing effort or reduced feeding",
+      "role": "supportive care; recognize respiratory emergency",
+      "resources": "Safe fluids/feeds, clean nasal suction supplies, access to respiratory care.",
+      "actions": "Help maintain hydration when swallowing safely; gentle nasal saline/suction may help congestion. Observe breathing and feeding; seek care when symptoms worsen. Severe disease may require hospital support.",
+      "pediatric": "Infants can become ill without obvious fever. Poor feeding and abnormal breathing are important signals.",
+      "escalate": "Difficulty breathing, blue/gray lips, breathing pauses, inability to drink or marked deterioration: emergency.",
+      "limits": "No wild remedy replaces oxygen or clinical respiratory care; do not give adult cough preparations or essential oils to infants.",
+      "sources": [
+        "RSV",
+        "COLD",
+        "DEHY"
+      ],
+      "pathways": [
+        "physical",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Clinician-reviewed breathing signs on age-appropriate training illustrations; no simulated diagnostic photographs."
+    },
+    {
+      "id": "MC30",
+      "conditions": [
+        "D58"
+      ],
+      "title": "Croup warning signs",
+      "recognition": "Barking cough; noisy breathing (stridor)",
+      "role": "recognition; emergency treatment continuity",
+      "resources": "Caregiver, calm environment and access to clinical care.",
+      "actions": "Keep child with caregiver and minimize distress while arranging assessment. Do not delay urgent treatment if breathing becomes difficult. Hospital treatments may include prescribed corticosteroids and nebulized epinephrine, according to clinician assessment.",
+      "pediatric": "Stridor with breathing struggle or drooling may signify serious airway obstruction; never force a distressed child to swallow a remedy.",
+      "escalate": "Increasing stridor, inability to speak due to breathlessness, blue lips, struggling to breathe or trouble swallowing: emergency.",
+      "limits": "No hot steam treatment, concentrated oils, herbs or homemade nebulizer substitutes for emergency airway care.",
+      "sources": [
+        "CROUP",
+        "OILS"
+      ],
+      "pathways": [
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Use clinician-approved caregiver posture and emergency recognition panels; avoid staged distress photographs."
+    },
+    {
+      "id": "MC31",
+      "conditions": [
+        "D47",
+        "D110"
+      ],
+      "title": "Possible rabies exposure or animal bite",
+      "recognition": "Mammal bite, scratch or uncertain bat contact",
+      "role": "prevent infection; urgent medical continuity",
+      "resources": "Soap, safe water, dressing, exposure notes and access to public health/medical care.",
+      "actions": "Wash bite/scratch wounds immediately and thoroughly with soap and water for 15 minutes. Seek urgent professional assessment for rabies risk and other injury/infection. Record the animal and circumstances without risking another exposure.",
+      "pediatric": "Children may not report a bite or bat exposure; seek assessment when contact is uncertain. Rabies post-exposure prophylaxis is appropriate for all ages when indicated.",
+      "escalate": "Severe injury or bleeding: emergency. Any possible rabies exposure needs prompt assessment before symptoms appear.",
+      "limits": "Washing does not replace indicated vaccination and immune globulin. No herbal antirabies cure, home inoculation or unsafe animal capture.",
+      "sources": [
+        "RAB",
+        "RAB2"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photograph safe wound washing on training model; avoid handling wild animals; illustrate exposure report card."
+    },
+    {
+      "id": "MC32",
+      "conditions": [
+        "D61"
+      ],
+      "title": "Suspected measles",
+      "recognition": "Fever, cough, runny nose, red eyes and later rash",
+      "role": "infection containment; supportive care; urgent clinical access",
+      "resources": "Separate space, safe drinking supplies, communication and immunization records.",
+      "actions": "Contact a healthcare/public-health professional promptly and call ahead before arriving for care to avoid exposing others. Separate ill people from susceptible contacts; support fluids if safe. Maintain vaccination continuity.",
+      "pediatric": "Babies and young children are vulnerable to complications. Do not self-dose vitamin A or use it as a vaccination substitute.",
+      "escalate": "Breathing difficulty, dehydration, severe weakness, confusion, blue color or poor feeding: emergency. Arrange care even if symptoms initially seem mild.",
+      "limits": "No established wild cure; no homemade vaccine or intentional exposure.",
+      "sources": [
+        "MEAS"
+      ],
+      "pathways": [
+        "environment",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Use verified public-health graphics for isolation and call-ahead; any clinical images require rights and specialist review."
+    },
+    {
+      "id": "MC33",
+      "conditions": [
+        "D21"
+      ],
+      "title": "Iron deficiency prevention and support",
+      "recognition": "Restricted diet; fatigue or pallor; suspected anemia",
+      "role": "prevent and correct nutritional deficiency when confirmed",
+      "resources": "Safely cooked meat, beans, lentils and appropriate vitamin C foods; verified supplements if prescribed.",
+      "actions": "Build a varied diet with iron-containing foods. Animal foods contain more readily absorbed heme iron; beans and other plants provide nonheme iron, whose absorption can improve alongside vitamin C foods. Confirm suspected anemia and cause before treating.",
+      "pediatric": "Iron is important for development. Use age-appropriate complementary foods and pediatric advice; lock up iron supplements because overdose can be fatal.",
+      "escalate": "Severe weakness, fainting, breathing difficulty, bleeding or suspected supplement overdose: urgent or emergency care.",
+      "limits": "Not all anemia is iron deficiency. Ongoing bleeding, malabsorption and severe anemia need definitive care; no metal scrap or raw organ dosing.",
+      "sources": [
+        "IRON",
+        "VC"
+      ],
+      "pathways": [
+        "nutrition",
+        "animal",
+        "botanical",
+        "conventional"
+      ],
+      "visualBrief": "Photograph safely cooked examples and age-safe textures; verify any regional wild food species and nutrient claims separately."
+    },
+    {
+      "id": "MC34",
+      "conditions": [
+        "D18",
+        "D19"
+      ],
+      "title": "Cranberry: prevention versus active UTI",
+      "recognition": "Recurrent urinary tract infections versus current urinary pain, fever or flank pain",
+      "role": "possible recurrence prevention; no acute cure",
+      "resources": "Defined cranberry foods/products; safe hydration; diagnostic and antibiotic access.",
+      "actions": "Some evidence supports cranberry products for reducing recurrent symptomatic UTIs in selected populations. It is not a treatment for an existing UTI. Seek assessment of current urinary symptoms and indicated care.",
+      "pediatric": "Pediatric recurrence needs clinical assessment; do not assume a wild berry or adult supplement provides effective or safe child dosing.",
+      "escalate": "Fever with urinary symptoms, back/flank pain, vomiting, pregnancy or illness in a young child: urgent assessment.",
+      "limits": "True cranberry species and product formulation matter. Do not infer a dose, prevention benefit or acute treatment from appearance of a wild plant.",
+      "sources": [
+        "CRAN"
+      ],
+      "pathways": [
+        "botanical",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Verified true cranberry plant and fruit photographs paired with labeled commercial product; no visual equivalence claim; regional taxonomy review pending."
     }
   ]
 }
