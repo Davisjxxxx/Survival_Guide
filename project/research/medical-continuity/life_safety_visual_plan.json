@@ -343,16 +343,17 @@
       "sourceIds": [
         "TICK",
         "LYME",
-        "AHA"
+        "AHA",
+        "TICK2026"
       ],
-      "canonicalBrief": "Macro photograph of tick model with correct tweezer grip; verify anatomical accuracy, avoid fabricated rash diagnosis plates.",
+      "canonicalBrief": "Verified specimen photograph plus real training sequence: close-to-skin grip and steady removal using clean fine-tipped tweezers; separate regular-tweezers/finger alternative as CDC permits when preferred tool is unavailable. Do not show pressure on the tick abdomen, burning, smothering, twisting or invented tick anatomy. A qualified reviewer verifies all contact points.",
       "context": {
-        "tier": "T3",
+        "tier": "T1",
         "careBoundary": "MECHANICAL_ACTION_AND_CLINICAL_ACCESS",
-        "absencePlan": "Suitable fine-tipped tweezers or other verified removal instrument; otherwise obtain help promptly, never use heat or chemicals.",
+        "absencePlan": "Remove promptly with clean fine-tipped tweezers if present; CDC permits regular tweezers or fingers if unavailable. Grip close to skin and avoid squeezing body. No heat, chemicals or invented device. Obtain care for concerning symptoms.",
         "reviewPriority": "HIGH"
       },
-      "acceptanceFocus": "Authentic tick/specimen and verified real training removal; grip at skin level with suitable tool, no burning, smothering or generated species image.",
+      "acceptanceFocus": "Authentic identified tick and real training demonstration: near-skin grip, steady pull away, do not squeeze abdomen. Show preferred tweezers and CDC-permitted regular tweezers or fingers as a distinct lower-resource option; no generated tick.",
       "state": "BLOCKED_NO_APPROVED_ASSET",
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
@@ -1416,16 +1417,17 @@
       ],
       "sourceIds": [
         "CHOKE",
-        "INFCH"
+        "INFCH",
+        "AHA_PBLS2025"
       ],
-      "canonicalBrief": "Dedicated infant and child training manikin photo sequences; independent certified first-aid review of hand placement before release.",
+      "canonicalBrief": "Actual instructor-approved photo sequence on separate infant and older-child manikins. 2025 AHA/AAP: distinguish effective coughing from severe obstruction, back blows then heel-of-one-hand chest thrusts for a responsive infant, and back blows then abdominal thrusts for an older child. Separate unresponsive CPR training; infant CPR uses the one-hand or two-thumb encircling technique, not the obsolete two-finger compression method. A qualified instructor verifies every contact point, body orientation and sequence against the current guideline before publication.",
       "context": {
         "tier": "T1",
         "careBoundary": "TRAINED_FIRST_AID",
         "absencePlan": "Correct age-specific first-aid technique requires training, not equipment. No device or plant substitution; emergency response and CPR if unresponsive.",
         "reviewPriority": "CRITICAL"
       },
-      "acceptanceFocus": "Separate infant and older-child manikins, real trained demonstrator, correct orientation/contact points; no generated hand placement or conflation with infant CPR.",
+      "acceptanceFocus": "Use current 2025 AHA/AAP guidance. Separate responsive infant back blows and heel-of-one-hand chest thrusts from older-child back blows and abdominal thrusts. A separate unresponsive CPR scene must not use obsolete two-finger infant compressions. Require instructor-demonstrated real manikins, exact hand placement and age-specific sequence.",
       "state": "BLOCKED_NO_APPROVED_ASSET",
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
@@ -3287,12 +3289,13 @@
       ],
       "sourceIds": [
         "TICK",
-        "LYME"
+        "LYME",
+        "TICK2026"
       ],
-      "canonicalBrief": "Real macro photo series on model or authorized clinical image; distinguish tick from wound.",
+      "canonicalBrief": "Real macro photo sequence with correct near-skin grip and steady pull; separate preferred tool and CDC-permitted fingers/ordinary tweezers. No generated specimen or pressure on tick abdomen.",
       "context": {
         "availability": "STORED_OR_TRADE",
-        "evidenceBoundary": "Prompt mechanical removal of attached ticks.",
+        "evidenceBoundary": "Prompt removal of an attached tick; clean fine-tipped tweezers preferred. CDC permits regular tweezers or fingers if fine-tipped tweezers are unavailable.",
         "safetyAndExclusions": "Do not burn, coat or crush a tick on the skin. Removal is not proof no infection occurred; review symptoms and exposure."
       },
       "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
