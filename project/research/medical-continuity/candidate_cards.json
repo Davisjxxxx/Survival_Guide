@@ -591,6 +591,14 @@
     "PENHIST": {
       "title": "Ligon — Penicillin: its discovery and early development (2004)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15175995/"
+    },
+    "AHA_PBLS2025": {
+      "title": "AHA/AAP — 2025 Pediatric Basic Life Support, section 6.3 Foreign-Body Airway Obstruction",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support"
+    },
+    "TICK2026": {
+      "title": "CDC — What to Do After a Tick Bite, June 9, 2026",
+      "url": "https://www.cdc.gov/ticks/after-a-tick-bite/"
     }
   },
   "cards": [
@@ -982,26 +990,27 @@
       "title": "Attached tick and tickborne illness",
       "recognition": "Tick attached to skin; later fever or rash",
       "role": "exposure control; prevention",
-      "resources": "Fine-tipped tweezers, soap and water, date/location log.",
-      "actions": "Remove promptly by gripping near the skin and pulling steadily upward. Clean skin and hands. Note exposure and monitor for illness. Seek advice about whether prevention/treatment is indicated.",
+      "resources": "Clean fine-tipped tweezers preferred; regular tweezers or fingers may be used if fine-tipped tweezers are unavailable, per CDC. Safe water, soap and exposure log.",
+      "actions": "Remove an attached tick promptly. Grip it as near the skin as possible using clean fine-tipped tweezers; if unavailable, CDC permits regular tweezers or fingers, gripping close to skin without squeezing the tick's body. Pull steadily away from the skin, without twisting or jerking. Clean the bite area and hands. Note exposure and monitor for illness; ask about indicated prevention or treatment.",
       "pediatric": "An adult checks scalp, ears and hidden skin areas; age-specific prevention and medicines require review.",
       "escalate": "Fever, rash or worsening illness after exposure: prompt assessment. Early appropriate antibiotics treat most Lyme disease; other tickborne illnesses need distinct care.",
       "limits": "Do not use heat, petroleum jelly or chemical irritants to detach a tick; no established wild substitute for indicated antibiotics.",
       "sources": [
         "TICK",
         "LYME",
-        "AHA"
+        "AHA",
+        "TICK2026"
       ],
       "pathways": [
         "physical",
         "environment",
         "conventional"
       ],
-      "visualBrief": "Macro photograph of tick model with correct tweezer grip; verify anatomical accuracy, avoid fabricated rash diagnosis plates.",
+      "visualBrief": "Verified specimen photograph plus real training sequence: close-to-skin grip and steady removal using clean fine-tipped tweezers; separate regular-tweezers/finger alternative as CDC permits when preferred tool is unavailable. Do not show pressure on the tick abdomen, burning, smothering, twisting or invented tick anatomy. A qualified reviewer verifies all contact points.",
       "resourceScreen": {
-        "tier": "T3",
+        "tier": "T1",
         "careBoundary": "MECHANICAL_ACTION_AND_CLINICAL_ACCESS",
-        "absencePlan": "Suitable fine-tipped tweezers or other verified removal instrument; otherwise obtain help promptly, never use heat or chemicals.",
+        "absencePlan": "Remove promptly with clean fine-tipped tweezers if present; CDC permits regular tweezers or fingers if unavailable. Grip close to skin and avoid squeezing body. No heat, chemicals or invented device. Obtain care for concerning symptoms.",
         "reviewPriority": "HIGH"
       }
     },
@@ -2265,19 +2274,20 @@
       "recognition": "Unable to cough effectively, cry, speak or breathe; severe obstruction",
       "role": "Immediate mechanical airway first aid",
       "resources": "Trained caregiver, emergency communication and age-specific CPR training.",
-      "actions": "If coughing effectively, encourage coughing and monitor. For severe obstruction, activate emergency response and use age-specific first aid: up to five back blows alternating with five chest thrusts for infants, or five abdominal thrusts for older children, following trained technique. If unresponsive, start CPR as trained and follow emergency dispatcher directions.",
+      "actions": "If the infant or child can cough effectively, allow coughing and observe for severe obstruction. For severe obstruction, activate emergency response. Follow the 2025 AHA/AAP age-specific technique: repeated cycles of five back blows and five chest thrusts for a responsive infant, or five back blows and five abdominal thrusts for a responsive older child, until the object clears or the person becomes unresponsive. The infant chest thrust uses the heel of one hand under current guidance; no abdominal thrusts in infants. If unresponsive, start CPR beginning with compressions as trained; remove only a visible object when opening the airway. Follow dispatcher instructions.",
       "pediatric": "Infant positioning, head support and thrust placement differ from older-child care. Do not use abdominal thrusts on an infant. Obtain hands-on training.",
       "escalate": "Severe obstruction or unresponsiveness: emergency; do not delay action.",
       "limits": "No blind finger sweeps, liquids or herbal remedies. A text card cannot replace training; final plate must follow current resuscitation guidance.",
       "sources": [
         "CHOKE",
-        "INFCH"
+        "INFCH",
+        "AHA_PBLS2025"
       ],
       "pathways": [
         "physical",
         "conventional"
       ],
-      "visualBrief": "Dedicated infant and child training manikin photo sequences; independent certified first-aid review of hand placement before release.",
+      "visualBrief": "Actual instructor-approved photo sequence on separate infant and older-child manikins. 2025 AHA/AAP: distinguish effective coughing from severe obstruction, back blows then heel-of-one-hand chest thrusts for a responsive infant, and back blows then abdominal thrusts for an older child. Separate unresponsive CPR training; infant CPR uses the one-hand or two-thumb encircling technique, not the obsolete two-finger compression method. A qualified instructor verifies every contact point, body orientation and sequence against the current guideline before publication.",
       "resourceScreen": {
         "tier": "T1",
         "careBoundary": "TRAINED_FIRST_AID",
