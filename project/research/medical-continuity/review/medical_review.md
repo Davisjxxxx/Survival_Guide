@@ -1,6 +1,6 @@
 # Essential medical continuity and pediatric survival medicine
 
-**REVIEW DRAFT — NOT FIELD APPROVED.** 110 candidate field cards; 120/120 condition groups linked. All clinical, botanical and visual approval gates remain open. This manuscript is generated from `candidate_cards.json` and `condition_pathway_register.json`. Edit those sources, not the generated manuscript.
+**REVIEW DRAFT — NOT FIELD APPROVED.** 110 candidate field cards; 120/120 condition groups linked. All clinical, botanical and visual approval gates remain open. Required imagery is blocked; no mock or placeholder image may substitute for verified visual evidence. This manuscript is generated from `candidate_cards.json` and `condition_pathway_register.json`. Edit those sources, not the generated manuscript.
 
 ## Topic index
 
@@ -437,9 +437,9 @@ Evidence: [OAT](https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/t
 
 **Purpose:** exposure control; prevention
 
-**Required resources:** Fine-tipped tweezers, soap and water, date/location log.
+**Required resources:** Clean fine-tipped tweezers preferred; regular tweezers or fingers may be used if fine-tipped tweezers are unavailable, per CDC. Safe water, soap and exposure log.
 
-**Possible actions — review draft:** Remove promptly by gripping near the skin and pulling steadily upward. Clean skin and hands. Note exposure and monitor for illness. Seek advice about whether prevention/treatment is indicated.
+**Possible actions — review draft:** Remove an attached tick promptly. Grip it as near the skin as possible using clean fine-tipped tweezers; if unavailable, CDC permits regular tweezers or fingers, gripping close to skin without squeezing the tick's body. Pull steadily away from the skin, without twisting or jerking. Clean the bite area and hands. Note exposure and monitor for illness; ask about indicated prevention or treatment.
 
 **Children and infants:** An adult checks scalp, ears and hidden skin areas; age-specific prevention and medicines require review.
 
@@ -447,9 +447,9 @@ Evidence: [OAT](https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/t
 
 **Limits and exclusions:** Do not use heat, petroleum jelly or chemical irritants to detach a tick; no established wild substitute for indicated antibiotics.
 
-**Resource tier:** T3 — MECHANICAL_ACTION_AND_CLINICAL_ACCESS. **If resources are absent:** Suitable fine-tipped tweezers or other verified removal instrument; otherwise obtain help promptly, never use heat or chemicals. **Review priority:** HIGH. Tier is not a claim of cure.
+**Resource tier:** T1 — MECHANICAL_ACTION_AND_CLINICAL_ACCESS. **If resources are absent:** Remove promptly with clean fine-tipped tweezers if present; CDC permits regular tweezers or fingers if unavailable. Grip close to skin and avoid squeezing body. No heat, chemicals or invented device. Obtain care for concerning symptoms. **Review priority:** HIGH. Tier is not a claim of cure.
 
-Evidence: [TICK](https://www.cdc.gov/ticks/after-a-tick-bite/), [LYME](https://www.cdc.gov/lyme/treatment/index.html), [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines). Visual and qualified clinical review pending.
+Evidence: [TICK](https://www.cdc.gov/ticks/after-a-tick-bite/), [LYME](https://www.cdc.gov/lyme/treatment/index.html), [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines), [TICK2026](https://www.cdc.gov/ticks/after-a-tick-bite/). Visual and qualified clinical review pending.
 
 ---
 
@@ -1531,7 +1531,7 @@ Evidence: [IMP](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo
 
 **Required resources:** Trained caregiver, emergency communication and age-specific CPR training.
 
-**Possible actions — review draft:** If coughing effectively, encourage coughing and monitor. For severe obstruction, activate emergency response and use age-specific first aid: up to five back blows alternating with five chest thrusts for infants, or five abdominal thrusts for older children, following trained technique. If unresponsive, start CPR as trained and follow emergency dispatcher directions.
+**Possible actions — review draft:** If the infant or child can cough effectively, allow coughing and observe for severe obstruction. For severe obstruction, activate emergency response. Follow the 2025 AHA/AAP age-specific technique: repeated cycles of five back blows and five chest thrusts for a responsive infant, or five back blows and five abdominal thrusts for a responsive older child, until the object clears or the person becomes unresponsive. The infant chest thrust uses the heel of one hand under current guidance; no abdominal thrusts in infants. If unresponsive, start CPR beginning with compressions as trained; remove only a visible object when opening the airway. Follow dispatcher instructions.
 
 **Children and infants:** Infant positioning, head support and thrust placement differ from older-child care. Do not use abdominal thrusts on an infant. Obtain hands-on training.
 
@@ -1541,7 +1541,7 @@ Evidence: [IMP](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo
 
 **Resource tier:** T1 — TRAINED_FIRST_AID. **If resources are absent:** Correct age-specific first-aid technique requires training, not equipment. No device or plant substitution; emergency response and CPR if unresponsive. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
-Evidence: [CHOKE](https://guidelines.redcross.org/guidelines-database/foreign-body-airway-obstruction/), [INFCH](https://www.redcross.org/take-a-class/resources/learn-first-aid/infant-choking). Visual and qualified clinical review pending.
+Evidence: [CHOKE](https://guidelines.redcross.org/guidelines-database/foreign-body-airway-obstruction/), [INFCH](https://www.redcross.org/take-a-class/resources/learn-first-aid/infant-choking), [AHA_PBLS2025](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support). Visual and qualified clinical review pending.
 
 ---
 
