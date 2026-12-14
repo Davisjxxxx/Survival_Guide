@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "date": "2026-12-13",
   "status": "DRAFT_UNAPPROVED",
-  "notes": "Draft-only candidate field cards. Newly added MC35–MC67 were screened against public official source excerpts retrieved on 2026-12-13; existing source records and all candidate claims require independent claim-level and qualified review. No field release.",
+  "notes": "Draft-only candidate field cards. MC35–MC110 were screened against public source excerpts retrieved on 2026-12-13; all cards require independent claim-level, pediatric, and qualified clinical review. Candidate links are not independent nine-pathway research clearance. No field release.",
   "sources": {
     "FDA": {
       "title": "FDA — Emergency insulin storage and switching",
@@ -323,6 +323,218 @@
     "BOTSIGN": {
       "title": "CDC — Botulism symptoms",
       "url": "https://www.cdc.gov/botulism/signs-symptoms/"
+    },
+    "GINGER": {
+      "title": "NCCIH — Ginger",
+      "url": "https://www.nccih.nih.gov/health/ginger"
+    },
+    "MOTION": {
+      "title": "CDC Yellow Book — Motion sickness",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html"
+    },
+    "PNEU": {
+      "title": "CDC — About pneumonia",
+      "url": "https://www.cdc.gov/pneumonia/about/"
+    },
+    "RESP": {
+      "title": "CDC — Respiratory viruses",
+      "url": "https://www.cdc.gov/respiratory-viruses/about/"
+    },
+    "B1": {
+      "title": "NIH ODS — Thiamin",
+      "url": "https://ods.od.nih.gov/factsheets/thiamin-Consumer/"
+    },
+    "B3": {
+      "title": "NIH ODS — Niacin",
+      "url": "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+    },
+    "FOLATE": {
+      "title": "NIH ODS — Folate",
+      "url": "https://ods.od.nih.gov/factsheets/Folate-Consumer/"
+    },
+    "SAM": {
+      "title": "WHO — Diarrhoea in children with severe acute malnutrition",
+      "url": "https://www.who.int/tools/elena/interventions/diarrhoea-sam"
+    },
+    "T2": {
+      "title": "NIDDK — Type 2 diabetes",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+    },
+    "DMCARE": {
+      "title": "NIDDK — Managing diabetes",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes/"
+    },
+    "DASH": {
+      "title": "NHLBI — DASH eating plan",
+      "url": "https://www.nhlbi.nih.gov/health/dash-eating-plan"
+    },
+    "BACK": {
+      "title": "NHS — Back pain",
+      "url": "https://www.nhs.uk/conditions/back-pain/"
+    },
+    "OA": {
+      "title": "NIAMS — Osteoarthritis treatment",
+      "url": "https://www.niams.nih.gov/health-topics/osteoarthritis/diagnosis-treatment-and-steps-to-take"
+    },
+    "PERIOD": {
+      "title": "NHS — Period pain",
+      "url": "https://www.nhs.uk/symptoms/period-pain/"
+    },
+    "DABS": {
+      "title": "NHS — Dental abscess",
+      "url": "https://www.nhs.uk/conditions/Dental-abscess/"
+    },
+    "NCIEM": {
+      "title": "NCI — Emergency preparedness",
+      "url": "https://www.cancer.gov/contact/emergency-preparedness"
+    },
+    "HIV": {
+      "title": "CDC — HIV treatment",
+      "url": "https://www.cdc.gov/hiv/treatment/"
+    },
+    "TB": {
+      "title": "CDC — Treatment of active tuberculosis",
+      "url": "https://www.cdc.gov/tb/treatment/active-tuberculosis-disease.html"
+    },
+    "CAND": {
+      "title": "CDC — Candidiasis treatment",
+      "url": "https://www.cdc.gov/candidiasis/treatment/"
+    },
+    "SPRAIN": {
+      "title": "NHS — Sprains and strains",
+      "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+    },
+    "STONE": {
+      "title": "NIDDK — Kidney stone treatment",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment"
+    },
+    "THYR": {
+      "title": "American Thyroid Association — Thyroid hormone treatment",
+      "url": "https://www.thyroid.org/thyroid-hormone-treatment/"
+    },
+    "THYRH": {
+      "title": "American Thyroid Association — Desiccated thyroid extract statement",
+      "url": "https://www.thyroid.org/ata-statement-desiccated-thyroid-extract/"
+    },
+    "MIG": {
+      "title": "NHS — Migraine",
+      "url": "https://www.nhs.uk/conditions/Migraine/"
+    },
+    "COPE": {
+      "title": "CDC — Helping children cope with disasters",
+      "url": "https://www.cdc.gov/children-and-school-preparedness/before-during-after/helping-children-cope.html"
+    },
+    "CRISIS": {
+      "title": "SAMHSA — 988 crisis support",
+      "url": "https://www.samhsa.gov/mental-health/988/faqs"
+    },
+    "GOUT": {
+      "title": "NHS — Gout",
+      "url": "https://www.nhs.uk/conditions/gout/"
+    },
+    "HEM": {
+      "title": "NIDDK — Hemorrhoids and nutrition",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition"
+    },
+    "HEMT": {
+      "title": "NIDDK — Hemorrhoids treatment",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/treatment"
+    },
+    "GALL": {
+      "title": "NIDDK — Gallstones symptoms and causes",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes"
+    },
+    "DECAY": {
+      "title": "NIDCR — Tooth decay process",
+      "url": "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process"
+    },
+    "ORALC": {
+      "title": "CDC — Oral health for children",
+      "url": "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-children.html"
+    },
+    "RHINIT": {
+      "title": "NHS — Allergic rhinitis",
+      "url": "https://www.nhs.uk/conditions/allergic-rhinitis/"
+    },
+    "SMOKE": {
+      "title": "CDC — Wildfire smoke and children",
+      "url": "https://www.cdc.gov/wildfires/risk-factors/wildfire-smoke-and-children.html"
+    },
+    "FIRE": {
+      "title": "CDC — Safety after a wildfire",
+      "url": "https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-after-a-wildfire.html"
+    },
+    "PRESS": {
+      "title": "MedlinePlus — Preventing pressure ulcers",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000147.htm"
+    },
+    "RET": {
+      "title": "NIDDK — Urinary retention",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/definition-facts"
+    },
+    "MAT": {
+      "title": "CDC — Urgent maternal warning signs",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "NEWB": {
+      "title": "WHO — Essential newborn care",
+      "url": "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/essential-newborn-care"
+    },
+    "AKI": {
+      "title": "NHS — Acute kidney injury",
+      "url": "https://www.nhs.uk/conditions/acute-kidney-injury/"
+    },
+    "BENZO": {
+      "title": "FDA — Benzodiazepine safety warning",
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+    },
+    "ALCW": {
+      "title": "MedlinePlus — Alcohol withdrawal",
+      "url": "https://medlineplus.gov/ency/article/000764.htm"
+    },
+    "DROWN": {
+      "title": "American Red Cross — Drowning process resuscitation",
+      "url": "https://guidelines.redcross.org/guidelines-database/drowning-process-resuscitation/"
+    },
+    "WATSAFE": {
+      "title": "American Red Cross — Water safety",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html"
+    },
+    "ELEC": {
+      "title": "CDC — Electrical hazards",
+      "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html"
+    },
+    "LIGHT": {
+      "title": "CDC — Lightning safety",
+      "url": "https://www.cdc.gov/lightning/safety/"
+    },
+    "GROW": {
+      "title": "CDC — Child obesity screening",
+      "url": "https://www.cdc.gov/obesity/child-obesity-screening/index.html"
+    },
+    "DISKIT": {
+      "title": "CDC — Disability-inclusive emergency kit",
+      "url": "https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/build-a-kit.html"
+    },
+    "DISPLAN": {
+      "title": "CDC — Individual emergency plan",
+      "url": "https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/make-a-plan.html"
+    },
+    "ANTICO": {
+      "title": "NHS — Anticoagulant dosage and missed doses",
+      "url": "https://www.nhs.uk/medicines/anticoagulants/dosage/"
+    },
+    "MISSED": {
+      "title": "NHS Specialist Pharmacy Service — Missed or delayed doses",
+      "url": "https://sps.nhs.uk/articles/advising-on-missed-or-delayed-doses-of-medicines/"
+    },
+    "TRANS": {
+      "title": "NHS Blood and Transplant — Rejection of a transplanted kidney",
+      "url": "https://www.nhsbt.nhs.uk/organ-transplantation/kidney/benefits-and-risks-of-a-kidney-transplant/risks-of-a-kidney-transplant/rejection-of-a-transplanted-kidney/"
+    },
+    "ULCER": {
+      "title": "NHS — Mouth ulcers",
+      "url": "https://www.nhs.uk/conditions/mouth-ulcers/"
     }
   },
   "cards": [
@@ -1948,6 +2160,1026 @@
         "conventional"
       ],
       "visualBrief": "Photo: verified pressure canner, preservation log and explicit no-tasting warning; separate infant feeding/no-honey photo panel."
+    },
+    {
+      "id": "MC68",
+      "conditions": [
+        "D08"
+      ],
+      "title": "Pregnancy-related nausea",
+      "recognition": "Nausea or vomiting during pregnancy",
+      "role": "Support nutrition and hydration; limited botanical option",
+      "resources": "Safe liquids, familiar tolerated foods, verified cultivated culinary ginger if appropriate.",
+      "actions": "Try small frequent meals, avoid individual triggers and sip fluids. Some studies of standardized ginger preparations suggest benefit; consult prenatal care before using supplements.",
+      "pediatric": "Pregnant adolescents need the same obstetric safeguards; no child-dose extrapolation.",
+      "escalate": "Inability to keep fluids down, severe dizziness, abdominal pain, blood in vomit or marked dehydration: urgent care.",
+      "limits": "Wild ginger (Asarum) is not culinary ginger; no wild substitution, unverified extract, essential oil or universal dose.",
+      "sources": [
+        "GINGER",
+        "MAT"
+      ],
+      "pathways": [
+        "nutrition",
+        "botanical",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: labeled cultivated ginger alongside small meals and water; no wild ginger harvesting or supplement dose."
+    },
+    {
+      "id": "MC69",
+      "conditions": [
+        "D09"
+      ],
+      "title": "Motion sickness",
+      "recognition": "Nausea, dizziness or pallor associated with travel",
+      "role": "Physical prevention and symptom control",
+      "resources": "Forward-facing view where safe, fresh air and safe vehicle restraints.",
+      "actions": "Reduce head motion, avoid reading, look toward a stable horizon and use slow controlled breathing. Arrange travel breaks when possible.",
+      "pediatric": "Never alter child restraint orientation or use front-seat travel solely to treat nausea. Sedating travel medicines require age-specific advice.",
+      "escalate": "Persistent vomiting, dehydration, new neurologic symptoms or symptoms unrelated to motion need assessment.",
+      "limits": "Ginger evidence for motion sickness is weak or inconsistent. No improvised sedatives.",
+      "sources": [
+        "MOTION",
+        "GINGER"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "botanical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: safe passenger view and approved child restraint; illustrate horizon gaze without changing safety equipment."
+    },
+    {
+      "id": "MC70",
+      "conditions": [
+        "D16"
+      ],
+      "title": "Pneumonia warning signs",
+      "recognition": "Cough, fever, difficulty breathing or chest symptoms",
+      "role": "Early recognition and appropriate respiratory treatment",
+      "resources": "Safe shelter, clean air, fluids when swallowing safely, clinical assessment and medicines.",
+      "actions": "Reduce respiratory irritants and arrange prompt assessment of suspected pneumonia. Causes include bacteria, viruses and fungi; treatment depends on cause and severity.",
+      "pediatric": "Infants and young children can deteriorate quickly. Observe breathing effort and feeding rather than relying only on fever.",
+      "escalate": "Labored breathing, ribs drawing inward, blue lips, confusion, poor feeding or severe deterioration: emergency.",
+      "limits": "No validated herbal antibiotic or improvised oxygen replacement. Do not force oral fluids during respiratory distress.",
+      "sources": [
+        "PNEU",
+        "RESP"
+      ],
+      "pathways": [
+        "environment",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Clinician-reviewed respiratory danger signs and clean-air shelter layout; avoid invented patient photographs."
+    },
+    {
+      "id": "MC71",
+      "conditions": [
+        "D26"
+      ],
+      "title": "Thiamin (vitamin B1) deficiency",
+      "recognition": "Prolonged food restriction, weakness or neurologic change",
+      "role": "Food diversity and urgent deficiency treatment",
+      "resources": "Whole grains, beans, pork, fish and verified fortified foods.",
+      "actions": "Maintain a varied supply of thiamin-containing foods. Severe restriction, malabsorption and heavy alcohol use require professional assessment and appropriate replacement.",
+      "pediatric": "Children with restricted diets need growth assessment. Infants depend on appropriate feeding and maternal nutrition.",
+      "escalate": "Confusion, impaired walking, severe weakness, cardiac symptoms or an ill malnourished child: urgent assessment.",
+      "limits": "Food diversity is preventive, not a reliable acute treatment for suspected severe deficiency. Refeeding risk requires supervision.",
+      "sources": [
+        "B1",
+        "SAM"
+      ],
+      "pathways": [
+        "nutrition",
+        "animal",
+        "botanical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: whole grain, cooked beans and safely cooked pork or fish; clearly identify storage options."
+    },
+    {
+      "id": "MC72",
+      "conditions": [
+        "D26"
+      ],
+      "title": "Niacin (vitamin B3) deficiency",
+      "recognition": "Restricted diet with possible skin, digestive or neurologic symptoms",
+      "role": "Prevent dietary deficiency; clinical correction",
+      "resources": "Meat, fish, legumes, nuts where appropriate, and fortified grains.",
+      "actions": "Plan adequate protein and dietary variety, including known niacin sources. Seek assessment if deficiency is suspected.",
+      "pediatric": "Use age-safe food textures; whole nuts are a choking hazard for young children.",
+      "escalate": "Persistent diarrhea, severe skin changes, confusion or poor growth: assessment.",
+      "limits": "Do not assume all grain-based diets provide sufficient bioavailable niacin. Unsupervised high-dose supplements can cause harm.",
+      "sources": [
+        "B3"
+      ],
+      "pathways": [
+        "nutrition",
+        "animal",
+        "botanical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: cooked beans, fish and grain labels; avoid implying that one food cures pellagra."
+    },
+    {
+      "id": "MC73",
+      "conditions": [
+        "D26"
+      ],
+      "title": "Folate deficiency and pregnancy prevention",
+      "recognition": "Restricted food supply or inadequate folate intake",
+      "role": "Nutritional prevention; preserve prenatal supplementation",
+      "resources": "Beans, peas, leafy vegetables and fortified grains; appropriate prenatal products.",
+      "actions": "Include folate-rich foods. People who could become pregnant should obtain recommended folic acid through established guidance; assess suspected anemia before treatment.",
+      "pediatric": "Pregnant adolescents and children require individualized guidance. Do not substitute wild greens for prescribed prenatal supplementation.",
+      "escalate": "Severe weakness, breathlessness, developmental concerns or pregnancy nutrition failure: care.",
+      "limits": "Folate supplementation can obscure some signs of B12 deficiency; do not self-treat unexplained anemia with high doses.",
+      "sources": [
+        "FOLATE",
+        "B12"
+      ],
+      "pathways": [
+        "nutrition",
+        "botanical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: verified greens, cooked legumes and fortified food label; wild plant ID separate."
+    },
+    {
+      "id": "MC74",
+      "conditions": [
+        "D27"
+      ],
+      "title": "Protein-energy malnutrition",
+      "recognition": "Weight loss, growth faltering, prolonged inadequate intake or swelling",
+      "role": "Early prevention and clinically supervised recovery",
+      "resources": "Safe age-appropriate food, feeding records, clinical assessment and therapeutic nutrition if indicated.",
+      "actions": "Maintain regular balanced intake and appropriate infant feeding. Escalate persistent weight loss or inability to eat. Severe malnutrition requires specific therapeutic feeding and fluid management.",
+      "pediatric": "Infants and young children are especially vulnerable. Continue breastfeeding when appropriate; do not dilute formula or use unverified therapeutic-food recipes.",
+      "escalate": "Severe wasting, bilateral swelling, lethargy, inability to feed or serious dehydration: urgent care.",
+      "limits": "Rapid unsupervised refeeding may be dangerous. Ordinary dehydration protocols may not fit severe acute malnutrition.",
+      "sources": [
+        "SAM",
+        "FEED",
+        "FORM"
+      ],
+      "pathways": [
+        "nutrition",
+        "animal",
+        "botanical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: ordinary balanced food and separate sealed therapeutic nutrition packaging; no home severe-malnutrition recipe."
+    },
+    {
+      "id": "MC75",
+      "conditions": [
+        "D30"
+      ],
+      "title": "Type 2 diabetes continuity",
+      "recognition": "Known type 2 diabetes or suspected high blood glucose",
+      "role": "Long-term disease management and medicine continuity",
+      "resources": "Glucose monitoring, individualized medication plan, safe varied meals and activity.",
+      "actions": "Maintain prescribed treatment, glucose monitoring and regular appropriate food intake. Safe physical activity and dietary planning support glucose management. Arrange continuity before supplies run out.",
+      "pediatric": "Type 2 diabetes in youth needs specialized care; do not apply adult weight-loss diets or drug instructions.",
+      "escalate": "Vomiting, altered awareness, deep breathing, severe weakness or severe abnormal glucose: urgent assessment.",
+      "limits": "No plant replaces indicated insulin or other prescribed treatment. Do not assume fasting is safe; illness and reduced intake can change medication needs.",
+      "sources": [
+        "T2",
+        "DMCARE",
+        "LOW",
+        "DKA"
+      ],
+      "pathways": [
+        "nutrition",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: glucose meter, prescription and ordinary balanced meal; separate type 1 and type 2 continuity."
+    },
+    {
+      "id": "MC76",
+      "conditions": [
+        "D31"
+      ],
+      "title": "High blood pressure management",
+      "recognition": "Known hypertension or repeated elevated measurements",
+      "role": "Long-term nutrition and treatment continuity",
+      "resources": "Validated blood pressure cuff, prescription record, varied lower-sodium foods.",
+      "actions": "Follow the clinician's treatment plan. A dietary pattern emphasizing vegetables, fruits, beans and whole grains and limiting excess sodium can support blood pressure control.",
+      "pediatric": "Pediatric blood pressure assessment depends on age and other factors. Do not apply adult thresholds to children without guidance.",
+      "escalate": "Chest pain, stroke signs, severe breathlessness or sudden serious symptoms: emergency.",
+      "limits": "Diet is not emergency treatment. No unreviewed potassium salt substitute, especially with kidney disease or interacting medicines; no abrupt medication withdrawal.",
+      "sources": [
+        "DASH",
+        "AHA24"
+      ],
+      "pathways": [
+        "nutrition",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: correctly sized cuff, reading log and labeled lower-sodium foods."
+    },
+    {
+      "id": "MC77",
+      "conditions": [
+        "D32"
+      ],
+      "title": "Minor back and muscle pain",
+      "recognition": "Localized pain after ordinary strain without dangerous injury",
+      "role": "Comfort and gradual return to movement",
+      "resources": "Cloth-wrapped warm or cold pack, supportive rest position and safe movement.",
+      "actions": "Remain gently active as tolerated and avoid prolonged unnecessary bed rest. A wrapped warm or cold pack may help discomfort. Stop activity that worsens an injury.",
+      "pediatric": "Children with persistent back pain need assessment; supervise heat/cold and prevent burns.",
+      "escalate": "New weakness, saddle numbness, bladder/bowel dysfunction, fever or major trauma: urgent care.",
+      "limits": "No untrained spinal manipulation or wild salicylate dosing. Do not use heat on numb skin.",
+      "sources": [
+        "BACK"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photo: cloth barrier and gentle movement, not forced manipulation."
+    },
+    {
+      "id": "MC78",
+      "conditions": [
+        "D33"
+      ],
+      "title": "Osteoarthritis support",
+      "recognition": "Chronic joint stiffness and activity-related discomfort",
+      "role": "Mechanical support and function preservation",
+      "resources": "Walking aids, safe exercise space, wrapped heat/cold, prescribed medicines if indicated.",
+      "actions": "Use suitable low-impact activity, pacing and assistive equipment. Heat or cold may help discomfort if skin sensation is intact. Seek advice on individualized treatment.",
+      "pediatric": "A painful swollen joint in a child is not presumed osteoarthritis; assessment is required.",
+      "escalate": "A hot swollen joint with fever, sudden severe pain or inability to bear weight needs prompt care.",
+      "limits": "Ginger supplements have limited-quality evidence and do not reverse joint damage. No unreviewed herbal dose or veterinary medicine.",
+      "sources": [
+        "OA",
+        "GINGER"
+      ],
+      "pathways": [
+        "physical",
+        "botanical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: correctly adjusted aid and safe exercise position; adult and child pathways separate."
+    },
+    {
+      "id": "MC79",
+      "conditions": [
+        "D35"
+      ],
+      "title": "Menstrual cramps",
+      "recognition": "Recurring cramps associated with menstrual bleeding",
+      "role": "Physical symptom relief and limited botanical evidence",
+      "resources": "Clean menstrual supplies, wrapped warm pack, safe water.",
+      "actions": "Use gentle activity and comfortable warmth through a fabric barrier. Some studies suggest ginger may help primary menstrual pain, but preparation and safety require review.",
+      "pediatric": "For adolescents, persistent severe symptoms warrant evaluation rather than dismissal. Avoid adult supplement dosing.",
+      "escalate": "Sudden severe or one-sided pain, fainting, unusually heavy bleeding, possible pregnancy or fever: urgent assessment.",
+      "limits": "No unverified emmenagogue or essential oil preparation. Do not assume all pelvic pain is ordinary cramps.",
+      "sources": [
+        "PERIOD",
+        "GINGER"
+      ],
+      "pathways": [
+        "physical",
+        "botanical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photo: wrapped warm pack and menstrual supplies; clear burn-prevention note."
+    },
+    {
+      "id": "MC80",
+      "conditions": [
+        "D42"
+      ],
+      "title": "Dental pain and abscess",
+      "recognition": "Tooth pain, gum swelling, bad taste or facial swelling",
+      "role": "Comfort and definitive dental treatment",
+      "resources": "Safe soft foods, clean oral hygiene supplies, dental or emergency access.",
+      "actions": "Arrange urgent dental care for suspected abscess. Keep mouth clean and use tolerated food and drinks while arranging assessment.",
+      "pediatric": "Children may refuse food or become unusually irritable. Obtain dental assessment; no adult numbing products.",
+      "escalate": "Difficulty breathing or swallowing, spreading facial or neck swelling, eye involvement or severe illness: emergency.",
+      "limits": "No clove-oil dosing, caustic application, home drainage or extraction. Abscess may require dental procedures; symptom relief is not cure.",
+      "sources": [
+        "DABS"
+      ],
+      "pathways": [
+        "physical",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Photo: dental contact card, soft brush and gentle food; no home procedure."
+    },
+    {
+      "id": "MC81",
+      "conditions": [
+        "D52"
+      ],
+      "title": "Cancer treatment during disruption",
+      "recognition": "Known cancer with scheduled therapy, medicines or monitoring",
+      "role": "Specialist treatment continuity",
+      "resources": "Diagnosis and treatment record, medicines list, oncology contact and alternative care plan.",
+      "actions": "Keep accurate records and contact the oncology team early to arrange safe continuation or transfer. Maintain ordinary nutrition and infection-prevention measures suited to the person.",
+      "pediatric": "Pediatric oncology patients require specialist plans and caregiver coordination.",
+      "escalate": "Fever during immune suppression, uncontrolled bleeding, severe pain or breathing difficulty: urgent assessment per oncology plan.",
+      "limits": "No medicinal plant, fasting, animal product or supplement is an established substitute for cancer treatment.",
+      "sources": [
+        "NCIEM"
+      ],
+      "pathways": [
+        "nutrition",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photo: oncology continuity binder and medication labels; privacy-safe fictional records."
+    },
+    {
+      "id": "MC82",
+      "conditions": [
+        "D52"
+      ],
+      "title": "HIV medicine continuity",
+      "recognition": "Known HIV with risk of interrupted antiretroviral therapy",
+      "role": "Maintain viral suppression and clinical follow-up",
+      "resources": "Prescribed antiretroviral supply, medication record and alternate treatment access.",
+      "actions": "Take prescribed therapy as directed and arrange resupply before depletion. Consult the HIV care team for interruption or missed doses; follow infection-prevention advice.",
+      "pediatric": "Infants and children require regimen-specific dosing and pediatric HIV care.",
+      "escalate": "Serious illness, inability to take medication or supply interruption: contact care team urgently.",
+      "limits": "No plant or natural product replaces antiretroviral therapy. Do not share, ration or combine regimens without professional guidance.",
+      "sources": [
+        "HIV",
+        "MISSED"
+      ],
+      "pathways": [
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photo: discrete prescription record and alternate pharmacy/clinic contacts."
+    },
+    {
+      "id": "MC83",
+      "conditions": [
+        "D52"
+      ],
+      "title": "Active tuberculosis continuity",
+      "recognition": "Diagnosed active TB or persistent concerning cough and systemic symptoms",
+      "role": "Treatment completion and public-health protection",
+      "resources": "Prescribed combination medicines, public-health contacts, ventilation and a coordinated care plan.",
+      "actions": "Continue the prescribed multidrug regimen and coordinate care with public health. Follow infection-control directions, including respiratory precautions where indicated.",
+      "pediatric": "Children exposed to TB require evaluation; pediatric disease can differ from adult disease.",
+      "escalate": "Breathing difficulty, substantial coughing of blood or severe deterioration: urgent care; possible TB exposure needs prompt assessment.",
+      "limits": "No home single-drug regimen, raw mold or herbal cure. Incomplete treatment may promote resistance and continued transmission.",
+      "sources": [
+        "TB"
+      ],
+      "pathways": [
+        "environment",
+        "conventional",
+        "historical"
+      ],
+      "visualBrief": "Photo: treatment calendar and ventilation example; historical antimicrobial research kept separate."
+    },
+    {
+      "id": "MC84",
+      "conditions": [
+        "D71"
+      ],
+      "title": "Oral thrush",
+      "recognition": "White oral patches or mouth soreness; possible Candida infection",
+      "role": "Hygiene and appropriate antifungal treatment",
+      "resources": "Clean feeding and oral-care equipment, diagnosis and prescribed antifungal if indicated.",
+      "actions": "Maintain gentle oral hygiene and clean feeding equipment. Obtain diagnosis and treatment appropriate to the location and severity of candidiasis.",
+      "pediatric": "Infants with poor feeding need assessment; prescribed antifungal formulation and dose depend on age and clinical circumstances.",
+      "escalate": "Difficulty swallowing, dehydration, persistent disease or immune suppression: prompt care.",
+      "limits": "Do not scrape patches forcibly or use raw mold, vinegar, essential oils or unverified antimicrobial preparations.",
+      "sources": [
+        "CAND"
+      ],
+      "pathways": [
+        "environment",
+        "conventional",
+        "fungal_microbial"
+      ],
+      "visualBrief": "Photo: clean feeding equipment and prescription label; no unverified disease image."
+    },
+    {
+      "id": "MC85",
+      "conditions": [
+        "D77"
+      ],
+      "title": "Suspected fracture",
+      "recognition": "Pain, swelling, deformity or loss of function after injury",
+      "role": "Prevent further injury and evacuate safely",
+      "resources": "Padding, suitable support materials, trained first aid and transport.",
+      "actions": "Keep the injured area supported in the position found, minimize movement and obtain medical evaluation. Cover an open wound with a clean dressing without pushing exposed bone back.",
+      "pediatric": "Children may have growth-plate injuries without obvious deformity. Do not force straightening or test weight-bearing.",
+      "escalate": "Open fracture, severe deformity, numbness, pale/cold extremity or major trauma: emergency.",
+      "limits": "No untrained reduction or tight improvised splint. Final splint procedures require first-aid training and review.",
+      "sources": [
+        "AHA24"
+      ],
+      "pathways": [
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: padded support on training manikin; validate circulation-check and transport procedure."
+    },
+    {
+      "id": "MC86",
+      "conditions": [
+        "D77"
+      ],
+      "title": "Sprain and strain",
+      "recognition": "Pain and swelling after twisting or exertion",
+      "role": "Protect injury and recover function",
+      "resources": "Cloth-wrapped cold pack, comfortable support and safe rest area.",
+      "actions": "Protect the injury, reduce painful activity initially and use wrapped cooling for comfort. Gradually resume movement as tolerated after serious injury is excluded.",
+      "pediatric": "Suspected fracture in children requires assessment; do not apply adult rehabilitation protocols blindly.",
+      "escalate": "Deformity, severe pain, inability to use limb, numbness or worsening swelling: urgent assessment.",
+      "limits": "No direct ice on skin, forceful manipulation or tight binding that compromises circulation.",
+      "sources": [
+        "SPRAIN"
+      ],
+      "pathways": [
+        "physical",
+        "environment"
+      ],
+      "visualBrief": "Photo: wrapped cold pack, supported limb and loose support; review pediatric fit."
+    },
+    {
+      "id": "MC87",
+      "conditions": [
+        "D79"
+      ],
+      "title": "Kidney stone symptoms and prevention",
+      "recognition": "Flank or abdominal pain, blood in urine, possible stone history",
+      "role": "Clinical treatment and individualized prevention",
+      "resources": "Safe water, prescribed treatment, stone-specific dietary advice and medical access.",
+      "actions": "Maintain usual adequate hydration if safe and follow individualized prevention advice after diagnosis. Some stone types benefit from specific dietary changes. Active severe pain requires assessment.",
+      "pediatric": "Stones and urinary symptoms in children need evaluation; do not force large fluid volumes.",
+      "escalate": "Fever, inability to urinate, uncontrolled pain, persistent vomiting or single-kidney concerns: urgent care.",
+      "limits": "No validated oil flush, herbal diuretic or universal citrus cure. Fluid restriction or obstruction changes management.",
+      "sources": [
+        "STONE"
+      ],
+      "pathways": [
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Photo: ordinary water and stone-prevention plan; no concentrated remedy recipe."
+    },
+    {
+      "id": "MC88",
+      "conditions": [
+        "D80"
+      ],
+      "title": "Hypothyroidism and animal-derived hormone history",
+      "recognition": "Known thyroid hormone dependence or suspected deficiency",
+      "role": "Maintain hormone replacement; historical reconstruction lead",
+      "resources": "Prescribed thyroid hormone, accurate records, testing access and resupply plan.",
+      "actions": "Continue clinician-directed thyroid replacement and arrange supplies. Historical desiccated animal thyroid was a pharmaceutical treatment, but modern preparations and hormone ratios require quality control and medical monitoring.",
+      "pediatric": "Infants and children are particularly vulnerable to untreated hypothyroidism; urgent continuity is essential. Pregnancy requires specific monitoring.",
+      "escalate": "Severe lethargy, low temperature, altered consciousness or interruption in an infant: urgent assessment.",
+      "limits": "Raw animal thyroid, organ meals or homemade extracts have unpredictable hormone amounts and are not substitutes. No thyroid harvesting or extraction protocol.",
+      "sources": [
+        "THYR",
+        "THYRH"
+      ],
+      "pathways": [
+        "animal",
+        "historical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: labeled pharmacy hormone product and schematic pharmaceutical quality checkpoints, not organ preparation."
+    },
+    {
+      "id": "MC89",
+      "conditions": [
+        "D82"
+      ],
+      "title": "Migraine support",
+      "recognition": "Recurrent characteristic headache, nausea or light sensitivity",
+      "role": "Environmental comfort and recognition of danger",
+      "resources": "Quiet dark area, regular food, safe water, symptom record and prescribed rescue treatment.",
+      "actions": "Rest in a quiet dim room, maintain regular meals and hydration if tolerated and follow the established treatment plan. Track triggers without unnecessary dietary restriction.",
+      "pediatric": "Headaches in children can present differently; recurrent or significant symptoms need pediatric evaluation.",
+      "escalate": "Sudden worst headache, fever with neck stiffness, new neurologic signs, trauma or altered awareness: emergency.",
+      "limits": "Do not presume a new severe headache is migraine; no unreviewed willow, essential oil or adult drug doses.",
+      "sources": [
+        "MIG"
+      ],
+      "pathways": [
+        "environment",
+        "nutrition",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: shaded quiet resting area and symptom diary."
+    },
+    {
+      "id": "MC90",
+      "conditions": [
+        "D83"
+      ],
+      "title": "Anxiety, disaster stress and disrupted sleep",
+      "recognition": "Fear, distress, sleep changes or difficulty coping after disruption",
+      "role": "Psychosocial support and routine",
+      "resources": "Trusted caregiver, safe shelter, regular routine, reassuring information and support network.",
+      "actions": "Provide calm age-appropriate information, predictable routines, connection and opportunities for rest. Seek professional help for sustained impairment or severe distress.",
+      "pediatric": "Maintain caregiver attachment, listen to concerns and avoid exposing children to distressing information unnecessarily.",
+      "escalate": "Severe agitation, inability to function safely, psychosis or risk of harm requires urgent support.",
+      "limits": "No sedating wild plants, alcohol or unprescribed tranquilizers. Persistent symptoms deserve assessment.",
+      "sources": [
+        "COPE"
+      ],
+      "pathways": [
+        "environment",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: calm family routine, clock, quiet resting space and contact list."
+    },
+    {
+      "id": "MC91",
+      "conditions": [
+        "D84"
+      ],
+      "title": "Depression and risk of self-harm",
+      "recognition": "Persistent distress, withdrawal or statements about self-harm",
+      "role": "Protect safety and connect to support",
+      "resources": "Trusted adult, safe supervised space, emergency and crisis contacts.",
+      "actions": "Take statements of self-harm seriously, listen without judgment, help the person reach trained support and reduce access to hazards when safe. Stay with someone at imminent risk if safe to do so.",
+      "pediatric": "Notify a trusted responsible adult and obtain appropriate pediatric mental-health support. Do not promise secrecy when safety is at risk.",
+      "escalate": "Immediate risk of physical harm: emergency services. In the US, 988 provides crisis support where available.",
+      "limits": "No herbal sedative or isolation as treatment; do not delay urgent care for self-help.",
+      "sources": [
+        "CRISIS",
+        "COPE"
+      ],
+      "pathways": [
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photo: contact card and supportive conversation setting; no depiction of harmful methods."
+    },
+    {
+      "id": "MC92",
+      "conditions": [
+        "D86",
+        "D96"
+      ],
+      "title": "COPD, wildfire smoke and respiratory continuity",
+      "recognition": "Known chronic lung disease or respiratory symptoms during smoke exposure",
+      "role": "Reduce exposure; preserve prescribed respiratory treatment",
+      "resources": "Cleaner-air shelter, medication plan, accessible evacuation and prescribed oxygen equipment if indicated.",
+      "actions": "Reduce smoke exposure and strenuous activity during poor air quality. Follow the individual's prescribed lung-disease plan; arrange continuity of medicines and oxygen equipment. Follow evacuation guidance.",
+      "pediatric": "Children have greater vulnerability to smoke; keep them away from smoke and ash. Do not use adult respiratory equipment as a child substitute.",
+      "escalate": "Severe breathlessness, blue lips, chest pain or altered alertness: emergency.",
+      "limits": "No improvised oxygen manufacture or steam/smoke inhalation. Oxygen is a medical and fire-safety dependency.",
+      "sources": [
+        "SMOKE",
+        "FIRE",
+        "RESP"
+      ],
+      "pathways": [
+        "environment",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: cleaner-air room, medication records and safe evacuation checklist; no makeshift oxygen equipment."
+    },
+    {
+      "id": "MC93",
+      "conditions": [
+        "D87"
+      ],
+      "title": "Gout flare support",
+      "recognition": "Known gout with abrupt painful swollen joint",
+      "role": "Comfort and treatment continuity",
+      "resources": "Comfortable support, wrapped cool pack, regular safe hydration and prescribed medicine.",
+      "actions": "Rest and elevate the affected joint if comfortable, cool it through a cloth barrier and follow the clinician's flare plan. Maintain usual fluid intake if allowed.",
+      "pediatric": "Gout is uncommon in children; a painful swollen joint needs clinical assessment.",
+      "escalate": "Fever, severe illness or first hot swollen joint: urgent evaluation for possible infection.",
+      "limits": "No raw autumn crocus or plant-derived colchicine extraction. Dietary change alone is not an acute cure.",
+      "sources": [
+        "GOUT"
+      ],
+      "pathways": [
+        "physical",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Photo: elevated supported joint and wrapped cold pack."
+    },
+    {
+      "id": "MC94",
+      "conditions": [
+        "D88"
+      ],
+      "title": "Hemorrhoid symptoms",
+      "recognition": "Possible anal discomfort, itching or bleeding",
+      "role": "Bowel habit support and comfort",
+      "resources": "Safe water, fiber-rich foods and clean warm-water bathing supplies.",
+      "actions": "Maintain suitable fiber and fluid intake, avoid straining and use comfortable warm-water bathing for relief. Arrange assessment for rectal bleeding.",
+      "pediatric": "Rectal bleeding in a child requires evaluation; do not assume hemorrhoids.",
+      "escalate": "Heavy bleeding, faintness, severe pain or persistent bleeding: prompt care.",
+      "limits": "No home ligation, cutting, caustic preparations or wild plant application. Bleeding may have other causes.",
+      "sources": [
+        "HEM",
+        "HEMT"
+      ],
+      "pathways": [
+        "nutrition",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: fiber foods and clean bathing equipment without intimate imagery."
+    },
+    {
+      "id": "MC95",
+      "conditions": [
+        "D89"
+      ],
+      "title": "Gallbladder pain warning signs",
+      "recognition": "Upper abdominal pain, possible nausea or jaundice",
+      "role": "Recognize complications and obtain definitive assessment",
+      "resources": "Transport plan, symptom record and clinician-directed treatment.",
+      "actions": "Arrange assessment for suspected gallstones or persistent upper abdominal pain. Follow individualized dietary advice rather than trying to expel stones.",
+      "pediatric": "Children can develop gallbladder disease; evaluate significant symptoms.",
+      "escalate": "Pain lasting hours, fever, jaundice, repeated vomiting or serious illness: urgent care.",
+      "limits": "No oil flush, forced vomiting or herbal gallstone-dissolving claim. Complications may require surgery or other treatment.",
+      "sources": [
+        "GALL"
+      ],
+      "pathways": [
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Photo: abdominal region diagram and symptom record; no self-diagnostic pressure maneuvers."
+    },
+    {
+      "id": "MC96",
+      "conditions": [
+        "D90"
+      ],
+      "title": "Dental hygiene and cavity prevention",
+      "recognition": "Plaque, sugar exposure or suspected early tooth damage",
+      "role": "Prevent decay; early remineralization where appropriate",
+      "resources": "Soft toothbrush, appropriate fluoride toothpaste, safe water and dental access.",
+      "actions": "Brush regularly with fluoride toothpaste as age-appropriate, reduce frequent sugary food/drink exposure and seek routine dental care. Early mineral loss may be reversible; established cavities need treatment.",
+      "pediatric": "Supervise brushing and use age-appropriate toothpaste amounts under dental guidance; prevent swallowing.",
+      "escalate": "Persistent tooth pain, swelling, fever or trouble swallowing: urgent dental or medical assessment.",
+      "limits": "No wild chewing stick or ash powder is proven equivalent to fluoride prevention. No home drilling or extraction.",
+      "sources": [
+        "DECAY",
+        "ORALC"
+      ],
+      "pathways": [
+        "environment",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Photo: supervised brushing, soft brush and labeled toothpaste; verify age-specific amount in final review."
+    },
+    {
+      "id": "MC97",
+      "conditions": [
+        "D91"
+      ],
+      "title": "Allergic rhinitis",
+      "recognition": "Sneezing, itching and watery nose linked to allergens",
+      "role": "Reduce exposure and relieve symptoms",
+      "resources": "Cleaner air, clean clothes and approved nasal saline when appropriate.",
+      "actions": "Reduce known trigger exposure. Use appropriately prepared saline or established allergy medicines if suitable. Water for nasal rinsing must be safe for that purpose; do not use untreated surface water.",
+      "pediatric": "Use age-appropriate products and technique. Avoid strong scents, concentrated oils and adult-dose extrapolation.",
+      "escalate": "Wheeze, breathing difficulty, throat swelling or collapse suggests a different emergency and requires urgent care.",
+      "limits": "No honey or wild pollen exposure as a dependable allergy treatment. Do not substitute rhinitis care for anaphylaxis treatment.",
+      "sources": [
+        "RHINIT",
+        "COLD"
+      ],
+      "pathways": [
+        "environment",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: exposure reduction and labeled sterile saline; separate anaphylaxis action plan."
+    },
+    {
+      "id": "MC98",
+      "conditions": [
+        "D98"
+      ],
+      "title": "Pressure injury prevention",
+      "recognition": "Limited mobility, prolonged sitting or lying; skin redness or damage",
+      "role": "Mechanical pressure reduction and skin protection",
+      "resources": "Suitable support surfaces, dry bedding, hygiene supplies and nutrition.",
+      "actions": "Inspect vulnerable skin, change position regularly according to care needs and use suitable pressure-relieving support. Keep skin clean and manage moisture; maintain appropriate nutrition.",
+      "pediatric": "Children using wheelchairs or medical devices need individualized skin checks and fit review.",
+      "escalate": "Persistent discoloration, open skin, spreading redness, fever or worsening pain: assessment.",
+      "limits": "No vigorous massage over damaged skin, raw honey or plant poultices on wounds. Established ulcers may require specialist wound care.",
+      "sources": [
+        "PRESS"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Photo: padding, heel offloading and clean bedding; clinician review support positions."
+    },
+    {
+      "id": "MC99",
+      "conditions": [
+        "D99"
+      ],
+      "title": "Acute urinary retention",
+      "recognition": "Unable to urinate despite urge or bladder discomfort",
+      "role": "Emergency recognition and professional drainage",
+      "resources": "Medical access and symptom/medication record.",
+      "actions": "Sudden inability to urinate requires urgent clinical assessment. Report relevant medicines, symptoms and urine changes.",
+      "pediatric": "Infants and young children may show distress or reduced wet diapers; dehydration and retention differ.",
+      "escalate": "Sudden retention with pain, severe illness or neurologic symptoms: emergency.",
+      "limits": "No forced drinking, herbal diuretics or improvised catheter insertion.",
+      "sources": [
+        "RET"
+      ],
+      "pathways": [
+        "conventional"
+      ],
+      "visualBrief": "Photo: symptom log and emergency route; no catheter procedure."
+    },
+    {
+      "id": "MC100",
+      "conditions": [
+        "D101"
+      ],
+      "title": "Postpartum bleeding and infection",
+      "recognition": "Heavy bleeding, fever, foul discharge or worsening postpartum illness",
+      "role": "Rapid recognition and obstetric emergency care",
+      "resources": "Clean pads, caregiver support, transport and maternal emergency plan.",
+      "actions": "Observe bleeding and general condition after birth. Seek urgent assessment for concerning symptoms rather than waiting for routine follow-up. Keep emergency contacts and postpartum records accessible.",
+      "pediatric": "Adolescent mothers require the same urgent obstetric assessment and appropriate support.",
+      "escalate": "Bleeding soaking one or more pads in an hour, large clots, fever, severe pain, fainting or breathing difficulty: urgent emergency evaluation.",
+      "limits": "No improvised uterotonic herbs, internal packing or home surgical procedures.",
+      "sources": [
+        "MAT"
+      ],
+      "pathways": [
+        "environment",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: pad and time-record example, emergency contact card; no graphic patient imagery."
+    },
+    {
+      "id": "MC101",
+      "conditions": [
+        "D102"
+      ],
+      "title": "Labor and newborn emergency preparedness",
+      "recognition": "Imminent birth or loss of access to planned delivery care",
+      "role": "Skilled-care access, newborn warmth and emergency recognition",
+      "resources": "Birth plan, transport, clean dry cloths, warmth, safe feeding and trained maternity support.",
+      "actions": "Arrange skilled birth care and backup transport before labor. If birth occurs unexpectedly, seek emergency guidance; for a breathing newborn, drying, clean warmth and supervised skin-to-skin support help prevent heat loss.",
+      "pediatric": "Newborn resuscitation is distinct from older-infant CPR and requires appropriate training. Keep newborn airway clear during supervised skin-to-skin; follow skilled guidance.",
+      "escalate": "Maternal heavy bleeding, severe pain or collapse, newborn not breathing normally, poor feeding or abnormal temperature: emergency.",
+      "limits": "No untrained obstetric procedure, improvised neonatal ventilation device, unsafe cord application or herbal newborn treatment.",
+      "sources": [
+        "NEWB",
+        "MAT"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Photo: warm clean linens, emergency transport plan and supervised newborn positioning model; maternity reviewer required."
+    },
+    {
+      "id": "MC102",
+      "conditions": [
+        "D103"
+      ],
+      "title": "Acute kidney injury warning signs",
+      "recognition": "Reduced urine, vomiting, swelling or confusion during illness",
+      "role": "Prevent avoidable dehydration; recognize need for kidney care",
+      "resources": "Safe fluids when appropriate, urine and medication record, access to tests and clinical care.",
+      "actions": "Prevent dehydration during routine illness using appropriate fluid guidance. Obtain assessment for substantial changes in urine, persistent vomiting or serious illness; clinical treatment depends on cause.",
+      "pediatric": "Infants and children can deteriorate rapidly; reduced wet diapers and poor feeding require attention.",
+      "escalate": "Very low urine, severe swelling, breathlessness, confusion or inability to retain fluids: urgent assessment.",
+      "limits": "No universal forced-fluid regimen, wild diuretic or improvised dialysis. Kidney and heart conditions can require fluid restrictions.",
+      "sources": [
+        "AKI",
+        "DEHY"
+      ],
+      "pathways": [
+        "nutrition",
+        "conventional"
+      ],
+      "visualBrief": "Photo: observation log and safe water; distinguish dehydration from retention and fluid overload."
+    },
+    {
+      "id": "MC103",
+      "conditions": [
+        "D106"
+      ],
+      "title": "Severe medication and alcohol withdrawal",
+      "recognition": "Sudden loss of dependence-forming medication or alcohol after regular heavy use",
+      "role": "Prevent dangerous interruption and obtain supervised treatment",
+      "resources": "Accurate medication and use history, clinician-directed continuity or taper, emergency support.",
+      "actions": "Contact the prescriber or appropriate clinical service before supplies run out. Benzodiazepine and alcohol withdrawal can be dangerous; medically supervised management may be necessary.",
+      "pediatric": "Child exposure or prescribed sedative interruption requires specialist assessment; secure medicines and alcohol.",
+      "escalate": "Seizures, hallucinations, severe confusion, fever or collapse: emergency.",
+      "limits": "No unsupervised taper schedule, substitute alcohol, wild sedative or borrowed medication. Different substances require different protocols.",
+      "sources": [
+        "BENZO",
+        "ALCW"
+      ],
+      "pathways": [
+        "conventional"
+      ],
+      "visualBrief": "Photo: medication inventory and emergency contact record; no dose calculations."
+    },
+    {
+      "id": "MC104",
+      "conditions": [
+        "D107"
+      ],
+      "title": "Drowning and water rescue",
+      "recognition": "Person struggling in water or unresponsive after submersion",
+      "role": "Safe rescue, immediate resuscitation and medical transfer",
+      "resources": "Reach/throw rescue equipment, flotation, emergency communication, CPR training and AED if available.",
+      "actions": "Avoid becoming a second victim. Use safe reaching or throwing rescue when possible and activate emergency assistance. After safe removal, follow trained drowning CPR guidance including rescue breaths when able; if unable to provide breaths, provide chest compressions and follow dispatcher instructions.",
+      "pediatric": "Prevention requires close supervision and suitable flotation. Child and infant resuscitation techniques differ; practice on training manikins.",
+      "escalate": "Submersion with breathing difficulty or unresponsiveness: immediate emergency response.",
+      "limits": "Do not enter hazardous water without suitable training, delay CPR to drain water or rely on flotation toys as supervision.",
+      "sources": [
+        "DROWN",
+        "WATSAFE"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photo: shore-based reach/throw rescue and separate age-specific manikin CPR panels; certified reviewer."
+    },
+    {
+      "id": "MC105",
+      "conditions": [
+        "D108"
+      ],
+      "title": "Electrical and lightning injury",
+      "recognition": "Electrical contact, downed line or lightning strike",
+      "role": "Scene safety and emergency first aid",
+      "resources": "Emergency communication, safe isolation by qualified responders, CPR/AED training.",
+      "actions": "Do not touch someone still in contact with an energized source. Stay clear of downed lines. Once safe, assess breathing and provide CPR/AED as trained if needed. Lightning victims do not retain electrical charge, but ongoing storm danger remains.",
+      "pediatric": "Keep children away from damaged wiring, flooded electrical equipment and outdoor storm exposure.",
+      "escalate": "Any significant electrical or lightning injury, abnormal breathing, unconsciousness or burns: emergency assessment.",
+      "limits": "Do not enter energized floodwater, handle live wires or attempt improvised high-voltage isolation.",
+      "sources": [
+        "ELEC",
+        "LIGHT",
+        "AHA24"
+      ],
+      "pathways": [
+        "environment",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: hazard exclusion zone and safe manikin resuscitation; no live equipment handling."
+    },
+    {
+      "id": "MC106",
+      "conditions": [
+        "D115"
+      ],
+      "title": "Child growth faltering and obesity",
+      "recognition": "Concerning change in age-specific growth trajectory",
+      "role": "Safe nutrition, development and clinical assessment",
+      "resources": "Accurate growth records, age-appropriate food and activity, pediatric follow-up.",
+      "actions": "Track growth through validated age-specific charts with professional interpretation. Offer regular balanced meals, supportive activity and adequate rest; evaluate substantial growth changes.",
+      "pediatric": "Avoid adult BMI thresholds, fasting and restrictive weight-loss diets for children. Infant feeding and adolescent needs differ.",
+      "escalate": "Rapid weight loss, severe weakness, feeding failure, dehydration or marked developmental concern: prompt assessment.",
+      "limits": "No weight-loss herbs, appetite suppressants or generic calorie targets for children. Severe malnutrition is a separate clinical problem.",
+      "sources": [
+        "GROW",
+        "SAM",
+        "FEED"
+      ],
+      "pathways": [
+        "nutrition",
+        "physical",
+        "conventional"
+      ],
+      "visualBrief": "Photo: fictional growth record, age-safe foods and inclusive activity scene."
+    },
+    {
+      "id": "MC107",
+      "conditions": [
+        "D116"
+      ],
+      "title": "Assistive devices and disability continuity",
+      "recognition": "Loss of power, equipment or caregiver support",
+      "role": "Maintain function and access to care",
+      "resources": "Spare batteries, chargers, manual alternatives where appropriate, communication aids and contacts.",
+      "actions": "Build a person-specific emergency kit and transport plan. Record device settings, supply requirements and support contacts. Test backup power and communication options with the equipment provider.",
+      "pediatric": "Include caregiver instructions for children, communication needs and medical-device dependencies.",
+      "escalate": "Failure of life-sustaining equipment or inability to evacuate safely: urgent assistance.",
+      "limits": "No improvised invasive device repairs or unapproved substitute power sources. Equipment changes require qualified support.",
+      "sources": [
+        "DISKIT",
+        "DISPLAN"
+      ],
+      "pathways": [
+        "physical",
+        "environment",
+        "conventional"
+      ],
+      "visualBrief": "Photo: labeled batteries, communication board, spare glasses and accessible evacuation checklist."
+    },
+    {
+      "id": "MC108",
+      "conditions": [
+        "D117"
+      ],
+      "title": "Anticoagulant continuity",
+      "recognition": "Known blood thinner prescription with missed dose or supply disruption",
+      "role": "Prevent avoidable clotting or bleeding complications",
+      "resources": "Exact drug and dose record, monitoring plan, medication supply and pharmacy contact.",
+      "actions": "Arrange resupply and follow the specific medicine's missed-dose instructions. Record missed doses and contact the prescribing service when uncertain. Maintain required monitoring.",
+      "pediatric": "Pediatric anticoagulation requires specialist-specific instructions; adult schedules do not apply.",
+      "escalate": "Uncontrolled bleeding, significant head injury, stroke signs, chest pain or sudden breathlessness: emergency.",
+      "limits": "No universal doubling/catch-up rule, plant anticoagulant or crude clotting agent. Different drugs have different instructions.",
+      "sources": [
+        "ANTICO",
+        "MISSED"
+      ],
+      "pathways": [
+        "conventional"
+      ],
+      "visualBrief": "Photo: anticoagulant alert card and exact prescription label; no generic dose table."
+    },
+    {
+      "id": "MC109",
+      "conditions": [
+        "D118"
+      ],
+      "title": "Transplant immunosuppression continuity",
+      "recognition": "Known transplant recipient with threatened medicine supply",
+      "role": "Prevent rejection and preserve specialist monitoring",
+      "resources": "Exact regimen record, adequate prescribed supply, testing and transplant-team contacts.",
+      "actions": "Take anti-rejection medicines as prescribed and arrange refills early. Obtain transplant-team advice for missed doses, vomiting, drug interactions or interrupted supply.",
+      "pediatric": "Pediatric transplant recipients require age- and organ-specific plans; protect access to specialist care.",
+      "escalate": "Fever, inability to retain medicine, organ-related symptoms or significant deterioration: urgent transplant advice/emergency assessment.",
+      "limits": "No wild immunosuppressant, mushroom preparation or homemade tacrolimus/cyclosporine substitute. Do not change doses independently.",
+      "sources": [
+        "TRANS",
+        "MISSED"
+      ],
+      "pathways": [
+        "environment",
+        "conventional",
+        "historical"
+      ],
+      "visualBrief": "Photo: fictional transplant record and backup specialist contact list."
+    },
+    {
+      "id": "MC110",
+      "conditions": [
+        "D119"
+      ],
+      "title": "Mouth ulcers and dental eruption discomfort",
+      "recognition": "Painful oral sores or ordinary eruption discomfort",
+      "role": "Comfort, hygiene and recognition of serious disease",
+      "resources": "Soft brush, cool drinks, tolerated soft foods and clean safe water.",
+      "actions": "Avoid irritating, very hot or rough foods. Maintain gentle hygiene and hydration. An older person able to rinse and spit may use an appropriate saline mouth rinse; obtain care for persistent or atypical ulcers.",
+      "pediatric": "Infants and young children must not be given rinse solutions they cannot spit out. Use the age-specific teething card for infant eruption; avoid unreviewed numbing products.",
+      "escalate": "Inability to drink, swelling, fever, worsening pain or ulcer lasting more than three weeks: assessment.",
+      "limits": "No essential oil, caustic salt application or home dental surgery. Persistent sores can have serious causes.",
+      "sources": [
+        "ULCER",
+        "TEETH"
+      ],
+      "pathways": [
+        "nutrition",
+        "physical",
+        "chemical_mineral",
+        "conventional"
+      ],
+      "visualBrief": "Photo: soft toothbrush, cool safe drink and separate older-child rinse example; no infant rinse."
     }
   ]
 }
