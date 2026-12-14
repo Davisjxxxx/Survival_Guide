@@ -226,11 +226,11 @@ Regional scope: Minnesota, Wisconsin and comparable Upper Midwest environments; 
 **Linked cards:** [MC13](review/medical_review.md#mc13)  
 **Pathways:** physical
 
-- Evidence boundary: Prompt mechanical removal of attached ticks.
-- Regional practicality: Store with first-aid kit; clean equipment and post-removal observation are needed.
+- Evidence boundary: Prompt removal of an attached tick; clean fine-tipped tweezers preferred. CDC permits regular tweezers or fingers if fine-tipped tweezers are unavailable.
+- Regional practicality: Keep tweezers in first-aid supplies if available. In the absence of the preferred tool, use the verified alternative described in MC13 rather than wait; clean the area and hands and observe for symptoms.
 - Safety and exclusions: Do not burn, coat or crush a tick on the skin. Removal is not proof no infection occurred; review symptoms and exposure.
-- Visual requirement: Real macro photo series on model or authorized clinical image; distinguish tick from wound.
-- Sources: [TICK](https://www.cdc.gov/ticks/after-a-tick-bite/), [LYME](https://www.cdc.gov/lyme/treatment/index.html)
+- Visual requirement: Real macro photo sequence with correct near-skin grip and steady pull; separate preferred tool and CDC-permitted fingers/ordinary tweezers. No generated specimen or pressure on tick abdomen.
+- Sources: [TICK](https://www.cdc.gov/ticks/after-a-tick-bite/), [LYME](https://www.cdc.gov/lyme/treatment/index.html), [TICK2026](https://www.cdc.gov/ticks/after-a-tick-bite/)
 
 ## R20 — Willow bark (Salix spp.)
 
@@ -415,3 +415,5 @@ Regional scope: Minnesota, Wisconsin and comparable Upper Midwest environments; 
 ## Review gates
 
 Verify each precise claim, local species identification, availability/harvest legality and pediatric safeguards. Photograph actual resources with documented provenance. No generated image can establish edible plant identity. Historical pharmaceutical leads require qualified feasibility and quality review, not field recipes. Do not use this draft as a treatment protocol.
+
+Apply the mandatory [Life-safety visual accuracy standard](../../publication/LIFE_SAFETY_VISUAL_STANDARD.md) and [visual coverage plan](life_safety_visual_plan.json); no mock substitutes or generated specimen identification.
