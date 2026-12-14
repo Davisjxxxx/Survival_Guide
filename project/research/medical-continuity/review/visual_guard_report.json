@@ -1,7 +1,7 @@
 {
   "state": "DRAFT_BLOCKED",
   "standard": "1.0.0",
-  "validationMethod": "Pure JavaScript guard executed in current session against committed canonical data and regenerated reader content. Actual Node wrapper and local image/print QA not executed.",
+  "validationMethod": "Draft structural and regression checks against canonical text and generated review content. Tests do not inspect actual image pixels or establish qualified clinical or botanical approval.",
   "visual": {
     "coverageUnits": 144,
     "cardUnits": 110,
@@ -17,11 +17,17 @@
     "duplicate visual unit",
     "stale visual brief",
     "stale medical source binding",
+    "stale clinical action claim",
+    "stale pediatric restriction",
+    "stale atlas availability description",
+    "stale atlas condition link",
     "stale resource safety boundary",
     "clinical class downgrade",
     "botanical class downgrade",
     "pediatric procedure class downgrade",
     "unknown mock class",
+    "other critical procedure class downgrade",
+    "other resource class downgrade",
     "invalid empty objective",
     "fabricated candidate",
     "fabricated approval",
@@ -63,6 +69,7 @@
     "all HTML navigation and atlas anchors valid",
     "all resource screens rendered"
   ],
+  "totalTests": 55,
   "qualifiedApprovals": 0,
   "imagesCreated": 0,
   "release": "BLOCKED"
