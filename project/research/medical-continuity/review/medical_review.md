@@ -127,15 +127,17 @@
 
 **Required resources:** Portable ORS sachets, safe water, clean measuring container and cup; stored sugar and table salt for last-resort solution.
 
-**Possible actions — review draft:** Use packaged ORS mixed exactly as labeled; offer frequent small sips if alert and swallowing normally. Continue breastfeeding and appropriate food. If sachets cannot be obtained, a documented emergency sugar–salt mixture is 1 litre of safe water, 6 level measuring teaspoons of sugar and 1/2 level measuring teaspoon of table salt. This is a temporary substitute, not identical to complete ORS. Do not guess amounts or use heaped spoons. Prevent new infection with safe water and hand hygiene.
+**Possible actions — review draft:** Prefer commercial ORS prepared exactly according to its label. If alert and able to swallow, give frequent small sips; continue age-appropriate feeding, including breastfeeding. A temporary fallback when packets are unavailable is 1 L of safe drinking water, 6 level 5 mL measuring teaspoons of ordinary sugar and 1/2 level 5 mL measuring teaspoon of table salt. Mix in a clean vessel until dissolved. Accurate measurement is essential; do not guess container capacity or use heaped spoons. This sugar–salt fluid lacks some constituents of complete ORS. Arrange appropriate care.
 
 **Children and infants:** Infants and children can deteriorate quickly; monitor feeding, tears and wet diapers. Obtain pediatric advice for amount and frequency. Do not replace infant feeds with water or herbal tea.
 
 **When to escalate:** Blood in stool, inability to drink, repeated vomiting, severe dehydration, shock or worsening illness: urgent care. If drowsy or unable to swallow safely, do not give oral fluid.
 
-**Limits and exclusions:** No unmeasured salt, seawater, ash or herbal antimicrobial cure; severe dehydration may need IV fluids. No zinc/mineral dosing from raw materials.
+**Limits and exclusions:** Do not use unmeasured salt, seawater, ash, herbal antimicrobials or unverified potassium additives. Severe dehydration may require IV treatment. Children with severe malnutrition need specialized fluid guidance. WHO pediatric diarrhea guidance was updated in December 2024, including zinc recommendations; any supplement dose requires separate clinical review.
 
-Evidence: [WHO](https://www.who.int/en/news-room/fact-sheets/detail/diarrhoeal-disease), [ORS](https://www.acep.org/gem/newsroom/2020-june/2019-iem-education-session-hacks-oral-rehydration-solution), [DEHY](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Dehydration.aspx). Visual and qualified clinical review pending.
+**Resource tier:** T3 — FIRST_AID_OR_SUPPORT. **If resources are absent:** Safe water and exact measures; use known commercial ORS if available. Without accurate ingredients/volume, no guessed salt mixture; seek safe supply and urgent help. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
+Evidence: [WHO](https://www.who.int/en/news-room/fact-sheets/detail/diarrhoeal-disease), [ORS](https://www.acep.org/gem/newsroom/2020-june/2019-iem-education-session-hacks-oral-rehydration-solution), [DEHY](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Dehydration.aspx), [WHO_ORS](https://www.who.int/news-room/questions-and-answers/item/cholera-outbreaks), [WHO_CHILD](https://www.who.int/publications/i/item/9789240103412), [SAM](https://www.who.int/tools/elena/interventions/diarrhoea-sam). Visual and qualified clinical review pending.
 
 ---
 
@@ -158,6 +160,8 @@ Evidence: [WHO](https://www.who.int/en/news-room/fact-sheets/detail/diarrhoeal-d
 **When to escalate:** Marked lethargy, cool or discolored extremities, very little urine, inability to drink or unconsciousness: emergency.
 
 **Limits and exclusions:** Do not wait for every sign; don't force oral fluid into an altered or unconscious child.
+
+**Resource tier:** T1 — RECOGNITION_AND_SUPPORT. **If resources are absent:** Observation is possible without equipment; oral rehydration needs appropriate fluids and safe swallowing. Seek care promptly if no suitable fluid or deterioration. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [DEHY](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Dehydration.aspx), [WHO](https://www.who.int/en/news-room/fact-sheets/detail/diarrhoeal-disease). Visual and qualified clinical review pending.
 
@@ -183,7 +187,9 @@ Evidence: [DEHY](https://www.healthychildren.org/English/health-issues/injuries-
 
 **Limits and exclusions:** Honey does not cure a viral or bacterial infection. No wild plant or essential oil substitute for oxygen or prescribed medication.
 
-Evidence: [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc), [OILS](https://www.poison.org/articles/essential-oils). Visual and qualified clinical review pending.
+**Resource tier:** T1 — SYMPTOM_SUPPORT. **If resources are absent:** Rest and reduce irritant exposure; safe drinks and food honey are separate prerequisites. Without honey, omit it rather than substitute unknown syrup. **Review priority:** HIGH. Tier is not a claim of cure.
+
+Evidence: [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc), [OILS](https://www.poison.org/articles/essential-oils), [NCCOLD](https://www.nccih.nih.gov/health/colds-flu-and-complementary-health-approaches). Visual and qualified clinical review pending.
 
 ---
 
@@ -199,7 +205,7 @@ Evidence: [COLD](https://www.healthychildren.org/English/health-issues/condition
 
 **Required resources:** Commercial saline drops or properly prepared safe nasal solution; clean bulb syringe.
 
-**Possible actions — review draft:** Use appropriately prepared nasal saline; gentle suction for infants can help remove mucus before feeds. For nasal rinses, use sterile, distilled or previously boiled and cooled water; not untreated lake water.
+**Possible actions — review draft:** Use appropriate nasal saline. Gentle infant suction may help before feeds. For nasal irrigation, use commercially distilled or sterile water, or suitable tap water previously brought to a rolling boil for 1 minute (3 minutes above 6,500 ft) and cooled. Follow device instructions for preparation and cleaning. Do not assume ordinary drinking-water filtration produces safe nasal-rinse water.
 
 **Children and infants:** Infant drops and gentle suction are different from adult irrigation; do not force liquid or insert equipment deeply.
 
@@ -207,7 +213,9 @@ Evidence: [COLD](https://www.healthychildren.org/English/health-issues/condition
 
 **Limits and exclusions:** No direct application of peppermint oil or other concentrated oils to infants' faces.
 
-Evidence: [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc), [MINT](https://www.nccih.nih.gov/health/peppermint-oil). Visual and qualified clinical review pending.
+**Resource tier:** T3 — SYMPTOM_SUPPORT. **If resources are absent:** Nasal solution needs safe water and appropriate preparation; suction requires suitable device. If absent, do not force rinse or improvise suction. **Review priority:** HIGH. Tier is not a claim of cure.
+
+Evidence: [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc), [MINT](https://www.nccih.nih.gov/health/peppermint-oil), [SINUS](https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html). Visual and qualified clinical review pending.
 
 ---
 
@@ -231,6 +239,8 @@ Evidence: [COLD](https://www.healthychildren.org/English/health-issues/condition
 
 **Limits and exclusions:** A lower measured temperature does not rule out serious illness; no improvised antipyretic doses.
 
+**Resource tier:** T4 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Accurate measured fever needs a suitable thermometer. Absence of thermometer does not exclude serious infant illness; use danger signs and seek assessment. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [FEVER](https://www.healthychildren.org/english/health-issues/conditions/fever/pages/fever-and-your-baby.aspx?form=HealthyChildren), [FEVER2](https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/How-to-Take-a-Childs-Temperature.aspx), [TEETH2](https://www.healthychildren.org/English/tips-tools/symptom-checker/IFrame/Pages/symptomviewer.aspx?symptom=Teething), [OILS](https://www.poison.org/articles/essential-oils). Visual and qualified clinical review pending.
 
 ---
@@ -247,13 +257,15 @@ Evidence: [FEVER](https://www.healthychildren.org/english/health-issues/conditio
 
 **Required resources:** Glucose tablets or rapidly absorbed sugar, meter/strips, prescribed glucagon, written individual plan.
 
-**Possible actions — review draft:** If alert and swallowing safely, use a rapid carbohydrate according to the person's plan. Recheck as directed. If severely impaired, use prescribed glucagon as trained and seek emergency care.
+**Possible actions — review draft:** For measured low blood glucose in an alert person who can swallow safely, follow the personal plan. The common adult approach is 15 g of fast-acting carbohydrate, glucose recheck after 15 minutes, and repetition if still below the treatment threshold; after recovery follow the plan for a snack or meal. Use age-appropriate fast carbohydrate such as glucose products, measured ordinary sugar or juice. Severe impairment requires emergency care and prescribed glucagon as trained, if available.
 
 **Children and infants:** Young children may need less carbohydrate than the standard adult amount. Obtain a specific pediatric plan; never give honey to an infant or hard candy to a child at choking risk.
 
 **When to escalate:** Unconsciousness, seizure, inability to swallow or failure to recover: emergency; no food or drink by mouth.
 
 **Limits and exclusions:** Do not give insulin to treat low glucose. Do not confuse this emergency with DKA; blood glucose testing and the individual's plan matter.
+
+**Resource tier:** T3 — FIRST_AID_WITH_MEDICAL_DEPENDENCY. **If resources are absent:** Fast carbohydrate requires safe swallowing and suitable known food or glucose. Meter and rescue glucagon are T4; if unable to swallow, no oral remedy and emergency care. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [LOW](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html), [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc). Visual and qualified clinical review pending.
 
@@ -279,7 +291,9 @@ Evidence: [LOW](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar
 
 **Limits and exclusions:** Historically effective animal-pancreas-derived pharmaceutical insulin required purification and controlled manufacture. Cattle/pig feedstock is infrastructure research, not a raw organ treatment or home injection. No validated plant substitute.
 
-Evidence: [FDA](https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency), [DKA](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html), [HIST](https://www.niddk.nih.gov/news/archive/2021/celebrating-discovery-development-insulin). Visual and qualified clinical review pending.
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Correct insulin, delivery, monitoring, storage and specialist backup plan are essential; raw tissue and wild sources do not meet these prerequisites. Urgent resupply/transfer. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
+Evidence: [FDA](https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency), [DKA](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html), [HIST](https://www.niddk.nih.gov/news/archive/2021/celebrating-discovery-development-insulin), [NCDM](https://www.nccih.nih.gov/health/diabetes-and-dietary-supplements-what-you-need-to-know). Visual and qualified clinical review pending.
 
 ---
 
@@ -302,6 +316,8 @@ Evidence: [FDA](https://www.fda.gov/drugs/emergency-preparedness-drugs/informati
 **When to escalate:** Severe bleeding, weakness or significant pain requires prompt evaluation.
 
 **Limits and exclusions:** Do not use unidentified needles, berries or raw wild material as medicine; avoid unsupported nutrient-content assumptions and megadosing.
+
+**Resource tier:** T1 — NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION. **If resources are absent:** Verified edible vitamin-C food can be a natural resource; wild identity and amount not yet approved. If absent, use known stored/fortified food; suspected deficiency needs assessment. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [VC](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). Visual and qualified clinical review pending.
 
@@ -327,6 +343,8 @@ Evidence: [VC](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). 
 
 **Limits and exclusions:** Wild mint tea is not an established IBS treatment; no concentrated essential-oil recipe.
 
+**Resource tier:** T4 — FORMULATION_SPECIFIC_LEAD. **If resources are absent:** Evidence concerns defined peppermint formulations. Without a verified formulation, do not make oil or infer dose from mint leaves. **Review priority:** STANDARD. Tier is not a claim of cure.
+
 Evidence: [MINT](https://www.nccih.nih.gov/health/peppermint-oil), [OILS](https://www.poison.org/articles/essential-oils). Visual and qualified clinical review pending.
 
 ---
@@ -351,6 +369,8 @@ Evidence: [MINT](https://www.nccih.nih.gov/health/peppermint-oil), [OILS](https:
 
 **Limits and exclusions:** No soil, leaves, unsterile poultices or raw animal products on open wounds.
 
+**Resource tier:** T3 — FIRST_AID_OR_SUPPORT. **If resources are absent:** Safe rinse water and clean covering; clean salvaged cloth may be useful. If safe rinse water is absent, protect the injury and seek appropriate cleaning rather than use untreated water. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines), [WATER](https://www.cdc.gov/water-emergency/about/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fhealthywater%2Femergency%2Fmaking-water-safe.html). Visual and qualified clinical review pending.
 
 ---
@@ -367,7 +387,7 @@ Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-gu
 
 **Required resources:** Clean cool running water, clean nonadherent covering.
 
-**Possible actions — review draft:** Remove the heat source safely. Cool promptly with clean cool running water. After cooling, cover loosely with a suitable clean dressing. Remove constricting jewelry if not stuck. Prevent whole-body chilling.
+**Possible actions — review draft:** Safely stop heat exposure. Immediately cool the injured area with clean, cool running water where possible; the 2024 AHA/Red Cross guideline considers 5–20 minutes reasonable. Protect the rest of the body from chilling, especially in children. Remove nearby constricting jewelry if not stuck, then cover loosely with a suitable clean dressing. Do not delay urgent care for serious burns.
 
 **Children and infants:** Children cool rapidly; monitor warmth while cooling only the injured area.
 
@@ -375,7 +395,9 @@ Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-gu
 
 **Limits and exclusions:** No grease, raw honey, improvised poultices or direct ice. Do not remove adhered clothing.
 
-Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines). Visual and qualified clinical review pending.
+**Resource tier:** T1 — FIRST_AID_OR_SUPPORT. **If resources are absent:** Clean cool running water where available; clean covering T3. Without a safe cooling source, seek one promptly and obtain care; prevent whole-body chilling. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
+Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines), [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/), [COHONEY](https://www.cochrane.org/evidence/CD005083_honey-topical-treatment-acute-and-chronic-wounds), [COBURN](https://www.cochrane.org/evidence/CD011821_antiseptics-burns). Visual and qualified clinical review pending.
 
 ---
 
@@ -398,6 +420,8 @@ Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-gu
 **When to escalate:** Breathing/swallowing problems, facial/eye/genital involvement, extensive rash, fever or infection: immediate assessment.
 
 **Limits and exclusions:** Jewelweed remains investigational; do not burn poison ivy or apply unidentified plants.
+
+**Resource tier:** T3 — SYMPTOM_SUPPORT. **If resources are absent:** Soap, safe rinse water and clean cloth. Without a reviewed oatmeal product, omit it; remove exposure and seek safe washing supplies. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [OAT](https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/treat-rash). Visual and qualified clinical review pending.
 
@@ -423,6 +447,8 @@ Evidence: [OAT](https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/t
 
 **Limits and exclusions:** Do not use heat, petroleum jelly or chemical irritants to detach a tick; no established wild substitute for indicated antibiotics.
 
+**Resource tier:** T3 — MECHANICAL_ACTION_AND_CLINICAL_ACCESS. **If resources are absent:** Suitable fine-tipped tweezers or other verified removal instrument; otherwise obtain help promptly, never use heat or chemicals. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [TICK](https://www.cdc.gov/ticks/after-a-tick-bite/), [LYME](https://www.cdc.gov/lyme/treatment/index.html), [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines). Visual and qualified clinical review pending.
 
 ---
@@ -439,7 +465,7 @@ Evidence: [TICK](https://www.cdc.gov/ticks/after-a-tick-bite/), [LYME](https://w
 
 **Required resources:** Shade, cool water, wet cloth and airflow, emergency communication.
 
-**Possible actions — review draft:** Move out of heat, reduce excess clothing and begin cooling. Offer cool liquids only if alert and swallowing normally. Altered mental status in heat suggests heatstroke: activate emergency response and cool immediately.
+**Possible actions — review draft:** Move the person out of heat, remove excess clothing and begin active cooling. If alert and able to swallow, offer cool liquids. Suspected heatstroke with altered mental status requires emergency activation and immediate active cooling. Cool-water immersion is a guideline-supported option only if the airway can be continuously protected with adequate help; otherwise wet the skin, fan and use available cold towels or packs. Do not stop to seek an herbal remedy.
 
 **Children and infants:** Children are vulnerable and require supervision during cooling; do not leave an impaired child alone in water.
 
@@ -447,7 +473,9 @@ Evidence: [TICK](https://www.cdc.gov/ticks/after-a-tick-bite/), [LYME](https://w
 
 **Limits and exclusions:** Do not treat heatstroke with herbs or fever medicines or delay cooling for transport.
 
-Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines). Visual and qualified clinical review pending.
+**Resource tier:** T1 — FIRST_AID_OR_SUPPORT. **If resources are absent:** Shade, reduced exertion and active cooling; adequate water/airflow and supervision needed. Never delay emergency heatstroke response for gear. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
+Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines), [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
 ---
 
@@ -470,6 +498,8 @@ Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-gu
 **When to escalate:** Poor feeding, fewer wet diapers, lethargy, fever in a young infant or inability to obtain safe feeds: urgent care.
 
 **Limits and exclusions:** No dilution, homemade formula, raw animal milk, plant milks or herbal teas in place of appropriate infant feeds.
+
+**Resource tier:** T1 — ESSENTIAL_FEEDING_DEPENDENCY. **If resources are absent:** Breastfeeding where applicable; if unavailable, appropriate safe formula is essential. No home infant formula, dilution, animal milk or herbal substitution. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [FEED](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs.html), [FORM](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html), [DEHY](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Dehydration.aspx). Visual and qualified clinical review pending.
 
@@ -495,6 +525,8 @@ Evidence: [FEED](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs
 
 **Limits and exclusions:** No garlic oil, unknown herbal drops or objects in the ear, particularly if perforation is possible.
 
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Comfort and observation only without otoscopic assessment. Do not put field remedies in ear; seek evaluation. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [EAR](https://www.healthychildren.org/English/health-issues/conditions/ear-nose-throat/Pages/Ear-Infection-Information.aspx). Visual and qualified clinical review pending.
 
 ---
@@ -518,6 +550,8 @@ Evidence: [EAR](https://www.healthychildren.org/English/health-issues/conditions
 **When to escalate:** Sores, spreading rash, signs of infection, fever, significant pain or failure to improve need care.
 
 **Limits and exclusions:** Do not put raw plant mash, essential oils, ash or contaminated powders on damaged skin.
+
+**Resource tier:** T3 — SYMPTOM_SUPPORT. **If resources are absent:** Safe cleaning water, clean absorbent cloth and drying; verified barrier product optional. Without suitable clean supplies, prevent further soiling and obtain safe materials. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [DIAPER](https://www.healthychildren.org/English/tips-tools/Symptom-Checker/IFrame/Pages/symptomviewer.aspx?symptom=Diaper+Rash), [OILS](https://www.poison.org/articles/essential-oils). Visual and qualified clinical review pending.
 
@@ -543,6 +577,8 @@ Evidence: [DIAPER](https://www.healthychildren.org/English/tips-tools/Symptom-Ch
 
 **Limits and exclusions:** Do not use agricultural insecticides, kerosene, soil bacteria, garden chrysanthemums or unverified smothering remedies. Purified pyrethrins and spinosad are licensed formulation examples, not raw substitutes.
 
+**Resource tier:** T3 — MECHANICAL_ACTION. **If resources are absent:** Fine comb, water and conditioner required for documented wet-combing method. Without them, reduce spread and acquire suitable comb or prescribed treatment; no pesticides. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [LICE](https://www.nhs.uk/conditions/head-lice-and-nits/?nobeta=true), [LICECDC](https://www.cdc.gov/lice/hcp/clinical-care/), [LICE2](https://www.cdc.gov/lice/treatment/). Visual and qualified clinical review pending.
 
 ---
@@ -567,6 +603,8 @@ Evidence: [LICE](https://www.nhs.uk/conditions/head-lice-and-nits/?nobeta=true),
 
 **Limits and exclusions:** Teething is not an explanation for fever or serious illness.
 
+**Resource tier:** T1 — SYMPTOM_SUPPORT. **If resources are absent:** Clean caregiver finger or clean cooled cloth; safe age-appropriate item only. No substitute loose or frozen-hard objects. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [TEETH](https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/How-to-Help-Teething-Symptoms-without-Medications.aspx), [TEETH2](https://www.healthychildren.org/English/tips-tools/symptom-checker/IFrame/Pages/symptomviewer.aspx?symptom=Teething). Visual and qualified clinical review pending.
 
 ---
@@ -583,15 +621,17 @@ Evidence: [TEETH](https://www.healthychildren.org/English/ages-stages/baby/teeth
 
 **Required resources:** Safe space, timekeeping, individualized rescue plan.
 
-**Possible actions — review draft:** Protect the person from nearby hazards; time the event, do not restrain, and do not put anything in the mouth. After the seizure, assess breathing and follow established first aid and the individual's rescue plan.
+**Possible actions — review draft:** Help the person safely to the ground, clear nearby hazards and time the event. Stay with the person and place them on their side when safe. Do not restrain or put anything in their mouth. When movements stop, check breathing and follow established first aid and the individual's prescribed rescue plan. Start CPR if not breathing normally, as trained.
 
 **Children and infants:** A first seizure, a seizure in a very young infant or prolonged seizure requires emergency evaluation; do not use unprescribed sedatives.
 
-**When to escalate:** Call emergency services for first seizure, seizure reaching 5 minutes, repeated seizures without recovery, breathing problems, injury or seizure in water.
+**When to escalate:** Emergency services: first seizure; seizure reaching 5 minutes; another seizure before recovery; seizure in an infant under 6 months or a pregnant person; seizure in water, associated injury, breathing problems, choking, or failure to return to normal alertness after the event.
 
 **Limits and exclusions:** Do not give oral liquids, herbs or food while consciousness/swallowing is impaired.
 
-Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines). Visual and qualified clinical review pending.
+**Resource tier:** T1 — FIRST_AID_WITH_MEDICAL_DEPENDENCY. **If resources are absent:** Safe surrounding space, observation and timing; prescribed rescue medicine if indicated. No available rescue medication does not justify oral herbs; emergency response as indicated. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
+Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines), [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
 ---
 
@@ -614,6 +654,8 @@ Evidence: [AHA](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-gu
 **When to escalate:** Severe symptoms or dangerous unknown ingestion: immediate emergency response; do not wait for symptoms to worsen.
 
 **Limits and exclusions:** Do not induce vomiting or give improvised antidotes, oils or charcoal. Do not handle unknown materials unsafely.
+
+**Resource tier:** T1 — FIRST_AID_AND_CLINICAL_ACCESS. **If resources are absent:** Avoid exposure, record identity if safe, communicate with poison service. If no contact, prioritize evacuation rather than guessed antidotes. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [POISON](https://www.poison.org/first-aid-for-poisonings), [OILS](https://www.poison.org/articles/essential-oils). Visual and qualified clinical review pending.
 
@@ -639,6 +681,8 @@ Evidence: [POISON](https://www.poison.org/first-aid-for-poisonings), [OILS](http
 
 **Limits and exclusions:** Cloth clarification is not disinfection; boiling does not remove toxic chemical contamination. Cross-link existing water filtration and primitive vessel chapters rather than replacing them.
 
+**Resource tier:** T3 — PREVENTION. **If resources are absent:** Known safe water or verified treatment with heat-safe container, fuel, clean storage. T2 methods only where existing water chapter validates them; no unsupported stone-boil substitute. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [WATER](https://www.cdc.gov/water-emergency/about/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fhealthywater%2Femergency%2Fmaking-water-safe.html), [WHO](https://www.who.int/en/news-room/fact-sheets/detail/diarrhoeal-disease), [FEED](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs.html). Visual and qualified clinical review pending.
 
 ---
@@ -662,6 +706,8 @@ Evidence: [WATER](https://www.cdc.gov/water-emergency/about/?CDC_AAref_Val=https
 **When to escalate:** Suspected poisoning, collapse, breathing difficulty or confusion: emergency; trained responders/oxygen may be required.
 
 **Limits and exclusions:** CO is odorless; open windows do not make an indoor generator safe. No herb or home antidote.
+
+**Resource tier:** T1 — PREVENTION_AND_EMERGENCY_RESPONSE. **If resources are absent:** Avoid combustion exposure; detector is T4. Absence of detector does not make indoor burning safe; move to fresh air and seek help for possible exposure. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [CO](https://www.cdc.gov/natural-disasters/psa-toolkit/prevent-carbon-monoxide-poisoning.html), [CO2](https://www.cdc.gov/carbon-monoxide/about/index.html?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fco%2Femergencies-generators.htm), [POISON](https://www.poison.org/first-aid-for-poisonings). Visual and qualified clinical review pending.
 
@@ -687,6 +733,8 @@ Evidence: [CO](https://www.cdc.gov/natural-disasters/psa-toolkit/prevent-carbon-
 
 **Limits and exclusions:** Hygiene reduces spread but is not an established substitute for anthelmintic treatment. Do not use concentrated wormwood, black walnut or raw animal medicines.
 
+**Resource tier:** T3 — PREVENTION_AND_TREATMENT_ACCESS. **If resources are absent:** Hand hygiene and washable clothing reduce transmission, not reliable cure; obtain appropriate clinical medicine if unavailable. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [PIN](https://www.cdc.gov/pinworm/prevention/index.html), [PIN2](https://www.cdc.gov/pinworm/hcp/clinical-overview/index.html). Visual and qualified clinical review pending.
 
 ---
@@ -703,15 +751,17 @@ Evidence: [PIN](https://www.cdc.gov/pinworm/prevention/index.html), [PIN2](https
 
 **Required resources:** Clean clothing and bedding, sealable bags for unwashable items, medical assessment.
 
-**Possible actions — review draft:** Arrange treatment using an appropriate prescribed scabicide. Avoid close skin contact until treatment is completed; notify close contacts. Hot laundering and drying can help remove mites from bedding and clothes; items that cannot be washed can be sealed for at least 72 hours to one week.
+**Possible actions — review draft:** Arrange a clinician-selected scabicide and coordinate close-contact management. A guideline-recognized option is pharmacy-compounded sulfur ointment, including for some very young infants under pediatric direction; this is a specific controlled preparation, not raw sulfur. Avoid close skin contact until appropriate treatment is finished. Hot laundering and drying can help decontaminate clothing and bedding; seal unwashable items for at least 72 hours to one week.
 
 **Children and infants:** Infants and children have different affected areas and medicine restrictions; obtain pediatric treatment instructions.
 
 **When to escalate:** Skin sores, suspected bacterial infection, widespread crusting or worsening symptoms need prompt care.
 
-**Limits and exclusions:** Laundry alone does not cure a person. No pesticide spray, veterinary treatment, or untested homemade mite preparation.
+**Limits and exclusions:** Hygiene and laundry reduce spread but do not reliably cure infestation. Do not use raw sulfur, garden/livestock products, homemade insecticides or veterinary medicines. A qualified pharmacist and clinician must verify any compounded product and age-specific application.
 
-Evidence: [SCAB](https://www.cdc.gov/scabies/treatment/). Visual and qualified clinical review pending.
+**Resource tier:** T3 — PREVENTION_AND_TREATMENT_ACCESS. **If resources are absent:** Laundry/isolating fabrics helps spread control. A prescribed scabicide or qualified compounded sulfur preparation is required; raw sulfur is not an alternative. **Review priority:** HIGH. Tier is not a claim of cure.
+
+Evidence: [SCAB](https://www.cdc.gov/scabies/treatment/), [SCABCL](https://www.cdc.gov/scabies/hcp/clinical-care/). Visual and qualified clinical review pending.
 
 ---
 
@@ -734,6 +784,8 @@ Evidence: [SCAB](https://www.cdc.gov/scabies/treatment/). Visual and qualified c
 **When to escalate:** Eye pain, light sensitivity, reduced vision, intense redness or worsening illness: prompt care.
 
 **Limits and exclusions:** No herbal eye drops, breast milk, raw honey or contaminated water in the eye. Some cases need specific antimicrobial treatment.
+
+**Resource tier:** T3 — SYMPTOM_SUPPORT_AND_CLINICAL_ACCESS. **If resources are absent:** Separate clean cloth and safe water for external cleaning. No suitable supplies: avoid touching/rubbing and arrange care, especially newborns. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [PINK](https://www.cdc.gov/conjunctivitis/treatment/), [PINK2](https://www.cdc.gov/conjunctivitis/prevention/index.html). Visual and qualified clinical review pending.
 
@@ -759,6 +811,8 @@ Evidence: [PINK](https://www.cdc.gov/conjunctivitis/treatment/), [PINK2](https:/
 
 **Limits and exclusions:** No herbal antiviral cure; no caustic or concentrated numbing mouth remedies.
 
+**Resource tier:** T1 — SYMPTOM_SUPPORT. **If resources are absent:** Safe drinking and age-safe foods; cleaning supplies T3. Without reliable fluid, escalate early rather than force unsafe drinks. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [HFMD](https://www.cdc.gov/hand-foot-mouth/about/), [DEHY](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Dehydration.aspx). Visual and qualified clinical review pending.
 
 ---
@@ -782,6 +836,8 @@ Evidence: [HFMD](https://www.cdc.gov/hand-foot-mouth/about/), [DEHY](https://www
 **When to escalate:** Rapidly worsening rash, painful skin, fever, weeping or suspected infection: prompt evaluation.
 
 **Limits and exclusions:** No unvalidated homemade plant oils or poultices; eczema has no established universal wild cure.
+
+**Resource tier:** T3 — SYMPTOM_SUPPORT. **If resources are absent:** Clean water, soft cloth and suitable known skin moisturizer; no unidentified oil or raw plant substitute if product absent. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [ECZ](https://www.healthychildren.org/English/health-issues/conditions/skin/Pages/How-to-Treat-and-Control-Eczema-Rashes-in-Children.aspx), [OILS](https://www.poison.org/articles/essential-oils). Visual and qualified clinical review pending.
 
@@ -807,6 +863,8 @@ Evidence: [ECZ](https://www.healthychildren.org/English/health-issues/conditions
 
 **Limits and exclusions:** No wild remedy replaces oxygen or clinical respiratory care; do not give adult cough preparations or essential oils to infants.
 
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Observe breathing/feeding and offer safe usual feeds only if appropriate. Suction and respiratory treatment need suitable equipment; respiratory distress requires transfer. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [RSV](https://www.cdc.gov/rsv/symptoms/index.html), [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc), [DEHY](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Dehydration.aspx). Visual and qualified clinical review pending.
 
 ---
@@ -830,6 +888,8 @@ Evidence: [RSV](https://www.cdc.gov/rsv/symptoms/index.html), [COLD](https://www
 **When to escalate:** Increasing stridor, inability to speak due to breathlessness, blue lips, struggling to breathe or trouble swallowing: emergency.
 
 **Limits and exclusions:** No hot steam treatment, concentrated oils, herbs or homemade nebulizer substitutes for emergency airway care.
+
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Calm caregiver and observation; airway treatment requires clinical capability. No steam or plant substitution. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [CROUP](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Severe-Cases-of-Croup.aspx), [OILS](https://www.poison.org/articles/essential-oils). Visual and qualified clinical review pending.
 
@@ -855,6 +915,8 @@ Evidence: [CROUP](https://www.healthychildren.org/English/health-issues/conditio
 
 **Limits and exclusions:** Washing does not replace indicated vaccination and immune globulin. No herbal antirabies cure, home inoculation or unsafe animal capture.
 
+**Resource tier:** T3 — FIRST_AID_WITH_MEDICAL_DEPENDENCY. **If resources are absent:** Immediate wound washing with safe water and soap; vaccine/immune globulin are clinical dependencies. If no safe wash resource, seek promptly without delaying medical assessment. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [RAB](https://www.cdc.gov/rabies/when-to-seek-care/), [RAB2](https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html). Visual and qualified clinical review pending.
 
 ---
@@ -878,6 +940,8 @@ Evidence: [RAB](https://www.cdc.gov/rabies/when-to-seek-care/), [RAB2](https://w
 **When to escalate:** Breathing difficulty, dehydration, severe weakness, confusion, blue color or poor feeding: emergency. Arrange care even if symptoms initially seem mild.
 
 **Limits and exclusions:** No established wild cure; no homemade vaccine or intentional exposure.
+
+**Resource tier:** T1 — PREVENTION_AND_CLINICAL_ACCESS. **If resources are absent:** Separate infectious contact where feasible, safe feeds, communication. Immunization and clinical treatment are not reproducible at T1–T3. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [MEAS](https://www.cdc.gov/measles/if-sick-exposed/). Visual and qualified clinical review pending.
 
@@ -903,6 +967,8 @@ Evidence: [MEAS](https://www.cdc.gov/measles/if-sick-exposed/). Visual and quali
 
 **Limits and exclusions:** Not all anemia is iron deficiency. Ongoing bleeding, malabsorption and severe anemia need definitive care; no metal scrap or raw organ dosing.
 
+**Resource tier:** T1 — NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION. **If resources are absent:** Verified edible foods with safe preparation, not raw organs. Confirm cause of anemia; therapeutic iron requires known formulation and age-specific plan. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [IRON](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/), [VC](https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/). Visual and qualified clinical review pending.
 
 ---
@@ -927,7 +993,9 @@ Evidence: [IRON](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/), [V
 
 **Limits and exclusions:** True cranberry species and product formulation matter. Do not infer a dose, prevention benefit or acute treatment from appearance of a wild plant.
 
-Evidence: [CRAN](https://www.nccih.nih.gov/health/providers/digest/Spotlight-on-Herbs-and-Other-Botanicals-science). Visual and qualified clinical review pending.
+**Resource tier:** T3 — FORMULATION_SPECIFIC_LEAD. **If resources are absent:** Defined cranberry products are the evidence base; wild fruit is unvalidated. Without them, do not invent a dose; active UTI needs assessment. **Review priority:** HIGH. Tier is not a claim of cure.
+
+Evidence: [CRAN](https://www.nccih.nih.gov/health/providers/digest/Spotlight-on-Herbs-and-Other-Botanicals-science), [NCCCRAN](https://www.nccih.nih.gov/health/cranberry). Visual and qualified clinical review pending.
 
 ---
 
@@ -950,6 +1018,8 @@ Evidence: [CRAN](https://www.nccih.nih.gov/health/providers/digest/Spotlight-on-
 **When to escalate:** Severe abdominal pain, swelling, vomiting, blood in stool, poor growth or a very ill child: prompt evaluation.
 
 **Limits and exclusions:** No raw plant purgatives, homemade enemas or indiscriminate fiber in suspected obstruction.
+
+**Resource tier:** T1 — NUTRITION_AND_PHYSICAL_SUPPORT. **If resources are absent:** Verified suitable food fiber, safe fluids and movement. Do not give unidentified plants or fiber for suspected obstruction. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [CONST](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation-children/treatment), [FIBER](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation-children/eating-diet-nutrition?dkrd=hispt0171), [ABD](https://www.healthychildren.org/English/tips-tools/Symptom-Checker/IFrame/Pages/symptomviewer.aspx?symptom=Abdominal+Pain+-+Female). Visual and qualified clinical review pending.
 
@@ -975,6 +1045,8 @@ Evidence: [CONST](https://www.niddk.nih.gov/health-information/digestive-disease
 
 **Limits and exclusions:** Ordinary reflux often improves with age. No herbal antacid or improvised feed substitution.
 
+**Resource tier:** T1 — FEEDING_SUPPORT. **If resources are absent:** Supervised awake positioning and appropriate feeds; safe firm flat sleep surface required. No homemade inclined sleep device or feed substitute. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [REFLUX](https://www.healthychildren.org/English/health-issues/conditions/abdominal/pages/GERD-Reflux.aspx?form=HealthyChildren), [SLEEP](https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/What-is-the-safest-sleep-solution-for-my-baby-with-reflux.aspx?form=XCXCUUZZ). Visual and qualified clinical review pending.
 
 ---
@@ -999,7 +1071,9 @@ Evidence: [REFLUX](https://www.healthychildren.org/English/health-issues/conditi
 
 **Limits and exclusions:** Antibiotics do not treat viral influenza or COVID-19. No validated wild antiviral substitute. Separate condition-specific treatment cards during clinical review.
 
-Evidence: [FLU](https://www.cdc.gov/flu/treatment/), [COVID](https://www.cdc.gov/covid/treatment/?linkId=167481484), [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc). Visual and qualified clinical review pending.
+**Resource tier:** T1 — PREVENTION_AND_SYMPTOM_SUPPORT. **If resources are absent:** Reduce close exposure and provide safe rest/hydration; appropriate vaccines/antivirals depend on clinical supply. High-risk illness needs assessment. **Review priority:** HIGH. Tier is not a claim of cure.
+
+Evidence: [FLU](https://www.cdc.gov/flu/treatment/), [COVID](https://www.cdc.gov/covid/treatment/?linkId=167481484), [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc), [NCCOLD](https://www.nccih.nih.gov/health/colds-flu-and-complementary-health-approaches), [NCCELD](https://www.nccih.nih.gov/health/elderberry). Visual and qualified clinical review pending.
 
 ---
 
@@ -1023,7 +1097,9 @@ Evidence: [FLU](https://www.cdc.gov/flu/treatment/), [COVID](https://www.cdc.gov
 
 **Limits and exclusions:** Honey or soothing drinks may comfort but do not eliminate strep. Penicillin's microbial origin is a pharmaceutical research lead, not a home mold remedy.
 
-Evidence: [STREP](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html), [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc). Visual and qualified clinical review pending.
+**Resource tier:** T1 — SYMPTOM_SUPPORT_AND_TREATMENT_ACCESS. **If resources are absent:** Safe liquids/food may comfort; confirmed strep needs appropriate diagnosis and antibiotic supply. No raw mold substitute. **Review priority:** HIGH. Tier is not a claim of cure.
+
+Evidence: [STREP](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html), [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc), [PENHIST](https://pubmed.ncbi.nlm.nih.gov/15175995/). Visual and qualified clinical review pending.
 
 ---
 
@@ -1046,6 +1122,8 @@ Evidence: [STREP](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-
 **When to escalate:** New neurologic signs, severe weakness or infant developmental regression: urgent assessment.
 
 **Limits and exclusions:** No reliance on wild algae, soil, fermented plants or raw organs for reliable B12 dosing.
+
+**Resource tier:** T1 — NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION. **If resources are absent:** Verified cooked animal food where available; fortified foods T3. Without reliable B12 source, obtain appropriate food/medicine; malabsorption needs clinical care. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [B12](https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/?redirect=false). Visual and qualified clinical review pending.
 
@@ -1071,6 +1149,8 @@ Evidence: [B12](https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/?redirect=
 
 **Limits and exclusions:** Do not use prolonged UV exposure or uncontrolled vitamin D dosing; excess can cause serious harm.
 
+**Resource tier:** T1 — NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION. **If resources are absent:** Safe known dietary source, fortified foods or prescribed supplement. Do not compensate winter scarcity with excessive UV or unknown-dose material. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [VD](https://ods.od.nih.gov/factsheets/vitaminD-healthProfessional/). Visual and qualified clinical review pending.
 
 ---
@@ -1094,6 +1174,8 @@ Evidence: [VD](https://ods.od.nih.gov/factsheets/vitaminD-healthProfessional/). 
 **When to escalate:** Neck swelling with trouble breathing or swallowing: urgent assessment; developmental concerns or persistent thyroid symptoms need care.
 
 **Limits and exclusions:** Do not ingest iodine antiseptic, raw mineral preparations or concentrated kelp. Iodine is not a replacement for prescribed thyroid hormone.
+
+**Resource tier:** T3 — NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION. **If resources are absent:** Verified iodine-containing food or labeled iodized salt. Ordinary salt, rocks and antiseptic iodine are not valid substitutes. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [IODINE](https://ods.od.nih.gov/factsheets/Iodine-Consumer/). Visual and qualified clinical review pending.
 
@@ -1119,6 +1201,8 @@ Evidence: [IODINE](https://ods.od.nih.gov/factsheets/Iodine-Consumer/). Visual a
 
 **Limits and exclusions:** Do not use vitamin A as an unprescribed treatment for measles. Preformed vitamin A excess can be toxic.
 
+**Resource tier:** T1 — NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION. **If resources are absent:** Identified safe vegetable/animal food; avoid raw organs and excessive dosing. Suspected symptomatic deficiency requires evaluation. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [VA](https://ods.od.nih.gov/factsheets/vitamina-HealthProfessional/), [MEAS](https://www.cdc.gov/measles/if-sick-exposed/). Visual and qualified clinical review pending.
 
 ---
@@ -1142,6 +1226,8 @@ Evidence: [VA](https://ods.od.nih.gov/factsheets/vitamina-HealthProfessional/), 
 **When to escalate:** Confusion, breathing difficulty, clammy skin, weak pulse, severe pain or rapidly deteriorating condition: emergency.
 
 **Limits and exclusions:** No home incision, contaminated poultice, raw honey or homemade antibiotics. Severe infections require appropriate medical treatment, sometimes drainage or surgery.
+
+**Resource tier:** T3 — FIRST_AID_AND_CLINICAL_ACCESS. **If resources are absent:** Clean cover and safe water may protect wounds; suspected sepsis requires definitive care. No homemade antibiotic or surgery. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [SEPSIS](https://www.cdc.gov/sepsis/about/), [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
@@ -1167,7 +1253,9 @@ Evidence: [SEPSIS](https://www.cdc.gov/sepsis/about/), [AHA24](https://cpr.heart
 
 **Limits and exclusions:** Do not apply steroid creams to undiagnosed suspected ringworm or use essential oils or raw mold as substitutes. Griseofulvin drug-origin research requires separate source verification.
 
-Evidence: [RING](https://www.cdc.gov/ringworm/treatment/index.html). Visual and qualified clinical review pending.
+**Resource tier:** T1 — PREVENTION_AND_TREATMENT_ACCESS. **If resources are absent:** Dry exposed skin/clothing where feasible; effective antifungals require suitable formulations. Do not substitute raw fungi or oils. **Review priority:** HIGH. Tier is not a claim of cure.
+
+Evidence: [RING](https://www.cdc.gov/ringworm/treatment/index.html), [NCTEA](https://www.nccih.nih.gov/health/tea-tree-oil). Visual and qualified clinical review pending.
 
 ---
 
@@ -1190,6 +1278,8 @@ Evidence: [RING](https://www.cdc.gov/ringworm/treatment/index.html). Visual and 
 **When to escalate:** Fever or serious illness following risky animal or flood exposure: prompt assessment; respiratory difficulty or confusion: emergency.
 
 **Limits and exclusions:** No established wild antibiotic cure. Leptospirosis and tularemia require separate diagnostic and treatment evidence.
+
+**Resource tier:** T1 — PREVENTION. **If resources are absent:** Avoid contaminated areas/carcasses and unsafe water; barriers T3. If no protective equipment, avoid exposure rather than handle hazards. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [TUL](https://www.cdc.gov/tularemia/prevention/index.html), [LEPTO](https://www.cdc.gov/leptospirosis/prevention/index.html), [WATER](https://www.cdc.gov/water-emergency/about/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fhealthywater%2Femergency%2Fmaking-water-safe.html). Visual and qualified clinical review pending.
 
@@ -1215,6 +1305,8 @@ Evidence: [TUL](https://www.cdc.gov/tularemia/prevention/index.html), [LEPTO](ht
 
 **Limits and exclusions:** No herb, soil treatment or antibiotic alone substitutes for tetanus prophylaxis or antitoxin. Do not attempt home inoculation.
 
+**Resource tier:** T3 — FIRST_AID_WITH_MEDICAL_DEPENDENCY. **If resources are absent:** Safe wound cleaning and covering; tetanus vaccination/immune globulin require clinical supply. No plant prophylaxis. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [TET](https://www.cdc.gov/tetanus/hcp/clinical-guidance/). Visual and qualified clinical review pending.
 
 ---
@@ -1238,6 +1330,8 @@ Evidence: [TET](https://www.cdc.gov/tetanus/hcp/clinical-guidance/). Visual and 
 **When to escalate:** Confusion, inability to stay awake, abnormal breathing, severe cold injury: emergency.
 
 **Limits and exclusions:** No rubbing frozen skin, direct fire or uncontrolled hot water. Avoid forced oral liquids if impaired.
+
+**Resource tier:** T2 — FIRST_AID_OR_SUPPORT. **If resources are absent:** Supported wind shelter and dry insulation, safe warming. If no reliable warming setup, protect from further loss and evacuate; do not thaw tissue that may refreeze. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
@@ -1263,6 +1357,8 @@ Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-
 
 **Limits and exclusions:** No steam, wild plant smoke, essential oil or homemade inhaler can replace prescribed rescue medicine.
 
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Trigger reduction helps but prescribed rescue medicine and compatible spacer may be essential; without them, urgent access/evacuation, no smoke inhalation remedy. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [ASTHMA](https://www.cdc.gov/asthma/emergency/), [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
 ---
@@ -1286,6 +1382,8 @@ Evidence: [ASTHMA](https://www.cdc.gov/asthma/emergency/), [AHA24](https://cpr.h
 **When to escalate:** Breathing difficulty, throat swelling, collapse or suspected anaphylaxis: immediate emergency care.
 
 **Limits and exclusions:** Antihistamines, honey, herbs and other food or plant products do not replace epinephrine. Do not delay care.
+
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Prescribed epinephrine and emergency response. Remove trigger if safe; no wild, oral or antihistamine replacement. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
@@ -1311,6 +1409,8 @@ Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-
 
 **Limits and exclusions:** Direct sunlight is not a safe substitute for phototherapy. No herbal tea or improvised lamp treatment.
 
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Observe newborn and maintain appropriate feeds; bilirubin testing/treatment requires clinical access. No substitute sunlight/lamp treatment. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [JAUND](https://www.healthychildren.org/English/ages-stages/baby/pages/Jaundice.aspx), [FEED](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs.html). Visual and qualified clinical review pending.
 
 ---
@@ -1334,6 +1434,8 @@ Evidence: [JAUND](https://www.healthychildren.org/English/ages-stages/baby/pages
 **When to escalate:** Severe ear pain, fever, spreading redness or drainage: seek care.
 
 **Limits and exclusions:** No homemade vinegar/alcohol mixtures, herbal oil, or improvised swabs for an unexamined ear.
+
+**Resource tier:** T1 — PREVENTION_AND_CLINICAL_ACCESS. **If resources are absent:** Drain and dry exterior without introducing objects; suitable towel optional. If infection suspected, obtain assessment rather than home ear drops. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [SWIM](https://www.cdc.gov/healthy-swimming/prevention/preventing-swimmers-ear.html). Visual and qualified clinical review pending.
 
@@ -1359,6 +1461,8 @@ Evidence: [SWIM](https://www.cdc.gov/healthy-swimming/prevention/preventing-swim
 
 **Limits and exclusions:** Honey does not treat pertussis, and must never be given under one year. No wild antimicrobial alternative to indicated treatment.
 
+**Resource tier:** T1 — PREVENTION_AND_CLINICAL_ACCESS. **If resources are absent:** Reduce exposure and monitor feeding/breathing; vaccine, antibiotics and respiratory care require appropriate medical access. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [PERT](https://www.cdc.gov/pertussis/treatment/), [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc). Visual and qualified clinical review pending.
 
 ---
@@ -1382,6 +1486,8 @@ Evidence: [PERT](https://www.cdc.gov/pertussis/treatment/), [COLD](https://www.h
 **When to escalate:** Trouble breathing, confusion, severe pain, pus or worsening red painful skin, persistent fever or severe illness: urgent care.
 
 **Limits and exclusions:** Oatmeal relieves itching only. No wild antiviral cure or intentional exposure. Avoid ibuprofen when possible in chickenpox per CDC/AAP guidance.
+
+**Resource tier:** T3 — SYMPTOM_SUPPORT. **If resources are absent:** Clean cool bath, clean clothes and appropriate oat product when present. If absent, omit additive; high-risk illness needs clinical advice. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [VAR](https://www.cdc.gov/chickenpox/treatment/index.html). Visual and qualified clinical review pending.
 
@@ -1407,6 +1513,8 @@ Evidence: [VAR](https://www.cdc.gov/chickenpox/treatment/index.html). Visual and
 
 **Limits and exclusions:** Covering and hygiene do not cure established bacterial infection; no homemade antibiotics.
 
+**Resource tier:** T3 — PREVENTION_AND_TREATMENT_ACCESS. **If resources are absent:** Clean cover, separate towels and hygiene limit spread; antimicrobial treatment may be necessary. No raw plant dressing. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [IMP](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo.html). Visual and qualified clinical review pending.
 
 ---
@@ -1430,6 +1538,8 @@ Evidence: [IMP](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/impetigo
 **When to escalate:** Severe obstruction or unresponsiveness: emergency; do not delay action.
 
 **Limits and exclusions:** No blind finger sweeps, liquids or herbal remedies. A text card cannot replace training; final plate must follow current resuscitation guidance.
+
+**Resource tier:** T1 — TRAINED_FIRST_AID. **If resources are absent:** Correct age-specific first-aid technique requires training, not equipment. No device or plant substitution; emergency response and CPR if unresponsive. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [CHOKE](https://guidelines.redcross.org/guidelines-database/foreign-body-airway-obstruction/), [INFCH](https://www.redcross.org/take-a-class/resources/learn-first-aid/infant-choking). Visual and qualified clinical review pending.
 
@@ -1455,6 +1565,8 @@ Evidence: [CHOKE](https://guidelines.redcross.org/guidelines-database/foreign-bo
 
 **Limits and exclusions:** Do not tilt the head back or lie flat. Do not pack the nose with leaves or tissue.
 
+**Resource tier:** T1 — MECHANICAL_ACTION. **If resources are absent:** Correct forward position and sustained soft-nose pressure using hands. Cloth optional; no need to stuff material in nostril. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [NOSE](https://www.healthychildren.org/english/health-issues/injuries-emergencies/pages/how-to-stop-a-nosebleed.aspx). Visual and qualified clinical review pending.
 
 ---
@@ -1478,6 +1590,8 @@ Evidence: [NOSE](https://www.healthychildren.org/english/health-issues/injuries-
 **When to escalate:** Repeated vomiting, seizure, worsening headache, weakness, unequal pupils, unusual drowsiness or inability to wake: emergency.
 
 **Limits and exclusions:** No herb, sedative or sleep remedy should mask deterioration. Do not assume mild initial appearance excludes serious injury.
+
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Safe location and observation; assessment for concerning trauma. No sedative or analgesic masking of red flags. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [CONC](https://www.cdc.gov/heads-up/signs-symptoms/), [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
@@ -1503,6 +1617,8 @@ Evidence: [CONC](https://www.cdc.gov/heads-up/signs-symptoms/), [AHA24](https://
 
 **Limits and exclusions:** No herbal or laxative cure for appendicitis; avoid giving laxatives when obstruction is possible. Separate benign constipation from severe pain.
 
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Observe and arrange urgent assessment; no self-diagnostic pressure test, herbal cure or obstructive laxative. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [APPEN](https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Appendicitis-in-Teens.aspx), [ABD](https://www.healthychildren.org/English/tips-tools/Symptom-Checker/IFrame/Pages/symptomviewer.aspx?symptom=Abdominal+Pain+-+Female). Visual and qualified clinical review pending.
 
 ---
@@ -1526,6 +1642,8 @@ Evidence: [APPEN](https://www.healthychildren.org/English/health-issues/conditio
 **When to escalate:** Severe vomiting, weakness, collapse, confusion or inability to take prescribed medicine: emergency.
 
 **Limits and exclusions:** Licorice or other plants are not substitutes for prescribed glucocorticoids. Do not stop essential steroid replacement abruptly.
+
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Specific steroid plan and emergency medication; without supply, urgent medical transfer. No licorice replacement. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [ADREN](https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency). Visual and qualified clinical review pending.
 
@@ -1551,6 +1669,8 @@ Evidence: [ADREN](https://www.endocrine.org/clinical-practice-guidelines/primary
 
 **Limits and exclusions:** No plant blood thinner, food or home remedy should delay transport. Adult aspirin protocols are not pediatric remedies; medication advice requires appropriate clinical/dispatcher guidance.
 
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Recognize and activate emergency response; CPR if needed requires training, AED T4 if present. No field cure for heart attack/stroke. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
 ---
@@ -1574,6 +1694,8 @@ Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-
 **When to escalate:** Heavy bleeding, collapse or signs of shock: emergency. Internal bleeding requires definitive medical care.
 
 **Limits and exclusions:** Do not rely on yarrow, ash, soil or plant powders. No home transfusion or crude animal blood administration.
+
+**Resource tier:** T3 — TRAINED_FIRST_AID. **If resources are absent:** Firm pressure immediately; clean cloth if available. Packing/tourniquet require correct indication, training and appropriate supplies; no improvised invasive bleeding-control substitute. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
@@ -1599,6 +1721,8 @@ Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-
 
 **Limits and exclusions:** Milk is a temporary transport medium, not a cure. Do not store the tooth dry or in tap water.
 
+**Resource tier:** T3 — FIRST_AID_AND_DENTAL_ACCESS. **If resources are absent:** Correct handling of permanent tooth; suitable milk/saline and clean container if not replanted. No reimplanting primary tooth or unsafe mouth storage. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [TOOTH](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/First-Aid-for-a-Knocked-Out-Permanent-Tooth.aspx). Visual and qualified clinical review pending.
 
 ---
@@ -1622,6 +1746,8 @@ Evidence: [TOOTH](https://www.healthychildren.org/English/health-issues/injuries
 **When to escalate:** Fever per individual plan, chest pain, breathing difficulty, severe pain, weakness or neurologic signs: urgent or emergency care.
 
 **Limits and exclusions:** No wild cure, unvalidated herbal pain replacement or home transfusion. Nutrition does not correct inherited hemoglobin disease.
+
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Individual prescribed prevention, fever plan and treatment access. Safe ordinary nutrition/hydration supports care but no cure for sickle-cell disease. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [SCD](https://www.cdc.gov/sickle-cell/complications/fever.html), [SCDI](https://www.cdc.gov/sickle-cell/complications/complications-of-scd-infection.html). Visual and qualified clinical review pending.
 
@@ -1647,6 +1773,8 @@ Evidence: [SCD](https://www.cdc.gov/sickle-cell/complications/fever.html), [SCDI
 
 **Limits and exclusions:** No wild plant, forced fluid intake or home-built dialysis substitute. A dietary plan may reduce risk briefly, not replace dialysis.
 
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Clinical dialysis facility, power/water/equipment, renal plan. No food, plant or improvised filter replaces dialysis. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [DIAL](https://www.cdc.gov/kidney-disease/caring/?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fdiabetes%2Flibrary%2Fspotlights%2Femergency-dialysis.html). Visual and qualified clinical review pending.
 
 ---
@@ -1670,6 +1798,8 @@ Evidence: [DIAL](https://www.cdc.gov/kidney-disease/caring/?CDC_AA_refVal=https%
 **When to escalate:** Pain, visual changes, caustic exposure or severe injury: urgent emergency assessment.
 
 **Limits and exclusions:** Do not neutralize with another chemical or use herbal eye drops; embedded objects and penetrating injury require separate care.
+
+**Resource tier:** T1 — FIRST_AID_AND_CLINICAL_ACCESS. **If resources are absent:** Immediate copious accessible clean water; specialized wash station not required to begin. Do not wait for a particular commercial product; obtain emergency advice. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/), [POISON](https://www.poison.org/first-aid-for-poisonings). Visual and qualified clinical review pending.
 
@@ -1695,6 +1825,8 @@ Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-
 
 **Limits and exclusions:** No incision, suction, ice, electric shock, tourniquet, pressure-immobilization bandage or plant remedy for North American snakebite. Antivenom is a medical product.
 
+**Resource tier:** T1 — FIRST_AID_AND_CLINICAL_ACCESS. **If resources are absent:** Safe retreat, minimize activity and arrange transfer. Antivenom requires clinical supply. No field venom extraction or improvised remedy. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
 ---
@@ -1718,6 +1850,8 @@ Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-
 **When to escalate:** Suspected botulism, trouble swallowing or breathing, progressive weakness: emergency.
 
 **Limits and exclusions:** Toxin cannot be detected reliably by smell or taste. No wild antidote or improvised antitoxin; do not attempt to salvage doubtful food.
+
+**Resource tier:** T3 — PREVENTION_AND_CLINICAL_ACCESS. **If resources are absent:** Validated food-preservation equipment/method and safe infant feeds. If no adequate process, do not use risky preserved food; no toxin tasting or home antitoxin. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [BOTPRE](https://www.cdc.gov/botulism/prevention/index.html), [BOTSIGN](https://www.cdc.gov/botulism/signs-symptoms/). Visual and qualified clinical review pending.
 
@@ -1743,6 +1877,8 @@ Evidence: [BOTPRE](https://www.cdc.gov/botulism/prevention/index.html), [BOTSIGN
 
 **Limits and exclusions:** Wild ginger (Asarum) is not culinary ginger; no wild substitution, unverified extract, essential oil or universal dose.
 
+**Resource tier:** T1 — NUTRITION_SUPPORT. **If resources are absent:** Safe familiar foods and fluids; cultivated ginger is optional, not essential. Severe vomiting needs maternal care, no wild ginger substitution. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [GINGER](https://www.nccih.nih.gov/health/ginger), [MAT](https://www.cdc.gov/hearher/maternal-warning-signs/index.html). Visual and qualified clinical review pending.
 
 ---
@@ -1766,6 +1902,8 @@ Evidence: [GINGER](https://www.nccih.nih.gov/health/ginger), [MAT](https://www.c
 **When to escalate:** Persistent vomiting, dehydration, new neurologic symptoms or symptoms unrelated to motion need assessment.
 
 **Limits and exclusions:** Ginger evidence for motion sickness is weak or inconsistent. No improvised sedatives.
+
+**Resource tier:** T1 — PHYSICAL_SUPPORT. **If resources are absent:** Horizon view, safe posture and ventilation; never alter child restraint. If measures insufficient, seek age-appropriate advice. **Review priority:** STANDARD. Tier is not a claim of cure.
 
 Evidence: [MOTION](https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html), [GINGER](https://www.nccih.nih.gov/health/ginger). Visual and qualified clinical review pending.
 
@@ -1791,6 +1929,8 @@ Evidence: [MOTION](https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sic
 
 **Limits and exclusions:** No validated herbal antibiotic or improvised oxygen replacement. Do not force oral fluids during respiratory distress.
 
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Clean air and safe ordinary fluids if able to swallow; pneumonia can need antimicrobials or oxygen, no field replacement. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [PNEU](https://www.cdc.gov/pneumonia/about/), [RESP](https://www.cdc.gov/respiratory-viruses/about/). Visual and qualified clinical review pending.
 
 ---
@@ -1814,6 +1954,8 @@ Evidence: [PNEU](https://www.cdc.gov/pneumonia/about/), [RESP](https://www.cdc.g
 **When to escalate:** Confusion, impaired walking, severe weakness, cardiac symptoms or an ill malnourished child: urgent assessment.
 
 **Limits and exclusions:** Food diversity is preventive, not a reliable acute treatment for suspected severe deficiency. Refeeding risk requires supervision.
+
+**Resource tier:** T1 — NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION. **If resources are absent:** Verified thiamin-rich food, safely prepared; fortified food if available. Severe deficiency needs appropriate treatment, no unsupervised refeeding. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [B1](https://ods.od.nih.gov/factsheets/thiamin-Consumer/), [SAM](https://www.who.int/tools/elena/interventions/diarrhoea-sam). Visual and qualified clinical review pending.
 
@@ -1839,6 +1981,8 @@ Evidence: [B1](https://ods.od.nih.gov/factsheets/thiamin-Consumer/), [SAM](https
 
 **Limits and exclusions:** Do not assume all grain-based diets provide sufficient bioavailable niacin. Unsupervised high-dose supplements can cause harm.
 
+**Resource tier:** T1 — NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION. **If resources are absent:** Verified varied protein/grain foods; no assumption about nutrient bioavailability or age-unsafe nuts. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [B3](https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/). Visual and qualified clinical review pending.
 
 ---
@@ -1862,6 +2006,8 @@ Evidence: [B3](https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/). Vi
 **When to escalate:** Severe weakness, breathlessness, developmental concerns or pregnancy nutrition failure: care.
 
 **Limits and exclusions:** Folate supplementation can obscure some signs of B12 deficiency; do not self-treat unexplained anemia with high doses.
+
+**Resource tier:** T1 — NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION. **If resources are absent:** Verified food folate; appropriate folic acid product is distinct and important before pregnancy. No equivalent wild dose. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [FOLATE](https://ods.od.nih.gov/factsheets/Folate-Consumer/), [B12](https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/?redirect=false). Visual and qualified clinical review pending.
 
@@ -1887,6 +2033,8 @@ Evidence: [FOLATE](https://ods.od.nih.gov/factsheets/Folate-Consumer/), [B12](ht
 
 **Limits and exclusions:** Rapid unsupervised refeeding may be dangerous. Ordinary dehydration protocols may not fit severe acute malnutrition.
 
+**Resource tier:** T1 — ESSENTIAL_FEEDING_AND_CLINICAL_DEPENDENCY. **If resources are absent:** Age-appropriate safe regular food/feeds; severe malnutrition requires specific assessment and therapeutic nutrition. Do not improvise refeeding. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [SAM](https://www.who.int/tools/elena/interventions/diarrhoea-sam), [FEED](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs.html), [FORM](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html). Visual and qualified clinical review pending.
 
 ---
@@ -1911,7 +2059,9 @@ Evidence: [SAM](https://www.who.int/tools/elena/interventions/diarrhoea-sam), [F
 
 **Limits and exclusions:** No plant replaces indicated insulin or other prescribed treatment. Do not assume fasting is safe; illness and reduced intake can change medication needs.
 
-Evidence: [T2](https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes), [DMCARE](https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes/), [LOW](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html), [DKA](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html). Visual and qualified clinical review pending.
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Glucose monitoring and individualized treatment where indicated; diet/activity support only. Do not ration or replace prescribed medicine. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
+Evidence: [T2](https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes), [DMCARE](https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes/), [LOW](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html), [DKA](https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html), [NCDM](https://www.nccih.nih.gov/health/diabetes-and-dietary-supplements-what-you-need-to-know). Visual and qualified clinical review pending.
 
 ---
 
@@ -1934,6 +2084,8 @@ Evidence: [T2](https://www.niddk.nih.gov/health-information/diabetes/overview/wh
 **When to escalate:** Chest pain, stroke signs, severe breathlessness or sudden serious symptoms: emergency.
 
 **Limits and exclusions:** Diet is not emergency treatment. No unreviewed potassium salt substitute, especially with kidney disease or interacting medicines; no abrupt medication withdrawal.
+
+**Resource tier:** T1 — NUTRITION_SUPPORT_AND_TREATMENT_ACCESS. **If resources are absent:** Safe food pattern/activity; validated cuff and medicines are separate T4 dependencies. Cannot assess or treat emergency hypertension by diet. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [DASH](https://www.nhlbi.nih.gov/health/dash-eating-plan), [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
@@ -1959,7 +2111,9 @@ Evidence: [DASH](https://www.nhlbi.nih.gov/health/dash-eating-plan), [AHA24](htt
 
 **Limits and exclusions:** No untrained spinal manipulation or wild salicylate dosing. Do not use heat on numb skin.
 
-Evidence: [BACK](https://www.nhs.uk/conditions/back-pain/). Visual and qualified clinical review pending.
+**Resource tier:** T1 — PHYSICAL_SUPPORT. **If resources are absent:** Gentle activity and rest as appropriate; wrapped temperature pack optional. Without safe pack, omit it; neurologic red flags require care. **Review priority:** STANDARD. Tier is not a claim of cure.
+
+Evidence: [BACK](https://www.nhs.uk/conditions/back-pain/), [EMA_WIL](https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex), [CAPSAICIN](https://medlineplus.gov/druginfo/meds/a620055.html). Visual and qualified clinical review pending.
 
 ---
 
@@ -1983,7 +2137,9 @@ Evidence: [BACK](https://www.nhs.uk/conditions/back-pain/). Visual and qualified
 
 **Limits and exclusions:** Ginger supplements have limited-quality evidence and do not reverse joint damage. No unreviewed herbal dose or veterinary medicine.
 
-Evidence: [OA](https://www.niams.nih.gov/health-topics/osteoarthritis/diagnosis-treatment-and-steps-to-take), [GINGER](https://www.nccih.nih.gov/health/ginger). Visual and qualified clinical review pending.
+**Resource tier:** T1 — PHYSICAL_SUPPORT. **If resources are absent:** Suitable movement and pacing; correctly fitted aids or medicines if needed. No unsafe improvised aid or herbal cure. **Review priority:** STANDARD. Tier is not a claim of cure.
+
+Evidence: [OA](https://www.niams.nih.gov/health-topics/osteoarthritis/diagnosis-treatment-and-steps-to-take), [GINGER](https://www.nccih.nih.gov/health/ginger), [CAPSAICIN](https://medlineplus.gov/druginfo/meds/a620055.html). Visual and qualified clinical review pending.
 
 ---
 
@@ -2006,6 +2162,8 @@ Evidence: [OA](https://www.niams.nih.gov/health-topics/osteoarthritis/diagnosis-
 **When to escalate:** Sudden severe or one-sided pain, fainting, unusually heavy bleeding, possible pregnancy or fever: urgent assessment.
 
 **Limits and exclusions:** No unverified emmenagogue or essential oil preparation. Do not assume all pelvic pain is ordinary cramps.
+
+**Resource tier:** T1 — PHYSICAL_SUPPORT. **If resources are absent:** Gentle movement and comfortable warmth; clean fabric barrier for heat. No uncontrolled heated stones or supplement dose. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [PERIOD](https://www.nhs.uk/symptoms/period-pain/), [GINGER](https://www.nccih.nih.gov/health/ginger). Visual and qualified clinical review pending.
 
@@ -2031,6 +2189,8 @@ Evidence: [PERIOD](https://www.nhs.uk/symptoms/period-pain/), [GINGER](https://w
 
 **Limits and exclusions:** No clove-oil dosing, caustic application, home drainage or extraction. Abscess may require dental procedures; symptom relief is not cure.
 
+**Resource tier:** T1 — SYMPTOM_SUPPORT_AND_DENTAL_ACCESS. **If resources are absent:** Safe soft food/drink and gentle hygiene; abscess needs dental treatment. No field extraction or drainage. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [DABS](https://www.nhs.uk/conditions/Dental-abscess/). Visual and qualified clinical review pending.
 
 ---
@@ -2054,6 +2214,8 @@ Evidence: [DABS](https://www.nhs.uk/conditions/Dental-abscess/). Visual and qual
 **When to escalate:** Fever during immune suppression, uncontrolled bleeding, severe pain or breathing difficulty: urgent assessment per oncology plan.
 
 **Limits and exclusions:** No medicinal plant, fasting, animal product or supplement is an established substitute for cancer treatment.
+
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Exact oncology regimen and specialist access; food/hygiene only support. No substitute cancer cure. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [NCIEM](https://www.cancer.gov/contact/emergency-preparedness). Visual and qualified clinical review pending.
 
@@ -2079,6 +2241,8 @@ Evidence: [NCIEM](https://www.cancer.gov/contact/emergency-preparedness). Visual
 
 **Limits and exclusions:** No plant or natural product replaces antiretroviral therapy. Do not share, ration or combine regimens without professional guidance.
 
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Exact antiretroviral regimen and resupply; no rationing, sharing or alternative plant/microbial remedy. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [HIV](https://www.cdc.gov/hiv/treatment/), [MISSED](https://sps.nhs.uk/articles/advising-on-missed-or-delayed-doses-of-medicines/). Visual and qualified clinical review pending.
 
 ---
@@ -2102,6 +2266,8 @@ Evidence: [HIV](https://www.cdc.gov/hiv/treatment/), [MISSED](https://sps.nhs.uk
 **When to escalate:** Breathing difficulty, substantial coughing of blood or severe deterioration: urgent care; possible TB exposure needs prompt assessment.
 
 **Limits and exclusions:** No home single-drug regimen, raw mold or herbal cure. Incomplete treatment may promote resistance and continued transmission.
+
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Prescribed multidrug therapy and public-health coordination; environmental controls reduce spread, not cure. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [TB](https://www.cdc.gov/tb/treatment/active-tuberculosis-disease.html). Visual and qualified clinical review pending.
 
@@ -2127,6 +2293,8 @@ Evidence: [TB](https://www.cdc.gov/tb/treatment/active-tuberculosis-disease.html
 
 **Limits and exclusions:** Do not scrape patches forcibly or use raw mold, vinegar, essential oils or unverified antimicrobial preparations.
 
+**Resource tier:** T3 — SYMPTOM_SUPPORT_AND_TREATMENT_ACCESS. **If resources are absent:** Clean oral/feeding equipment; appropriate antifungal treatment if needed. No scraping, raw mold or oral oils. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [CAND](https://www.cdc.gov/candidiasis/treatment/). Visual and qualified clinical review pending.
 
 ---
@@ -2150,6 +2318,8 @@ Evidence: [CAND](https://www.cdc.gov/candidiasis/treatment/). Visual and qualifi
 **When to escalate:** Open fracture, severe deformity, numbness, pale/cold extremity or major trauma: emergency.
 
 **Limits and exclusions:** No untrained reduction or tight improvised splint. Final splint procedures require first-aid training and review.
+
+**Resource tier:** T2 — TRAINED_FIRST_AID. **If resources are absent:** Support with available padded material only if mechanically suitable and not delaying transfer. No forced realignment or tight binding. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
@@ -2175,6 +2345,8 @@ Evidence: [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-
 
 **Limits and exclusions:** No direct ice on skin, forceful manipulation or tight binding that compromises circulation.
 
+**Resource tier:** T1 — PHYSICAL_SUPPORT. **If resources are absent:** Protect/rest painful area; safe wrapped cooling optional. Without safe support, restrict painful activity and seek assessment if serious injury possible. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [SPRAIN](https://www.nhs.uk/conditions/sprains-and-strains/). Visual and qualified clinical review pending.
 
 ---
@@ -2198,6 +2370,8 @@ Evidence: [SPRAIN](https://www.nhs.uk/conditions/sprains-and-strains/). Visual a
 **When to escalate:** Fever, inability to urinate, uncontrolled pain, persistent vomiting or single-kidney concerns: urgent care.
 
 **Limits and exclusions:** No validated oil flush, herbal diuretic or universal citrus cure. Fluid restriction or obstruction changes management.
+
+**Resource tier:** T1 — PREVENTION_AND_CLINICAL_ACCESS. **If resources are absent:** Usual safe fluids if permitted; stone-specific plan required. No forced fluids for obstruction or crude diuretic. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [STONE](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment). Visual and qualified clinical review pending.
 
@@ -2223,6 +2397,8 @@ Evidence: [STONE](https://www.niddk.nih.gov/health-information/urologic-diseases
 
 **Limits and exclusions:** Raw animal thyroid, organ meals or homemade extracts have unpredictable hormone amounts and are not substitutes. No thyroid harvesting or extraction protocol.
 
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Prescribed thyroid hormone, monitoring and resupply. Animal source tissue does not meet purity/potency requirements. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [THYR](https://www.thyroid.org/thyroid-hormone-treatment/), [THYRH](https://www.thyroid.org/ata-statement-desiccated-thyroid-extract/). Visual and qualified clinical review pending.
 
 ---
@@ -2246,6 +2422,8 @@ Evidence: [THYR](https://www.thyroid.org/thyroid-hormone-treatment/), [THYRH](ht
 **When to escalate:** Sudden worst headache, fever with neck stiffness, new neurologic signs, trauma or altered awareness: emergency.
 
 **Limits and exclusions:** Do not presume a new severe headache is migraine; no unreviewed willow, essential oil or adult drug doses.
+
+**Resource tier:** T1 — SYMPTOM_SUPPORT. **If resources are absent:** Quiet dim space, tolerated fluids/food; established medicine if needed. No new severe headache assumed migraine. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [MIG](https://www.nhs.uk/conditions/Migraine/). Visual and qualified clinical review pending.
 
@@ -2271,6 +2449,8 @@ Evidence: [MIG](https://www.nhs.uk/conditions/Migraine/). Visual and qualified c
 
 **Limits and exclusions:** No sedating wild plants, alcohol or unprescribed tranquilizers. Persistent symptoms deserve assessment.
 
+**Resource tier:** T1 — PSYCHOSOCIAL_SUPPORT. **If resources are absent:** Safe environment, trusted caregiver and routine; support network if available. No unverified sedative; seek care if severe. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [COPE](https://www.cdc.gov/children-and-school-preparedness/before-during-after/helping-children-cope.html). Visual and qualified clinical review pending.
 
 ---
@@ -2294,6 +2474,8 @@ Evidence: [COPE](https://www.cdc.gov/children-and-school-preparedness/before-dur
 **When to escalate:** Immediate risk of physical harm: emergency services. In the US, 988 provides crisis support where available.
 
 **Limits and exclusions:** No herbal sedative or isolation as treatment; do not delay urgent care for self-help.
+
+**Resource tier:** T1 — SAFETY_AND_CLINICAL_ACCESS. **If resources are absent:** Safe supervised setting and trusted support, emergency/crisis contact. If no communications, seek responsible local support and emergency evacuation. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [CRISIS](https://www.samhsa.gov/mental-health/988/faqs), [COPE](https://www.cdc.gov/children-and-school-preparedness/before-during-after/helping-children-cope.html). Visual and qualified clinical review pending.
 
@@ -2319,6 +2501,8 @@ Evidence: [CRISIS](https://www.samhsa.gov/mental-health/988/faqs), [COPE](https:
 
 **Limits and exclusions:** No improvised oxygen manufacture or steam/smoke inhalation. Oxygen is a medical and fire-safety dependency.
 
+**Resource tier:** T1 — PREVENTION_AND_TREATMENT_ACCESS. **If resources are absent:** Cleaner air and reduced exposure; COPD medicine/oxygen require proper supply if prescribed. No improvised oxygen system. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [SMOKE](https://www.cdc.gov/wildfires/risk-factors/wildfire-smoke-and-children.html), [FIRE](https://www.cdc.gov/wildfires/safety/how-to-safely-stay-safe-after-a-wildfire.html), [RESP](https://www.cdc.gov/respiratory-viruses/about/). Visual and qualified clinical review pending.
 
 ---
@@ -2342,6 +2526,8 @@ Evidence: [SMOKE](https://www.cdc.gov/wildfires/risk-factors/wildfire-smoke-and-
 **When to escalate:** Fever, severe illness or first hot swollen joint: urgent evaluation for possible infection.
 
 **Limits and exclusions:** No raw autumn crocus or plant-derived colchicine extraction. Dietary change alone is not an acute cure.
+
+**Resource tier:** T1 — PHYSICAL_SUPPORT. **If resources are absent:** Rest and support, cool pack if suitable; prescribed flare treatment when indicated. Do not substitute raw colchicum. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [GOUT](https://www.nhs.uk/conditions/gout/). Visual and qualified clinical review pending.
 
@@ -2367,6 +2553,8 @@ Evidence: [GOUT](https://www.nhs.uk/conditions/gout/). Visual and qualified clin
 
 **Limits and exclusions:** No home ligation, cutting, caustic preparations or wild plant application. Bleeding may have other causes.
 
+**Resource tier:** T1 — NUTRITION_AND_PHYSICAL_SUPPORT. **If resources are absent:** Verified edible fiber and safe fluids; clean bathing supplies if available. No home procedure for bleeding. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [HEM](https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition), [HEMT](https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/treatment). Visual and qualified clinical review pending.
 
 ---
@@ -2390,6 +2578,8 @@ Evidence: [HEM](https://www.niddk.nih.gov/health-information/digestive-diseases/
 **When to escalate:** Pain lasting hours, fever, jaundice, repeated vomiting or serious illness: urgent care.
 
 **Limits and exclusions:** No oil flush, forced vomiting or herbal gallstone-dissolving claim. Complications may require surgery or other treatment.
+
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Arrange assessment for concerning pain; no validated field stone removal or flush. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [GALL](https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes). Visual and qualified clinical review pending.
 
@@ -2415,6 +2605,8 @@ Evidence: [GALL](https://www.niddk.nih.gov/health-information/digestive-diseases
 
 **Limits and exclusions:** No wild chewing stick or ash powder is proven equivalent to fluoride prevention. No home drilling or extraction.
 
+**Resource tier:** T3 — PREVENTION_AND_DENTAL_ACCESS. **If resources are absent:** Suitable soft toothbrush/fluoride toothpaste; if absent, gentle hygiene with available safe supplies does not establish equivalent fluoride protection. **Review priority:** HIGH. Tier is not a claim of cure.
+
 Evidence: [DECAY](https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process), [ORALC](https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-children.html). Visual and qualified clinical review pending.
 
 ---
@@ -2431,7 +2623,7 @@ Evidence: [DECAY](https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/to
 
 **Required resources:** Cleaner air, clean clothes and approved nasal saline when appropriate.
 
-**Possible actions — review draft:** Reduce known trigger exposure. Use appropriately prepared saline or established allergy medicines if suitable. Water for nasal rinsing must be safe for that purpose; do not use untreated surface water.
+**Possible actions — review draft:** Reduce known trigger exposure. Use appropriate prepared nasal saline or suitable established allergy treatment. For nasal rinsing, use commercially distilled/sterile water or tap water boiled and cooled as specified in MC04. Follow device cleaning instructions.
 
 **Children and infants:** Use age-appropriate products and technique. Avoid strong scents, concentrated oils and adult-dose extrapolation.
 
@@ -2439,7 +2631,9 @@ Evidence: [DECAY](https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/to
 
 **Limits and exclusions:** No honey or wild pollen exposure as a dependable allergy treatment. Do not substitute rhinitis care for anaphylaxis treatment.
 
-Evidence: [RHINIT](https://www.nhs.uk/conditions/allergic-rhinitis/), [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc). Visual and qualified clinical review pending.
+**Resource tier:** T1 — EXPOSURE_REDUCTION. **If resources are absent:** Avoid triggers; nasal rinse requires exact safe water and preparation. Omit rinse if not available. **Review priority:** HIGH. Tier is not a claim of cure.
+
+Evidence: [RHINIT](https://www.nhs.uk/conditions/allergic-rhinitis/), [COLD](https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx?os=fuzzsc), [SINUS](https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html). Visual and qualified clinical review pending.
 
 ---
 
@@ -2462,6 +2656,8 @@ Evidence: [RHINIT](https://www.nhs.uk/conditions/allergic-rhinitis/), [COLD](htt
 **When to escalate:** Persistent discoloration, open skin, spreading redness, fever or worsening pain: assessment.
 
 **Limits and exclusions:** No vigorous massage over damaged skin, raw honey or plant poultices on wounds. Established ulcers may require specialist wound care.
+
+**Resource tier:** T2 — PHYSICAL_PREVENTION. **If resources are absent:** Suitable pressure-distributing support, dry clean bedding and individualized position changes. Do not improvise unsafe support or massage damaged skin. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [PRESS](https://medlineplus.gov/ency/patientinstructions/000147.htm). Visual and qualified clinical review pending.
 
@@ -2487,6 +2683,8 @@ Evidence: [PRESS](https://medlineplus.gov/ency/patientinstructions/000147.htm). 
 
 **Limits and exclusions:** No forced drinking, herbal diuretics or improvised catheter insertion.
 
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Urgent clinical assessment and professional drainage if indicated. No untrained catheter or forced fluid. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [RET](https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/definition-facts). Visual and qualified clinical review pending.
 
 ---
@@ -2510,6 +2708,8 @@ Evidence: [RET](https://www.niddk.nih.gov/health-information/urologic-diseases/u
 **When to escalate:** Bleeding soaking one or more pads in an hour, large clots, fever, severe pain, fainting or breathing difficulty: urgent emergency evaluation.
 
 **Limits and exclusions:** No improvised uterotonic herbs, internal packing or home surgical procedures.
+
+**Resource tier:** T1 — RECOGNITION_AND_CLINICAL_ACCESS. **If resources are absent:** Observe maternal condition; suitable pads help measure bleeding but their absence cannot delay emergency transfer. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [MAT](https://www.cdc.gov/hearher/maternal-warning-signs/index.html). Visual and qualified clinical review pending.
 
@@ -2535,6 +2735,8 @@ Evidence: [MAT](https://www.cdc.gov/hearher/maternal-warning-signs/index.html). 
 
 **Limits and exclusions:** No untrained obstetric procedure, improvised neonatal ventilation device, unsafe cord application or herbal newborn treatment.
 
+**Resource tier:** T3 — FIRST_AID_WITH_SKILLED_CARE_DEPENDENCY. **If resources are absent:** Dry clean cloth, safe warmth and supervised airway-safe newborn support. Skilled birth/resuscitation capability essential; no improvised ventilation or obstetric procedure. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [NEWB](https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/newborn-health/essential-newborn-care), [MAT](https://www.cdc.gov/hearher/maternal-warning-signs/index.html). Visual and qualified clinical review pending.
 
 ---
@@ -2558,6 +2760,8 @@ Evidence: [NEWB](https://www.who.int/teams/maternal-newborn-child-adolescent-hea
 **When to escalate:** Very low urine, severe swelling, breathlessness, confusion or inability to retain fluids: urgent assessment.
 
 **Limits and exclusions:** No universal forced-fluid regimen, wild diuretic or improvised dialysis. Kidney and heart conditions can require fluid restrictions.
+
+**Resource tier:** T1 — PREVENTION_AND_CLINICAL_ACCESS. **If resources are absent:** Usual safe fluids if appropriate, observation; diagnostic and cause-specific care required. No forced fluid or diuretic replacement. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [AKI](https://www.nhs.uk/conditions/acute-kidney-injury/), [DEHY](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Dehydration.aspx). Visual and qualified clinical review pending.
 
@@ -2583,6 +2787,8 @@ Evidence: [AKI](https://www.nhs.uk/conditions/acute-kidney-injury/), [DEHY](http
 
 **Limits and exclusions:** No unsupervised taper schedule, substitute alcohol, wild sedative or borrowed medication. Different substances require different protocols.
 
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Exact medication/withdrawal history and clinician-directed management. No universal taper, borrowed medication or wild sedative. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [BENZO](https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class), [ALCW](https://medlineplus.gov/ency/article/000764.htm). Visual and qualified clinical review pending.
 
 ---
@@ -2599,13 +2805,15 @@ Evidence: [BENZO](https://www.fda.gov/drugs/drug-safety-and-availability/fda-req
 
 **Required resources:** Reach/throw rescue equipment, flotation, emergency communication, CPR training and AED if available.
 
-**Possible actions — review draft:** Avoid becoming a second victim. Use safe reaching or throwing rescue when possible and activate emergency assistance. After safe removal, follow trained drowning CPR guidance including rescue breaths when able; if unable to provide breaths, provide chest compressions and follow dispatcher instructions.
+**Possible actions — review draft:** Do not become a second casualty. Reach or throw flotation from safety if feasible; activate emergency assistance. Once the person is safely out of the water, assess responsiveness and breathing. If unresponsive and not breathing normally, begin CPR; trained responders should include rescue breaths for drowning. The Red Cross drowning sequence begins with rescue breaths before compression-ventilation cycles. If unable to provide breaths, start compressions. Use an AED when available and follow dispatcher instructions.
 
 **Children and infants:** Prevention requires close supervision and suitable flotation. Child and infant resuscitation techniques differ; practice on training manikins.
 
 **When to escalate:** Submersion with breathing difficulty or unresponsiveness: immediate emergency response.
 
 **Limits and exclusions:** Do not enter hazardous water without suitable training, delay CPR to drain water or rely on flotation toys as supervision.
+
+**Resource tier:** T1 — TRAINED_FIRST_AID. **If resources are absent:** Safe reach/throw only where suitable, no hazardous entry. CPR training and rescue breathing; AED optional when available, do not delay CPR for gear. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [DROWN](https://guidelines.redcross.org/guidelines-database/drowning-process-resuscitation/), [WATSAFE](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html). Visual and qualified clinical review pending.
 
@@ -2631,6 +2839,8 @@ Evidence: [DROWN](https://guidelines.redcross.org/guidelines-database/drowning-p
 
 **Limits and exclusions:** Do not enter energized floodwater, handle live wires or attempt improvised high-voltage isolation.
 
+**Resource tier:** T1 — TRAINED_FIRST_AID. **If resources are absent:** Stay clear of energized hazard, safe removal by qualified responders, then trained CPR/AED if needed. No live electrical manipulation. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [ELEC](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html), [LIGHT](https://www.cdc.gov/lightning/safety/), [AHA24](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/). Visual and qualified clinical review pending.
 
 ---
@@ -2654,6 +2864,8 @@ Evidence: [ELEC](https://www.cdc.gov/natural-disasters/response/what-to-do-prote
 **When to escalate:** Rapid weight loss, severe weakness, feeding failure, dehydration or marked developmental concern: prompt assessment.
 
 **Limits and exclusions:** No weight-loss herbs, appetite suppressants or generic calorie targets for children. Severe malnutrition is a separate clinical problem.
+
+**Resource tier:** T1 — NUTRITION_SUPPORT_AND_CLINICAL_ASSESSMENT. **If resources are absent:** Safe age-appropriate food/activity; validated growth measurements require suitable tools. No adult restrictive diet. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [GROW](https://www.cdc.gov/obesity/child-obesity-screening/index.html), [SAM](https://www.who.int/tools/elena/interventions/diarrhoea-sam), [FEED](https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs.html). Visual and qualified clinical review pending.
 
@@ -2679,6 +2891,8 @@ Evidence: [GROW](https://www.cdc.gov/obesity/child-obesity-screening/index.html)
 
 **Limits and exclusions:** No improvised invasive device repairs or unapproved substitute power sources. Equipment changes require qualified support.
 
+**Resource tier:** T4 — ESSENTIAL_DEVICE_DEPENDENCY. **If resources are absent:** Person-specific verified power, accessories, settings and backup equipment; no unapproved substitutes for life-sustaining devices. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [DISKIT](https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/build-a-kit.html), [DISPLAN](https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/make-a-plan.html). Visual and qualified clinical review pending.
 
 ---
@@ -2702,6 +2916,8 @@ Evidence: [DISKIT](https://www.cdc.gov/disability-emergency-preparedness/people-
 **When to escalate:** Uncontrolled bleeding, significant head injury, stroke signs, chest pain or sudden breathlessness: emergency.
 
 **Limits and exclusions:** No universal doubling/catch-up rule, plant anticoagulant or crude clotting agent. Different drugs have different instructions.
+
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Exact anticoagulant regimen and monitoring. No universal missed-dose rule, wild anticoagulant or crude clotting replacement. **Review priority:** CRITICAL. Tier is not a claim of cure.
 
 Evidence: [ANTICO](https://www.nhs.uk/medicines/anticoagulants/dosage/), [MISSED](https://sps.nhs.uk/articles/advising-on-missed-or-delayed-doses-of-medicines/). Visual and qualified clinical review pending.
 
@@ -2727,6 +2943,8 @@ Evidence: [ANTICO](https://www.nhs.uk/medicines/anticoagulants/dosage/), [MISSED
 
 **Limits and exclusions:** No wild immunosuppressant, mushroom preparation or homemade tacrolimus/cyclosporine substitute. Do not change doses independently.
 
+**Resource tier:** T4 — ESSENTIAL_TREATMENT_DEPENDENCY. **If resources are absent:** Exact anti-rejection regimen and specialist supply; no raw mushroom/plant substitute or dose change. **Review priority:** CRITICAL. Tier is not a claim of cure.
+
 Evidence: [TRANS](https://www.nhsbt.nhs.uk/organ-transplantation/kidney/benefits-and-risks-of-a-kidney-transplant/risks-of-a-kidney-transplant/rejection-of-a-transplanted-kidney/), [MISSED](https://sps.nhs.uk/articles/advising-on-missed-or-delayed-doses-of-medicines/). Visual and qualified clinical review pending.
 
 ---
@@ -2750,6 +2968,8 @@ Evidence: [TRANS](https://www.nhsbt.nhs.uk/organ-transplantation/kidney/benefits
 **When to escalate:** Inability to drink, swelling, fever, worsening pain or ulcer lasting more than three weeks: assessment.
 
 **Limits and exclusions:** No essential oil, caustic salt application or home dental surgery. Persistent sores can have serious causes.
+
+**Resource tier:** T1 — SYMPTOM_SUPPORT. **If resources are absent:** Safe tolerated foods and clean oral hygiene; optional appropriate saline only when able to spit. No infant rinse or caustic remedy. **Review priority:** HIGH. Tier is not a claim of cure.
 
 Evidence: [ULCER](https://www.nhs.uk/conditions/mouth-ulcers/), [TEETH](https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/How-to-Help-Teething-Symptoms-without-Medications.aspx). Visual and qualified clinical review pending.
 
