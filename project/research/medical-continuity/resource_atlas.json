@@ -303,6 +303,10 @@
     "RING": {
       "title": "CDC — Ringworm treatment",
       "url": "https://www.cdc.gov/ringworm/treatment/index.html"
+    },
+    "TICK2026": {
+      "title": "CDC — What to Do After a Tick Bite, June 9, 2026",
+      "url": "https://www.cdc.gov/ticks/after-a-tick-bite/"
     }
   },
   "resources": [
@@ -694,14 +698,15 @@
       "cardIds": [
         "MC13"
       ],
-      "evidenceBoundary": "Prompt mechanical removal of attached ticks.",
-      "regionalPracticality": "Store with first-aid kit; clean equipment and post-removal observation are needed.",
+      "evidenceBoundary": "Prompt removal of an attached tick; clean fine-tipped tweezers preferred. CDC permits regular tweezers or fingers if fine-tipped tweezers are unavailable.",
+      "regionalPracticality": "Keep tweezers in first-aid supplies if available. In the absence of the preferred tool, use the verified alternative described in MC13 rather than wait; clean the area and hands and observe for symptoms.",
       "safetyAndExclusions": "Do not burn, coat or crush a tick on the skin. Removal is not proof no infection occurred; review symptoms and exposure.",
       "sourceIds": [
         "TICK",
-        "LYME"
+        "LYME",
+        "TICK2026"
       ],
-      "visualRequirements": "Real macro photo series on model or authorized clinical image; distinguish tick from wound."
+      "visualRequirements": "Real macro photo sequence with correct near-skin grip and steady pull; separate preferred tool and CDC-permitted fingers/ordinary tweezers. No generated specimen or pressure on tick abdomen."
     },
     {
       "id": "R20",
