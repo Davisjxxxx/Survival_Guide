@@ -3,7 +3,7 @@
   "state": "DRAFT_BLOCKED",
   "authority": "OD-2026-12-13-MED-VIS",
   "standard": "project/publication/LIFE_SAFETY_VISUAL_STANDARD.md",
-  "notes": "Coverage units, not approved scenes or images. Actual scene-level decomposition and technical review must precede any production. A required class must be fulfilled or its omission explicitly resolved with a qualified reviewer; cannot reclassify to bypass restrictions. No mock/fallback media.",
+  "notes": "Coverage units, not approved scenes or images. Actual scene-level decomposition and technical review must precede any production. A required class must be fulfilled or its omission explicitly resolved with a qualified reviewer; cannot reclassify to bypass restrictions. No mock/fallback media. Draft claim snapshots detect text edits that would invalidate a planned visual. The code locks the minimum medium classes for all current units. Any approved future scene requires actual SHA-256 binding of its immutable card, claims, scene, source and asset records; draft snapshots do not constitute such approval.",
   "classRules": {
     "CLINICAL_FINDING": "Authentic verified clinical photograph only for actual findings, with specialist interpretation and privacy/permission. No generated signs or diagnosis by image.",
     "SPECIMEN_IDENTIFICATION": "Authentic identified specimens and verified dangerous lookalikes; species, diagnostic structures, life stage and locality recorded. No generated identification.",
@@ -41,7 +41,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Loose stools; vomiting; thirst; reduced urine",
+        "role": "treat dehydration; prevent infection",
+        "resources": "Portable ORS sachets, safe water, clean measuring container and cup; stored sugar and table salt for last-resort solution.",
+        "actions": "Prefer commercial ORS prepared exactly according to its label. If alert and able to swallow, give frequent small sips; continue age-appropriate feeding, including breastfeeding. A temporary fallback when packets are unavailable is 1 L of safe drinking water, 6 level 5 mL measuring teaspoons of ordinary sugar and 1/2 level 5 mL measuring teaspoon of table salt. Mix in a clean vessel until dissolved. Accurate measurement is essential; do not guess container capacity or use heaped spoons. This sugar–salt fluid lacks some constituents of complete ORS. Arrange appropriate care.",
+        "pediatric": "Infants and children can deteriorate quickly; monitor feeding, tears and wet diapers. Obtain pediatric advice for amount and frequency. Do not replace infant feeds with water or herbal tea.",
+        "escalate": "Blood in stool, inability to drink, repeated vomiting, severe dehydration, shock or worsening illness: urgent care. If drowsy or unable to swallow safely, do not give oral fluid.",
+        "limits": "Do not use unmeasured salt, seawater, ash, herbal antimicrobials or unverified potassium additives. Severe dehydration may require IV treatment. Children with severe malnutrition need specialized fluid guidance. WHO pediatric diarrhea guidance was updated in December 2024, including zinc recommendations; any supplement dose requires separate clinical review."
+      }
     },
     {
       "id": "MC02",
@@ -67,7 +76,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Fewer wet diapers or urination; dry mouth; reduced tears; sunken eyes; abnormal sleepiness",
+        "role": "recognition; escalation",
+        "resources": "Caregiver observation, written intake/urine log, appropriate oral rehydration and clean feeding supplies.",
+        "actions": "Compare urine output and alertness with normal behavior. If awake and swallowing, give appropriate oral rehydration; seek assessment when signs appear. Severe dehydration requires urgent professional treatment.",
+        "pediatric": "Pay particular attention to young infants, children with poor feeding or diarrhea, and children who cannot communicate thirst.",
+        "escalate": "Marked lethargy, cool or discolored extremities, very little urine, inability to drink or unconsciousness: emergency.",
+        "limits": "Do not wait for every sign; don't force oral fluid into an altered or unconscious child."
+      }
     },
     {
       "id": "MC03",
@@ -94,7 +112,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Runny nose; cough; sore throat",
+        "role": "symptom relief",
+        "resources": "Safe liquids, honey from verified food supply, commercial saline, clean bulb suction device.",
+        "actions": "Rest, maintain fluids, and use gentle nasal saline/suction as appropriate. Honey can reduce troublesome cough in children at least one year old and in older people.",
+        "pediatric": "No honey before 12 months. Avoid adult cold remedies or concentrated essential oils; follow age-specific product guidance. Do not use scalding steam.",
+        "escalate": "Labored breathing, blue/gray lips, poor feeding, severe illness or worsening symptoms: prompt care or emergency response according to severity.",
+        "limits": "Honey does not cure a viral or bacterial infection. No wild plant or essential oil substitute for oxygen or prescribed medication."
+      }
     },
     {
       "id": "MC04",
@@ -121,7 +148,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Blocked or runny nose; difficulty feeding due to nasal congestion",
+        "role": "symptom relief",
+        "resources": "Commercial saline drops or properly prepared safe nasal solution; clean bulb syringe.",
+        "actions": "Use appropriate nasal saline. Gentle infant suction may help before feeds. For nasal irrigation, use commercially distilled or sterile water, or suitable tap water previously brought to a rolling boil for 1 minute (3 minutes above 6,500 ft) and cooled. Follow device instructions for preparation and cleaning. Do not assume ordinary drinking-water filtration produces safe nasal-rinse water.",
+        "pediatric": "Infant drops and gentle suction are different from adult irrigation; do not force liquid or insert equipment deeply.",
+        "escalate": "Respiratory distress, poor feeding or dehydration requires prompt medical assessment.",
+        "limits": "No direct application of peppermint oil or other concentrated oils to infants' faces."
+      }
     },
     {
       "id": "MC05",
@@ -148,7 +184,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Elevated temperature; illness; poor feeding",
+        "role": "recognition; escalation",
+        "resources": "Working thermometer, age record, safe fluids and access to medical care.",
+        "actions": "Check temperature with a suitable thermometer; note the child's age and behavior. A baby 3 months old or younger with a rectal temperature of 100.4 F (38 C) or above requires immediate medical contact and evaluation. Monitor feeding and alertness.",
+        "pediatric": "Do not attribute fever to teething. Do not administer unreviewed fever preparations or use willow or wintergreen as a child fever remedy.",
+        "escalate": "Young infant fever, difficult breathing, marked drowsiness, stiff neck, severe headache, repeated vomiting, seizure or appearing very ill: urgent or emergency evaluation.",
+        "limits": "A lower measured temperature does not rule out serious illness; no improvised antipyretic doses."
+      }
     },
     {
       "id": "MC06",
@@ -174,7 +219,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Sweating; shaking; confusion; measured low glucose; known diabetes",
+        "role": "correct low glucose; emergency response",
+        "resources": "Glucose tablets or rapidly absorbed sugar, meter/strips, prescribed glucagon, written individual plan.",
+        "actions": "For measured low blood glucose in an alert person who can swallow safely, follow the personal plan. The common adult approach is 15 g of fast-acting carbohydrate, glucose recheck after 15 minutes, and repetition if still below the treatment threshold; after recovery follow the plan for a snack or meal. Use age-appropriate fast carbohydrate such as glucose products, measured ordinary sugar or juice. Severe impairment requires emergency care and prescribed glucagon as trained, if available.",
+        "pediatric": "Young children may need less carbohydrate than the standard adult amount. Obtain a specific pediatric plan; never give honey to an infant or hard candy to a child at choking risk.",
+        "escalate": "Unconsciousness, seizure, inability to swallow or failure to recover: emergency; no food or drink by mouth.",
+        "limits": "Do not give insulin to treat low glucose. Do not confuse this emergency with DKA; blood glucose testing and the individual's plan matter."
+      }
     },
     {
       "id": "MC07",
@@ -202,7 +256,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known insulin dependence; insulin supply interruption; thirst, vomiting or deep rapid breathing",
+        "role": "essential treatment continuity; emergency",
+        "resources": "Prescribed insulin, product labeling, temperature protection, monitoring and resupply plan.",
+        "actions": "Seek urgent medical help and resupply as soon as insulin access is threatened. Follow the individual's prescribed backup and sick-day plan; do not stop basal insulin simply because the person cannot eat. Monitor glucose and ketones according to that plan. Protect insulin from freezing and heat; follow product-specific storage limits.",
+        "pediatric": "A child's insulin regimen and carbohydrate/ketone plan must be individualized; caregivers need written instructions and compatible backup delivery supplies.",
+        "escalate": "High ketones, fruity breath, persistent vomiting or breathing difficulty: emergency DKA care. Water cannot reverse insulin deficiency.",
+        "limits": "Historically effective animal-pancreas-derived pharmaceutical insulin required purification and controlled manufacture. Cattle/pig feedstock is infrastructure research, not a raw organ treatment or home injection. No validated plant substitute."
+      }
     },
     {
       "id": "MC08",
@@ -227,7 +290,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Restricted diet over time; bleeding gums; easy bruising; poor wound healing",
+        "role": "prevent and correct deficiency",
+        "resources": "Verified vitamin C-containing foods, suitable storage and clinical replacement when needed.",
+        "actions": "Maintain a varied diet with known edible vitamin C sources. Examples to verify in the regional food chapter include strawberries, cabbage and potatoes. Seek assessment and adequate vitamin C replacement for suspected deficiency; symptoms may have other causes.",
+        "pediatric": "Children can have bone involvement and feeding/growth problems. Use age-safe textures and clinician-directed replacement in established disease.",
+        "escalate": "Severe bleeding, weakness or significant pain requires prompt evaluation.",
+        "limits": "Do not use unidentified needles, berries or raw wild material as medicine; avoid unsupported nutrient-content assumptions and megadosing."
+      }
     },
     {
       "id": "MC09",
@@ -253,7 +325,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Recurrent abdominal discomfort with bowel changes after diagnosis",
+        "role": "limited symptom relief; research boundary",
+        "resources": "Defined, enteric-coated commercial peppermint oil preparations for clinician-reviewed adult use.",
+        "actions": "Human evidence supports possible short-term IBS symptom improvement with specific capsules. Do not equate wild mint leaves or homemade oil with the studied intervention. Reflux can worsen.",
+        "pediatric": "Do not extrapolate adult doses or efficacy to children; avoid menthol near infant/small-child faces.",
+        "escalate": "Severe, new or localized pain, blood, persistent vomiting, fever or growth concerns require assessment rather than assumed IBS.",
+        "limits": "Wild mint tea is not an established IBS treatment; no concentrated essential-oil recipe."
+      }
     },
     {
       "id": "MC10",
@@ -278,7 +359,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Small superficial injury; bleeding controlled",
+        "role": "cleaning; infection prevention",
+        "resources": "Potable water, clean dressing, hand hygiene supplies.",
+        "actions": "Control bleeding with direct pressure. Rinse a superficial wound using clean water and cover with a clean dressing. Monitor for infection.",
+        "pediatric": "Children need caregiver help and assessment of tetanus protection. Do not leave small dressing pieces accessible to infants.",
+        "escalate": "Uncontrolled bleeding, deep puncture/bite, loss of function, spreading redness, fever or severe pain require urgent care.",
+        "limits": "No soil, leaves, unsterile poultices or raw animal products on open wounds."
+      }
     },
     {
       "id": "MC11",
@@ -305,7 +395,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Painful skin injury from heat",
+        "role": "first aid cooling; protection",
+        "resources": "Clean cool running water, clean nonadherent covering.",
+        "actions": "Safely stop heat exposure. Immediately cool the injured area with clean, cool running water where possible; the 2024 AHA/Red Cross guideline considers 5–20 minutes reasonable. Protect the rest of the body from chilling, especially in children. Remove nearby constricting jewelry if not stuck, then cover loosely with a suitable clean dressing. Do not delay urgent care for serious burns.",
+        "pediatric": "Children cool rapidly; monitor warmth while cooling only the injured area.",
+        "escalate": "Deep burns, blistering burns larger than the person's palm, burns involving face/hands/feet/genitals, smoke inhalation or breathing difficulty require professional/emergency care.",
+        "limits": "No grease, raw honey, improvised poultices or direct ice. Do not remove adhered clothing."
+      }
     },
     {
       "id": "MC12",
@@ -330,7 +429,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known plant contact; limited itchy rash",
+        "role": "remove irritant; relieve symptoms",
+        "resources": "Soap, water, gloves, clean cloth, prepared colloidal oatmeal if available.",
+        "actions": "Wash affected skin promptly; clean exposed clothes and tools while protecting hands. Use a cool damp compress for mild itch. Colloidal oatmeal is an optional prepared soothing product.",
+        "pediatric": "Prevent scratching and re-exposure. Confirm age suitability of any product; avoid botanical oils or unreviewed plant poultices.",
+        "escalate": "Breathing/swallowing problems, facial/eye/genital involvement, extensive rash, fever or infection: immediate assessment.",
+        "limits": "Jewelweed remains investigational; do not burn poison ivy or apply unidentified plants."
+      }
     },
     {
       "id": "MC13",
@@ -358,7 +466,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Tick attached to skin; later fever or rash",
+        "role": "exposure control; prevention",
+        "resources": "Clean fine-tipped tweezers preferred; regular tweezers or fingers may be used if fine-tipped tweezers are unavailable, per CDC. Safe water, soap and exposure log.",
+        "actions": "Remove an attached tick promptly. Grip it as near the skin as possible using clean fine-tipped tweezers; if unavailable, CDC permits regular tweezers or fingers, gripping close to skin without squeezing the tick's body. Pull steadily away from the skin, without twisting or jerking. Clean the bite area and hands. Note exposure and monitor for illness; ask about indicated prevention or treatment.",
+        "pediatric": "An adult checks scalp, ears and hidden skin areas; age-specific prevention and medicines require review.",
+        "escalate": "Fever, rash or worsening illness after exposure: prompt assessment. Early appropriate antibiotics treat most Lyme disease; other tickborne illnesses need distinct care.",
+        "limits": "Do not use heat, petroleum jelly or chemical irritants to detach a tick; no established wild substitute for indicated antibiotics."
+      }
     },
     {
       "id": "MC14",
@@ -383,7 +500,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Heat exposure; weakness; abnormal behavior or confusion",
+        "role": "active cooling; emergency recognition",
+        "resources": "Shade, cool water, wet cloth and airflow, emergency communication.",
+        "actions": "Move the person out of heat, remove excess clothing and begin active cooling. If alert and able to swallow, offer cool liquids. Suspected heatstroke with altered mental status requires emergency activation and immediate active cooling. Cool-water immersion is a guideline-supported option only if the airway can be continuously protected with adequate help; otherwise wet the skin, fan and use available cold towels or packs. Do not stop to seek an herbal remedy.",
+        "pediatric": "Children are vulnerable and require supervision during cooling; do not leave an impaired child alone in water.",
+        "escalate": "Confusion, collapse, seizure or inability to drink: emergency.",
+        "limits": "Do not treat heatstroke with herbs or fever medicines or delay cooling for transport."
+      }
     },
     {
       "id": "MC15",
@@ -410,7 +536,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Unavailable formula or power; feeding supply concern",
+        "role": "prevent malnutrition and infection",
+        "resources": "Breastfeeding support, appropriate ready-to-feed formula, clean feeding equipment, safe water and written feeding plan.",
+        "actions": "Support breastfeeding when applicable. For formula-fed infants, use suitable ready-to-feed formula when available during emergencies. If powdered formula is the only option, follow CDC and product instructions using safe water and clean equipment. Prepare fresh feeds if reliable refrigeration is absent.",
+        "pediatric": "Babies under 2 months, premature infants and immunocompromised infants are particularly vulnerable to contamination. Seek infant-feeding support early when supplies are running low.",
+        "escalate": "Poor feeding, fewer wet diapers, lethargy, fever in a young infant or inability to obtain safe feeds: urgent care.",
+        "limits": "No dilution, homemade formula, raw animal milk, plant milks or herbal teas in place of appropriate infant feeds."
+      }
     },
     {
       "id": "MC16",
@@ -435,7 +570,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Ear pain, possible fever or irritability",
+        "role": "comfort; diagnostic and antibiotic continuity",
+        "resources": "Thermometer, caregiver observation and access to examination.",
+        "actions": "Support comfort and hydration; arrange clinical examination. Some diagnosed cases improve without antibiotics and a clinician may advise observation; that decision depends on age, severity and follow-up.",
+        "pediatric": "Infants and young children require a lower threshold for assessment. Do not diagnose from tugging at the ear alone.",
+        "escalate": "Severe pain, very ill appearance, stiff neck, swelling behind the ear or worsening symptoms require urgent evaluation.",
+        "limits": "No garlic oil, unknown herbal drops or objects in the ear, particularly if perforation is possible."
+      }
     },
     {
       "id": "MC17",
@@ -461,7 +605,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Red irritated diaper-area skin",
+        "role": "remove moisture/irritant; protect skin",
+        "resources": "Clean water, clean diapers/cloth, air drying and verified barrier product.",
+        "actions": "Change soiled diapers promptly. Gently clean with water, allow drying and use a suitable barrier preparation where indicated. Seek review if persistent or suspected infection.",
+        "pediatric": "Use infant-safe skin products; protect against cold exposure during air drying. Wash reusable cloths thoroughly using safe water.",
+        "escalate": "Sores, spreading rash, signs of infection, fever, significant pain or failure to improve need care.",
+        "limits": "Do not put raw plant mash, essential oils, ash or contaminated powders on damaged skin."
+      }
     },
     {
       "id": "MC18",
@@ -487,7 +640,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Confirmed live lice; scalp itching",
+        "role": "mechanical treatment; prevent reinfestation",
+        "resources": "Clean water, ordinary shampoo, conditioner and fine-toothed lice comb.",
+        "actions": "NHS wet-combing method: wash hair, add conditioner and comb from roots through ends across the entire scalp. Repeat the complete pass. Repeat treatment on days 1, 5, 9 and 13; check again on day 17. Check close contacts and treat confirmed infestations together. Access approved treatment if persistent.",
+        "pediatric": "Use age-appropriate products; keep solutions from eyes and mouth. Approved pyrethrin combinations and spinosad have distinct minimum ages and labels.",
+        "escalate": "Persistent live lice, skin infection or uncertainty about treatment: seek professional advice.",
+        "limits": "Do not use agricultural insecticides, kerosene, soil bacteria, garden chrysanthemums or unverified smothering remedies. Purified pyrethrins and spinosad are licensed formulation examples, not raw substitutes."
+      }
     },
     {
       "id": "MC19",
@@ -512,7 +674,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Drooling; rubbing gums; sore gums",
+        "role": "comfort",
+        "resources": "Clean finger, clean chilled washcloth or age-appropriate teether.",
+        "actions": "Offer a refrigerator-cooled washcloth or safe teething item, or gently massage gums with clean fingers. Clean items after use and supervise.",
+        "pediatric": "Avoid rock-hard frozen items, teething necklaces and choking-size pieces. Do not use unreviewed oral numbing or herbal products.",
+        "escalate": "Fever, prolonged crying, poor feeding or illness requires assessment of other causes.",
+        "limits": "Teething is not an explanation for fever or serious illness."
+      }
     },
     {
       "id": "MC20",
@@ -537,7 +708,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Convulsions or impaired responsiveness",
+        "role": "protect from injury; emergency escalation",
+        "resources": "Safe space, timekeeping, individualized rescue plan.",
+        "actions": "Help the person safely to the ground, clear nearby hazards and time the event. Stay with the person and place them on their side when safe. Do not restrain or put anything in their mouth. When movements stop, check breathing and follow established first aid and the individual's prescribed rescue plan. Start CPR if not breathing normally, as trained.",
+        "pediatric": "A first seizure, a seizure in a very young infant or prolonged seizure requires emergency evaluation; do not use unprescribed sedatives.",
+        "escalate": "Emergency services: first seizure; seizure reaching 5 minutes; another seizure before recovery; seizure in an infant under 6 months or a pregnant person; seizure in water, associated injury, breathing problems, choking, or failure to return to normal alertness after the event.",
+        "limits": "Do not give oral liquids, herbs or food while consciousness/swallowing is impaired."
+      }
     },
     {
       "id": "MC21",
@@ -562,7 +742,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Possible plant, mushroom, chemical or medication exposure",
+        "role": "stop exposure; emergency consultation",
+        "resources": "Safe scene, product container or safe photograph, contact and evacuation plan.",
+        "actions": "Move away from the exposure only if safe. Call Poison Help in the US at 1-800-222-1222 when available and follow substance-specific instructions. Call 911 for collapse, seizure, breathing difficulty or inability to awaken.",
+        "pediatric": "Keep medicines, essential oils, wild plant material and chemicals out of children's reach. Children may be more susceptible to concentrated oils.",
+        "escalate": "Severe symptoms or dangerous unknown ingestion: immediate emergency response; do not wait for symptoms to worsen.",
+        "limits": "Do not induce vomiting or give improvised antidotes, oils or charcoal. Do not handle unknown materials unsafely."
+      }
     },
     {
       "id": "MC22",
@@ -589,7 +778,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Untreated water; disrupted public water supply",
+        "role": "prevent waterborne infection",
+        "resources": "Safe stored water, clean container, fuel, heat-safe vessel and tight cover.",
+        "actions": "Use a safe source. For germ-contaminated water without suspected chemicals, clarify cloudy water through clean cloth or settling, then bring clear water to a vigorous boil for one minute (three minutes above 6,500 feet). Cool and store covered in a clean container.",
+        "pediatric": "Prioritize safe water for feeding and hygiene; use ready-to-feed formula where suitable if safe water is unavailable.",
+        "escalate": "Suspected fuel, chemical or radioactive contamination: choose a different safe source. Serious diarrheal illness needs separate care.",
+        "limits": "Cloth clarification is not disinfection; boiling does not remove toxic chemical contamination. Cross-link existing water filtration and primitive vessel chapters rather than replacing them."
+      }
     },
     {
       "id": "MC23",
@@ -616,7 +814,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Combustion near shelter; headache, dizziness, nausea, confusion",
+        "role": "prevention; emergency removal",
+        "resources": "Battery-backed CO detector, safe outdoor generator placement and ventilation plan.",
+        "actions": "Never run generators, charcoal grills or portable camp stoves inside occupied shelters or garages. Locate a generator outdoors at least 20 feet from openings, with exhaust away from the structure. If CO exposure is suspected, get into fresh air without entering a dangerous space and seek emergency care.",
+        "pediatric": "Children and infants may not describe symptoms; use a working detector and evacuation plan rather than relying on smell or symptoms.",
+        "escalate": "Suspected poisoning, collapse, breathing difficulty or confusion: emergency; trained responders/oxygen may be required.",
+        "limits": "CO is odorless; open windows do not make an indoor generator safe. No herb or home antidote."
+      }
     },
     {
       "id": "MC24",
@@ -641,7 +848,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Anal itching, often at night; suspected household infection",
+        "role": "prevent spread and reinfection; treatment continuity",
+        "resources": "Safe water, soap, clean underwear and bedding; validated medicines.",
+        "actions": "Wash hands after toilet use and diaper changes and before food. Keep nails short, avoid scratching and nail-biting, bathe in the morning, change clothing and launder without shaking contaminated items. Arrange confirmation and appropriate treatment for affected household members and caregivers together.",
+        "pediatric": "Childcare spread is common. Young children and pregnancy require specific medication advice; keep all medicines locked away.",
+        "escalate": "Persistent symptoms, severe abdominal symptoms or uncertainty require assessment.",
+        "limits": "Hygiene reduces spread but is not an established substitute for anthelmintic treatment. Do not use concentrated wormwood, black walnut or raw animal medicines."
+      }
     },
     {
       "id": "MC25",
@@ -667,7 +883,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Intense itching or new skin rash after close contact",
+        "role": "prevent transmission; definitive medicine access",
+        "resources": "Clean clothing and bedding, sealable bags for unwashable items, medical assessment.",
+        "actions": "Arrange a clinician-selected scabicide and coordinate close-contact management. A guideline-recognized option is pharmacy-compounded sulfur ointment, including for some very young infants under pediatric direction; this is a specific controlled preparation, not raw sulfur. Avoid close skin contact until appropriate treatment is finished. Hot laundering and drying can help decontaminate clothing and bedding; seal unwashable items for at least 72 hours to one week.",
+        "pediatric": "Infants and children have different affected areas and medicine restrictions; obtain pediatric treatment instructions.",
+        "escalate": "Skin sores, suspected bacterial infection, widespread crusting or worsening symptoms need prompt care.",
+        "limits": "Hygiene and laundry reduce spread but do not reliably cure infestation. Do not use raw sulfur, garden/livestock products, homemade insecticides or veterinary medicines. A qualified pharmacist and clinician must verify any compounded product and age-specific application."
+      }
     },
     {
       "id": "MC26",
@@ -692,7 +917,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Eye redness, discharge or irritation",
+        "role": "symptom relief and infection prevention",
+        "resources": "Clean cloths, safe water, soap; appropriate eye care.",
+        "actions": "Wash hands and gently wipe discharge from around the eye using a clean wet cloth. Do not share towels or eye products. A cool clean compress may relieve discomfort; stop contact lens use during illness. Arrange examination when cause or severity is uncertain.",
+        "pediatric": "Newborns with pink eye need immediate medical assessment. Keep small children from rubbing eyes and sharing cloths.",
+        "escalate": "Eye pain, light sensitivity, reduced vision, intense redness or worsening illness: prompt care.",
+        "limits": "No herbal eye drops, breast milk, raw honey or contaminated water in the eye. Some cases need specific antimicrobial treatment."
+      }
     },
     {
       "id": "MC27",
@@ -718,7 +952,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Fever, painful mouth sores and hand/foot rash",
+        "role": "support hydration; reduce spread",
+        "resources": "Safe liquids, suitable food, handwashing and cleaning supplies.",
+        "actions": "Most cases resolve with supportive care. Help the child drink regularly; use safe age-appropriate food and avoid anything that worsens mouth pain. Wash hands and clean frequently touched items.",
+        "pediatric": "Painful swallowing can reduce drinking; monitor wet diapers/urine and behavior. Never give aspirin to children.",
+        "escalate": "Poor drinking, dehydration, severe illness or worsening symptoms need medical assessment.",
+        "limits": "No herbal antiviral cure; no caustic or concentrated numbing mouth remedies."
+      }
     },
     {
       "id": "MC28",
@@ -743,7 +986,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Dry, itchy, irritated recurring skin",
+        "role": "skin barrier support; symptom control",
+        "resources": "Lukewarm safe water, fragrance-free suitable cleanser, verified thick moisturizer, soft clothing.",
+        "actions": "Use gentle short bathing with lukewarm water, pat dry and apply suitable moisturizer while skin is damp. Reduce irritating detergents, fragrances and smoke. Continue prescribed skin treatment as directed.",
+        "pediatric": "Choose infant/child-safe products; avoid concentrated oils and rough scrubbing. Skin infection needs assessment.",
+        "escalate": "Rapidly worsening rash, painful skin, fever, weeping or suspected infection: prompt evaluation.",
+        "limits": "No unvalidated homemade plant oils or poultices; eczema has no established universal wild cure."
+      }
     },
     {
       "id": "MC29",
@@ -770,7 +1022,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Cough, congestion, breathing effort or reduced feeding",
+        "role": "supportive care; recognize respiratory emergency",
+        "resources": "Safe fluids/feeds, clean nasal suction supplies, access to respiratory care.",
+        "actions": "Help maintain hydration when swallowing safely; gentle nasal saline/suction may help congestion. Observe breathing and feeding; seek care when symptoms worsen. Severe disease may require hospital support.",
+        "pediatric": "Infants can become ill without obvious fever. Poor feeding and abnormal breathing are important signals.",
+        "escalate": "Difficulty breathing, blue/gray lips, breathing pauses, inability to drink or marked deterioration: emergency.",
+        "limits": "No wild remedy replaces oxygen or clinical respiratory care; do not give adult cough preparations or essential oils to infants."
+      }
     },
     {
       "id": "MC30",
@@ -796,7 +1057,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Barking cough; noisy breathing (stridor)",
+        "role": "recognition; emergency treatment continuity",
+        "resources": "Caregiver, calm environment and access to clinical care.",
+        "actions": "Keep child with caregiver and minimize distress while arranging assessment. Do not delay urgent treatment if breathing becomes difficult. Hospital treatments may include prescribed corticosteroids and nebulized epinephrine, according to clinician assessment.",
+        "pediatric": "Stridor with breathing struggle or drooling may signify serious airway obstruction; never force a distressed child to swallow a remedy.",
+        "escalate": "Increasing stridor, inability to speak due to breathlessness, blue lips, struggling to breathe or trouble swallowing: emergency.",
+        "limits": "No hot steam treatment, concentrated oils, herbs or homemade nebulizer substitutes for emergency airway care."
+      }
     },
     {
       "id": "MC31",
@@ -821,7 +1091,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Mammal bite, scratch or uncertain bat contact",
+        "role": "prevent infection; urgent medical continuity",
+        "resources": "Soap, safe water, dressing, exposure notes and access to public health/medical care.",
+        "actions": "Wash bite/scratch wounds immediately and thoroughly with soap and water for 15 minutes. Seek urgent professional assessment for rabies risk and other injury/infection. Record the animal and circumstances without risking another exposure.",
+        "pediatric": "Children may not report a bite or bat exposure; seek assessment when contact is uncertain. Rabies post-exposure prophylaxis is appropriate for all ages when indicated.",
+        "escalate": "Severe injury or bleeding: emergency. Any possible rabies exposure needs prompt assessment before symptoms appear.",
+        "limits": "Washing does not replace indicated vaccination and immune globulin. No herbal antirabies cure, home inoculation or unsafe animal capture."
+      }
     },
     {
       "id": "MC32",
@@ -846,7 +1125,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Fever, cough, runny nose, red eyes and later rash",
+        "role": "infection containment; supportive care; urgent clinical access",
+        "resources": "Separate space, safe drinking supplies, communication and immunization records.",
+        "actions": "Contact a healthcare/public-health professional promptly and call ahead before arriving for care to avoid exposing others. Separate ill people from susceptible contacts; support fluids if safe. Maintain vaccination continuity.",
+        "pediatric": "Babies and young children are vulnerable to complications. Do not self-dose vitamin A or use it as a vaccination substitute.",
+        "escalate": "Breathing difficulty, dehydration, severe weakness, confusion, blue color or poor feeding: emergency. Arrange care even if symptoms initially seem mild.",
+        "limits": "No established wild cure; no homemade vaccine or intentional exposure."
+      }
     },
     {
       "id": "MC33",
@@ -872,7 +1160,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Restricted diet; fatigue or pallor; suspected anemia",
+        "role": "prevent and correct nutritional deficiency when confirmed",
+        "resources": "Safely cooked meat, beans, lentils and appropriate vitamin C foods; verified supplements if prescribed.",
+        "actions": "Build a varied diet with iron-containing foods. Animal foods contain more readily absorbed heme iron; beans and other plants provide nonheme iron, whose absorption can improve alongside vitamin C foods. Confirm suspected anemia and cause before treating.",
+        "pediatric": "Iron is important for development. Use age-appropriate complementary foods and pediatric advice; lock up iron supplements because overdose can be fatal.",
+        "escalate": "Severe weakness, fainting, breathing difficulty, bleeding or suspected supplement overdose: urgent or emergency care.",
+        "limits": "Not all anemia is iron deficiency. Ongoing bleeding, malabsorption and severe anemia need definitive care; no metal scrap or raw organ dosing."
+      }
     },
     {
       "id": "MC34",
@@ -898,7 +1195,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Recurrent urinary tract infections versus current urinary pain, fever or flank pain",
+        "role": "possible recurrence prevention; no acute cure",
+        "resources": "Defined cranberry foods/products; safe hydration; diagnostic and antibiotic access.",
+        "actions": "Some evidence supports cranberry products for reducing recurrent symptomatic UTIs in selected populations. It is not a treatment for an existing UTI. Seek assessment of current urinary symptoms and indicated care.",
+        "pediatric": "Pediatric recurrence needs clinical assessment; do not assume a wild berry or adult supplement provides effective or safe child dosing.",
+        "escalate": "Fever with urinary symptoms, back/flank pain, vomiting, pregnancy or illness in a young child: urgent assessment.",
+        "limits": "True cranberry species and product formulation matter. Do not infer a dose, prevention benefit or acute treatment from appearance of a wild plant."
+      }
     },
     {
       "id": "MC35",
@@ -925,7 +1231,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Hard stools, straining, less frequent bowel movements",
+        "role": "Dietary treatment and prevention",
+        "resources": "Safe water; oats, cooked legumes, verified edible fruits and vegetables; toilet access.",
+        "actions": "Gradually increase food fiber and provide sufficient age-appropriate fluids. Use regular toilet opportunities after meals for toilet-trained children. Investigate persistent symptoms and medication effects.",
+        "pediatric": "Infants have different feeding requirements. Do not change infant formula, add extra water or administer laxatives without appropriate advice. Use age-safe textures.",
+        "escalate": "Severe abdominal pain, swelling, vomiting, blood in stool, poor growth or a very ill child: prompt evaluation.",
+        "limits": "No raw plant purgatives, homemade enemas or indiscriminate fiber in suspected obstruction."
+      }
     },
     {
       "id": "MC36",
@@ -950,7 +1265,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Repeated effortless spit-up in an otherwise well infant; possible feeding problems",
+        "role": "Support feeding; distinguish reflux from dangerous vomiting",
+        "resources": "Appropriate feeds, clean feeding supplies, firm flat sleep surface.",
+        "actions": "Burp at natural pauses and hold the awake infant upright with supervision after feeding. Ask about smaller, more frequent feeds while maintaining intake and growth. Always place the infant on their back for sleep on a firm, flat surface.",
+        "pediatric": "Never use a wedge or inclined sleeper or put an infant prone to treat reflux. No cereal or other feed thickener unless advised by a clinician.",
+        "escalate": "Green or bloody vomit, forceful vomiting in a young infant, poor weight gain, breathing problems or ill appearance: urgent evaluation.",
+        "limits": "Ordinary reflux often improves with age. No herbal antacid or improvised feed substitution."
+      }
     },
     {
       "id": "MC37",
@@ -978,7 +1302,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Fever, cough, fatigue or other respiratory illness; symptoms overlap",
+        "role": "Symptom support; infection control; preserve treatment access",
+        "resources": "Safe fluids, rest, cleaner air, masks when appropriate, diagnostic and antiviral access.",
+        "actions": "Limit spread by separating sick people when feasible and using hygiene and cleaner air. Support hydration and rest if safe. Seek early advice for high-risk patients because appropriate antiviral treatment is time-sensitive.",
+        "pediatric": "Children with chronic illness and very young children require early assessment. Avoid aspirin/salicylate remedies for viral illness.",
+        "escalate": "Breathing difficulty, cyanosis, dehydration, severe deterioration or altered alertness: emergency care.",
+        "limits": "Antibiotics do not treat viral influenza or COVID-19. No validated wild antiviral substitute. Separate condition-specific treatment cards during clinical review."
+      }
     },
     {
       "id": "MC38",
@@ -1004,7 +1337,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Sore throat, painful swallowing, fever; cause uncertain without assessment",
+        "role": "Symptom relief; access to effective causal treatment",
+        "resources": "Safe liquids and food; diagnostic test; prescribed antibiotics if confirmed.",
+        "actions": "Support comfortable hydration and seek testing. Confirmed group A strep pharyngitis needs appropriate antibiotic treatment; timely treatment reduces complications. Use household hygiene to limit spread.",
+        "pediatric": "Children need age-specific evaluation. Do not give choking-size lozenges or concentrated numbing or herbal products.",
+        "escalate": "Drooling with difficulty swallowing, breathing difficulty, marked neck swelling or severe illness: urgent or emergency care.",
+        "limits": "Honey or soothing drinks may comfort but do not eliminate strep. Penicillin's microbial origin is a pharmaceutical research lead, not a home mold remedy."
+      }
     },
     {
       "id": "MC39",
@@ -1028,7 +1370,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Prolonged diet with no reliable B12 source, fatigue, weakness or neurologic changes",
+        "role": "Prevent dietary deficiency; correct confirmed deficiency under care",
+        "resources": "Cooked fish, meat, eggs, pasteurized dairy or verified fortified food; established B12 treatment.",
+        "actions": "Maintain an adequate reliable source of vitamin B12. Animal foods and fortified products supply B12; ordinary unfortified plants do not. Arrange assessment and proper replacement for suspected deficiency, especially if absorption is impaired.",
+        "pediatric": "Breastfed infants can be at risk if maternal B12 status is low. Growth or developmental changes require prompt attention.",
+        "escalate": "New neurologic signs, severe weakness or infant developmental regression: urgent assessment.",
+        "limits": "No reliance on wild algae, soil, fermented plants or raw organs for reliable B12 dosing."
+      }
     },
     {
       "id": "MC40",
@@ -1053,7 +1404,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Limited dietary vitamin D and sunlight; bone pain, weakness or growth concerns",
+        "role": "Prevention and clinician-directed correction",
+        "resources": "Fatty fish, verified fortified foods and appropriate supplements; reliable winter supply.",
+        "actions": "Plan a dependable dietary source of vitamin D and adequate calcium. Sun exposure varies by season, latitude and other factors and is not a dependable treatment dose. Assess suspected rickets or deficiency.",
+        "pediatric": "Infants and growing children have specific supplementation needs. Obtain age-appropriate instructions; do not improvise high-dose supplements.",
+        "escalate": "Bone deformity, pain, severe weakness, seizures or suspected deficiency in an infant require medical assessment.",
+        "limits": "Do not use prolonged UV exposure or uncontrolled vitamin D dosing; excess can cause serious harm."
+      }
     },
     {
       "id": "MC41",
@@ -1078,7 +1438,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Low-iodine diet, enlarged neck gland or thyroid-related concerns",
+        "role": "Prevent iodine deficiency; distinguish causes of thyroid disease",
+        "resources": "Iodized salt, eggs, pasteurized dairy and verified iodine-containing foods.",
+        "actions": "Plan dietary iodine through known foods and labeled iodized salt. Ordinary local salt and freshwater plants do not guarantee iodine content. A thyroid enlargement requires assessment.",
+        "pediatric": "Adequate iodine during pregnancy and infancy is essential for development; avoid adult supplement doses in children.",
+        "escalate": "Neck swelling with trouble breathing or swallowing: urgent assessment; developmental concerns or persistent thyroid symptoms need care.",
+        "limits": "Do not ingest iodine antiseptic, raw mineral preparations or concentrated kelp. Iodine is not a replacement for prescribed thyroid hormone."
+      }
     },
     {
       "id": "MC42",
@@ -1104,7 +1473,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Restrictive diet, poor dark adaptation or eye symptoms",
+        "role": "Prevent deficiency; clinician-directed correction",
+        "resources": "Cooked dark-green/orange vegetables and appropriate animal foods; safe storage.",
+        "actions": "Maintain dietary vitamin A through varied foods, including provitamin A carotenoid-rich plants and suitable animal sources. Seek evaluation for possible deficiency or visual change.",
+        "pediatric": "Growth and nutrition matter; avoid uncontrolled vitamin A supplement doses. Do not use high-dose liver intake as treatment, particularly during pregnancy.",
+        "escalate": "Eye pain, vision loss or significant nutritional illness: urgent care.",
+        "limits": "Do not use vitamin A as an unprescribed treatment for measles. Preformed vitamin A excess can be toxic."
+      }
     },
     {
       "id": "MC43",
@@ -1130,7 +1508,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Increasing wound pain, redness, warmth, pus or severe systemic illness",
+        "role": "Prevent infection; recognize need for definitive care",
+        "resources": "Potable water, clean dressing, communication/transport, clinical antimicrobial and surgical access.",
+        "actions": "Keep superficial wounds clean and covered. Seek medical assessment promptly for infection. Suspected sepsis needs immediate emergency care. Record changes without delaying transport.",
+        "pediatric": "An infant or immunocompromised child can become critically ill rapidly; worsening feeding, behavior or breathing is concerning.",
+        "escalate": "Confusion, breathing difficulty, clammy skin, weak pulse, severe pain or rapidly deteriorating condition: emergency.",
+        "limits": "No home incision, contaminated poultice, raw honey or homemade antibiotics. Severe infections require appropriate medical treatment, sometimes drainage or surgery."
+      }
     },
     {
       "id": "MC44",
@@ -1156,7 +1543,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Itchy scaly patches, affected feet or scalp; alternative diagnoses possible",
+        "role": "Prevent transmission; treatment access",
+        "resources": "Dry clothing, clean footwear, hand hygiene and approved antifungal medicine.",
+        "actions": "Keep skin dry, change damp socks, avoid sharing towels and seek a diagnosis. Common skin ringworm can respond to appropriate antifungal products; scalp infection generally requires oral prescription medicine.",
+        "pediatric": "Scalp disease in children is not treated successfully with ordinary antifungal creams. Seek pediatric assessment.",
+        "escalate": "Extensive disease, scalp involvement, worsening infection or immune compromise: clinical care.",
+        "limits": "Do not apply steroid creams to undiagnosed suspected ringworm or use essential oils or raw mold as substitutes. Griseofulvin drug-origin research requires separate source verification."
+      }
     },
     {
       "id": "MC45",
@@ -1182,7 +1578,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Exposure to animal urine, floodwater, sick/dead game or ticks",
+        "role": "Prevent leptospirosis and tularemia; early recognition",
+        "resources": "Gloves, protective footwear, safe water, sealed food containers, cooking equipment.",
+        "actions": "Avoid floodwater and suspicious animal carcasses. Cover cuts, use protective clothing for unavoidable exposure, manage rodents and cook game safely. Prevent tick bites; do not drink untreated surface water.",
+        "pediatric": "Keep children away from floodwater, carcasses and animal waste; supervise hand hygiene.",
+        "escalate": "Fever or serious illness following risky animal or flood exposure: prompt assessment; respiratory difficulty or confusion: emergency.",
+        "limits": "No established wild antibiotic cure. Leptospirosis and tularemia require separate diagnostic and treatment evidence."
+      }
     },
     {
       "id": "MC46",
@@ -1206,7 +1611,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Puncture, bite, dirty wound or unknown vaccination status",
+        "role": "Prevent a life-threatening infection",
+        "resources": "Safe water, dressing, vaccination record, clinical vaccine and immune globulin access.",
+        "actions": "Clean the wound, cover it and arrange assessment of tetanus protection. Dirty or deep wounds and uncertain immunization histories need particular attention. A clinician determines the need for tetanus vaccine and immune globulin.",
+        "pediatric": "Maintain age-specific immunization records and access to boosters.",
+        "escalate": "Jaw stiffness, spasms, difficulty swallowing or breathing: emergency.",
+        "limits": "No herb, soil treatment or antibiotic alone substitutes for tetanus prophylaxis or antitoxin. Do not attempt home inoculation."
+      }
     },
     {
       "id": "MC47",
@@ -1230,7 +1644,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Cold exposure; shivering, confusion, numb or hardened skin",
+        "role": "Prevent further heat loss; protect tissue; escalate",
+        "resources": "Dry insulation, ground mat, wind barrier, shelter, safe warming resource.",
+        "actions": "Move into shelter, remove saturated clothing when protected and insulate from ground and wind. Warm the core and monitor responsiveness. Protect frozen tissue; do not thaw it if refreezing is possible. Seek prompt care. Review specific frostbite rewarming method separately.",
+        "pediatric": "Infants and children lose heat readily; use age-specific warming and monitoring. Newborn hypothermia needs separate clinical guidance.",
+        "escalate": "Confusion, inability to stay awake, abnormal breathing, severe cold injury: emergency.",
+        "limits": "No rubbing frozen skin, direct fire or uncontrolled hot water. Avoid forced oral liquids if impaired."
+      }
     },
     {
       "id": "MC48",
@@ -1256,7 +1679,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known asthma, wheeze, cough or trouble breathing",
+        "role": "Trigger avoidance and prescribed rescue treatment continuity",
+        "resources": "Written asthma plan, prescribed inhaler/spacer and backup supply; cleaner air.",
+        "actions": "Reduce smoke, dust and other known triggers. Follow the individual's asthma action plan and use prescribed rescue medicine as trained. Maintain medication supply and practice equipment use before disruptions.",
+        "pediatric": "Children need age-appropriate spacer/mask and caregiver instructions. Do not confuse anaphylaxis or a foreign body with asthma.",
+        "escalate": "Severe breathing difficulty, blue/gray lips, exhaustion or inadequate response to rescue plan: emergency.",
+        "limits": "No steam, wild plant smoke, essential oil or homemade inhaler can replace prescribed rescue medicine."
+      }
     },
     {
       "id": "MC49",
@@ -1281,7 +1713,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Rapid systemic reaction after possible allergen exposure; airway symptoms, faintness or other severe signs",
+        "role": "Emergency treatment and evacuation",
+        "resources": "Prescribed epinephrine auto-injector, allergy action plan, emergency communication.",
+        "actions": "Activate emergency response immediately. Assist with the person's prescribed epinephrine auto-injector as trained and follow their emergency plan. Avoid further allergen exposure; monitor breathing.",
+        "pediatric": "Use the child's prescribed age/weight-appropriate device. Train caregivers in advance. Severe allergy may occur without a rash.",
+        "escalate": "Breathing difficulty, throat swelling, collapse or suspected anaphylaxis: immediate emergency care.",
+        "limits": "Antihistamines, honey, herbs and other food or plant products do not replace epinephrine. Do not delay care."
+      }
     },
     {
       "id": "MC50",
@@ -1307,7 +1748,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Yellow skin or eyes in a newborn, poor feeding or increasing sleepiness",
+        "role": "Early recognition; feeding support; bilirubin treatment access",
+        "resources": "Safe infant feeds, birth and feeding record, bilirubin testing and clinical phototherapy access.",
+        "actions": "Contact the baby's clinician promptly for jaundice. Maintain adequate appropriate feeding and obtain assessment of bilirubin and age-specific risk. When needed, treatment uses medically supervised phototherapy or other clinical care.",
+        "pediatric": "Jaundice in the first day of life and a baby who is difficult to wake or feed need immediate attention. Newborn assessment cannot rely on photos or skin color alone.",
+        "escalate": "Poor feeding, hard to wake, rapidly increasing jaundice or abnormal behavior: urgent evaluation.",
+        "limits": "Direct sunlight is not a safe substitute for phototherapy. No herbal tea or improvised lamp treatment."
+      }
     },
     {
       "id": "MC51",
@@ -1331,7 +1781,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Outer ear pain, itch or drainage after water exposure",
+        "role": "Prevent moisture-related infection; access care",
+        "resources": "Clean towel, bathing cap or suitable ear protection; clinical ear drops when prescribed.",
+        "actions": "After swimming, let water drain by gently tilting the head and dry the outer ear. Do not remove protective earwax or insert objects. If pain or drainage develops, obtain assessment.",
+        "pediatric": "Children are susceptible. Do not use drying drops with tubes, drainage, a perforated eardrum or suspected infection unless directed.",
+        "escalate": "Severe ear pain, fever, spreading redness or drainage: seek care.",
+        "limits": "No homemade vinegar/alcohol mixtures, herbal oil, or improvised swabs for an unexamined ear."
+      }
     },
     {
       "id": "MC52",
@@ -1356,7 +1815,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Persistent cough or fits; infant may have breathing pauses",
+        "role": "Prevention; limit transmission; early treatment",
+        "resources": "Vaccination record, clean air, isolation supplies, antibiotic and respiratory care access.",
+        "actions": "Seek prompt evaluation for suspected pertussis, particularly household exposure to an infant. Early appropriate antibiotics can lessen illness and transmission. Support safe feeding and hydration while obtaining care.",
+        "pediatric": "Infants are especially vulnerable; breathing pauses may be more important than a classic whoop. Arrange early pediatric assessment.",
+        "escalate": "Apnea, cyanosis, respiratory distress, inability to feed or severe deterioration: emergency.",
+        "limits": "Honey does not treat pertussis, and must never be given under one year. No wild antimicrobial alternative to indicated treatment."
+      }
     },
     {
       "id": "MC53",
@@ -1381,7 +1849,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Itchy blistering rash and fever; diagnosis may be uncertain",
+        "role": "Symptom relief; skin infection prevention; infection control",
+        "resources": "Cool bath, oatmeal, clean clothes, nail care; vaccination and clinical access.",
+        "actions": "Use a cool bath with appropriate oatmeal or colloidal oatmeal to ease itch; reduce scratching and wash hands. Avoid contact with susceptible people and seek advice early for those at higher risk.",
+        "pediatric": "Do not give aspirin or willow/wintergreen remedies. Infants and immunocompromised children need early assessment; ask clinician about fever medicine.",
+        "escalate": "Trouble breathing, confusion, severe pain, pus or worsening red painful skin, persistent fever or severe illness: urgent care.",
+        "limits": "Oatmeal relieves itching only. No wild antiviral cure or intentional exposure. Avoid ibuprofen when possible in chickenpox per CDC/AAP guidance."
+      }
     },
     {
       "id": "MC54",
@@ -1406,7 +1883,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Superficial sores with crusting; contagious skin infection",
+        "role": "Prevent spread; obtain causal treatment",
+        "resources": "Safe water, soap, clean dressings, separate towels and indicated antibiotic medicine.",
+        "actions": "Clean hands and cover lesions where practical. Avoid sharing towels; arrange assessment and appropriate antimicrobial treatment. Maintain hygiene during care.",
+        "pediatric": "Children in shared living or childcare settings can spread infection. No raw poultices on damaged skin.",
+        "escalate": "Rapid spread, fever, severe pain or worsening general condition: prompt assessment.",
+        "limits": "Covering and hygiene do not cure established bacterial infection; no homemade antibiotics."
+      }
     },
     {
       "id": "MC55",
@@ -1432,7 +1918,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Unable to cough effectively, cry, speak or breathe; severe obstruction",
+        "role": "Immediate mechanical airway first aid",
+        "resources": "Trained caregiver, emergency communication and age-specific CPR training.",
+        "actions": "If the infant or child can cough effectively, allow coughing and observe for severe obstruction. For severe obstruction, activate emergency response. Follow the 2025 AHA/AAP age-specific technique: repeated cycles of five back blows and five chest thrusts for a responsive infant, or five back blows and five abdominal thrusts for a responsive older child, until the object clears or the person becomes unresponsive. The infant chest thrust uses the heel of one hand under current guidance; no abdominal thrusts in infants. If unresponsive, start CPR beginning with compressions as trained; remove only a visible object when opening the airway. Follow dispatcher instructions.",
+        "pediatric": "Infant positioning, head support and thrust placement differ from older-child care. Do not use abdominal thrusts on an infant. Obtain hands-on training.",
+        "escalate": "Severe obstruction or unresponsiveness: emergency; do not delay action.",
+        "limits": "No blind finger sweeps, liquids or herbal remedies. A text card cannot replace training; final plate must follow current resuscitation guidance."
+      }
     },
     {
       "id": "MC56",
@@ -1456,7 +1951,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Bleeding from nose",
+        "role": "Stop minor bleeding by mechanical pressure",
+        "resources": "Clean hands or cloth, timekeeping.",
+        "actions": "Sit upright and lean forward. Pinch the soft part of the nose continuously for ten minutes without checking. If bleeding continues, repeat while arranging care as needed.",
+        "pediatric": "Support a frightened child and supervise breathing through the mouth. Avoid placing material inside the nostrils.",
+        "escalate": "Heavy bleeding, faintness, significant injury or continued bleeding after two ten-minute attempts: urgent care.",
+        "limits": "Do not tilt the head back or lie flat. Do not pack the nose with leaves or tissue."
+      }
     },
     {
       "id": "MC57",
@@ -1482,7 +1986,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Head impact, headache, vomiting, behavior or balance change",
+        "role": "Prevent further injury; monitor for dangerous signs",
+        "resources": "Safe location, caregiver observation, emergency plan.",
+        "actions": "Stop hazardous activity and arrange assessment for suspected concussion. Monitor for delayed symptoms. Avoid further head injury until cleared. Follow established first-aid training for major trauma.",
+        "pediatric": "Observe feeding, crying and behavior in children who cannot describe symptoms.",
+        "escalate": "Repeated vomiting, seizure, worsening headache, weakness, unequal pupils, unusual drowsiness or inability to wake: emergency.",
+        "limits": "No herb, sedative or sleep remedy should mask deterioration. Do not assume mild initial appearance excludes serious injury."
+      }
     },
     {
       "id": "MC58",
@@ -1507,7 +2020,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "New severe or worsening abdominal pain; vomiting; possible fever",
+        "role": "Recognition and urgent diagnostic/surgical access",
+        "resources": "Caregiver, transport plan, symptom and time record.",
+        "actions": "Take new or worsening abdominal pain seriously. Arrange urgent assessment for suspected appendicitis or obstruction, especially with persistent localized pain, inability to walk normally or repeated vomiting. Do not delay for remedies.",
+        "pediatric": "Young children may present atypically; diabetes, sickle cell disease and recent surgery increase concern. Green vomit in a child needs urgent evaluation.",
+        "escalate": "Severe constant pain, blood in stool/vomit, green vomiting, rigid abdomen, collapse or a very ill child: emergency.",
+        "limits": "No herbal or laxative cure for appendicitis; avoid giving laxatives when obstruction is possible. Separate benign constipation from severe pain."
+      }
     },
     {
       "id": "MC59",
@@ -1531,7 +2053,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known adrenal insufficiency, illness or loss of prescribed steroid access",
+        "role": "Essential hormone continuity and emergency treatment",
+        "resources": "Prescribed steroid medication, emergency injection kit, alert card, individualized plan.",
+        "actions": "Maintain the individual's prescribed steroid supply and written stress-dose instructions. Caregivers must learn the prescribed emergency treatment in advance. Obtain urgent medical assistance if supply is threatened or crisis suspected.",
+        "pediatric": "Pediatric stress dosing and emergency injections are individualized by specialists; no adult-dose extrapolation.",
+        "escalate": "Severe vomiting, weakness, collapse, confusion or inability to take prescribed medicine: emergency.",
+        "limits": "Licorice or other plants are not substitutes for prescribed glucocorticoids. Do not stop essential steroid replacement abruptly."
+      }
     },
     {
       "id": "MC60",
@@ -1556,7 +2087,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "New chest pain or sudden facial weakness, limb weakness or speech difficulty",
+        "role": "Time-critical emergency recognition",
+        "resources": "Emergency communication, transport, time record, AED if available.",
+        "actions": "Activate emergency medical services immediately. Note onset or last-known-well time. Keep person safe, monitor responsiveness and breathing, and use CPR/AED as trained if needed.",
+        "pediatric": "Children may have different stroke or cardiac symptoms; adult recognition scales alone cannot exclude pediatric stroke.",
+        "escalate": "Any suspected heart attack or stroke: emergency.",
+        "limits": "No plant blood thinner, food or home remedy should delay transport. Adult aspirin protocols are not pediatric remedies; medication advice requires appropriate clinical/dispatcher guidance."
+      }
     },
     {
       "id": "MC61",
@@ -1580,7 +2120,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Rapid or continuous heavy bleeding, weakness, pale/clammy skin or collapse",
+        "role": "Mechanical hemorrhage control and emergency transport",
+        "resources": "Clean cloth or dressing, appropriate tourniquet/packing supplies, protective gloves if available.",
+        "actions": "Activate emergency response and apply firm direct pressure to life-threatening external bleeding. Use wound packing or a manufactured tourniquet where appropriate and trained. Keep the person warm and monitor breathing.",
+        "pediatric": "Children have less blood volume; severe bleeding is urgent. Use properly sized equipment and training.",
+        "escalate": "Heavy bleeding, collapse or signs of shock: emergency. Internal bleeding requires definitive medical care.",
+        "limits": "Do not rely on yarrow, ash, soil or plant powders. No home transfusion or crude animal blood administration."
+      }
     },
     {
       "id": "MC62",
@@ -1605,7 +2154,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Dental injury with tooth fully displaced",
+        "role": "Preserve tooth for urgent dental care",
+        "resources": "Clean container, milk or suitable saline, dental access.",
+        "actions": "Find and handle a knocked-out permanent tooth by the crown, not root. If immediate safe reimplantation is not possible, keep it moist in milk or suitable saline and seek emergency dental care promptly. Do not scrub.",
+        "pediatric": "Do not reinsert baby teeth; distinguish primary and permanent teeth. Avoid placing a loose tooth in a child's mouth if choking risk. Obtain dental advice immediately.",
+        "escalate": "Major facial injury, breathing problem or uncontrolled bleeding: emergency; all displaced permanent teeth require urgent dental attention.",
+        "limits": "Milk is a temporary transport medium, not a cure. Do not store the tooth dry or in tap water."
+      }
     },
     {
       "id": "MC63",
@@ -1630,7 +2188,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known sickle cell disease, fever, pain or possible infection",
+        "role": "Prevent complications and preserve treatment access",
+        "resources": "Medication and vaccination records, individualized emergency plan, safe hydration and access to medical care.",
+        "actions": "Maintain prescribed preventive treatment and follow individualized hydration and pain plans. Arrange immediate evaluation for possible infection. Preserve access to hematology and transfusion services when required.",
+        "pediatric": "Children with sickle cell disease have elevated risk of serious infections. Follow their specialist's emergency fever threshold; CDC identifies 38.5 C/101.3 F or higher as requiring immediate hospital evaluation.",
+        "escalate": "Fever per individual plan, chest pain, breathing difficulty, severe pain, weakness or neurologic signs: urgent or emergency care.",
+        "limits": "No wild cure, unvalidated herbal pain replacement or home transfusion. Nutrition does not correct inherited hemoglobin disease."
+      }
     },
     {
       "id": "MC64",
@@ -1654,7 +2221,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known dialysis dependency, missed treatment or loss of power/water",
+        "role": "Maintain essential clinical infrastructure",
+        "resources": "Individual emergency renal plan, alternative center contacts, medication list, prescribed emergency food plan.",
+        "actions": "Contact the dialysis team early and identify an alternative treatment location. Follow the individualized emergency renal diet and fluid restrictions. Maintain prescribed medicines and power/water contingency plans; use only trained home-dialysis procedures.",
+        "pediatric": "Children and patients with differing dialysis modalities need individual plans; never use generic emergency diets without review.",
+        "escalate": "Breathing difficulty, severe weakness, confusion, chest symptoms or inability to arrange essential dialysis: urgent assessment.",
+        "limits": "No wild plant, forced fluid intake or home-built dialysis substitute. A dietary plan may reduce risk briefly, not replace dialysis."
+      }
     },
     {
       "id": "MC65",
@@ -1679,7 +2255,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Splash of caustic chemical, pain or eye irritation",
+        "role": "Immediate decontamination and urgent assessment",
+        "resources": "Accessible clean running water or suitable eye wash, protective equipment, poison consultation.",
+        "actions": "Start irrigation immediately with copious clean water, protecting the other eye and rescuer. The general first-aid guideline recommends 15 minutes unless substance-specific guidance says otherwise. Seek poison-center and medical guidance without delaying initial irrigation.",
+        "pediatric": "Assist gently and prevent contamination of the other eye. Emergency assessment is essential for significant exposure.",
+        "escalate": "Pain, visual changes, caustic exposure or severe injury: urgent emergency assessment.",
+        "limits": "Do not neutralize with another chemical or use herbal eye drops; embedded objects and penetrating injury require separate care."
+      }
     },
     {
       "id": "MC66",
@@ -1704,7 +2289,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Bite from venomous or unidentified snake",
+        "role": "Reduce further injury; emergency antivenom access",
+        "resources": "Safe retreat, communication, limb support.",
+        "actions": "Move away from the snake without attempting capture. Activate emergency transport. Minimize exertion, rest and support the bitten limb if this does not delay care; remove rings or constricting items.",
+        "pediatric": "All possible venomous bites in children are urgent; do not wait for swelling or systemic signs.",
+        "escalate": "Any venomous or possibly venomous bite: emergency.",
+        "limits": "No incision, suction, ice, electric shock, tourniquet, pressure-immobilization bandage or plant remedy for North American snakebite. Antivenom is a medical product."
+      }
     },
     {
       "id": "MC67",
@@ -1730,7 +2324,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "After suspect preserved food: swallowing/vision difficulty or weakness; infant poor feeding, constipation or weak cry",
+        "role": "Prevention and emergency recognition",
+        "resources": "Validated preservation procedures and equipment, safe infant feeds, emergency plan.",
+        "actions": "Prevent foodborne botulism with validated canning and preservation methods; pressure canning is required for low-acid foods. Discard doubtful preserved food without tasting. Suspected botulism needs immediate medical care.",
+        "pediatric": "Never feed honey to an infant under 12 months. Infant botulism may occur even without honey exposure; poor feeding, weak cry or floppiness require urgent assessment.",
+        "escalate": "Suspected botulism, trouble swallowing or breathing, progressive weakness: emergency.",
+        "limits": "Toxin cannot be detected reliably by smell or taste. No wild antidote or improvised antitoxin; do not attempt to salvage doubtful food."
+      }
     },
     {
       "id": "MC68",
@@ -1756,7 +2359,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Nausea or vomiting during pregnancy",
+        "role": "Support nutrition and hydration; limited botanical option",
+        "resources": "Safe liquids, familiar tolerated foods, verified cultivated culinary ginger if appropriate.",
+        "actions": "Try small frequent meals, avoid individual triggers and sip fluids. Some studies of standardized ginger preparations suggest benefit; consult prenatal care before using supplements.",
+        "pediatric": "Pregnant adolescents need the same obstetric safeguards; no child-dose extrapolation.",
+        "escalate": "Inability to keep fluids down, severe dizziness, abdominal pain, blood in vomit or marked dehydration: urgent care.",
+        "limits": "Wild ginger (Asarum) is not culinary ginger; no wild substitution, unverified extract, essential oil or universal dose."
+      }
     },
     {
       "id": "MC69",
@@ -1782,7 +2394,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Nausea, dizziness or pallor associated with travel",
+        "role": "Physical prevention and symptom control",
+        "resources": "Forward-facing view where safe, fresh air and safe vehicle restraints.",
+        "actions": "Reduce head motion, avoid reading, look toward a stable horizon and use slow controlled breathing. Arrange travel breaks when possible.",
+        "pediatric": "Never alter child restraint orientation or use front-seat travel solely to treat nausea. Sedating travel medicines require age-specific advice.",
+        "escalate": "Persistent vomiting, dehydration, new neurologic symptoms or symptoms unrelated to motion need assessment.",
+        "limits": "Ginger evidence for motion sickness is weak or inconsistent. No improvised sedatives."
+      }
     },
     {
       "id": "MC70",
@@ -1808,7 +2429,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Cough, fever, difficulty breathing or chest symptoms",
+        "role": "Early recognition and appropriate respiratory treatment",
+        "resources": "Safe shelter, clean air, fluids when swallowing safely, clinical assessment and medicines.",
+        "actions": "Reduce respiratory irritants and arrange prompt assessment of suspected pneumonia. Causes include bacteria, viruses and fungi; treatment depends on cause and severity.",
+        "pediatric": "Infants and young children can deteriorate quickly. Observe breathing effort and feeding rather than relying only on fever.",
+        "escalate": "Labored breathing, ribs drawing inward, blue lips, confusion, poor feeding or severe deterioration: emergency.",
+        "limits": "No validated herbal antibiotic or improvised oxygen replacement. Do not force oral fluids during respiratory distress."
+      }
     },
     {
       "id": "MC71",
@@ -1833,7 +2463,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Prolonged food restriction, weakness or neurologic change",
+        "role": "Food diversity and urgent deficiency treatment",
+        "resources": "Whole grains, beans, pork, fish and verified fortified foods.",
+        "actions": "Maintain a varied supply of thiamin-containing foods. Severe restriction, malabsorption and heavy alcohol use require professional assessment and appropriate replacement.",
+        "pediatric": "Children with restricted diets need growth assessment. Infants depend on appropriate feeding and maternal nutrition.",
+        "escalate": "Confusion, impaired walking, severe weakness, cardiac symptoms or an ill malnourished child: urgent assessment.",
+        "limits": "Food diversity is preventive, not a reliable acute treatment for suspected severe deficiency. Refeeding risk requires supervision."
+      }
     },
     {
       "id": "MC72",
@@ -1857,7 +2496,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Restricted diet with possible skin, digestive or neurologic symptoms",
+        "role": "Prevent dietary deficiency; clinical correction",
+        "resources": "Meat, fish, legumes, nuts where appropriate, and fortified grains.",
+        "actions": "Plan adequate protein and dietary variety, including known niacin sources. Seek assessment if deficiency is suspected.",
+        "pediatric": "Use age-safe food textures; whole nuts are a choking hazard for young children.",
+        "escalate": "Persistent diarrhea, severe skin changes, confusion or poor growth: assessment.",
+        "limits": "Do not assume all grain-based diets provide sufficient bioavailable niacin. Unsupervised high-dose supplements can cause harm."
+      }
     },
     {
       "id": "MC73",
@@ -1883,7 +2531,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Restricted food supply or inadequate folate intake",
+        "role": "Nutritional prevention; preserve prenatal supplementation",
+        "resources": "Beans, peas, leafy vegetables and fortified grains; appropriate prenatal products.",
+        "actions": "Include folate-rich foods. People who could become pregnant should obtain recommended folic acid through established guidance; assess suspected anemia before treatment.",
+        "pediatric": "Pregnant adolescents and children require individualized guidance. Do not substitute wild greens for prescribed prenatal supplementation.",
+        "escalate": "Severe weakness, breathlessness, developmental concerns or pregnancy nutrition failure: care.",
+        "limits": "Folate supplementation can obscure some signs of B12 deficiency; do not self-treat unexplained anemia with high doses."
+      }
     },
     {
       "id": "MC74",
@@ -1910,7 +2567,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Weight loss, growth faltering, prolonged inadequate intake or swelling",
+        "role": "Early prevention and clinically supervised recovery",
+        "resources": "Safe age-appropriate food, feeding records, clinical assessment and therapeutic nutrition if indicated.",
+        "actions": "Maintain regular balanced intake and appropriate infant feeding. Escalate persistent weight loss or inability to eat. Severe malnutrition requires specific therapeutic feeding and fluid management.",
+        "pediatric": "Infants and young children are especially vulnerable. Continue breastfeeding when appropriate; do not dilute formula or use unverified therapeutic-food recipes.",
+        "escalate": "Severe wasting, bilateral swelling, lethargy, inability to feed or serious dehydration: urgent care.",
+        "limits": "Rapid unsupervised refeeding may be dangerous. Ordinary dehydration protocols may not fit severe acute malnutrition."
+      }
     },
     {
       "id": "MC75",
@@ -1938,7 +2604,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known type 2 diabetes or suspected high blood glucose",
+        "role": "Long-term disease management and medicine continuity",
+        "resources": "Glucose monitoring, individualized medication plan, safe varied meals and activity.",
+        "actions": "Maintain prescribed treatment, glucose monitoring and regular appropriate food intake. Safe physical activity and dietary planning support glucose management. Arrange continuity before supplies run out.",
+        "pediatric": "Type 2 diabetes in youth needs specialized care; do not apply adult weight-loss diets or drug instructions.",
+        "escalate": "Vomiting, altered awareness, deep breathing, severe weakness or severe abnormal glucose: urgent assessment.",
+        "limits": "No plant replaces indicated insulin or other prescribed treatment. Do not assume fasting is safe; illness and reduced intake can change medication needs."
+      }
     },
     {
       "id": "MC76",
@@ -1964,7 +2639,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known hypertension or repeated elevated measurements",
+        "role": "Long-term nutrition and treatment continuity",
+        "resources": "Validated blood pressure cuff, prescription record, varied lower-sodium foods.",
+        "actions": "Follow the clinician's treatment plan. A dietary pattern emphasizing vegetables, fruits, beans and whole grains and limiting excess sodium can support blood pressure control.",
+        "pediatric": "Pediatric blood pressure assessment depends on age and other factors. Do not apply adult thresholds to children without guidance.",
+        "escalate": "Chest pain, stroke signs, severe breathlessness or sudden serious symptoms: emergency.",
+        "limits": "Diet is not emergency treatment. No unreviewed potassium salt substitute, especially with kidney disease or interacting medicines; no abrupt medication withdrawal."
+      }
     },
     {
       "id": "MC77",
@@ -1990,7 +2674,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Localized pain after ordinary strain without dangerous injury",
+        "role": "Comfort and gradual return to movement",
+        "resources": "Cloth-wrapped warm or cold pack, supportive rest position and safe movement.",
+        "actions": "Remain gently active as tolerated and avoid prolonged unnecessary bed rest. A wrapped warm or cold pack may help discomfort. Stop activity that worsens an injury.",
+        "pediatric": "Children with persistent back pain need assessment; supervise heat/cold and prevent burns.",
+        "escalate": "New weakness, saddle numbness, bladder/bowel dysfunction, fever or major trauma: urgent care.",
+        "limits": "No untrained spinal manipulation or wild salicylate dosing. Do not use heat on numb skin."
+      }
     },
     {
       "id": "MC78",
@@ -2016,7 +2709,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Chronic joint stiffness and activity-related discomfort",
+        "role": "Mechanical support and function preservation",
+        "resources": "Walking aids, safe exercise space, wrapped heat/cold, prescribed medicines if indicated.",
+        "actions": "Use suitable low-impact activity, pacing and assistive equipment. Heat or cold may help discomfort if skin sensation is intact. Seek advice on individualized treatment.",
+        "pediatric": "A painful swollen joint in a child is not presumed osteoarthritis; assessment is required.",
+        "escalate": "A hot swollen joint with fever, sudden severe pain or inability to bear weight needs prompt care.",
+        "limits": "Ginger supplements have limited-quality evidence and do not reverse joint damage. No unreviewed herbal dose or veterinary medicine."
+      }
     },
     {
       "id": "MC79",
@@ -2041,7 +2743,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Recurring cramps associated with menstrual bleeding",
+        "role": "Physical symptom relief and limited botanical evidence",
+        "resources": "Clean menstrual supplies, wrapped warm pack, safe water.",
+        "actions": "Use gentle activity and comfortable warmth through a fabric barrier. Some studies suggest ginger may help primary menstrual pain, but preparation and safety require review.",
+        "pediatric": "For adolescents, persistent severe symptoms warrant evaluation rather than dismissal. Avoid adult supplement dosing.",
+        "escalate": "Sudden severe or one-sided pain, fainting, unusually heavy bleeding, possible pregnancy or fever: urgent assessment.",
+        "limits": "No unverified emmenagogue or essential oil preparation. Do not assume all pelvic pain is ordinary cramps."
+      }
     },
     {
       "id": "MC80",
@@ -2065,7 +2776,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Tooth pain, gum swelling, bad taste or facial swelling",
+        "role": "Comfort and definitive dental treatment",
+        "resources": "Safe soft foods, clean oral hygiene supplies, dental or emergency access.",
+        "actions": "Arrange urgent dental care for suspected abscess. Keep mouth clean and use tolerated food and drinks while arranging assessment.",
+        "pediatric": "Children may refuse food or become unusually irritable. Obtain dental assessment; no adult numbing products.",
+        "escalate": "Difficulty breathing or swallowing, spreading facial or neck swelling, eye involvement or severe illness: emergency.",
+        "limits": "No clove-oil dosing, caustic application, home drainage or extraction. Abscess may require dental procedures; symptom relief is not cure."
+      }
     },
     {
       "id": "MC81",
@@ -2089,7 +2809,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known cancer with scheduled therapy, medicines or monitoring",
+        "role": "Specialist treatment continuity",
+        "resources": "Diagnosis and treatment record, medicines list, oncology contact and alternative care plan.",
+        "actions": "Keep accurate records and contact the oncology team early to arrange safe continuation or transfer. Maintain ordinary nutrition and infection-prevention measures suited to the person.",
+        "pediatric": "Pediatric oncology patients require specialist plans and caregiver coordination.",
+        "escalate": "Fever during immune suppression, uncontrolled bleeding, severe pain or breathing difficulty: urgent assessment per oncology plan.",
+        "limits": "No medicinal plant, fasting, animal product or supplement is an established substitute for cancer treatment."
+      }
     },
     {
       "id": "MC82",
@@ -2114,7 +2843,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known HIV with risk of interrupted antiretroviral therapy",
+        "role": "Maintain viral suppression and clinical follow-up",
+        "resources": "Prescribed antiretroviral supply, medication record and alternate treatment access.",
+        "actions": "Take prescribed therapy as directed and arrange resupply before depletion. Consult the HIV care team for interruption or missed doses; follow infection-prevention advice.",
+        "pediatric": "Infants and children require regimen-specific dosing and pediatric HIV care.",
+        "escalate": "Serious illness, inability to take medication or supply interruption: contact care team urgently.",
+        "limits": "No plant or natural product replaces antiretroviral therapy. Do not share, ration or combine regimens without professional guidance."
+      }
     },
     {
       "id": "MC83",
@@ -2139,7 +2877,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Diagnosed active TB or persistent concerning cough and systemic symptoms",
+        "role": "Treatment completion and public-health protection",
+        "resources": "Prescribed combination medicines, public-health contacts, ventilation and a coordinated care plan.",
+        "actions": "Continue the prescribed multidrug regimen and coordinate care with public health. Follow infection-control directions, including respiratory precautions where indicated.",
+        "pediatric": "Children exposed to TB require evaluation; pediatric disease can differ from adult disease.",
+        "escalate": "Breathing difficulty, substantial coughing of blood or severe deterioration: urgent care; possible TB exposure needs prompt assessment.",
+        "limits": "No home single-drug regimen, raw mold or herbal cure. Incomplete treatment may promote resistance and continued transmission."
+      }
     },
     {
       "id": "MC84",
@@ -2163,7 +2910,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "White oral patches or mouth soreness; possible Candida infection",
+        "role": "Hygiene and appropriate antifungal treatment",
+        "resources": "Clean feeding and oral-care equipment, diagnosis and prescribed antifungal if indicated.",
+        "actions": "Maintain gentle oral hygiene and clean feeding equipment. Obtain diagnosis and treatment appropriate to the location and severity of candidiasis.",
+        "pediatric": "Infants with poor feeding need assessment; prescribed antifungal formulation and dose depend on age and clinical circumstances.",
+        "escalate": "Difficulty swallowing, dehydration, persistent disease or immune suppression: prompt care.",
+        "limits": "Do not scrape patches forcibly or use raw mold, vinegar, essential oils or unverified antimicrobial preparations."
+      }
     },
     {
       "id": "MC85",
@@ -2187,7 +2943,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Pain, swelling, deformity or loss of function after injury",
+        "role": "Prevent further injury and evacuate safely",
+        "resources": "Padding, suitable support materials, trained first aid and transport.",
+        "actions": "Keep the injured area supported in the position found, minimize movement and obtain medical evaluation. Cover an open wound with a clean dressing without pushing exposed bone back.",
+        "pediatric": "Children may have growth-plate injuries without obvious deformity. Do not force straightening or test weight-bearing.",
+        "escalate": "Open fracture, severe deformity, numbness, pale/cold extremity or major trauma: emergency.",
+        "limits": "No untrained reduction or tight improvised splint. Final splint procedures require first-aid training and review."
+      }
     },
     {
       "id": "MC86",
@@ -2211,7 +2976,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Pain and swelling after twisting or exertion",
+        "role": "Protect injury and recover function",
+        "resources": "Cloth-wrapped cold pack, comfortable support and safe rest area.",
+        "actions": "Protect the injury, reduce painful activity initially and use wrapped cooling for comfort. Gradually resume movement as tolerated after serious injury is excluded.",
+        "pediatric": "Suspected fracture in children requires assessment; do not apply adult rehabilitation protocols blindly.",
+        "escalate": "Deformity, severe pain, inability to use limb, numbness or worsening swelling: urgent assessment.",
+        "limits": "No direct ice on skin, forceful manipulation or tight binding that compromises circulation."
+      }
     },
     {
       "id": "MC87",
@@ -2235,7 +3009,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Flank or abdominal pain, blood in urine, possible stone history",
+        "role": "Clinical treatment and individualized prevention",
+        "resources": "Safe water, prescribed treatment, stone-specific dietary advice and medical access.",
+        "actions": "Maintain usual adequate hydration if safe and follow individualized prevention advice after diagnosis. Some stone types benefit from specific dietary changes. Active severe pain requires assessment.",
+        "pediatric": "Stones and urinary symptoms in children need evaluation; do not force large fluid volumes.",
+        "escalate": "Fever, inability to urinate, uncontrolled pain, persistent vomiting or single-kidney concerns: urgent care.",
+        "limits": "No validated oil flush, herbal diuretic or universal citrus cure. Fluid restriction or obstruction changes management."
+      }
     },
     {
       "id": "MC88",
@@ -2261,7 +3044,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known thyroid hormone dependence or suspected deficiency",
+        "role": "Maintain hormone replacement; historical reconstruction lead",
+        "resources": "Prescribed thyroid hormone, accurate records, testing access and resupply plan.",
+        "actions": "Continue clinician-directed thyroid replacement and arrange supplies. Historical desiccated animal thyroid was a pharmaceutical treatment, but modern preparations and hormone ratios require quality control and medical monitoring.",
+        "pediatric": "Infants and children are particularly vulnerable to untreated hypothyroidism; urgent continuity is essential. Pregnancy requires specific monitoring.",
+        "escalate": "Severe lethargy, low temperature, altered consciousness or interruption in an infant: urgent assessment.",
+        "limits": "Raw animal thyroid, organ meals or homemade extracts have unpredictable hormone amounts and are not substitutes. No thyroid harvesting or extraction protocol."
+      }
     },
     {
       "id": "MC89",
@@ -2285,7 +3077,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Recurrent characteristic headache, nausea or light sensitivity",
+        "role": "Environmental comfort and recognition of danger",
+        "resources": "Quiet dark area, regular food, safe water, symptom record and prescribed rescue treatment.",
+        "actions": "Rest in a quiet dim room, maintain regular meals and hydration if tolerated and follow the established treatment plan. Track triggers without unnecessary dietary restriction.",
+        "pediatric": "Headaches in children can present differently; recurrent or significant symptoms need pediatric evaluation.",
+        "escalate": "Sudden worst headache, fever with neck stiffness, new neurologic signs, trauma or altered awareness: emergency.",
+        "limits": "Do not presume a new severe headache is migraine; no unreviewed willow, essential oil or adult drug doses."
+      }
     },
     {
       "id": "MC90",
@@ -2309,7 +3110,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Fear, distress, sleep changes or difficulty coping after disruption",
+        "role": "Psychosocial support and routine",
+        "resources": "Trusted caregiver, safe shelter, regular routine, reassuring information and support network.",
+        "actions": "Provide calm age-appropriate information, predictable routines, connection and opportunities for rest. Seek professional help for sustained impairment or severe distress.",
+        "pediatric": "Maintain caregiver attachment, listen to concerns and avoid exposing children to distressing information unnecessarily.",
+        "escalate": "Severe agitation, inability to function safely, psychosis or risk of harm requires urgent support.",
+        "limits": "No sedating wild plants, alcohol or unprescribed tranquilizers. Persistent symptoms deserve assessment."
+      }
     },
     {
       "id": "MC91",
@@ -2334,7 +3144,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Persistent distress, withdrawal or statements about self-harm",
+        "role": "Protect safety and connect to support",
+        "resources": "Trusted adult, safe supervised space, emergency and crisis contacts.",
+        "actions": "Take statements of self-harm seriously, listen without judgment, help the person reach trained support and reduce access to hazards when safe. Stay with someone at imminent risk if safe to do so.",
+        "pediatric": "Notify a trusted responsible adult and obtain appropriate pediatric mental-health support. Do not promise secrecy when safety is at risk.",
+        "escalate": "Immediate risk of physical harm: emergency services. In the US, 988 provides crisis support where available.",
+        "limits": "No herbal sedative or isolation as treatment; do not delay urgent care for self-help."
+      }
     },
     {
       "id": "MC92",
@@ -2361,7 +3180,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known chronic lung disease or respiratory symptoms during smoke exposure",
+        "role": "Reduce exposure; preserve prescribed respiratory treatment",
+        "resources": "Cleaner-air shelter, medication plan, accessible evacuation and prescribed oxygen equipment if indicated.",
+        "actions": "Reduce smoke exposure and strenuous activity during poor air quality. Follow the individual's prescribed lung-disease plan; arrange continuity of medicines and oxygen equipment. Follow evacuation guidance.",
+        "pediatric": "Children have greater vulnerability to smoke; keep them away from smoke and ash. Do not use adult respiratory equipment as a child substitute.",
+        "escalate": "Severe breathlessness, blue lips, chest pain or altered alertness: emergency.",
+        "limits": "No improvised oxygen manufacture or steam/smoke inhalation. Oxygen is a medical and fire-safety dependency."
+      }
     },
     {
       "id": "MC93",
@@ -2385,7 +3213,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known gout with abrupt painful swollen joint",
+        "role": "Comfort and treatment continuity",
+        "resources": "Comfortable support, wrapped cool pack, regular safe hydration and prescribed medicine.",
+        "actions": "Rest and elevate the affected joint if comfortable, cool it through a cloth barrier and follow the clinician's flare plan. Maintain usual fluid intake if allowed.",
+        "pediatric": "Gout is uncommon in children; a painful swollen joint needs clinical assessment.",
+        "escalate": "Fever, severe illness or first hot swollen joint: urgent evaluation for possible infection.",
+        "limits": "No raw autumn crocus or plant-derived colchicine extraction. Dietary change alone is not an acute cure."
+      }
     },
     {
       "id": "MC94",
@@ -2410,7 +3247,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Possible anal discomfort, itching or bleeding",
+        "role": "Bowel habit support and comfort",
+        "resources": "Safe water, fiber-rich foods and clean warm-water bathing supplies.",
+        "actions": "Maintain suitable fiber and fluid intake, avoid straining and use comfortable warm-water bathing for relief. Arrange assessment for rectal bleeding.",
+        "pediatric": "Rectal bleeding in a child requires evaluation; do not assume hemorrhoids.",
+        "escalate": "Heavy bleeding, faintness, severe pain or persistent bleeding: prompt care.",
+        "limits": "No home ligation, cutting, caustic preparations or wild plant application. Bleeding may have other causes."
+      }
     },
     {
       "id": "MC95",
@@ -2434,7 +3280,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Upper abdominal pain, possible nausea or jaundice",
+        "role": "Recognize complications and obtain definitive assessment",
+        "resources": "Transport plan, symptom record and clinician-directed treatment.",
+        "actions": "Arrange assessment for suspected gallstones or persistent upper abdominal pain. Follow individualized dietary advice rather than trying to expel stones.",
+        "pediatric": "Children can develop gallbladder disease; evaluate significant symptoms.",
+        "escalate": "Pain lasting hours, fever, jaundice, repeated vomiting or serious illness: urgent care.",
+        "limits": "No oil flush, forced vomiting or herbal gallstone-dissolving claim. Complications may require surgery or other treatment."
+      }
     },
     {
       "id": "MC96",
@@ -2460,7 +3315,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Plaque, sugar exposure or suspected early tooth damage",
+        "role": "Prevent decay; early remineralization where appropriate",
+        "resources": "Soft toothbrush, appropriate fluoride toothpaste, safe water and dental access.",
+        "actions": "Brush regularly with fluoride toothpaste as age-appropriate, reduce frequent sugary food/drink exposure and seek routine dental care. Early mineral loss may be reversible; established cavities need treatment.",
+        "pediatric": "Supervise brushing and use age-appropriate toothpaste amounts under dental guidance; prevent swallowing.",
+        "escalate": "Persistent tooth pain, swelling, fever or trouble swallowing: urgent dental or medical assessment.",
+        "limits": "No wild chewing stick or ash powder is proven equivalent to fluoride prevention. No home drilling or extraction."
+      }
     },
     {
       "id": "MC97",
@@ -2487,7 +3351,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Sneezing, itching and watery nose linked to allergens",
+        "role": "Reduce exposure and relieve symptoms",
+        "resources": "Cleaner air, clean clothes and approved nasal saline when appropriate.",
+        "actions": "Reduce known trigger exposure. Use appropriate prepared nasal saline or suitable established allergy treatment. For nasal rinsing, use commercially distilled/sterile water or tap water boiled and cooled as specified in MC04. Follow device cleaning instructions.",
+        "pediatric": "Use age-appropriate products and technique. Avoid strong scents, concentrated oils and adult-dose extrapolation.",
+        "escalate": "Wheeze, breathing difficulty, throat swelling or collapse suggests a different emergency and requires urgent care.",
+        "limits": "No honey or wild pollen exposure as a dependable allergy treatment. Do not substitute rhinitis care for anaphylaxis treatment."
+      }
     },
     {
       "id": "MC98",
@@ -2511,7 +3384,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Limited mobility, prolonged sitting or lying; skin redness or damage",
+        "role": "Mechanical pressure reduction and skin protection",
+        "resources": "Suitable support surfaces, dry bedding, hygiene supplies and nutrition.",
+        "actions": "Inspect vulnerable skin, change position regularly according to care needs and use suitable pressure-relieving support. Keep skin clean and manage moisture; maintain appropriate nutrition.",
+        "pediatric": "Children using wheelchairs or medical devices need individualized skin checks and fit review.",
+        "escalate": "Persistent discoloration, open skin, spreading redness, fever or worsening pain: assessment.",
+        "limits": "No vigorous massage over damaged skin, raw honey or plant poultices on wounds. Established ulcers may require specialist wound care."
+      }
     },
     {
       "id": "MC99",
@@ -2535,7 +3417,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Unable to urinate despite urge or bladder discomfort",
+        "role": "Emergency recognition and professional drainage",
+        "resources": "Medical access and symptom/medication record.",
+        "actions": "Sudden inability to urinate requires urgent clinical assessment. Report relevant medicines, symptoms and urine changes.",
+        "pediatric": "Infants and young children may show distress or reduced wet diapers; dehydration and retention differ.",
+        "escalate": "Sudden retention with pain, severe illness or neurologic symptoms: emergency.",
+        "limits": "No forced drinking, herbal diuretics or improvised catheter insertion."
+      }
     },
     {
       "id": "MC100",
@@ -2560,7 +3451,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Heavy bleeding, fever, foul discharge or worsening postpartum illness",
+        "role": "Rapid recognition and obstetric emergency care",
+        "resources": "Clean pads, caregiver support, transport and maternal emergency plan.",
+        "actions": "Observe bleeding and general condition after birth. Seek urgent assessment for concerning symptoms rather than waiting for routine follow-up. Keep emergency contacts and postpartum records accessible.",
+        "pediatric": "Adolescent mothers require the same urgent obstetric assessment and appropriate support.",
+        "escalate": "Bleeding soaking one or more pads in an hour, large clots, fever, severe pain, fainting or breathing difficulty: urgent emergency evaluation.",
+        "limits": "No improvised uterotonic herbs, internal packing or home surgical procedures."
+      }
     },
     {
       "id": "MC101",
@@ -2585,7 +3485,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Imminent birth or loss of access to planned delivery care",
+        "role": "Skilled-care access, newborn warmth and emergency recognition",
+        "resources": "Birth plan, transport, clean dry cloths, warmth, safe feeding and trained maternity support.",
+        "actions": "Arrange skilled birth care and backup transport before labor. If birth occurs unexpectedly, seek emergency guidance; for a breathing newborn, drying, clean warmth and supervised skin-to-skin support help prevent heat loss.",
+        "pediatric": "Newborn resuscitation is distinct from older-infant CPR and requires appropriate training. Keep newborn airway clear during supervised skin-to-skin; follow skilled guidance.",
+        "escalate": "Maternal heavy bleeding, severe pain or collapse, newborn not breathing normally, poor feeding or abnormal temperature: emergency.",
+        "limits": "No untrained obstetric procedure, improvised neonatal ventilation device, unsafe cord application or herbal newborn treatment."
+      }
     },
     {
       "id": "MC102",
@@ -2610,7 +3519,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Reduced urine, vomiting, swelling or confusion during illness",
+        "role": "Prevent avoidable dehydration; recognize need for kidney care",
+        "resources": "Safe fluids when appropriate, urine and medication record, access to tests and clinical care.",
+        "actions": "Prevent dehydration during routine illness using appropriate fluid guidance. Obtain assessment for substantial changes in urine, persistent vomiting or serious illness; clinical treatment depends on cause.",
+        "pediatric": "Infants and children can deteriorate rapidly; reduced wet diapers and poor feeding require attention.",
+        "escalate": "Very low urine, severe swelling, breathlessness, confusion or inability to retain fluids: urgent assessment.",
+        "limits": "No universal forced-fluid regimen, wild diuretic or improvised dialysis. Kidney and heart conditions can require fluid restrictions."
+      }
     },
     {
       "id": "MC103",
@@ -2635,7 +3553,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Sudden loss of dependence-forming medication or alcohol after regular heavy use",
+        "role": "Prevent dangerous interruption and obtain supervised treatment",
+        "resources": "Accurate medication and use history, clinician-directed continuity or taper, emergency support.",
+        "actions": "Contact the prescriber or appropriate clinical service before supplies run out. Benzodiazepine and alcohol withdrawal can be dangerous; medically supervised management may be necessary.",
+        "pediatric": "Child exposure or prescribed sedative interruption requires specialist assessment; secure medicines and alcohol.",
+        "escalate": "Seizures, hallucinations, severe confusion, fever or collapse: emergency.",
+        "limits": "No unsupervised taper schedule, substitute alcohol, wild sedative or borrowed medication. Different substances require different protocols."
+      }
     },
     {
       "id": "MC104",
@@ -2660,7 +3587,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Person struggling in water or unresponsive after submersion",
+        "role": "Safe rescue, immediate resuscitation and medical transfer",
+        "resources": "Reach/throw rescue equipment, flotation, emergency communication, CPR training and AED if available.",
+        "actions": "Do not become a second casualty. Reach or throw flotation from safety if feasible; activate emergency assistance. Once the person is safely out of the water, assess responsiveness and breathing. If unresponsive and not breathing normally, begin CPR; trained responders should include rescue breaths for drowning. The Red Cross drowning sequence begins with rescue breaths before compression-ventilation cycles. If unable to provide breaths, start compressions. Use an AED when available and follow dispatcher instructions.",
+        "pediatric": "Prevention requires close supervision and suitable flotation. Child and infant resuscitation techniques differ; practice on training manikins.",
+        "escalate": "Submersion with breathing difficulty or unresponsiveness: immediate emergency response.",
+        "limits": "Do not enter hazardous water without suitable training, delay CPR to drain water or rely on flotation toys as supervision."
+      }
     },
     {
       "id": "MC105",
@@ -2686,7 +3622,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Electrical contact, downed line or lightning strike",
+        "role": "Scene safety and emergency first aid",
+        "resources": "Emergency communication, safe isolation by qualified responders, CPR/AED training.",
+        "actions": "Do not touch someone still in contact with an energized source. Stay clear of downed lines. Once safe, assess breathing and provide CPR/AED as trained if needed. Lightning victims do not retain electrical charge, but ongoing storm danger remains.",
+        "pediatric": "Keep children away from damaged wiring, flooded electrical equipment and outdoor storm exposure.",
+        "escalate": "Any significant electrical or lightning injury, abnormal breathing, unconsciousness or burns: emergency assessment.",
+        "limits": "Do not enter energized floodwater, handle live wires or attempt improvised high-voltage isolation."
+      }
     },
     {
       "id": "MC106",
@@ -2713,7 +3658,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Concerning change in age-specific growth trajectory",
+        "role": "Safe nutrition, development and clinical assessment",
+        "resources": "Accurate growth records, age-appropriate food and activity, pediatric follow-up.",
+        "actions": "Track growth through validated age-specific charts with professional interpretation. Offer regular balanced meals, supportive activity and adequate rest; evaluate substantial growth changes.",
+        "pediatric": "Avoid adult BMI thresholds, fasting and restrictive weight-loss diets for children. Infant feeding and adolescent needs differ.",
+        "escalate": "Rapid weight loss, severe weakness, feeding failure, dehydration or marked developmental concern: prompt assessment.",
+        "limits": "No weight-loss herbs, appetite suppressants or generic calorie targets for children. Severe malnutrition is a separate clinical problem."
+      }
     },
     {
       "id": "MC107",
@@ -2738,7 +3692,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Loss of power, equipment or caregiver support",
+        "role": "Maintain function and access to care",
+        "resources": "Spare batteries, chargers, manual alternatives where appropriate, communication aids and contacts.",
+        "actions": "Build a person-specific emergency kit and transport plan. Record device settings, supply requirements and support contacts. Test backup power and communication options with the equipment provider.",
+        "pediatric": "Include caregiver instructions for children, communication needs and medical-device dependencies.",
+        "escalate": "Failure of life-sustaining equipment or inability to evacuate safely: urgent assistance.",
+        "limits": "No improvised invasive device repairs or unapproved substitute power sources. Equipment changes require qualified support."
+      }
     },
     {
       "id": "MC108",
@@ -2763,7 +3726,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known blood thinner prescription with missed dose or supply disruption",
+        "role": "Prevent avoidable clotting or bleeding complications",
+        "resources": "Exact drug and dose record, monitoring plan, medication supply and pharmacy contact.",
+        "actions": "Arrange resupply and follow the specific medicine's missed-dose instructions. Record missed doses and contact the prescribing service when uncertain. Maintain required monitoring.",
+        "pediatric": "Pediatric anticoagulation requires specialist-specific instructions; adult schedules do not apply.",
+        "escalate": "Uncontrolled bleeding, significant head injury, stroke signs, chest pain or sudden breathlessness: emergency.",
+        "limits": "No universal doubling/catch-up rule, plant anticoagulant or crude clotting agent. Different drugs have different instructions."
+      }
     },
     {
       "id": "MC109",
@@ -2788,7 +3760,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Known transplant recipient with threatened medicine supply",
+        "role": "Prevent rejection and preserve specialist monitoring",
+        "resources": "Exact regimen record, adequate prescribed supply, testing and transplant-team contacts.",
+        "actions": "Take anti-rejection medicines as prescribed and arrange refills early. Obtain transplant-team advice for missed doses, vomiting, drug interactions or interrupted supply.",
+        "pediatric": "Pediatric transplant recipients require age- and organ-specific plans; protect access to specialist care.",
+        "escalate": "Fever, inability to retain medicine, organ-related symptoms or significant deterioration: urgent transplant advice/emergency assessment.",
+        "limits": "No wild immunosuppressant, mushroom preparation or homemade tacrolimus/cyclosporine substitute. Do not change doses independently."
+      }
     },
     {
       "id": "MC110",
@@ -2814,7 +3795,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "recognition": "Painful oral sores or ordinary eruption discomfort",
+        "role": "Comfort, hygiene and recognition of serious disease",
+        "resources": "Soft brush, cool drinks, tolerated soft foods and clean safe water.",
+        "actions": "Avoid irritating, very hot or rough foods. Maintain gentle hygiene and hydration. An older person able to rinse and spit may use an appropriate saline mouth rinse; obtain care for persistent or atypical ulcers.",
+        "pediatric": "Infants and young children must not be given rinse solutions they cannot spit out. Use the age-specific teething card for infant eruption; avoid unreviewed numbing products.",
+        "escalate": "Inability to drink, swelling, fever, worsening pain or ulcer lasting more than three weeks: assessment.",
+        "limits": "No essential oil, caustic salt application or home dental surgery. Persistent sores can have serious causes."
+      }
     },
     {
       "id": "R01",
@@ -2839,7 +3829,19 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "physical; environmental",
+        "regionalPracticality": "Lakes, streams and snow are not presumed potable; use the water chapter's validated collection and treatment sequence. Winter source access and fuel are constraints.",
+        "cardIds": [
+          "MC01",
+          "MC02",
+          "MC10",
+          "MC22",
+          "MC35",
+          "MC89"
+        ]
+      }
     },
     {
       "id": "R02",
@@ -2864,7 +3866,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "chemical/mineral; nutrition",
+        "regionalPracticality": "Stored supplies, measured quantities and safe water are required. No unverified local mineral salt source or equivalent wild sweetener established.",
+        "cardIds": [
+          "MC01",
+          "MC02",
+          "MC06"
+        ]
+      }
     },
     {
       "id": "R03",
@@ -2888,7 +3899,15 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "animal-derived",
+        "regionalPracticality": "Managed bee colonies and stored honey are more dependable than finding wild hives. Production varies with flowering and weather.",
+        "cardIds": [
+          "MC03",
+          "MC67"
+        ]
+      }
     },
     {
       "id": "R04",
@@ -2914,7 +3933,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical; nutrition",
+        "regionalPracticality": "Stored dry oats from established food supply. Separate whole oats from purpose-made topical formulations.",
+        "cardIds": [
+          "MC12",
+          "MC35",
+          "MC53"
+        ]
+      }
     },
     {
       "id": "R05",
@@ -2939,7 +3967,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical",
+        "regionalPracticality": "Cultivated herb and standardized commercial preparations differ. No regional wild mint identification or potency verification completed.",
+        "cardIds": [
+          "MC09"
+        ]
+      }
     },
     {
       "id": "R06",
@@ -2964,7 +3999,17 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical",
+        "regionalPracticality": "Treat as cultivated/traded crop; not dependable outdoor Upper Midwest winter resource. Do not substitute plants commonly called wild ginger.",
+        "cardIds": [
+          "MC68",
+          "MC69",
+          "MC78",
+          "MC79"
+        ]
+      }
     },
     {
       "id": "R07",
@@ -2990,7 +4035,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical",
+        "regionalPracticality": "Small cranberry (Vaccinium oxycoccos) occurs in wet peatland habitats; habitat evidence is not safe-access evidence. Wild fruit chemistry is not equivalent to tested products.",
+        "cardIds": [
+          "MC34"
+        ]
+      }
     },
     {
       "id": "R08",
@@ -3016,7 +4068,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical; nutrition",
+        "regionalPracticality": "Peppers, broccoli, cabbage, strawberries and potatoes are practical dietary candidates. Warm-season crops need frost planning; storage and cooking can reduce vitamin C.",
+        "cardIds": [
+          "MC08",
+          "MC33",
+          "MC74"
+        ]
+      }
     },
     {
       "id": "R09",
@@ -3040,7 +4101,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical; nutrition",
+        "regionalPracticality": "MN DNR North Shore list places several berry crops in summer and rose hips in late summer/early fall. This is a regional example, not a whole Midwest harvest calendar.",
+        "cardIds": [
+          "MC08"
+        ]
+      }
     },
     {
       "id": "R10",
@@ -3069,7 +4137,21 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical; nutrition",
+        "regionalPracticality": "Stored dry staples can bridge seasons. Beans are frost-sensitive; local cultivation planning and dry storage needed.",
+        "cardIds": [
+          "MC33",
+          "MC35",
+          "MC71",
+          "MC72",
+          "MC73",
+          "MC74",
+          "MC76",
+          "MC94"
+        ]
+      }
     },
     {
       "id": "R11",
@@ -3096,7 +4178,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical; nutrition",
+        "regionalPracticality": "Cultivated greens and carrots can extend seasonal supply. Root storage may extend access; greens have short storage life unless safely preserved.",
+        "cardIds": [
+          "MC42",
+          "MC73",
+          "MC76"
+        ]
+      }
     },
     {
       "id": "R12",
@@ -3125,7 +4216,19 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "animal; nutrition",
+        "regionalPracticality": "Stored food and legal, sustainable harvest or livestock production; season, species, cold chain, contaminants and supply vary.",
+        "cardIds": [
+          "MC33",
+          "MC39",
+          "MC40",
+          "MC71",
+          "MC72",
+          "MC74"
+        ]
+      }
     },
     {
       "id": "R13",
@@ -3151,7 +4254,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "animal; nutrition",
+        "regionalPracticality": "Farm production depends on feed, water, season and safe handling; not reliably available in wilderness.",
+        "cardIds": [
+          "MC39",
+          "MC41",
+          "MC74"
+        ]
+      }
     },
     {
       "id": "R14",
@@ -3177,7 +4289,17 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "chemical/mineral; nutrition",
+        "regionalPracticality": "Requires labeled manufactured supply, safe dry storage and inventory rotation. Ordinary rock salt is not equivalent.",
+        "cardIds": [
+          "MC39",
+          "MC40",
+          "MC41",
+          "MC73"
+        ]
+      }
     },
     {
       "id": "R15",
@@ -3203,7 +4325,18 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "human; nutrition",
+        "regionalPracticality": "Prioritize breastfeeding support where applicable, appropriate stored formula, safe preparation and clean feeding supplies. Ready-to-feed formula reduces dependence on mixing water.",
+        "cardIds": [
+          "MC15",
+          "MC36",
+          "MC50",
+          "MC74",
+          "MC101"
+        ]
+      }
     },
     {
       "id": "R16",
@@ -3227,7 +4360,19 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "physical",
+        "regionalPracticality": "Clean dry stored materials preferred. Field fabrics are not automatically clean or sterile; wet/cold conditions degrade usefulness.",
+        "cardIds": [
+          "MC10",
+          "MC11",
+          "MC47",
+          "MC61",
+          "MC85",
+          "MC98"
+        ]
+      }
     },
     {
       "id": "R17",
@@ -3254,7 +4399,19 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "physical; environmental",
+        "regionalPracticality": "Shelter, dry layers, ground isolation and safe cooling are possible without manufactured medicine. Weather and fuel constrain use.",
+        "cardIds": [
+          "MC14",
+          "MC47",
+          "MC77",
+          "MC79",
+          "MC86",
+          "MC93"
+        ]
+      }
     },
     {
       "id": "R18",
@@ -3278,7 +4435,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "physical",
+        "regionalPracticality": "Comb, safe water, suitable ordinary conditioner, time and repeat checks are required. Handmade substitutes are not validated.",
+        "cardIds": [
+          "MC18"
+        ]
+      }
     },
     {
       "id": "R19",
@@ -3303,7 +4467,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "physical",
+        "regionalPracticality": "Keep tweezers in first-aid supplies if available. In the absence of the preferred tool, use the verified alternative described in MC13 rather than wait; clean the area and hands and observe for symptoms.",
+        "cardIds": [
+          "MC13"
+        ]
+      }
     },
     {
       "id": "R20",
@@ -3326,7 +4497,17 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical",
+        "regionalPracticality": "No verified local species, harvest, salicylate content or standardized preparation established for this guide.",
+        "cardIds": [
+          "MC05",
+          "MC77",
+          "MC78",
+          "MC89"
+        ]
+      }
     },
     {
       "id": "R21",
@@ -3350,7 +4531,15 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical",
+        "regionalPracticality": "Minnesota regional berry list includes poisonous red-berried elder. Do not generalize across species or plant parts.",
+        "cardIds": [
+          "MC03",
+          "MC37"
+        ]
+      }
     },
     {
       "id": "R22",
@@ -3375,7 +4564,16 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical",
+        "regionalPracticality": "Peppers are frost-sensitive cultivated crops; regulated product needs known formulation and supply.",
+        "cardIds": [
+          "MC77",
+          "MC78",
+          "MC86"
+        ]
+      }
     },
     {
       "id": "R23",
@@ -3401,7 +4599,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "animal; historical",
+        "regionalPracticality": "Livestock may exist at homestead tier; therapeutic production requires separate controlled infrastructure, quality and clinical monitoring.",
+        "cardIds": [
+          "MC07"
+        ]
+      }
     },
     {
       "id": "R24",
@@ -3426,7 +4631,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "animal; historical",
+        "regionalPracticality": "Animal access does not establish therapeutic potency or medicine availability; regulated supply and laboratory monitoring required.",
+        "cardIds": [
+          "MC88"
+        ]
+      }
     },
     {
       "id": "R25",
@@ -3451,7 +4663,15 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "fungal; historical",
+        "regionalPracticality": "Mold presence on food is not a verified production organism. Controlled development and pharmaceutical quality are essential.",
+        "cardIds": [
+          "MC38",
+          "MC43"
+        ]
+      }
     },
     {
       "id": "R26",
@@ -3475,7 +4695,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical; pharmaceutical",
+        "regionalPracticality": "Cultivation does not confer approved medicinal product. Preserve stock of appropriate labeled products.",
+        "cardIds": [
+          "MC18"
+        ]
+      }
     },
     {
       "id": "R27",
@@ -3499,7 +4726,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "microbial; pharmaceutical",
+        "regionalPracticality": "Soil availability does not mean organism identity, purity or usable concentration. Controlled medicine supply required.",
+        "cardIds": [
+          "MC18"
+        ]
+      }
     },
     {
       "id": "R28",
@@ -3525,7 +4759,23 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "conventional",
+        "regionalPracticality": "Inventory exact formulations, expiration, temperature limits, monitoring, equipment, backup care contacts and lawful resupply. Match to household medical needs.",
+        "cardIds": [
+          "MC07",
+          "MC59",
+          "MC64",
+          "MC81",
+          "MC82",
+          "MC83",
+          "MC88",
+          "MC103",
+          "MC108",
+          "MC109"
+        ]
+      }
     },
     {
       "id": "R29",
@@ -3552,7 +4802,17 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "environmental; physical",
+        "regionalPracticality": "Ventilation and filtration must fit the hazard. Wildfire smoke isolation differs from carbon monoxide emergency evacuation.",
+        "cardIds": [
+          "MC23",
+          "MC48",
+          "MC70",
+          "MC92"
+        ]
+      }
     },
     {
       "id": "R30",
@@ -3581,7 +4841,20 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "environmental",
+        "regionalPracticality": "Stored soap, safe water, separated contaminated materials and workable waste plan. Severe scarcity requires prioritized hygiene.",
+        "cardIds": [
+          "MC22",
+          "MC24",
+          "MC25",
+          "MC27",
+          "MC37",
+          "MC45",
+          "MC54"
+        ]
+      }
     },
     {
       "id": "R31",
@@ -3604,7 +4877,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "chemical/mineral; conventional; historical",
+        "regionalPracticality": "Elemental sulfur or mineral availability is not evidence of skin-safe formulation, purity or treatment efficacy. Compounding requires pharmaceutical supplies and expertise.",
+        "cardIds": [
+          "MC25"
+        ]
+      }
     },
     {
       "id": "R32",
@@ -3629,7 +4909,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "animal-derived; conventional",
+        "regionalPracticality": "Regulated sterile or medical-grade dressing availability is distinct from stored food honey.",
+        "cardIds": [
+          "MC11"
+        ]
+      }
     },
     {
       "id": "R33",
@@ -3653,7 +4940,15 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "chemical/mineral; nutrition; conventional",
+        "regionalPracticality": "A mineral source, food zinc or unlabelled supplement is not equivalent to a clinically studied product.",
+        "cardIds": [
+          "MC01",
+          "MC03"
+        ]
+      }
     },
     {
       "id": "R34",
@@ -3678,7 +4973,14 @@
       "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
       "assets": [],
       "clinicalApproval": null,
-      "ownerApproval": null
+      "ownerApproval": null,
+      "claimSnapshot": {
+        "pathways": "botanical; conventional",
+        "regionalPracticality": "Tea tree oil is not an Upper Midwest wild-resource assumption. Local trees with similar names are not equivalent.",
+        "cardIds": [
+          "MC44"
+        ]
+      }
     }
   ]
 }
