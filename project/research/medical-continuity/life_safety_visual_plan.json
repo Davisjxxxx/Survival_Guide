@@ -1,0 +1,3681 @@
+{
+  "version": "1.0.0",
+  "state": "DRAFT_BLOCKED",
+  "authority": "OD-2026-12-13-MED-VIS",
+  "standard": "project/publication/LIFE_SAFETY_VISUAL_STANDARD.md",
+  "notes": "Coverage units, not approved scenes or images. Actual scene-level decomposition and technical review must precede any production. A required class must be fulfilled or its omission explicitly resolved with a qualified reviewer; cannot reclassify to bypass restrictions. No mock/fallback media.",
+  "classRules": {
+    "CLINICAL_FINDING": "Authentic verified clinical photograph only for actual findings, with specialist interpretation and privacy/permission. No generated signs or diagnosis by image.",
+    "SPECIMEN_IDENTIFICATION": "Authentic identified specimens and verified dangerous lookalikes; species, diagnostic structures, life stage and locality recorded. No generated identification.",
+    "CRITICAL_PROCEDURE": "Qualified practitioner or authoritative real training/manikin photo sequence; exact technique, age, equipment and stop criteria. No generated safety-critical steps.",
+    "MEASUREMENT_AND_DEVICE": "Real verified instrument/product/training device, actual readable labels and calibrated measurements; units and conditions checked independently. No generated numbers or labels.",
+    "RESOURCE_OR_SETUP": "Authentic instructional photography preferred; registered local photorealistic generation only for context that cannot imply diagnosis, identity, measured quantity, safe construction or critical action.",
+    "TECHNICAL_RELATIONSHIP": "Source-traceable qualified technical schematic only for otherwise unobservable relationship, not a replacement for a required documentary image."
+  },
+  "units": [
+    {
+      "id": "MC01",
+      "kind": "card",
+      "title": "Diarrhea and vomiting",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "WHO",
+        "ORS",
+        "DEHY",
+        "WHO_ORS",
+        "WHO_CHILD",
+        "SAM"
+      ],
+      "canonicalBrief": "Photograph exact 1 L volume and level calibrated spoons; separate salt and sugar labels; clinician validates all measures and adult/child feeding depiction.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "FIRST_AID_OR_SUPPORT",
+        "absencePlan": "Safe water and exact measures; use known commercial ORS if available. Without accurate ingredients/volume, no guessed salt mixture; seek safe supply and urgent help.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Actual 1 L measured volume; level 5 mL teaspoon and level half-teaspoon; no uncalibrated scoop; commercial ORS label is a distinct alternative. Include safe water and aspiration/measurement limits in adjacent captions.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC02",
+      "kind": "card",
+      "title": "Recognize dehydration",
+      "classes": [
+        "CLINICAL_FINDING",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "DEHY",
+        "WHO"
+      ],
+      "canonicalBrief": "Clinician-approved caregiver observation sequence: diaper count, cup, intake log; do not use generated images to diagnose dehydration.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_SUPPORT",
+        "absencePlan": "Observation is possible without equipment; oral rehydration needs appropriate fluids and safe swallowing. Seek care promptly if no suitable fluid or deterioration.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC03",
+      "kind": "card",
+      "title": "Cold symptoms and cough",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "COLD",
+        "OILS",
+        "NCCOLD"
+      ],
+      "canonicalBrief": "Photograph honey jar and spoon next to explicit 12-month minimum label; separate infant saline/suction training plate, reviewed for positioning.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "SYMPTOM_SUPPORT",
+        "absencePlan": "Rest and reduce irritant exposure; safe drinks and food honey are separate prerequisites. Without honey, omit it rather than substitute unknown syrup.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC04",
+      "kind": "card",
+      "title": "Nasal congestion",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "COLD",
+        "MINT",
+        "SINUS"
+      ],
+      "canonicalBrief": "Show commercial saline and clean bulb; capture adult hand and equipment close-up; validate suction sequence with pediatric reviewer.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "SYMPTOM_SUPPORT",
+        "absencePlan": "Nasal solution needs safe water and appropriate preparation; suction requires suitable device. If absent, do not force rinse or improvise suction.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Separate infant drops/suction demonstration from nasal irrigation. Real labeled distilled or sterile water or verified boiled/cooled preparation. No untreated source depicted as usable.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC05",
+      "kind": "card",
+      "title": "Fever in babies and children",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "FEVER",
+        "FEVER2",
+        "TEETH2",
+        "OILS"
+      ],
+      "canonicalBrief": "Photograph digital thermometer display at 38 C/100.4 F as an equipment example; age threshold text must be readable without color.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Accurate measured fever needs a suitable thermometer. Absence of thermometer does not exclude serious infant illness; use danger signs and seek assessment.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Real thermometer and verified units; no simulated sick infant or generated reading. The age/temperature threshold is separately typeset and checked against source.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC06",
+      "kind": "card",
+      "title": "Low blood glucose",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "LOW",
+        "COLD"
+      ],
+      "canonicalBrief": "Separate glucose meter and rapid sugar supplies from insulin equipment; use a high/low glucose distinction graphic checked by diabetes specialist.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "FIRST_AID_WITH_MEDICAL_DEPENDENCY",
+        "absencePlan": "Fast carbohydrate requires safe swallowing and suitable known food or glucose. Meter and rescue glucagon are T4; if unable to swallow, no oral remedy and emergency care.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Separate alert-and-able-to-swallow from severe impairment. No oral food/liquid in unconscious subject, no arbitrary insulin dose. Actual labeled monitoring and prescribed rescue equipment only.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC07",
+      "kind": "card",
+      "title": "Type 1 diabetes: insulin unavailable",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "TECHNICAL_RELATIONSHIP"
+      ],
+      "sourceIds": [
+        "FDA",
+        "DKA",
+        "HIST",
+        "NCDM"
+      ],
+      "canonicalBrief": "Real insulin labels, temperature logger and insulated storage; keep historical livestock/bioprocess illustration on a separate specialist research plate.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Correct insulin, delivery, monitoring, storage and specialist backup plan are essential; raw tissue and wild sources do not meet these prerequisites. Urgent resupply/transfer.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Real insulin and compatible supplies; no frozen/direct ice contact or fictional concentration. Pharmacist verifies product storage limits. Historical livestock scene not a home procedure.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC08",
+      "kind": "card",
+      "title": "Scurvy: vitamin C deficiency",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "VC"
+      ],
+      "canonicalBrief": "Photograph verified food items and winter-storage variants; species identification and measured nutrient data required for any wild plant plate.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION",
+        "absencePlan": "Verified edible vitamin-C food can be a natural resource; wild identity and amount not yet approved. If absent, use known stored/fortified food; suspected deficiency needs assessment.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC09",
+      "kind": "card",
+      "title": "Irritable bowel syndrome: peppermint evidence",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "MINT",
+        "OILS"
+      ],
+      "canonicalBrief": "Photograph labeled standardized preparation separately from identified local Mentha specimen; do not visually imply equivalence.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "FORMULATION_SPECIFIC_LEAD",
+        "absencePlan": "Evidence concerns defined peppermint formulations. Without a verified formulation, do not make oil or infer dose from mint leaves.",
+        "reviewPriority": "STANDARD"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC10",
+      "kind": "card",
+      "title": "Minor cuts and abrasions",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA",
+        "WATER"
+      ],
+      "canonicalBrief": "Photograph clean hands, water irrigation and dressing with an intact skin training model, not staged clinical evidence.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "FIRST_AID_OR_SUPPORT",
+        "absencePlan": "Safe rinse water and clean covering; clean salvaged cloth may be useful. If safe rinse water is absent, protect the injury and seek appropriate cleaning rather than use untreated water.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC11",
+      "kind": "card",
+      "title": "Minor thermal burns",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA",
+        "AHA24",
+        "COHONEY",
+        "COBURN"
+      ],
+      "canonicalBrief": "Photograph localized cooling on training model and loose cover; separate high-risk burn-site illustrations; no simulated diagnostic burn photos.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "FIRST_AID_OR_SUPPORT",
+        "absencePlan": "Clean cool running water where available; clean covering T3. Without a safe cooling source, seek one promptly and obtain care; prevent whole-body chilling.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Real training model, cool clean running water directed to injury only; protect rest of child's body from heat loss; no raw honey, grease or misleading immediate cure.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC12",
+      "kind": "card",
+      "title": "Poison ivy and related contact rash",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "OAT"
+      ],
+      "canonicalBrief": "Use authentic local poison ivy photos plus safe washing, gloves and compress steps; botanist checks identity and lookalikes.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "SYMPTOM_SUPPORT",
+        "absencePlan": "Soap, safe rinse water and clean cloth. Without a reviewed oatmeal product, omit it; remove exposure and seek safe washing supplies.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC13",
+      "kind": "card",
+      "title": "Attached tick and tickborne illness",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "TICK",
+        "LYME",
+        "AHA"
+      ],
+      "canonicalBrief": "Macro photograph of tick model with correct tweezer grip; verify anatomical accuracy, avoid fabricated rash diagnosis plates.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "MECHANICAL_ACTION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Suitable fine-tipped tweezers or other verified removal instrument; otherwise obtain help promptly, never use heat or chemicals.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Authentic tick/specimen and verified real training removal; grip at skin level with suitable tool, no burning, smothering or generated species image.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC14",
+      "kind": "card",
+      "title": "Heat illness",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA",
+        "AHA24"
+      ],
+      "canonicalBrief": "Photograph safe shaded cooling with wet cloth and airflow; specialist reviews child cooling methods and emergency labels.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "FIRST_AID_OR_SUPPORT",
+        "absencePlan": "Shade, reduced exertion and active cooling; adequate water/airflow and supervision needed. Never delay emergency heatstroke response for gear.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC15",
+      "kind": "card",
+      "title": "Infant feeding during supply interruption",
+      "classes": [
+        "CRITICAL_PROCEDURE",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "FEED",
+        "FORM",
+        "DEHY"
+      ],
+      "canonicalBrief": "Photograph intact ready-to-feed container, clean equipment and measured product labels; avoid invented formula recipes.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "ESSENTIAL_FEEDING_DEPENDENCY",
+        "absencePlan": "Breastfeeding where applicable; if unavailable, appropriate safe formula is essential. No home infant formula, dilution, animal milk or herbal substitution.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Real appropriate infant-feeding products; do not depict adding water to ready-to-feed formula or guessed scoop, unsafe vessel, raw milk or homemade formula.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC16",
+      "kind": "card",
+      "title": "Ear pain and suspected middle-ear infection",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "EAR"
+      ],
+      "canonicalBrief": "Photograph external ear and otoscope equipment only; no fake otoscopy image or home diagnostic claim.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Comfort and observation only without otoscopic assessment. Do not put field remedies in ear; seek evaluation.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC17",
+      "kind": "card",
+      "title": "Irritant diaper rash",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "DIAPER",
+        "OILS"
+      ],
+      "canonicalBrief": "Photograph supplies, clean dry cloth and product label; use doll/model rather than intimate images of children.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "SYMPTOM_SUPPORT",
+        "absencePlan": "Safe cleaning water, clean absorbent cloth and drying; verified barrier product optional. Without suitable clean supplies, prevent further soiling and obtain safe materials.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC18",
+      "kind": "card",
+      "title": "Head lice without medication",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "LICE",
+        "LICECDC",
+        "LICE2"
+      ],
+      "canonicalBrief": "Real photo sequence on wig/model: roots-to-ends combing, wipe comb, calendar days 1/5/9/13/17; verify technique.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "MECHANICAL_ACTION",
+        "absencePlan": "Fine comb, water and conditioner required for documented wet-combing method. Without them, reduce spread and acquire suitable comb or prescribed treatment; no pesticides.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Actual fine-toothed comb, hair training model, full roots-to-ends pass and repeated complete pass; separate typeset wet-combing schedule verified against NHS.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC19",
+      "kind": "card",
+      "title": "Teething discomfort",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "TEETH",
+        "TEETH2"
+      ],
+      "canonicalBrief": "Photograph adult hand holding clean chilled cloth and safe teether; no unsafe items or staged infant treatment.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "SYMPTOM_SUPPORT",
+        "absencePlan": "Clean caregiver finger or clean cooled cloth; safe age-appropriate item only. No substitute loose or frozen-hard objects.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC20",
+      "kind": "card",
+      "title": "Seizure first aid",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA",
+        "AHA24"
+      ],
+      "canonicalBrief": "Training model sequence: clear hazards, timing, side positioning when appropriate; pediatric first-aid reviewer must approve exact positions.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "FIRST_AID_WITH_MEDICAL_DEPENDENCY",
+        "absencePlan": "Safe surrounding space, observation and timing; prescribed rescue medicine if indicated. No available rescue medication does not justify oral herbs; emergency response as indicated.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Qualified seizure-first-aid demonstration on training model; clear hazards, timing, no restraint or object in mouth, safe positioning and breathing reassessment.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC21",
+      "kind": "card",
+      "title": "Suspected poisoning",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "POISON",
+        "OILS"
+      ],
+      "canonicalBrief": "Photograph labeled locked storage, emergency contact card and safe exposure record; no edible/toxic mushroom substitution images.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "FIRST_AID_AND_CLINICAL_ACCESS",
+        "absencePlan": "Avoid exposure, record identity if safe, communicate with poison service. If no contact, prioritize evacuation rather than guessed antidotes.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC22",
+      "kind": "card",
+      "title": "Safe water for disease prevention",
+      "classes": [
+        "CRITICAL_PROCEDURE",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "WATER",
+        "WHO",
+        "FEED"
+      ],
+      "canonicalBrief": "Reuse accepted water plates after checking coverage; require photograph of rolling boil and closed storage, not just a glass jar; no unsafe container heating.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "PREVENTION",
+        "absencePlan": "Known safe water or verified treatment with heat-safe container, fuel, clean storage. T2 methods only where existing water chapter validates them; no unsupported stone-boil substitute.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Verified safe heat-capable vessel and actual boiling; cloth straining is only clarification. No false chemical decontamination claim or unvalidated primitive vessel.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC23",
+      "kind": "card",
+      "title": "Carbon monoxide during power loss",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "CO",
+        "CO2",
+        "POISON"
+      ],
+      "canonicalBrief": "Real outdoor placement photo with measured distance, doors/windows/vents and detector; cross-link shelter/heat chapter.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PREVENTION_AND_EMERGENCY_RESPONSE",
+        "absencePlan": "Avoid combustion exposure; detector is T4. Absence of detector does not make indoor burning safe; move to fresh air and seek help for possible exposure.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC24",
+      "kind": "card",
+      "title": "Pinworm infection",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "PIN",
+        "PIN2"
+      ],
+      "canonicalBrief": "Real handwashing and clean-linen photos; separate clinical diagnostic information from reader instructions.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "PREVENTION_AND_TREATMENT_ACCESS",
+        "absencePlan": "Hand hygiene and washable clothing reduce transmission, not reliable cure; obtain appropriate clinical medicine if unavailable.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC25",
+      "kind": "card",
+      "title": "Suspected scabies",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "SCAB",
+        "SCABCL"
+      ],
+      "canonicalBrief": "Photograph labeled laundry separation and sealed bag with date label; no generated diagnostic rash photo.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "PREVENTION_AND_TREATMENT_ACCESS",
+        "absencePlan": "Laundry/isolating fabrics helps spread control. A prescribed scabicide or qualified compounded sulfur preparation is required; raw sulfur is not an alternative.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "If displaying sulfur ointment, show verified pharmacy formulation as medicine only. No crude sulfur application or mixing; distinguish decontamination of textiles from treatment.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC26",
+      "kind": "card",
+      "title": "Red or irritated eye (pink eye)",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "PINK",
+        "PINK2"
+      ],
+      "canonicalBrief": "Photograph clean external wiping and separate cloths; clinician checks no direct improvised instillation into eye.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "SYMPTOM_SUPPORT_AND_CLINICAL_ACCESS",
+        "absencePlan": "Separate clean cloth and safe water for external cleaning. No suitable supplies: avoid touching/rubbing and arrange care, especially newborns.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC27",
+      "kind": "card",
+      "title": "Hand, foot and mouth disease",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "CLINICAL_FINDING"
+      ],
+      "sourceIds": [
+        "HFMD",
+        "DEHY"
+      ],
+      "canonicalBrief": "Photograph safe drinks and handwashing; use reviewed clinical reference photography only for rash recognition.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "SYMPTOM_SUPPORT",
+        "absencePlan": "Safe drinking and age-safe foods; cleaning supplies T3. Without reliable fluid, escalate early rather than force unsafe drinks.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC28",
+      "kind": "card",
+      "title": "Childhood eczema",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "ECZ",
+        "OILS"
+      ],
+      "canonicalBrief": "Photograph fragrance-free supplies and soft fabric; use a training model for application steps.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "SYMPTOM_SUPPORT",
+        "absencePlan": "Clean water, soft cloth and suitable known skin moisturizer; no unidentified oil or raw plant substitute if product absent.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC29",
+      "kind": "card",
+      "title": "RSV and bronchiolitis warning signs",
+      "classes": [
+        "CLINICAL_FINDING",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "RSV",
+        "COLD",
+        "DEHY"
+      ],
+      "canonicalBrief": "Clinician-reviewed breathing signs on age-appropriate training illustrations; no simulated diagnostic photographs.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Observe breathing/feeding and offer safe usual feeds only if appropriate. Suction and respiratory treatment need suitable equipment; respiratory distress requires transfer.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC30",
+      "kind": "card",
+      "title": "Croup warning signs",
+      "classes": [
+        "CLINICAL_FINDING",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "CROUP",
+        "OILS"
+      ],
+      "canonicalBrief": "Use clinician-approved caregiver posture and emergency recognition panels; avoid staged distress photographs.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Calm caregiver and observation; airway treatment requires clinical capability. No steam or plant substitution.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC31",
+      "kind": "card",
+      "title": "Possible rabies exposure or animal bite",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "RAB",
+        "RAB2"
+      ],
+      "canonicalBrief": "Photograph safe wound washing on training model; avoid handling wild animals; illustrate exposure report card.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "FIRST_AID_WITH_MEDICAL_DEPENDENCY",
+        "absencePlan": "Immediate wound washing with safe water and soap; vaccine/immune globulin are clinical dependencies. If no safe wash resource, seek promptly without delaying medical assessment.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC32",
+      "kind": "card",
+      "title": "Suspected measles",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "CLINICAL_FINDING"
+      ],
+      "sourceIds": [
+        "MEAS"
+      ],
+      "canonicalBrief": "Use verified public-health graphics for isolation and call-ahead; any clinical images require rights and specialist review.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PREVENTION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Separate infectious contact where feasible, safe feeds, communication. Immunization and clinical treatment are not reproducible at T1–T3.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC33",
+      "kind": "card",
+      "title": "Iron deficiency prevention and support",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "IRON",
+        "VC"
+      ],
+      "canonicalBrief": "Photograph safely cooked examples and age-safe textures; verify any regional wild food species and nutrient claims separately.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION",
+        "absencePlan": "Verified edible foods with safe preparation, not raw organs. Confirm cause of anemia; therapeutic iron requires known formulation and age-specific plan.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC34",
+      "kind": "card",
+      "title": "Cranberry: prevention versus active UTI",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "CRAN",
+        "NCCCRAN"
+      ],
+      "canonicalBrief": "Verified true cranberry plant and fruit photographs paired with labeled commercial product; no visual equivalence claim; regional taxonomy review pending.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "FORMULATION_SPECIFIC_LEAD",
+        "absencePlan": "Defined cranberry products are the evidence base; wild fruit is unvalidated. Without them, do not invent a dose; active UTI needs assessment.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC35",
+      "kind": "card",
+      "title": "Uncomplicated constipation",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "CONST",
+        "FIBER",
+        "ABD"
+      ],
+      "canonicalBrief": "Photo plate: cooked beans, oats, berries and water, with child-appropriate foods; verify species before adding any wild plant.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_AND_PHYSICAL_SUPPORT",
+        "absencePlan": "Verified suitable food fiber, safe fluids and movement. Do not give unidentified plants or fiber for suspected obstruction.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC36",
+      "kind": "card",
+      "title": "Infant reflux and feeding support",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "REFLUX",
+        "SLEEP"
+      ],
+      "canonicalBrief": "Separate supervised upright awake feeding from flat supine sleep; photo QA must verify positioning and empty sleep surface.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "FEEDING_SUPPORT",
+        "absencePlan": "Supervised awake positioning and appropriate feeds; safe firm flat sleep surface required. No homemade inclined sleep device or feed substitute.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Real training model in supervised awake feeding position and separate safe sleep on firm flat surface; no wedges/incline.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC37",
+      "kind": "card",
+      "title": "Influenza and COVID-19",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "FLU",
+        "COVID",
+        "COLD",
+        "NCCOLD",
+        "NCCELD"
+      ],
+      "canonicalBrief": "Photo sequence: clean-air shelter, separate cup, handwashing, labeled prescribed medicine; distinguish viruses from bacterial infections.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PREVENTION_AND_SYMPTOM_SUPPORT",
+        "absencePlan": "Reduce close exposure and provide safe rest/hydration; appropriate vaccines/antivirals depend on clinical supply. High-risk illness needs assessment.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC38",
+      "kind": "card",
+      "title": "Confirmed or suspected strep throat",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "STREP",
+        "COLD",
+        "PENHIST"
+      ],
+      "canonicalBrief": "Photo: separate cup and hand hygiene; qualified reviewer to provide diagnostic illustration; no photo-based diagnosis.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "SYMPTOM_SUPPORT_AND_TREATMENT_ACCESS",
+        "absencePlan": "Safe liquids/food may comfort; confirmed strep needs appropriate diagnosis and antibiotic supply. No raw mold substitute.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC39",
+      "kind": "card",
+      "title": "Vitamin B12 deficiency prevention",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "B12"
+      ],
+      "canonicalBrief": "Photograph safely cooked fish/eggs and labeled fortified food; no raw milk or wild algae medicinal claim.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION",
+        "absencePlan": "Verified cooked animal food where available; fortified foods T3. Without reliable B12 source, obtain appropriate food/medicine; malabsorption needs clinical care.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC40",
+      "kind": "card",
+      "title": "Vitamin D deficiency and rickets",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "VD"
+      ],
+      "canonicalBrief": "Photo: fish, labeled fortified milk/product and supplement label; explain Midwest winter limitation without prescribing UV exposure.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION",
+        "absencePlan": "Safe known dietary source, fortified foods or prescribed supplement. Do not compensate winter scarcity with excessive UV or unknown-dose material.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC41",
+      "kind": "card",
+      "title": "Iodine deficiency and goiter",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "IODINE"
+      ],
+      "canonicalBrief": "Show iodized versus noniodized package labels, eggs and dairy; avoid claiming local wild foods are iodine-rich without analysis.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION",
+        "absencePlan": "Verified iodine-containing food or labeled iodized salt. Ordinary salt, rocks and antiseptic iodine are not valid substitutes.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC42",
+      "kind": "card",
+      "title": "Vitamin A deficiency prevention",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "VA",
+        "MEAS"
+      ],
+      "canonicalBrief": "Photo: verified vegetables and safe food storage; clinician/nutrition review of examples and age-safe preparation.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION",
+        "absencePlan": "Identified safe vegetable/animal food; avoid raw organs and excessive dosing. Suspected symptomatic deficiency requires evaluation.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC43",
+      "kind": "card",
+      "title": "Wound infection and sepsis warning signs",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "CLINICAL_FINDING"
+      ],
+      "sourceIds": [
+        "SEPSIS",
+        "AHA24"
+      ],
+      "canonicalBrief": "Photo: clean dressing supplies and dated symptom log; clinician-reviewed emergency recognition cues, no staged diagnostic wound image.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "FIRST_AID_AND_CLINICAL_ACCESS",
+        "absencePlan": "Clean cover and safe water may protect wounds; suspected sepsis requires definitive care. No homemade antibiotic or surgery.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC44",
+      "kind": "card",
+      "title": "Ringworm, athlete's foot and scalp fungal infection",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "CLINICAL_FINDING"
+      ],
+      "sourceIds": [
+        "RING",
+        "NCTEA"
+      ],
+      "canonicalBrief": "Real footwear drying and towel separation photos; obtain verified clinical photos for comparison only.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PREVENTION_AND_TREATMENT_ACCESS",
+        "absencePlan": "Dry exposed skin/clothing where feasible; effective antifungals require suitable formulations. Do not substitute raw fungi or oils.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC45",
+      "kind": "card",
+      "title": "Animal-associated infection and contaminated floodwater",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "TUL",
+        "LEPTO",
+        "WATER"
+      ],
+      "canonicalBrief": "Photo: waterproof gloves, boots, covered cut and sealed food; no handling an actual diseased animal.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PREVENTION",
+        "absencePlan": "Avoid contaminated areas/carcasses and unsafe water; barriers T3. If no protective equipment, avoid exposure rather than handle hazards.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC46",
+      "kind": "card",
+      "title": "Tetanus prevention after an injury",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "TET"
+      ],
+      "canonicalBrief": "Photograph wound care on a model, a printed immunization record and evacuation checklist.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "FIRST_AID_WITH_MEDICAL_DEPENDENCY",
+        "absencePlan": "Safe wound cleaning and covering; tetanus vaccination/immune globulin require clinical supply. No plant prophylaxis.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC47",
+      "kind": "card",
+      "title": "Hypothermia and frostbite",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA24"
+      ],
+      "canonicalBrief": "Photo sequence: insulation from ground, dry wrap, windproof outer layer and protected extremity; verify warming safety with specialist.",
+      "context": {
+        "tier": "T2",
+        "careBoundary": "FIRST_AID_OR_SUPPORT",
+        "absencePlan": "Supported wind shelter and dry insulation, safe warming. If no reliable warming setup, protect from further loss and evacuate; do not thaw tissue that may refreeze.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Actual dry insulation, supported shelter and protected extremities; no rubbing frozen tissue or thawing if refreezing possible.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC48",
+      "kind": "card",
+      "title": "Asthma attack preparedness",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "ASTHMA",
+        "AHA24"
+      ],
+      "canonicalBrief": "Photo: actual labeled inhaler and spacer; pediatric reviewer validates mask fit and distinguishes equipment from anaphylaxis kit.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Trigger reduction helps but prescribed rescue medicine and compatible spacer may be essential; without them, urgent access/evacuation, no smoke inhalation remedy.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC49",
+      "kind": "card",
+      "title": "Anaphylaxis",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA24"
+      ],
+      "canonicalBrief": "Use real training auto-injector clearly marked TRAINER; depict approved emergency sequence with qualified review.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Prescribed epinephrine and emergency response. Remove trigger if safe; no wild, oral or antihistamine replacement.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Real clearly identifiable trainer auto-injector and separate emergency care panel; no improvised injection, fictional label or adult/child substitution.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC50",
+      "kind": "card",
+      "title": "Newborn jaundice",
+      "classes": [
+        "CLINICAL_FINDING",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "JAUND",
+        "FEED"
+      ],
+      "canonicalBrief": "Photo: safe newborn feeding and bilirubin equipment from legitimate clinical source; avoid simulated jaundice skin images.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Observe newborn and maintain appropriate feeds; bilirubin testing/treatment requires clinical access. No substitute sunlight/lamp treatment.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC51",
+      "kind": "card",
+      "title": "Swimmer's ear prevention",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "SWIM"
+      ],
+      "canonicalBrief": "Photo: head tilt and exterior towel drying; no insertion into ear canal.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PREVENTION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Drain and dry exterior without introducing objects; suitable towel optional. If infection suspected, obtain assessment rather than home ear drops.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC52",
+      "kind": "card",
+      "title": "Whooping cough (pertussis)",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "PERT",
+        "COLD"
+      ],
+      "canonicalBrief": "Photo: caregiver monitoring feeding/breathing, isolation and contact log; no staged distress imagery.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PREVENTION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Reduce exposure and monitor feeding/breathing; vaccine, antibiotics and respiratory care require appropriate medical access.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC53",
+      "kind": "card",
+      "title": "Chickenpox symptom care",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "CLINICAL_FINDING"
+      ],
+      "sourceIds": [
+        "VAR"
+      ],
+      "canonicalBrief": "Photo: cool bath supplies and oatmeal with label; real reviewed clinical images only for diagnostic reference.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "SYMPTOM_SUPPORT",
+        "absencePlan": "Clean cool bath, clean clothes and appropriate oat product when present. If absent, omit additive; high-risk illness needs clinical advice.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC54",
+      "kind": "card",
+      "title": "Impetigo",
+      "classes": [
+        "CRITICAL_PROCEDURE",
+        "CLINICAL_FINDING"
+      ],
+      "sourceIds": [
+        "IMP"
+      ],
+      "canonicalBrief": "Photo: separate labeled towels and clean covering using model; use licensed genuine clinical photograph only.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "PREVENTION_AND_TREATMENT_ACCESS",
+        "absencePlan": "Clean cover, separate towels and hygiene limit spread; antimicrobial treatment may be necessary. No raw plant dressing.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC55",
+      "kind": "card",
+      "title": "Choking: infant versus older child",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "CHOKE",
+        "INFCH"
+      ],
+      "canonicalBrief": "Dedicated infant and child training manikin photo sequences; independent certified first-aid review of hand placement before release.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "TRAINED_FIRST_AID",
+        "absencePlan": "Correct age-specific first-aid technique requires training, not equipment. No device or plant substitution; emergency response and CPR if unresponsive.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Separate infant and older-child manikins, real trained demonstrator, correct orientation/contact points; no generated hand placement or conflation with infant CPR.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC56",
+      "kind": "card",
+      "title": "Nosebleed",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "NOSE"
+      ],
+      "canonicalBrief": "Photo: adult demonstrating forward posture and soft-nose pinch, ten-minute clock; avoid depicting blood.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "MECHANICAL_ACTION",
+        "absencePlan": "Correct forward position and sustained soft-nose pressure using hands. Cloth optional; no need to stuff material in nostril.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC57",
+      "kind": "card",
+      "title": "Head injury and concussion",
+      "classes": [
+        "CLINICAL_FINDING",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "CONC",
+        "AHA24"
+      ],
+      "canonicalBrief": "Photo: safe quiet observation and symptom log; use training illustration for warning signs, no invented clinical findings.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Safe location and observation; assessment for concerning trauma. No sedative or analgesic masking of red flags.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC58",
+      "kind": "card",
+      "title": "Severe abdominal pain and appendicitis warning signs",
+      "classes": [
+        "TECHNICAL_RELATIONSHIP"
+      ],
+      "sourceIds": [
+        "APPEN",
+        "ABD"
+      ],
+      "canonicalBrief": "Illustrate general abdomen location and red-flag decision path; no self-diagnostic pressure tests.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Observe and arrange urgent assessment; no self-diagnostic pressure test, herbal cure or obstructive laxative.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC59",
+      "kind": "card",
+      "title": "Adrenal insufficiency: medication interruption",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "ADREN"
+      ],
+      "canonicalBrief": "Photo: labeled prescription, emergency alert card and trainer kit; no improvised injection instructions.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Specific steroid plan and emergency medication; without supply, urgent medical transfer. No licorice replacement.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC60",
+      "kind": "card",
+      "title": "Suspected heart attack or stroke",
+      "classes": [
+        "CRITICAL_PROCEDURE",
+        "CLINICAL_FINDING"
+      ],
+      "sourceIds": [
+        "AHA24"
+      ],
+      "canonicalBrief": "Photo sequence using adult and child training models; separate stroke and cardiac panels before publication.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Recognize and activate emergency response; CPR if needed requires training, AED T4 if present. No field cure for heart attack/stroke.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC61",
+      "kind": "card",
+      "title": "Life-threatening external bleeding and shock",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA24"
+      ],
+      "canonicalBrief": "Real manikin photo sequence of direct pressure; trained review for packing/tourniquet and pediatric sizing; cross-link existing first aid content.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "TRAINED_FIRST_AID",
+        "absencePlan": "Firm pressure immediately; clean cloth if available. Packing/tourniquet require correct indication, training and appropriate supplies; no improvised invasive bleeding-control substitute.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Real training manikin and qualified bleeding-control instructor, actual pressure and approved equipment; distinguish direct pressure from packing/tourniquet indications.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC62",
+      "kind": "card",
+      "title": "Knocked-out permanent tooth",
+      "classes": [
+        "CRITICAL_PROCEDURE",
+        "TECHNICAL_RELATIONSHIP"
+      ],
+      "sourceIds": [
+        "TOOTH"
+      ],
+      "canonicalBrief": "Photograph crown grip, labeled milk/saline container and tooth model; distinguish primary/permanent dentition with dental reviewer.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "FIRST_AID_AND_DENTAL_ACCESS",
+        "absencePlan": "Correct handling of permanent tooth; suitable milk/saline and clean container if not replanted. No reimplanting primary tooth or unsafe mouth storage.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC63",
+      "kind": "card",
+      "title": "Sickle cell disease continuity and fever",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "SCD",
+        "SCDI"
+      ],
+      "canonicalBrief": "Photo: medical alert card and medication record; pediatric specialist reviews fever signage and warning signs.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Individual prescribed prevention, fever plan and treatment access. Safe ordinary nutrition/hydration supports care but no cure for sickle-cell disease.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC64",
+      "kind": "card",
+      "title": "Dialysis interruption",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "DIAL"
+      ],
+      "canonicalBrief": "Photo: written renal plan, communication contacts, backup power checklist; no improvised dialysis device.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Clinical dialysis facility, power/water/equipment, renal plan. No food, plant or improvised filter replaces dialysis.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC65",
+      "kind": "card",
+      "title": "Chemical eye exposure",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA24",
+        "POISON"
+      ],
+      "canonicalBrief": "Training model photo showing clean water direction away from unaffected eye; specialist verifies technique and chemical-specific exception text.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "FIRST_AID_AND_CLINICAL_ACCESS",
+        "absencePlan": "Immediate copious accessible clean water; specialized wash station not required to begin. Do not wait for a particular commercial product; obtain emergency advice.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Actual training model, immediate clean-water irrigation and protected other eye; no neutralizing chemical, improvised drops or false device reading.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC66",
+      "kind": "card",
+      "title": "Possible venomous snakebite",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA24"
+      ],
+      "canonicalBrief": "Use verified regional snake reference photos from safe distance, plus clean limb support model; not a species-based decision to withhold care.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "FIRST_AID_AND_CLINICAL_ACCESS",
+        "absencePlan": "Safe retreat, minimize activity and arrange transfer. Antivenom requires clinical supply. No field venom extraction or improvised remedy.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC67",
+      "kind": "card",
+      "title": "Foodborne and infant botulism",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "BOTPRE",
+        "BOTSIGN"
+      ],
+      "canonicalBrief": "Photo: verified pressure canner, preservation log and explicit no-tasting warning; separate infant feeding/no-honey photo panel.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "PREVENTION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Validated food-preservation equipment/method and safe infant feeds. If no adequate process, do not use risky preserved food; no toxin tasting or home antitoxin.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Verified actual preservation equipment; no implication ordinary boiling can safely can low-acid food. Infant honey prohibition appears beside infant feeding scene.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC68",
+      "kind": "card",
+      "title": "Pregnancy-related nausea",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "GINGER",
+        "MAT"
+      ],
+      "canonicalBrief": "Photo: labeled cultivated ginger alongside small meals and water; no wild ginger harvesting or supplement dose.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_SUPPORT",
+        "absencePlan": "Safe familiar foods and fluids; cultivated ginger is optional, not essential. Severe vomiting needs maternal care, no wild ginger substitution.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC69",
+      "kind": "card",
+      "title": "Motion sickness",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "MOTION",
+        "GINGER"
+      ],
+      "canonicalBrief": "Photo: safe passenger view and approved child restraint; illustrate horizon gaze without changing safety equipment.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PHYSICAL_SUPPORT",
+        "absencePlan": "Horizon view, safe posture and ventilation; never alter child restraint. If measures insufficient, seek age-appropriate advice.",
+        "reviewPriority": "STANDARD"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC70",
+      "kind": "card",
+      "title": "Pneumonia warning signs",
+      "classes": [
+        "CLINICAL_FINDING",
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "PNEU",
+        "RESP"
+      ],
+      "canonicalBrief": "Clinician-reviewed respiratory danger signs and clean-air shelter layout; avoid invented patient photographs.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Clean air and safe ordinary fluids if able to swallow; pneumonia can need antimicrobials or oxygen, no field replacement.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC71",
+      "kind": "card",
+      "title": "Thiamin (vitamin B1) deficiency",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "B1",
+        "SAM"
+      ],
+      "canonicalBrief": "Photo: whole grain, cooked beans and safely cooked pork or fish; clearly identify storage options.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION",
+        "absencePlan": "Verified thiamin-rich food, safely prepared; fortified food if available. Severe deficiency needs appropriate treatment, no unsupervised refeeding.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC72",
+      "kind": "card",
+      "title": "Niacin (vitamin B3) deficiency",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "B3"
+      ],
+      "canonicalBrief": "Photo: cooked beans, fish and grain labels; avoid implying that one food cures pellagra.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION",
+        "absencePlan": "Verified varied protein/grain foods; no assumption about nutrient bioavailability or age-unsafe nuts.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC73",
+      "kind": "card",
+      "title": "Folate deficiency and pregnancy prevention",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "FOLATE",
+        "B12"
+      ],
+      "canonicalBrief": "Photo: verified greens, cooked legumes and fortified food label; wild plant ID separate.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_PREVENTION_AND_CLINICAL_CORRECTION",
+        "absencePlan": "Verified food folate; appropriate folic acid product is distinct and important before pregnancy. No equivalent wild dose.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC74",
+      "kind": "card",
+      "title": "Protein-energy malnutrition",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "SAM",
+        "FEED",
+        "FORM"
+      ],
+      "canonicalBrief": "Photo: ordinary balanced food and separate sealed therapeutic nutrition packaging; no home severe-malnutrition recipe.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "ESSENTIAL_FEEDING_AND_CLINICAL_DEPENDENCY",
+        "absencePlan": "Age-appropriate safe regular food/feeds; severe malnutrition requires specific assessment and therapeutic nutrition. Do not improvise refeeding.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC75",
+      "kind": "card",
+      "title": "Type 2 diabetes continuity",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "T2",
+        "DMCARE",
+        "LOW",
+        "DKA",
+        "NCDM"
+      ],
+      "canonicalBrief": "Photo: glucose meter, prescription and ordinary balanced meal; separate type 1 and type 2 continuity.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Glucose monitoring and individualized treatment where indicated; diet/activity support only. Do not ration or replace prescribed medicine.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC76",
+      "kind": "card",
+      "title": "High blood pressure management",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "DASH",
+        "AHA24"
+      ],
+      "canonicalBrief": "Photo: correctly sized cuff, reading log and labeled lower-sodium foods.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_SUPPORT_AND_TREATMENT_ACCESS",
+        "absencePlan": "Safe food pattern/activity; validated cuff and medicines are separate T4 dependencies. Cannot assess or treat emergency hypertension by diet.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC77",
+      "kind": "card",
+      "title": "Minor back and muscle pain",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "BACK",
+        "EMA_WIL",
+        "CAPSAICIN"
+      ],
+      "canonicalBrief": "Photo: cloth barrier and gentle movement, not forced manipulation.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PHYSICAL_SUPPORT",
+        "absencePlan": "Gentle activity and rest as appropriate; wrapped temperature pack optional. Without safe pack, omit it; neurologic red flags require care.",
+        "reviewPriority": "STANDARD"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC78",
+      "kind": "card",
+      "title": "Osteoarthritis support",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "OA",
+        "GINGER",
+        "CAPSAICIN"
+      ],
+      "canonicalBrief": "Photo: correctly adjusted aid and safe exercise position; adult and child pathways separate.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PHYSICAL_SUPPORT",
+        "absencePlan": "Suitable movement and pacing; correctly fitted aids or medicines if needed. No unsafe improvised aid or herbal cure.",
+        "reviewPriority": "STANDARD"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC79",
+      "kind": "card",
+      "title": "Menstrual cramps",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "PERIOD",
+        "GINGER"
+      ],
+      "canonicalBrief": "Photo: wrapped warm pack and menstrual supplies; clear burn-prevention note.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PHYSICAL_SUPPORT",
+        "absencePlan": "Gentle movement and comfortable warmth; clean fabric barrier for heat. No uncontrolled heated stones or supplement dose.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC80",
+      "kind": "card",
+      "title": "Dental pain and abscess",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "DABS"
+      ],
+      "canonicalBrief": "Photo: dental contact card, soft brush and gentle food; no home procedure.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "SYMPTOM_SUPPORT_AND_DENTAL_ACCESS",
+        "absencePlan": "Safe soft food/drink and gentle hygiene; abscess needs dental treatment. No field extraction or drainage.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC81",
+      "kind": "card",
+      "title": "Cancer treatment during disruption",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "NCIEM"
+      ],
+      "canonicalBrief": "Photo: oncology continuity binder and medication labels; privacy-safe fictional records.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Exact oncology regimen and specialist access; food/hygiene only support. No substitute cancer cure.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC82",
+      "kind": "card",
+      "title": "HIV medicine continuity",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "HIV",
+        "MISSED"
+      ],
+      "canonicalBrief": "Photo: discrete prescription record and alternate pharmacy/clinic contacts.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Exact antiretroviral regimen and resupply; no rationing, sharing or alternative plant/microbial remedy.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC83",
+      "kind": "card",
+      "title": "Active tuberculosis continuity",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "TB"
+      ],
+      "canonicalBrief": "Photo: treatment calendar and ventilation example; historical antimicrobial research kept separate.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Prescribed multidrug therapy and public-health coordination; environmental controls reduce spread, not cure.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC84",
+      "kind": "card",
+      "title": "Oral thrush",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "CAND"
+      ],
+      "canonicalBrief": "Photo: clean feeding equipment and prescription label; no unverified disease image.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "SYMPTOM_SUPPORT_AND_TREATMENT_ACCESS",
+        "absencePlan": "Clean oral/feeding equipment; appropriate antifungal treatment if needed. No scraping, raw mold or oral oils.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC85",
+      "kind": "card",
+      "title": "Suspected fracture",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA24"
+      ],
+      "canonicalBrief": "Photo: padded support on training manikin; validate circulation-check and transport procedure.",
+      "context": {
+        "tier": "T2",
+        "careBoundary": "TRAINED_FIRST_AID",
+        "absencePlan": "Support with available padded material only if mechanically suitable and not delaying transfer. No forced realignment or tight binding.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC86",
+      "kind": "card",
+      "title": "Sprain and strain",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "SPRAIN"
+      ],
+      "canonicalBrief": "Photo: wrapped cold pack, supported limb and loose support; review pediatric fit.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PHYSICAL_SUPPORT",
+        "absencePlan": "Protect/rest painful area; safe wrapped cooling optional. Without safe support, restrict painful activity and seek assessment if serious injury possible.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC87",
+      "kind": "card",
+      "title": "Kidney stone symptoms and prevention",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "STONE"
+      ],
+      "canonicalBrief": "Photo: ordinary water and stone-prevention plan; no concentrated remedy recipe.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PREVENTION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Usual safe fluids if permitted; stone-specific plan required. No forced fluids for obstruction or crude diuretic.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC88",
+      "kind": "card",
+      "title": "Hypothyroidism and animal-derived hormone history",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "TECHNICAL_RELATIONSHIP"
+      ],
+      "sourceIds": [
+        "THYR",
+        "THYRH"
+      ],
+      "canonicalBrief": "Photo: labeled pharmacy hormone product and schematic pharmaceutical quality checkpoints, not organ preparation.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Prescribed thyroid hormone, monitoring and resupply. Animal source tissue does not meet purity/potency requirements.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC89",
+      "kind": "card",
+      "title": "Migraine support",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "MIG"
+      ],
+      "canonicalBrief": "Photo: shaded quiet resting area and symptom diary.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "SYMPTOM_SUPPORT",
+        "absencePlan": "Quiet dim space, tolerated fluids/food; established medicine if needed. No new severe headache assumed migraine.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC90",
+      "kind": "card",
+      "title": "Anxiety, disaster stress and disrupted sleep",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "COPE"
+      ],
+      "canonicalBrief": "Photo: calm family routine, clock, quiet resting space and contact list.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PSYCHOSOCIAL_SUPPORT",
+        "absencePlan": "Safe environment, trusted caregiver and routine; support network if available. No unverified sedative; seek care if severe.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC91",
+      "kind": "card",
+      "title": "Depression and risk of self-harm",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "CRISIS",
+        "COPE"
+      ],
+      "canonicalBrief": "Photo: contact card and supportive conversation setting; no depiction of harmful methods.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "SAFETY_AND_CLINICAL_ACCESS",
+        "absencePlan": "Safe supervised setting and trusted support, emergency/crisis contact. If no communications, seek responsible local support and emergency evacuation.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC92",
+      "kind": "card",
+      "title": "COPD, wildfire smoke and respiratory continuity",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "SMOKE",
+        "FIRE",
+        "RESP"
+      ],
+      "canonicalBrief": "Photo: cleaner-air room, medication records and safe evacuation checklist; no makeshift oxygen equipment.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PREVENTION_AND_TREATMENT_ACCESS",
+        "absencePlan": "Cleaner air and reduced exposure; COPD medicine/oxygen require proper supply if prescribed. No improvised oxygen system.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC93",
+      "kind": "card",
+      "title": "Gout flare support",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "GOUT"
+      ],
+      "canonicalBrief": "Photo: elevated supported joint and wrapped cold pack.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PHYSICAL_SUPPORT",
+        "absencePlan": "Rest and support, cool pack if suitable; prescribed flare treatment when indicated. Do not substitute raw colchicum.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC94",
+      "kind": "card",
+      "title": "Hemorrhoid symptoms",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "HEM",
+        "HEMT"
+      ],
+      "canonicalBrief": "Photo: fiber foods and clean bathing equipment without intimate imagery.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_AND_PHYSICAL_SUPPORT",
+        "absencePlan": "Verified edible fiber and safe fluids; clean bathing supplies if available. No home procedure for bleeding.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC95",
+      "kind": "card",
+      "title": "Gallbladder pain warning signs",
+      "classes": [
+        "TECHNICAL_RELATIONSHIP"
+      ],
+      "sourceIds": [
+        "GALL"
+      ],
+      "canonicalBrief": "Photo: abdominal region diagram and symptom record; no self-diagnostic pressure maneuvers.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Arrange assessment for concerning pain; no validated field stone removal or flush.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC96",
+      "kind": "card",
+      "title": "Dental hygiene and cavity prevention",
+      "classes": [
+        "CRITICAL_PROCEDURE",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "DECAY",
+        "ORALC"
+      ],
+      "canonicalBrief": "Photo: supervised brushing, soft brush and labeled toothpaste; verify age-specific amount in final review.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "PREVENTION_AND_DENTAL_ACCESS",
+        "absencePlan": "Suitable soft toothbrush/fluoride toothpaste; if absent, gentle hygiene with available safe supplies does not establish equivalent fluoride protection.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC97",
+      "kind": "card",
+      "title": "Allergic rhinitis",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "RHINIT",
+        "COLD",
+        "SINUS"
+      ],
+      "canonicalBrief": "Photo: exposure reduction and labeled sterile saline; separate anaphylaxis action plan.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "EXPOSURE_REDUCTION",
+        "absencePlan": "Avoid triggers; nasal rinse requires exact safe water and preparation. Omit rinse if not available.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC98",
+      "kind": "card",
+      "title": "Pressure injury prevention",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "PRESS"
+      ],
+      "canonicalBrief": "Photo: padding, heel offloading and clean bedding; clinician review support positions.",
+      "context": {
+        "tier": "T2",
+        "careBoundary": "PHYSICAL_PREVENTION",
+        "absencePlan": "Suitable pressure-distributing support, dry clean bedding and individualized position changes. Do not improvise unsafe support or massage damaged skin.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC99",
+      "kind": "card",
+      "title": "Acute urinary retention",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "RET"
+      ],
+      "canonicalBrief": "Photo: symptom log and emergency route; no catheter procedure.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Urgent clinical assessment and professional drainage if indicated. No untrained catheter or forced fluid.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC100",
+      "kind": "card",
+      "title": "Postpartum bleeding and infection",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "MAT"
+      ],
+      "canonicalBrief": "Photo: pad and time-record example, emergency contact card; no graphic patient imagery.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "RECOGNITION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Observe maternal condition; suitable pads help measure bleeding but their absence cannot delay emergency transfer.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC101",
+      "kind": "card",
+      "title": "Labor and newborn emergency preparedness",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "NEWB",
+        "MAT"
+      ],
+      "canonicalBrief": "Photo: warm clean linens, emergency transport plan and supervised newborn positioning model; maternity reviewer required.",
+      "context": {
+        "tier": "T3",
+        "careBoundary": "FIRST_AID_WITH_SKILLED_CARE_DEPENDENCY",
+        "absencePlan": "Dry clean cloth, safe warmth and supervised airway-safe newborn support. Skilled birth/resuscitation capability essential; no improvised ventilation or obstetric procedure.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Trained maternity demonstration with neonatal manikin; airway and thermal protection, no staged newborn distress or unapproved resuscitation instructions.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC102",
+      "kind": "card",
+      "title": "Acute kidney injury warning signs",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "AKI",
+        "DEHY"
+      ],
+      "canonicalBrief": "Photo: observation log and safe water; distinguish dehydration from retention and fluid overload.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "PREVENTION_AND_CLINICAL_ACCESS",
+        "absencePlan": "Usual safe fluids if appropriate, observation; diagnostic and cause-specific care required. No forced fluid or diuretic replacement.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC103",
+      "kind": "card",
+      "title": "Severe medication and alcohol withdrawal",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "BENZO",
+        "ALCW"
+      ],
+      "canonicalBrief": "Photo: medication inventory and emergency contact record; no dose calculations.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Exact medication/withdrawal history and clinician-directed management. No universal taper, borrowed medication or wild sedative.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC104",
+      "kind": "card",
+      "title": "Drowning and water rescue",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "DROWN",
+        "WATSAFE"
+      ],
+      "canonicalBrief": "Photo: shore-based reach/throw rescue and separate age-specific manikin CPR panels; certified reviewer.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "TRAINED_FIRST_AID",
+        "absencePlan": "Safe reach/throw only where suitable, no hazardous entry. CPR training and rescue breathing; AED optional when available, do not delay CPR for gear.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Actual safe shore-based reach/throw training; separate age-specific manikin CPR under qualified review, no unsafe entry or generated hand placement.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC105",
+      "kind": "card",
+      "title": "Electrical and lightning injury",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "ELEC",
+        "LIGHT",
+        "AHA24"
+      ],
+      "canonicalBrief": "Photo: hazard exclusion zone and safe manikin resuscitation; no live equipment handling.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "TRAINED_FIRST_AID",
+        "absencePlan": "Stay clear of energized hazard, safe removal by qualified responders, then trained CPR/AED if needed. No live electrical manipulation.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC106",
+      "kind": "card",
+      "title": "Child growth faltering and obesity",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "GROW",
+        "SAM",
+        "FEED"
+      ],
+      "canonicalBrief": "Photo: fictional growth record, age-safe foods and inclusive activity scene.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "NUTRITION_SUPPORT_AND_CLINICAL_ASSESSMENT",
+        "absencePlan": "Safe age-appropriate food/activity; validated growth measurements require suitable tools. No adult restrictive diet.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC107",
+      "kind": "card",
+      "title": "Assistive devices and disability continuity",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "DISKIT",
+        "DISPLAN"
+      ],
+      "canonicalBrief": "Photo: labeled batteries, communication board, spare glasses and accessible evacuation checklist.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_DEVICE_DEPENDENCY",
+        "absencePlan": "Person-specific verified power, accessories, settings and backup equipment; no unapproved substitutes for life-sustaining devices.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC108",
+      "kind": "card",
+      "title": "Anticoagulant continuity",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "ANTICO",
+        "MISSED"
+      ],
+      "canonicalBrief": "Photo: anticoagulant alert card and exact prescription label; no generic dose table.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Exact anticoagulant regimen and monitoring. No universal missed-dose rule, wild anticoagulant or crude clotting replacement.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC109",
+      "kind": "card",
+      "title": "Transplant immunosuppression continuity",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "TRANS",
+        "MISSED"
+      ],
+      "canonicalBrief": "Photo: fictional transplant record and backup specialist contact list.",
+      "context": {
+        "tier": "T4",
+        "careBoundary": "ESSENTIAL_TREATMENT_DEPENDENCY",
+        "absencePlan": "Exact anti-rejection regimen and specialist supply; no raw mushroom/plant substitute or dose change.",
+        "reviewPriority": "CRITICAL"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "MC110",
+      "kind": "card",
+      "title": "Mouth ulcers and dental eruption discomfort",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "ULCER",
+        "TEETH"
+      ],
+      "canonicalBrief": "Photo: soft toothbrush, cool safe drink and separate older-child rinse example; no infant rinse.",
+      "context": {
+        "tier": "T1",
+        "careBoundary": "SYMPTOM_SUPPORT",
+        "absencePlan": "Safe tolerated foods and clean oral hygiene; optional appropriate saline only when able to spit. No infant rinse or caustic remedy.",
+        "reviewPriority": "HIGH"
+      },
+      "acceptanceFocus": "Decompose the canonical brief into individual observable scenes; verify the exact claim, safety exclusions, age applicability, actual resources and caption before authorizing production.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R01",
+      "kind": "resource",
+      "title": "Safe drinking water",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "WATER",
+        "WHO",
+        "DEHY"
+      ],
+      "canonicalBrief": "Clean collection, treatment, cooling and covered storage, with non-glass container options.",
+      "context": {
+        "availability": "FIELD_OR_STORED",
+        "evidenceBoundary": "Hydration, hygiene and prevention of waterborne disease. Water alone does not replace appropriate electrolytes or cure infection.",
+        "safetyAndExclusions": "No untreated water in wounds, nasal irrigation or infant formula. Boiling does not remove many chemical contaminants."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R02",
+      "kind": "resource",
+      "title": "Food-grade salt and sugar",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "WHO",
+        "ORS",
+        "LOW"
+      ],
+      "canonicalBrief": "Actual measuring spoons, known 1 L volume, ingredient labels; separate hypoglycemia kit.",
+      "context": {
+        "availability": "STORED_OR_TRADE",
+        "evidenceBoundary": "Precise emergency rehydration ingredients; sugar can provide rapidly absorbed carbohydrate in eligible people with low glucose.",
+        "safetyAndExclusions": "Use the medically reviewed ORS card and person-specific hypoglycemia plan. Never use concentrated or guessed mixtures or give oral intake to someone unable to swallow safely."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R03",
+      "kind": "resource",
+      "title": "Food honey",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "COLD",
+        "BOTPRE"
+      ],
+      "canonicalBrief": "Sealed food honey and prominent age warning; no hazardous wild hive harvesting.",
+      "context": {
+        "availability": "HOMESTEAD_OR_STORED",
+        "evidenceBoundary": "Possible cough symptom relief in children at least 12 months old; not antimicrobial treatment.",
+        "safetyAndExclusions": "Never feed honey to infants under 1 year; no raw honey dressing or replacement for regulated medical-grade honey."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R04",
+      "kind": "resource",
+      "title": "Oats and formulated colloidal oatmeal",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "OAT",
+        "VAR",
+        "FIBER"
+      ],
+      "canonicalBrief": "Oat food, labeled colloidal product and clean bath, explicitly distinguish formulations.",
+      "context": {
+        "availability": "CULTIVATED_OR_STORED",
+        "evidenceBoundary": "Oats as a food/fiber source; oatmeal bath as itch relief for some skin irritation.",
+        "safetyAndExclusions": "No promise that a kitchen preparation is equivalent to a standardized skin product. Avoid allergens, burns and contaminated baths."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R05",
+      "kind": "resource",
+      "title": "Common cultivated peppermint (Mentha × piperita)",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "MINT",
+        "OILS"
+      ],
+      "canonicalBrief": "Verified plant specimen and labeled enteric-coated product; visually separate food herb and medicine.",
+      "context": {
+        "availability": "CULTIVATED_OR_TRADE",
+        "evidenceBoundary": "Some evidence for defined oral peppermint-oil formulations in IBS; not a generic mint remedy.",
+        "safetyAndExclusions": "No essential-oil ingestion recipe; reflux and allergy risks; avoid application near young children's faces and adult-dose extrapolation."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R06",
+      "kind": "resource",
+      "title": "Culinary ginger (Zingiber officinale)",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION",
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "GINGER",
+        "MOTION"
+      ],
+      "canonicalBrief": "Labeled grocery rhizome and botanical identity panel; wild lookalike review before any field photo.",
+      "context": {
+        "availability": "CULTIVATED_OR_TRADE",
+        "evidenceBoundary": "Limited human evidence for some nausea and menstrual pain indications; less convincing motion sickness data.",
+        "safetyAndExclusions": "Asarum is not Zingiber. No dose, extract, oil or pregnancy treatment recommendation without formulation-specific review."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R07",
+      "kind": "resource",
+      "title": "Cranberry products and wild cranberry candidates",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "REG_CRAN",
+        "REG_UTI",
+        "REG_BERRY"
+      ],
+      "canonicalBrief": "Voucher-confirmed leaf, fruit, flower and habitat photographs; tested commercial product separately.",
+      "context": {
+        "availability": "SEASONAL_WILD_OR_CULTIVATED_OR_TRADE",
+        "evidenceBoundary": "Possible prevention of recurrent symptomatic UTIs in some groups; does not treat existing infection.",
+        "safetyAndExclusions": "No wild harvesting directions until species, hazards, permits and identification are reviewed. Highbush cranberry is not equivalent to Vaccinium. Fever, flank pain or illness needs medical care."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R08",
+      "kind": "resource",
+      "title": "Verified cultivated vitamin-C crops",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "VC",
+        "REG_GROW",
+        "REG_STORE",
+        "REG_CAL"
+      ],
+      "canonicalBrief": "Real crop photos and harvest/storage calendar; nutrition reviewer verifies composition claims.",
+      "context": {
+        "availability": "GARDEN_OR_STORED",
+        "evidenceBoundary": "Vitamin C intake and deficiency prevention; improved absorption of dietary nonheme iron.",
+        "safetyAndExclusions": "Food values are not therapeutic dose guarantees. Suspected symptomatic scurvy needs evaluation; no infant feeding substitution."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R09",
+      "kind": "resource",
+      "title": "Regional wild berry and rose-hip candidates",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "REG_BERRY",
+        "VC"
+      ],
+      "canonicalBrief": "Species-level vouchers and true lookalike photos across life stages; toxic species paired; permission/harvest restrictions required.",
+      "context": {
+        "availability": "SEASONAL_WILD_RESEARCH_ONLY",
+        "evidenceBoundary": "Potential supplemental food diversity; not established medicinal or scurvy-treatment dose.",
+        "safetyAndExclusions": "Many poisonous berries occur in the same color and season. No identification by color, no eating unknown fruit, no rose-hip or berry preparation approved."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R10",
+      "kind": "resource",
+      "title": "Dry beans, peas, lentils and whole grains",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "B1",
+        "B3",
+        "FOLATE",
+        "FIBER",
+        "IRON",
+        "REG_BEAN",
+        "REG_GROW"
+      ],
+      "canonicalBrief": "Dry and fully cooked food photographs, safe storage; separate infant textures.",
+      "context": {
+        "availability": "GARDEN_OR_STORED",
+        "evidenceBoundary": "Protein, fiber and micronutrient supply; supports adequate dietary intake and bowel habits.",
+        "safetyAndExclusions": "Use safe food preparation and age-safe textures. Some beans are unsafe undercooked. Severe deficiency and malnutrition require clinical assessment; no infant-formula substitution."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R11",
+      "kind": "resource",
+      "title": "Leafy vegetables and carotenoid-rich crops",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "FOLATE",
+        "VA",
+        "DASH",
+        "REG_GROW",
+        "REG_STORE"
+      ],
+      "canonicalBrief": "Verified vegetable crops, root storage and explicit unknown-wild-plant exclusion.",
+      "context": {
+        "availability": "GARDEN_OR_STORED",
+        "evidenceBoundary": "Dietary folate and provitamin A carotenoids; part of varied diet.",
+        "safetyAndExclusions": "No assumption that unidentified wild greens are edible. Vitamin A excess from supplements/animal liver and pregnancy risks need review."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R12",
+      "kind": "resource",
+      "title": "Properly cooked meat, poultry and fish",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "B12",
+        "VD",
+        "IRON",
+        "B1",
+        "B3",
+        "VA"
+      ],
+      "canonicalBrief": "Real cooked food photographs; species/advisory check, field-dressing cross-reference only.",
+      "context": {
+        "availability": "HOMESTEAD_OR_LEGAL_HARVEST_OR_TRADE",
+        "evidenceBoundary": "Reliable food pathways for protein, B12, iron and selected other nutrients; some fish provide vitamin D.",
+        "safetyAndExclusions": "No raw meat, organ medicinal dosing or assumption all species have identical nutrient composition. Use food-safety review and regional fish/wild-game advisories."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R13",
+      "kind": "resource",
+      "title": "Eggs and pasteurized dairy",
+      "classes": [
+        "RESOURCE_OR_SETUP"
+      ],
+      "sourceIds": [
+        "B12",
+        "IODINE",
+        "FEED",
+        "FORM"
+      ],
+      "canonicalBrief": "Eggs and pasteurized dairy label; separate infant-feeding restrictions.",
+      "context": {
+        "availability": "HOMESTEAD_OR_STORED_OR_TRADE",
+        "evidenceBoundary": "Nutrient and protein supply, including B12 and variable iodine.",
+        "safetyAndExclusions": "No raw milk as a medical treatment or substitute for infant formula. Consider allergy, refrigeration and individual nutrition plans."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R14",
+      "kind": "resource",
+      "title": "Iodized salt and fortified food",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "IODINE",
+        "VD",
+        "B12",
+        "FOLATE"
+      ],
+      "canonicalBrief": "Compare actual ingredient and fortification labels; never depict nonfood iodine as consumable.",
+      "context": {
+        "availability": "STORED_OR_TRADE",
+        "evidenceBoundary": "Known-source micronutrient prevention when appropriately included in diet.",
+        "safetyAndExclusions": "No antiseptic iodine ingestion, unknown mineral supplement, or replacement of thyroid hormone. Fortified foods vary by product."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R15",
+      "kind": "resource",
+      "title": "Breastfeeding and appropriate infant formula",
+      "classes": [
+        "CRITICAL_PROCEDURE",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "FEED",
+        "FORM",
+        "NEWB"
+      ],
+      "canonicalBrief": "Breastfeeding support and commercial feeding supplies with age-specific review; privacy-safe training images.",
+      "context": {
+        "availability": "CAREGIVER_OR_STORED_OR_TRADE",
+        "evidenceBoundary": "Essential infant feeding continuity; safe feeding and hydration depend on age and circumstances.",
+        "safetyAndExclusions": "No diluted formula, homemade formula, herbal tea, raw animal milk or honey as infant substitute. Monitor feeding and wet diapers."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R16",
+      "kind": "resource",
+      "title": "Clean fabric, padding and bandaging materials",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA24",
+        "PRESS"
+      ],
+      "canonicalBrief": "Real pressure and support training models; demonstrate clean versus contaminated materials.",
+      "context": {
+        "availability": "FIELD_OR_STORED",
+        "evidenceBoundary": "Mechanical protection, pressure, insulation and support depending on injury.",
+        "safetyAndExclusions": "No dirty wound packing, tight improvised binding, or home surgery. Severe bleeding and injuries require trained action and evacuation."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R17",
+      "kind": "resource",
+      "title": "Thermal environment: shade, insulation, wrapped heat/cold",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "AHA24",
+        "BACK",
+        "PERIOD",
+        "SPRAIN",
+        "GOUT"
+      ],
+      "canonicalBrief": "Separate hot/cold emergency panels and wrapped comfort pack; qualified visual review.",
+      "context": {
+        "availability": "FIELD_OR_HOMESTEAD",
+        "evidenceBoundary": "Support temperature management and symptom comfort; intervention depends on condition.",
+        "safetyAndExclusions": "No direct ice or heat on insensate skin, unattended infant warming, or delayed evacuation for severe heat/cold illness."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R18",
+      "kind": "resource",
+      "title": "Fine-toothed lice comb",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "LICE",
+        "LICECDC"
+      ],
+      "canonicalBrief": "Real close-up combing sequence using training hair and schedule; no exposed child identity.",
+      "context": {
+        "availability": "STORED_OR_TRADE",
+        "evidenceBoundary": "Repeated wet combing is a non-drug head-lice treatment option.",
+        "safetyAndExclusions": "Avoid kerosene, solvents, pesticides not labeled for use on people, or excessive chemical applications."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R19",
+      "kind": "resource",
+      "title": "Fine-tipped tweezers",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "TICK",
+        "LYME"
+      ],
+      "canonicalBrief": "Real macro photo series on model or authorized clinical image; distinguish tick from wound.",
+      "context": {
+        "availability": "STORED_OR_TRADE",
+        "evidenceBoundary": "Prompt mechanical removal of attached ticks.",
+        "safetyAndExclusions": "Do not burn, coat or crush a tick on the skin. Removal is not proof no infection occurred; review symptoms and exposure."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R20",
+      "kind": "resource",
+      "title": "Willow bark (Salix spp.)",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "REG_WILLOW"
+      ],
+      "canonicalBrief": "Botanical identification research only; prohibited-treatment boundary visible.",
+      "context": {
+        "availability": "WILD_CANDIDATE_QUARANTINED",
+        "evidenceBoundary": "Regulated adult medicinal preparations have limited indication-specific use; not equivalent to aspirin or wild bark.",
+        "safetyAndExclusions": "Exclude from pediatric field remedies. Salicylate sensitivity, bleeding disorders, renal/hepatic disease and pregnancy restrictions; no bark dose or extraction recipe."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R21",
+      "kind": "resource",
+      "title": "Elderberry (Sambucus spp.)",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION"
+      ],
+      "sourceIds": [
+        "REG_ELDER",
+        "REG_BERRY"
+      ],
+      "canonicalBrief": "Species-level expert photos and hazard plate; no edible identification claim until reviewed.",
+      "context": {
+        "availability": "WILD_CANDIDATE_QUARANTINED",
+        "evidenceBoundary": "Limited evidence for some respiratory symptom preparations; no reliable cure or antiviral replacement.",
+        "safetyAndExclusions": "Raw/unripe berries and stems/leaves can contain cyanide-producing compounds. No home medicinal syrup, preparation or pediatric dose validated."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R22",
+      "kind": "resource",
+      "title": "Chili pepper / regulated topical capsaicin",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "REG_CAP",
+        "REG_GROW"
+      ],
+      "canonicalBrief": "Labeled medication and cultivated pepper as separate photos; avoid application demonstration until reviewed.",
+      "context": {
+        "availability": "GARDEN_LEAD_AND_REGULATED_PRODUCT",
+        "evidenceBoundary": "Labeled capsaicin products can relieve some muscle/joint pain; food chili does not establish a topical medicine.",
+        "safetyAndExclusions": "No homemade pepper paste, application to damaged skin or eyes, or pediatric extrapolation. Avoid using pain relief to hide serious injury."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R23",
+      "kind": "resource",
+      "title": "Bovine and porcine insulin source tissues",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "TECHNICAL_RELATIONSHIP"
+      ],
+      "sourceIds": [
+        "HIST",
+        "FDA",
+        "DKA"
+      ],
+      "canonicalBrief": "Historical regulated insulin packaging and non-operational quality-gate diagram; no processing steps.",
+      "context": {
+        "availability": "PHARMACEUTICAL_ONLY",
+        "evidenceBoundary": "Historical animal-derived insulin proves a regulated biological origin, not field efficacy of organs.",
+        "safetyAndExclusions": "Raw pancreas, crude extracts and homemade injection are unsafe, unpredictable and not validated substitutes. No extraction/sterile-manufacture procedure."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R24",
+      "kind": "resource",
+      "title": "Desiccated animal thyroid / regulated thyroid hormone",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE",
+        "TECHNICAL_RELATIONSHIP"
+      ],
+      "sourceIds": [
+        "THYR",
+        "THYRH"
+      ],
+      "canonicalBrief": "Historical label or controlled medicine image and clinical monitoring diagram.",
+      "context": {
+        "availability": "PHARMACEUTICAL_ONLY",
+        "evidenceBoundary": "Historical animal-derived pharmaceutical hormone replacement, with specific modern formulation and monitoring issues.",
+        "safetyAndExclusions": "No raw thyroid consumption, homemade extract or pregnancy/infant dose substitution."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R25",
+      "kind": "resource",
+      "title": "Penicillium mold and regulated penicillin",
+      "classes": [
+        "TECHNICAL_RELATIONSHIP"
+      ],
+      "sourceIds": [
+        "REG_PEN",
+        "STREP",
+        "SEPSIS"
+      ],
+      "canonicalBrief": "Historical laboratory photo with provenance; no procedural culture or extraction diagram.",
+      "context": {
+        "availability": "PHARMACEUTICAL_ONLY",
+        "evidenceBoundary": "Historical antimicrobial discovery; modern treatment requires diagnosis, defined drug and susceptibility considerations.",
+        "safetyAndExclusions": "No bread-mold dressing, home antibiotic culture or crude extract. Do not substitute for indicated treatment or claim activity against all pathogens."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R26",
+      "kind": "resource",
+      "title": "Chrysanthemum-derived pyrethrins",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "LICECDC"
+      ],
+      "canonicalBrief": "Labeled medicine and verified flower image separated; pediatric indication printed only after review.",
+      "context": {
+        "availability": "REGULATED_PRODUCT_ONLY",
+        "evidenceBoundary": "Naturally derived active ingredient in labeled lice medicines; formulation determines safety and use.",
+        "safetyAndExclusions": "No flower-based pesticide mixture. CDC lists approved pyrethrin products for age 2 years and older; check current label, ragweed/chrysanthemum allergy and resistance."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R27",
+      "kind": "resource",
+      "title": "Soil-bacterial spinosad",
+      "classes": [
+        "TECHNICAL_RELATIONSHIP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "LICECDC"
+      ],
+      "canonicalBrief": "Regulated product image, generic non-operational pharmaceutical origin diagram.",
+      "context": {
+        "availability": "REGULATED_PRODUCT_ONLY",
+        "evidenceBoundary": "Microbial-origin ingredient in a regulated lice-treatment formulation.",
+        "safetyAndExclusions": "No soil application or home bacterial culture. CDC lists specific topical suspension for age 6 months and older; label governs."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R28",
+      "kind": "resource",
+      "title": "Pre-existing medications and condition-specific records",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "FDA",
+        "MISSED",
+        "DISKIT",
+        "DISPLAN"
+      ],
+      "canonicalBrief": "Privacy-safe example medication register and labeled containers; cold-chain illustration reviewed.",
+      "context": {
+        "availability": "STORED_OR_CLINIC",
+        "evidenceBoundary": "Essential treatment continuity for diseases without a proven low-resource substitute.",
+        "safetyAndExclusions": "Never apply a universal switching, rationing, missed-dose or substitute protocol. Escalate critical supply interruption early."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R29",
+      "kind": "resource",
+      "title": "Cleaner-air shelter and smoke avoidance",
+      "classes": [
+        "RESOURCE_OR_SETUP",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "CO",
+        "CO2",
+        "SMOKE",
+        "FIRE"
+      ],
+      "canonicalBrief": "Real shelter layout and CO warning; distinguish smoke avoidance from CO evacuation.",
+      "context": {
+        "availability": "FIELD_OR_HOMESTEAD",
+        "evidenceBoundary": "Reduce exposure to smoke and combustion products; prevent avoidable respiratory deterioration.",
+        "safetyAndExclusions": "No indoor fuel-burning improvisation or improvised oxygen generator. Severe respiratory symptoms need medical response."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R30",
+      "kind": "resource",
+      "title": "Soap, safe water and sanitation barriers",
+      "classes": [
+        "CRITICAL_PROCEDURE"
+      ],
+      "sourceIds": [
+        "WATER",
+        "PIN",
+        "SCAB",
+        "HFMD",
+        "TUL",
+        "LEPTO",
+        "IMP"
+      ],
+      "canonicalBrief": "Handwashing and separated linen/food areas; cross-reference full sanitation chapter.",
+      "context": {
+        "availability": "FIELD_OR_STORED",
+        "evidenceBoundary": "Reduce transmission and prevent new infections; useful independently of medicines.",
+        "safetyAndExclusions": "Hygiene does not replace indicated antimicrobials or scabies treatment; do not apply harsh disinfectants to body tissues."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R31",
+      "kind": "resource",
+      "title": "Pharmacy-compounded sulfur ointment",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "SCABCL"
+      ],
+      "canonicalBrief": "Show verified packaged or pharmacy-compounded product with provenance; no compounding procedure.",
+      "context": {
+        "availability": "PHARMACEUTICAL_ONLY",
+        "evidenceBoundary": "CDC identifies a formulated sulfur ointment as an alternative scabies treatment. It can be considered for very young infants under clinician direction; this is not an endorsement of crude sulfur.",
+        "safetyAndExclusions": "No home sulfur mixing or application of mineral powders. Pediatric diagnosis and formulation-specific direction required."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R32",
+      "kind": "resource",
+      "title": "Medical-grade honey dressings",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "COHONEY",
+        "COBURN",
+        "AHA24"
+      ],
+      "canonicalBrief": "Show a verified dressing in its packaging only; no implied pediatric wound treatment.",
+      "context": {
+        "availability": "PHARMACEUTICAL_ONLY",
+        "evidenceBoundary": "Evidence for some formulated honey dressings in selected burns or wounds does not establish universal benefit. Review quality and wound type before treatment decisions.",
+        "safetyAndExclusions": "Do not apply raw food honey or improvised honey dressings to burns. Never delay cooling, evaluation or referral for a significant burn."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R33",
+      "kind": "resource",
+      "title": "Formulated oral zinc products",
+      "classes": [
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "WHO_CHILD",
+        "NCCOLD"
+      ],
+      "canonicalBrief": "Verified labels of distinct product formulations; no interchangeable-product or dosing illustration.",
+      "context": {
+        "availability": "FORMULATED_PRODUCT_ONLY",
+        "evidenceBoundary": "WHO pediatric diarrhea guidance considers formulated zinc in specified settings. Research on oral zinc for common cold is separate and formulation-dependent.",
+        "safetyAndExclusions": "No dosing from metal or mineral sources. No intranasal zinc. Children require age-specific professional assessment; lozenges pose choking risk to young children."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    },
+    {
+      "id": "R34",
+      "kind": "resource",
+      "title": "Tea tree oil research lead",
+      "classes": [
+        "SPECIMEN_IDENTIFICATION",
+        "MEASUREMENT_AND_DEVICE"
+      ],
+      "sourceIds": [
+        "NCTEA",
+        "RING"
+      ],
+      "canonicalBrief": "Verified product and species reference; no harvesting or homemade concentration instructions.",
+      "context": {
+        "availability": "IMPORTED_FORMULATION_RESEARCH",
+        "evidenceBoundary": "Limited evidence for specific topical tea tree preparations for athlete's foot; not an established substitute for indicated antifungal treatment or treatment of scalp infection.",
+        "safetyAndExclusions": "Do not swallow, use undiluted oil, or assume pediatric safety. No substitute for evaluation of scalp infection or spreading rash."
+      },
+      "acceptanceFocus": "Show exact resource and limits; do not equate raw source with medicine. Verify species where applicable and clinically reviewed formulation, provenance, access and toxicity.",
+      "state": "BLOCKED_NO_APPROVED_ASSET",
+      "scenePlanStatus": "NEEDS_SCENE_LEVEL_CLAIM_AND_REFERENCE_REVIEW",
+      "assets": [],
+      "clinicalApproval": null,
+      "ownerApproval": null
+    }
+  ]
+}
